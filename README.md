@@ -8,13 +8,15 @@ operator in India. **Kotlin + Jetpack Compose**, no server, no LLM, no paid APIs
 | Phase | State |
 |---|---|
 | B00 Audit and scope | VERIFIED WITH TRACKED DEBT — `docs/busfleet/B00-AUDIT.md` |
-| B01–B23 Blueprint | VERIFIED_BLUEPRINT — one document per phase, B24 next |
-| B24–B44 Blueprint | NOT_STARTED |
+| B01–B24 Blueprint | VERIFIED_BLUEPRINT — one document per phase, B25 next |
+| B25–B44 Blueprint | NOT_STARTED |
 | D00–D48 Development | NOT_STARTED |
 | D49–D52 | LOCKED (future scope, needs owner approval) |
 
-B23 was derived from the recorded checkpoint objective because the master TXT was unavailable that
-session; its unverified assumptions are listed at the end of `docs/busfleet/B23-SERVICE-REMINDERS.md`.
+B01–B22 were written from their cards in earlier sessions. B23 was first derived from a summary while
+the master TXT was unavailable, then rewritten against its card once it was re-attached; B24 was written
+from its card directly. Per-task detail for every phase lives in the phase document's *Task IDs*
+section.
 
 Current state lives in `.busfleet_ai/` (`NOW.md`, `PHASES.tsv`, `TASKS.tsv`, `EVIDENCE.tsv`).
 Requirements traceability lives in `requirements/`.
