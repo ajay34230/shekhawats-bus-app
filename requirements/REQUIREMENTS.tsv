@@ -1,0 +1,86 @@
+id	area	atomic_requirement	source_pointer	owner_role	blueprint_destination	status
+R-001	PLATFORM	Target is native Android, Kotlin + Jetpack Compose	CONTROLLER platform	owner	B01/D00	VERIFIED_DECISION
+R-002	PLATFORM	Fully usable with no internet	CONTROLLER invariants	owner	B44/D00	PLANNED
+R-003	PLATFORM	No LLM, cloud AI or paid API in the app	CONTROLLER objective	owner	B44/D00	PLANNED
+R-004	PLATFORM	No remote fonts, analytics, ads, tracking or mandatory payment APIs	D_RULES_A 08	owner	B02/D02	PLANNED
+R-005	PLATFORM	Omit INTERNET permission if feasible; integrations need a separate variant	D_RULES_A 08	owner	D02	PLANNED
+R-006	SCOPE	Small private operator; brand, currency, language, FY and day cutoff configurable	D_SCOPE	owner	B03	PLANNED
+R-007	SCOPE	Stage fares plus optional named reservations; no passenger app or gateway	D_SCOPE	owner	B07/B10	PLANNED
+R-008	SCOPE	Multiple buses and operators representable in schema	D_SCOPE	owner	D01	PLANNED
+R-009	SCOPE	D49-D52 locked until owner approval	CONTROLLER gates	owner	LOCKED	LOCKED
+R-010	SCOPE	Optional modules feature-flagged, enabled only when fully working	D_SCOPE	owner	B35-B40	PLANNED
+R-011	SCOPE	No dead controls; unimplemented destinations are hidden	CONTROLLER invariants	owner	B01/B44	PLANNED
+R-012	NAV	Owner tabs: Home, Fleet, Trips, Finance, More	CONTROLLER navigation	owner	B01	PLANNED
+R-013	NAV	Conductor tabs: Current Trip, Issue Ticket, Ticket History, Settlement, Settings	CONTROLLER navigation	conductor	B01	PLANNED
+R-014	NAV	Fleet = vehicles+maintenance+fuel+inventory; Trips = schedules+ticketing+history	CONTROLLER navigation	owner	B01	PLANNED
+R-015	NAV	Routes/stops/fares: one canonical destination, no duplicates	CONTROLLER navigation	owner	B01	PLANNED
+R-016	NAV	Finance = overview+income+expenses+settlements plus linked finance screens	CONTROLLER navigation	owner	B01	PLANNED
+R-017	NAV	More = staff, depots, safety, alerts, settings, support, optional modules	CONTROLLER navigation	owner	B01	PLANNED
+R-018	NAV	Rail/two-pane on wide screens, bottom tabs on phone	D_RULES_B 11	owner	B01/B02	PLANNED
+R-019	NAV	Screens reachable only via intended role; no forbidden links	B01 gate	owner	B01	PLANNED
+R-020	NAV	Back stack, app start states, tab reselection, unsaved changes defined	B01 gate	owner	B01	PLANNED
+R-021	MONEY	Integer paise only; float forbidden	D_RULES_A 06	accountant	B13/D03	PLANNED
+R-022	MONEY	Exact decimal quantities, defined scale, deterministic rounding	D_RULES_A 06	accountant	B13/D03	PLANNED
+R-023	MONEY	One canonical balanced ledger; totals derive from records	D_RULES_A 06	accountant	B13	PLANNED
+R-024	MONEY	Multi-table writes atomic with constraints and FKs	D_RULES_A 07	accountant	D03	PLANNED
+R-025	MONEY	Ticket issuance idempotent; double taps cannot duplicate	D_RULES_A 07	conductor	D11	PLANNED
+R-026	MONEY	No hard delete for finalized tickets, ledger or audit; linked reversals	D_RULES_A 05	accountant	B14	PLANNED
+R-027	MONEY	Fare/tax/route/bus/crew snapshots immutable on tickets	D_RULES_A 06	owner	B07	PLANNED
+R-028	MONEY	Reprint is not a sale; never increases revenue	CONTROLLER invariants	conductor	B11/B12	PLANNED
+R-029	MONEY	QR/intent is not payment; cash, verified, pending, confirmed distinct	D_RULES_B 14	conductor	B13	PLANNED
+R-030	MONEY	Cash on hand separate from revenue; refunds, discounts, tax separate lines	D_RULES_B 16	accountant	B13	PLANNED
+R-031	MONEY	Loan/transfer principal never income or expense; interest separate	D_RULES_B 16	accountant	B30	PLANNED
+R-032	MONEY	Business date explicit; UTC midnight never assumed	D_RULES_A 06	accountant	B13	PLANNED
+R-033	MONEY	Tax and transport rules configurable with effective dates, never hardcoded	D_RULES_B 15	owner	B03/B15	PLANNED
+R-034	MONEY	No GST-compliance or legal-validity claim without local verification	D_RULES_B 15	owner	B44	PLANNED
+R-035	IDENTITY	Local stable UUIDs plus separate human-readable receipt series	D_RULES_A 07	conductor	D03	PLANNED
+R-036	IDENTITY	Serials never reused after restore or cancellation	D_RULES_A 07	conductor	D03/D43	PLANNED
+R-037	IDENTITY	Identity and fare never depend on internet	D_RULES_A 07	owner	D00	PLANNED
+R-038	AUTH	Authorization enforced in use cases and data layer	D_RULES_A 09	owner	B41/D42	PLANNED
+R-039	AUTH	PIN/password KDF with rate limits; optional biometric	D_RULES_A 09	owner	B03	PLANNED
+R-040	AUTH	No plaintext secrets, homemade crypto or backdoor PIN; Keystore keys	D_RULES_A 09	owner	B41	PLANNED
+R-041	AUTH	Root/clock-tamper limits documented, never claimed tamper-proof	D_RULES_A 09	owner	B44	PLANNED
+R-042	AUTH	Last owner cannot be removed without a replacement	B03 gate	owner	B03	PLANNED
+R-043	DATA	Migrations, indices, FKs; upgrade tested from every released schema	D_RULES_A 07	owner	D03	PLANNED
+R-044	DATA	History-referenced master data archived/versioned, not destroyed	D_RULES_A 05	owner	B05/B06	PLANNED
+R-045	DATA	Backup/restore idempotent; no replay or duplicate ledger entries	CONTROLLER invariants	owner	B39/D43	PLANNED
+R-046	PRINT	58/80mm; BT Classic/BLE, USB, local Wi-Fi, Android print where supported	USER_CONSOLIDATED	conductor	B12	PLANNED
+R-047	PRINT	Job states queued/sent/confirmed/unknown/failed; no auto duplicate print	B12 gate	conductor	B12	PLANNED
+R-048	PRINT	Print failure keeps ticket and offers PDF; only unsent jobs cancel	B12 gate	conductor	B12	PLANNED
+R-049	PRINT	No cutter/battery/protocol claim without a physical test record	B12 gate	owner	B12/D46	PLANNED
+R-050	UI	Light/dark/system themes, reduced motion, large text, labels	D_RULES_B 11	owner	B02	PLANNED
+R-051	UI	Status by icon and text, not colour alone	B02 gate	owner	B02	PLANNED
+R-052	UI	Loading/empty/error/success/unavailable states with actionable text	D_RULES_B 11	owner	B02	PLANNED
+R-053	UI	Common sale within 3 taps after setup, single-handed, sunlight readable	D_RULES_B 12	conductor	B10	PLANNED
+R-054	UI	No deep menus to sell a fare; driver never interacts while driving	D_RULES_B 12	conductor	B10	PLANNED
+R-055	UI	English and Hindi; long stop names; aligned currency and dates	USER_CONSOLIDATED	owner	B02/B03	PLANNED
+R-056	UI	Ticket success shown only after commit	USER_CONSOLIDATED	conductor	D11	PLANNED
+R-057	DASH	Presets: today, yesterday, 7 days, month, quarter, half, year, custom	USER_CONSOLIDATED	owner	B04	PLANNED
+R-058	DASH	Filter by bus/route/conductor/depot; cards drill to real records	USER_CONSOLIDATED	owner	B04	PLANNED
+R-059	DASH	Non-critical cards pin/hide/reorder; restore defaults	B04 gate	owner	B04	PLANNED
+R-060	DASH	No artificial statistics; missing data shows Not available	B04 gate	owner	B04	PLANNED
+R-061	FLEET	Capacity, tank, make/model/year, photos, documents, odometer, acquisition	USER_CONSOLIDATED	owner	B05	PLANNED
+R-062	FLEET	States: active, parked, running, breakdown, maintenance, retired, sold	USER_CONSOLIDATED	owner	B05	PLANNED
+R-063	FLEET	No archive/retire of an active bus without a safe transition	B05 gate	owner	B05	PLANNED
+R-064	ROUTES	Ordered stops, per-leg distance/duration, variants, version history	B06 gate	owner	B06	PLANNED
+R-065	ROUTES	Drag reorder with accessible alternative, repeated stops, reverse, duplicate	B06 gate	owner	B06	PLANNED
+R-066	ROUTES	Distances never invented; unverified geography flagged	B06 gate	owner	B06	PLANNED
+R-067	FARE	Adult/child/student/senior/concession/luggage/express/reserved/seasonal types	USER_CONSOLIDATED	owner	B07	PLANNED
+R-068	FARE	Bulk preview, copy version, import preview with errors, simulator	B07 gate	owner	B07	PLANNED
+R-069	FARE	Published versions immutable; new version with effective date and rollback	B07 gate	owner	B07	PLANNED
+R-070	FARE	Missing/zero/invalid fares have defined states, never silent tickets	B07 gate	owner	B07/B10	PLANNED
+R-071	TRIP	Schedules with service days, times, frequency, exceptions, trip preview	B08 gate	owner	B08	PLANNED
+R-072	TRIP	Assignment, reassignment, substitution, delay, cancel, recurrence scope	B08 gate	owner	B08	PLANNED
+R-073	TRIP	Shift start: crew, bus, route, fare version, float, odometer, checklist	B09 gate	conductor	B09	PLANNED
+R-074	TRIP	Shift close: odometer, counts, totals, cash, deposits, variance, explicit close	B09 gate	conductor	B09	PLANNED
+R-075	TRIP	Active trip restored after reboot; prior stages locked; corrections approved	B09 gate	conductor	B09/D16	PLANNED
+R-076	TEST	No network, process death, reboot, rotation, low storage, printer faults, double taps, power cut, refunds, overnight, leap year	D_RULES_B 13	owner	D45	PLANNED
+R-077	TEST	Fixtures and deterministic clocks; emulator and hardware reported separately	D_RULES_B 13	owner	D45	PLANNED
+R-078	PERF	Background IO, paging, indexed queries; no main-thread IO or full-table loads	D_RULES_B 17	owner	D44	PLANNED
+R-079	PERF	Performance targets measured, never fabricated	D_RULES_B 17	owner	D44	PLANNED
+R-080	DOCS	Each phase records files, build outcome, tests, limitations, commit id	D_RULES_B 19	owner	all phases	PLANNED
+R-081	DOCS	Required project docs per D_DOCS	D_DOCS	owner	D40-D41	PLANNED
+R-082	SECURITY	No PII without purpose, none in logs; private file storage	D_RULES_A 09	owner	B41	PLANNED
+R-083	SECURITY	Stable versions, checked licences, recorded catalogue	D_RULES_A 10	owner	D00	PARTIAL
+R-084	CLOUD_READY	Domain model and ids allow later optional cloud without UI/data replacement	D_RULES_B 18	owner	D48	PLANNED
+R-085	RELEASE	Release only after all gates, feature trace, docs, install/upgrade/restore tests	D_RULES_B 20	owner	D46-D48	PLANNED
