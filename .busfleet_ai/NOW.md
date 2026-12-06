@@ -1,25 +1,25 @@
 # Current checkpoint
 
-Phase: B02 — Design tokens and component library
-Task: B02-01 — design token set (next action)
-Status: NOT_STARTED (B00 and B01 VERIFIED)
+Phase: B23 — Service and reminders
+Task: B23-01 — maintenance overview states (next action)
+Status: IN_PROGRESS (B00–B22 verified)
 
-Objective: fixed colour/type/spacing/motion tokens for both themes, contrast-checked, that every later
-screen must use.
+Objective: due/overdue service by date or km, service plans, completion evidence that recomputes the
+next due exactly once.
 
-Reference: phases/B/B02.txt
+Reference: phases/B/B23.txt
 
-Files/symbols: docs/busfleet/B02-DESIGN-SYSTEM.md (to be created); app/src/main/res/values/themes.xml
+Delivered so far: docs/busfleet/B01…B22 specification documents, one commit per phase. Each documents
+clause→task IDs, acceptance checks, state/error rules and a gate table; runtime behaviour is NOT RUN
+because this container has no emulator or device.
 
-Check/actual result: B01 blueprint reviewed against its gate checklist (E-014..E-017). Runtime
-tests NOT RUN: no emulator and no adb device in this container.
+Check/actual result: every document committed and reviewed against its card in the same pass
+(E-014…E-017 for B01; B02–B22 committed 20:21–20:28). No code was changed by the blueprint phases.
 
-Blocker: device/runtime verification stays BLOCKED (E-009).
+Blocker: device/runtime verification (E-009). Open policy questions Q-01…Q-14 still gate fare, tax,
+payroll, printer and depreciation specifics; where unknown, documents record the flag instead of inventing
+policy.
 
-Spec extraction: 2 of 133 embedded blocks are in `requirements/spec/blocks/` and both match the
-index SHA-256 byte-for-byte (E-018, E-019). Method and remaining order: `requirements/spec/STATUS.md`.
+Spec extraction paused at 2 of 133 blocks on the user's instruction; `requirements/spec/STATUS.md` says so.
 
-Tracked debt: T-B00-05 (full sweep of the two original reference prompts) is now served by the block
-extraction instead of a chat re-read.
-
-Next: B02-01 tokens, then B03 project setup, then B40 onward per the phase order.
+Next: B23, then B24–B44 in order, one commit per phase.
