@@ -7,6 +7,15 @@ B00	B00-05	START_HERE item 4	B00-04	requirements/REQUIREMENTS.tsv	Bounded sweep 
 B00	B00-06	B00 gate	B00-04	docs/busfleet/B00-AUDIT.md	Gate review: requirements owned, destinations assigned, unknowns flagged	VERIFIED	E-012;E-013	tracked debt T-B00-05
 B01	B01-01	B01 information architecture		canonical screen IDs	Enumerate every screen with stable ID, role and owning phase	VERIFIED	E-014	
 B01	B01-02	B01 per-role trees	B01-01	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md	Every screen reachable by intended role; no duplicate root routes	VERIFIED	E-015	
-B01	B01-03	B01 start states 	B01-01	start states + back stack	Fresh/locked/restored/normal states and back rules defined	VERIFIED	E-016	
+B01	B01-03	B01 start states	B01-01	start states + back stack	Fresh/locked/restored/normal states and back rules defined	VERIFIED	E-016	
 B01	B01-04	B01 gate	B01-02;B01-03	gate checklist	All gate clauses mapped to document sections	VERIFIED	E-017	runtime nav tests not run
 B02	B02-01	B02 design tokens	B01-04	color/type/spacing/motion specs	Tokens for both themes with contrast plan	NOT_STARTED		
+B23	B23-01	B23 service overview	B22-09	fleet service screen	Every vehicle shows plan, last completion, next due and a derived status; filter by status/vehicle/plan	VERIFIED_SPEC	E-021	
+B23	B23-02	B23 service plans	B23-01	plan create/edit/activate	Interval in km, days or both; a plan with neither cannot be activated	VERIFIED_SPEC	E-021	
+B23	B23-03	B23 due computation	B23-02	due status derivation	OVERDUE/DUE SOON/OK/NO PLAN/UNKNOWN derived on read; missing input renders UNKNOWN, never an invented due	VERIFIED_SPEC	E-021	
+B23	B23-04	B23 completion evidence	B23-03	completion record	Date, odometer, vendor, integer-paise cost, attachment, notes; posted completion immutable	VERIFIED_SPEC	E-021	
+B23	B23-05	B23 next-due recompute	B23-04	idempotency	Retried save advances the next due exactly once; previous due kept on the completion row	VERIFIED_SPEC	E-021	
+B23	B23-06	B23 ledger link	B23-04	finance guard	Cost posts once as a maintenance expense with a single link (B17 pattern)	VERIFIED_SPEC	E-021	
+B23	B23-07	B23 validation	B23-04	error rules	Odometer regression, earlier date, duplicate, non-paise cost, deferral without reason all blocked	VERIFIED_SPEC	E-021	
+B23	B23-08	B23 reminders	B23-03	local reminders	Reminder derives from the due computation; no plan means no reminder; local only	VERIFIED_SPEC	E-021	
+B23	B23-09	B23 history export	B23-04	service history export	Service history exportable together with its completion evidence	VERIFIED_SPEC	E-021	
