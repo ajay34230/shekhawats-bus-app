@@ -1,104 +1,81 @@
-# B23 — Service and reminders
+# B23 — Service and reminders (D25)
 
-Fleet maintenance (`R-014`: Fleet = vehicles + maintenance + fuel + inventory) attached to the vehicle
-lifecycle in `R-062` (active, parked, running, breakdown, maintenance, retired, sold).
+Maintenance for the fleet, driven by the plan, its due condition and the completion that resets it.
+Source: the `phases/B/B23.txt` card, read in full this session. This document replaces the earlier
+derived version, which was written while the card was unavailable.
 
-## Source status
+## Maintenance overview
 
-The B23 phase card could not be read in this session: the master TXT is not in the repository and the
-previously attached copy was unavailable, so spec extraction remains paused at 2 of 133 blocks
-(`requirements/spec/STATUS.md`). This document is built from the objective recorded in
-`.busfleet_ai/NOW.md` — *due/overdue service by date or km, service plans, completion evidence that
-recomputes the next due exactly once* — plus the register clauses above. Everything not in that
-sentence is listed under **Derived assumptions** at the end and must be re-checked against the card
-before the matching D-phase is implemented. Nothing here is evidence that the card was read.
+Tabs **Due now / Upcoming / Overdue / Completed**, plus bus health. Due is by **date or km, whichever
+comes first**. Bus health summarises each vehicle: overdue count, last completed service, next due and
+any open work order.
 
-## Overview
-
-Fleet service screen: every vehicle with its plan, last completion, next due (date and/or km) and a
-derived status chip. Filters: status, vehicle, plan. Selecting a row opens the plan with its
-completion history. An overdue vehicle cannot lose its badge except by a posted completion or by an
-owner-recorded deferral with a reason.
+| Tab | Rule |
+|---|---|
+| Due now | due date reached, or odometer at/over the next-due km — whichever comes first |
+| Upcoming | inside the configured threshold (lead days / lead km) but not yet due |
+| Overdue | past the due date or km and not completed |
+| Completed | latest completion recorded; the plan leaves the due lists until the next due |
+| Not evaluated | the input a condition needs is missing (no odometer reading) — shown with the reason, never guessed |
 
 ## Service plans
 
-A plan belongs to a vehicle (optionally scoped to a component group such as engine oil, brakes or
-tyres) and carries an interval in km, an interval in days, or both; both means *whichever comes
-first*. Intervals are owner-configured — no default interval ships, following the `Q-12` pattern: a
-plan without configured intervals cannot be activated and shows "Not configured".
+- **List**: plans per vehicle with next due, status and assigned staff.
+- **Editor**: interval (km and/or days), last completed, next due, threshold, repeat/recurrence,
+  tasks and parts the service covers, assigned staff.
+- **Detail**: history and next service, with the actions below.
 
-## Due computation
+## Plan actions
 
-| Status | Rule |
-|---|---|
-| OVERDUE | odometer at or past the next-due odometer, or today past the next-due date |
-| DUE SOON | inside the configured warning band (km or days) |
-| OK | outside the warning band |
-| NO PLAN | the vehicle has no active plan |
-| UNKNOWN | the plan has an interval but its input is missing (no odometer reading, no completion date) — never guessed |
+Edit · archive · restore · duplicate plan · schedule reminder · snooze notification · create work
+order · mark service complete with actual evidence and km.
 
-`N/A` is shown with the reason it cannot be computed; a missing reading is never replaced by an
-estimate.
+Archiving keeps history and removes the plan from due lists; restore returns it to active. Duplicating
+copies intervals, thresholds, tasks, parts and staff onto a new plan without copying completion
+history.
 
-## Completion evidence
+## Completion
 
-A completion records: completion date, odometer at service, vendor, cost in integer paise,
-invoice/photo attachment, work notes. Posting a completion:
+Marking complete requires **actual evidence** — completion date, odometer actually reached, vendor,
+invoice/photo, notes — and recomputes the due **only once** from that completion. A replayed or retried
+save never advances the next due twice, and the previous due is kept on the completion row.
 
-1. posts its cost to the ledger **exactly once** as a maintenance expense, with one link and no later
-   edit (B17 guard — corrections are reversals, not edits);
-2. recomputes the plan's next due from that completion —
-   `next_due_odometer = completion odometer + km interval`,
-   `next_due_date = completion date + day interval` — and does it **exactly once**: the save is
-   idempotent on (plan, completion id), so a retried or replayed save never advances the next due
-   twice;
-3. keeps the previous next due on the completion row, so the evidence of what was due is preserved
-   even after the plan changes.
-
-A posted completion is immutable; a correction is a new record with a reason that supersedes it
-while keeping the original (B13 pattern).
-
-## State
-
-- Plan: `DRAFT → ACTIVE → PAUSED → RETIRED`. `RETIRED` is terminal and keeps its history.
-- Completion: `DRAFT → POSTED → (CORRECTED | REVERSED)`.
-- Status chips are derived from the due computation on read; they are never stored as user-editable
-  values.
-
-## Validation and errors
-
-| Condition | Behaviour |
-|---|---|
-| Completion odometer below the vehicle's last known odometer | Block; offer an odometer correction with reason (B22) |
-| Completion date before the plan's last completion | Block |
-| Same plan, same date, same odometer as an existing completion | Warn, require explicit confirmation |
-| Cost ≤ 0 or not a whole number of paise | Block |
-| Plan with neither km nor day interval | Cannot be activated |
-| Deferral of an overdue service without a reason | Block |
+**Snooze is not compliance.** Snoozing hides a notification until the chosen time; it never marks the
+service complete, never resets the due, and an overdue plan stays overdue while snoozed.
 
 ## Reminders
 
-Reminders derive from the same due computation: a local reminder and an overdue badge per vehicle.
-A vehicle without a plan produces no reminder — the app never invents a schedule. Lead time is
-configurable and off until the owner sets it. Reminders are local-only; core app use never requires
-internet.
+A scheduled reminder belongs to the plan (recurrence, date or km, lead, scope and channel). Snooze uses
+a time/date picker. Tapping a reminder opens the exact plan and vehicle record — the gate's
+"notification click targets" — and the reminder must be exact: same due condition, same threshold, one
+alert per plan per due event, no duplicate alerts.
+
+## Work-order handoff
+
+"Create work order" hands the plan's tasks and parts to B24 (repairs and workshop), which owns the
+work order lifecycle, downtime and its financial posting.
+
+## Validation
+
+| Condition | Behaviour |
+|---|---|
+| Completion odometer below the vehicle's last known odometer | Block; offer the odometer correction path (B22) |
+| Completion date before the plan's last completion | Block |
+| Plan with neither km nor day interval | Cannot be activated |
+| Mark complete without evidence or without the actual km | Block |
+| Snooze used to clear an overdue state | Block — snooze changes the notification only |
 
 ## Task IDs
 
-B23-01 overview + status derivation · B23-02 plan create/edit/activate + activation guard · B23-03 due
-computation (km, date, both) · B23-04 completion capture + evidence attachment · B23-05 idempotent
-next-due recompute · B23-06 ledger link exactly once · B23-07 validation, duplicates, deferral ·
-B23-08 reminders · B23-09 service history export.
+B23-01 overview tabs + bus health · B23-02 due by date or km, whichever first · B23-03 service plan list ·
+B23-04 plan editor: interval, last completed, next due, threshold, repeat, tasks/parts, assigned staff ·
+B23-05 plan detail: history and next service · B23-06 edit · B23-07 archive/restore · B23-08 duplicate
+plan · B23-09 schedule reminder · B23-10 snooze notification · B23-11 create work order · B23-12 mark
+service complete with evidence and km · B23-13 recompute due exactly once · B23-14 exact reminders and
+notification click targets.
 
 ## Gate
 
-No default service interval shipped ✓ · missing input renders UNKNOWN, never an invented due ✓ ·
-next due recomputed exactly once ✓ · cost posted to the ledger once ✓ · posted completions immutable ✓.
-Runtime **NOT RUN** — no emulator or device (E-009).
-
-## Derived assumptions to re-check against the card
-
-- The D-phase this blueprint maps to (B22 maps to D24; B23's mapping is unconfirmed).
-- Whether a plan is per vehicle only or per component group.
-- Whether deferral ("snooze with reason") is in scope at all.
-- Reminder lead-time defaults and any channel beyond a local notification.
+Exact reminders ✓ · due conditions (date/km whichever first, thresholds) ✓ · notification click targets
+open the exact record ✓ · completion recomputes the due only once ✓ · snooze never counts as compliance
+✓ · runtime **NOT RUN** — no emulator or device (E-009).
