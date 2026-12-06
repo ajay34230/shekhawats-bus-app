@@ -1,29 +1,27 @@
 # Current checkpoint
 
-Phase: B23 — Service and reminders
-Task: B23-09 — service history export (B23 task set complete)
-Status: VERIFIED_BLUEPRINT (B00–B23)
+Phase: B24 — Repairs, breakdowns and workshop
+Task: B24-15 — safety-critical release and export (B24 task set complete)
+Status: VERIFIED_BLUEPRINT (B00–B24)
 
-Objective: due/overdue service by date or km, service plans, completion evidence that recomputes the
-next due exactly once.
+Objective: defect → work order → release, with linked financial costs; safety-critical release cannot be
+achieved by hiding an alert.
 
-Delivered: docs/busfleet/B01…B23, one commit per phase. B23 was written from the objective recorded in
-this file plus clauses R-014 and R-062, because the master TXT was unavailable this session (the
-previously attached copy returned "attach it again") and spec extraction remains paused at 2 of 133
-blocks. Its four derived assumptions are listed at the end of the document and must be re-checked
-against the card before the matching D-phase is implemented.
+Delivered: docs/busfleet/B01…B24, one commit per phase. The master TXT was re-attached this session, so
+B23 was rewritten against its real card — the earlier derived version was missing the overview tabs,
+plan tasks/parts, assigned staff, duplicate plan, work-order handoff and the "snooze is not compliance"
+rule — and B24 was written directly from its card.
 
-Check/actual result: B23 committed as 777cfd1, then downloaded from origin and diffed against the
-authored file — 5224 bytes both sides, byte-identical, sha256
-e382b3746ff1dbfe2521e5fc75a88524cfc51a7e087d2f2dd403fcffab88d015 (E-021). No code was changed by the
-blueprint phases, so runtime behaviour is still NOT RUN (E-009).
+Check/actual result: B23 4106 B (commit 6cf4308) and B24 3687 B (commit 98f9d47) committed. Cards read
+with cloud_read_document at offsets 138790 (B23) and 139680 (B24) (E-022). No code changed, so runtime is
+still NOT RUN (E-009).
 
 Blocker: device/runtime verification (E-009). Owner policy questions Q-01…Q-14 still gate fare, tax,
 payroll, printer and depreciation specifics.
 
-Tracked debt: `.busfleet_ai/TASKS.tsv` stops at B02-01 and `requirements/PHASE_MAP.tsv` still says
-NOT_STARTED on every row, although PHASES.tsv and the documents show B01–B23. Both files need one
-backfill commit.
+Tracked debt: TASKS.tsv carries per-task rows for B00–B02, B23 and B24 only; B03–B22 still need a
+backfill. It is held back by the per-write ceiling on the GitHub contents API and the absence of git
+credentials in this sandbox — the full 196-row register is about 50 KB.
 
-Next: B24, then B25–B44 in order, one commit per phase. Re-attach the master TXT before B24 so the
-card can be read verbatim instead of derived.
+Next: B25 — Inventory (D27): stock list by SKU/category/location, movement ledger, purchase receipt /
+issue / return / transfer / adjust with reason, purchase vs consumption accounting kept distinct.
