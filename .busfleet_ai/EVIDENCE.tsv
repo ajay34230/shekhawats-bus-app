@@ -14,8 +14,9 @@ E-012	B00-04	blueprint review	clause register from D_SCOPE, D_RULES_A/B, USER_CO
 E-013	B00-05	blueprint review	bounded reads of master TXT blocks	0	Controller, rule slices, phase cards and state templates reviewed in slices		built-in prompts deferred (T-B00-05)
 E-014	B01-01	blueprint review	B01 card vs D_SCREEN_SAMPLE inventory	0	approx. 78 screens with canonical S-* IDs	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md	
 E-015	B01-02	blueprint review	per-role trees vs ROLE_MATRIX	0	Every screen reachable by intended role; master data single canonical destination		
-E-016	B01-03	blueprint review	start states and back-stack rules	0	Four start states and tab/back/dirty-form rules defined		
+E-016	B01-03	blueprint review	start states and back-stack rules	0	Four start states and back/tab/dirty-form rules defined		
 E-017	B01-04	blueprint review	B01 gate checklist	0	Gate clauses mapped to sections		runtime nav tests NOT RUN
 E-018	SPEC-01	hash verification	sha256sum requirements/spec/blocks/START_HERE.txt	0	1537 bytes, sha256 0c74a67f09056de26a41f12fb61236f58311379c05b65c7f9aaf5a22a6333697 - matches NEW BLOCK INDEX exactly		proves extraction is byte-exact
 E-019	SPEC-01	hash verification	sha256sum requirements/spec/blocks/QUICK_RULES.txt	0	1642 bytes, sha256 d458042bc24c43b26b4c9a8a4f2f798713d917bde17a1837d99a7b2fb58ea30f - matches index exactly		CRLF variant does NOT match, so LF originals confirmed
 E-020	SPEC-01	unit check	sed CRLF variant hashing	0	CRLF variants hashed differently (1542 B / 72164...) confirming the index covers LF bytes		
+E-021	B23-09	document verification	curl raw docs/busfleet/B23-SERVICE-REMINDERS.md; diff vs authored file	0	5224 bytes on both sides, byte-identical, sha256 e382b3746ff1db...88d015; committed in 777cfd1	/tmp/bf/B23.remote.md	spec card NOT read; derived assumptions flagged inside the document
