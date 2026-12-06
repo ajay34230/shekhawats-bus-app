@@ -7,10 +7,14 @@ operator in India. **Kotlin + Jetpack Compose**, no server, no LLM, no paid APIs
 
 | Phase | State |
 |---|---|
-| B00 Audit and scope | IN_PROGRESS — B00-01…B00-04 verified, B00-05 open (`docs/busfleet/B00-AUDIT.md`) |
-| B01–B44 Blueprint | NOT_STARTED |
+| B00 Audit and scope | VERIFIED WITH TRACKED DEBT — `docs/busfleet/B00-AUDIT.md` |
+| B01–B23 Blueprint | VERIFIED_BLUEPRINT — one document per phase, B24 next |
+| B24–B44 Blueprint | NOT_STARTED |
 | D00–D48 Development | NOT_STARTED |
 | D49–D52 | LOCKED (future scope, needs owner approval) |
+
+B23 was derived from the recorded checkpoint objective because the master TXT was unavailable that
+session; its unverified assumptions are listed at the end of `docs/busfleet/B23-SERVICE-REMINDERS.md`.
 
 Current state lives in `.busfleet_ai/` (`NOW.md`, `PHASES.tsv`, `TASKS.tsv`, `EVIDENCE.tsv`).
 Requirements traceability lives in `requirements/`.
