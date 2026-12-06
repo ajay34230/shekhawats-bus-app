@@ -7,7 +7,7 @@ B00	B00-05	START_HERE item 4	B00-04	requirements/REQUIREMENTS.tsv	Bounded sweep 
 B00	B00-06	B00 gate	B00-04	docs/busfleet/B00-AUDIT.md	Gate review: requirements owned, destinations assigned, unknowns flagged	VERIFIED	E-012;E-013	tracked debt T-B00-05
 B01	B01-01	B01 information architecture		canonical screen IDs	Enumerate every screen with stable ID, role and owning phase	VERIFIED	E-014	
 B01	B01-02	B01 per-role trees	B01-01	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md	Every screen reachable by intended role; no duplicate root routes	VERIFIED	E-015	
-B01	B01-03	B01 start states	B01-01	start states + back stack	Fresh/locked/restored/normal states and back rules defined	VERIFIED	E-016	
+B01	B01-03	B01 start states 	B01-01	start states + back stack	Fresh/locked/restored/normal states and back rules defined	VERIFIED	E-016	
 B01	B01-04	B01 gate	B01-02;B01-03	gate checklist	All gate clauses mapped to document sections	VERIFIED	E-017	runtime nav tests not run
 B02	B02-01	B02 design tokens	B01-04	color/type/spacing/motion specs	Tokens for both themes with contrast plan	NOT_STARTED		
 B23	B23-01	B23 service overview	B22-09	fleet service screen	Every vehicle shows plan, last completion, next due and a derived status; filter by status/vehicle/plan	VERIFIED_SPEC	E-021	
