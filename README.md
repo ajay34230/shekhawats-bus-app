@@ -1,2 +1,50 @@
-# shekhawats-bus-app
-Shekhawat's Bus app
+# BusFleet Pro — Shekhawat's Bus App
+
+Offline-first native Android bus business manager (ticketing, fleet, trips, finance) for a private
+operator in India. **Kotlin + Jetpack Compose**, no server, no LLM, no paid APIs in the core app.
+
+## Status
+
+| Phase | State |
+|---|---|
+| B00 Audit and scope | IN_PROGRESS — B00-01…B00-04 verified, B00-05 open (`docs/busfleet/B00-AUDIT.md`) |
+| B01–B44 Blueprint | NOT_STARTED |
+| D00–D48 Development | NOT_STARTED |
+| D49–D52 | LOCKED (future scope, needs owner approval) |
+
+Current state lives in `.busfleet_ai/` (`NOW.md`, `PHASES.tsv`, `TASKS.tsv`, `EVIDENCE.tsv`).
+Requirements traceability lives in `requirements/`.
+
+## Verified build
+
+The debug APK compiles in a rootless Linux container:
+
+```bash
+. scripts/env.sh          # JDK 17, Android SDK 34, Gradle 8.9 from $HOME/toolchain
+gradle :app:assembleDebug # BUILD SUCCESSFUL (4m27s on 2 vCPU / 4 GB)
+# artefact: app/build/outputs/apk/debug/app-debug.apk
+```
+
+Toolchain is reproducible and free: Temurin JDK 17, Android `platforms;android-34` +
+`build-tools;34.0.0` + `platform-tools`, Gradle 8.9. No `sudo` required.
+
+**Not verified:** the app has never been launched. This container has no `/dev/kvm` and no adb
+device, so runtime, device and printer behaviour are unverified and recorded as BLOCKED in
+`.busfleet_ai/EVIDENCE.tsv`. No APK here is production-ready.
+
+## Source of truth
+
+The binding specification is `BusFleet_Pro_Freebuff_Complete_Master.txt` (133 embedded blocks:
+B00–B44 blueprint, D00–D48 development, D49–D52 locked). It is **not** committed in this repository
+yet — see `requirements/README.md`. Phase cards are read in bounded slices by the line index, never
+loaded whole.
+
+## Layout
+
+```
+app/                     Android application module (toolchain probe only, no production UI yet)
+requirements/            clause register, role matrix, open business questions, phase map
+docs/busfleet/           per-phase audit and decision records
+.busfleet_ai/            persistent execution state (NOW/TASKS/EVIDENCE/PHASES)
+scripts/env.sh           build environment bootstrap (no root)
+```
