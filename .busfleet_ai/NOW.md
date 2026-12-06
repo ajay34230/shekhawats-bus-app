@@ -1,25 +1,24 @@
 # Current checkpoint
 
-Phase: B00 — Audit and scope (D00–02)
-Task: B00-05 — full clause sweep of the two original reference prompts
-Status: IN_PROGRESS (B00-01..B00-04 VERIFIED, see EVIDENCE.tsv)
+Phase: B01 — Information architecture
+Task: B01-04 — gate review of the delivered IA document
+Status: IN_PROGRESS (B01-01..B01-03 delivered)
 
-Objective: inventory workspace, tools, build environment, requirements; assign requirement IDs,
-role matrix, screen-count estimate and blueprint destinations. No production UI.
+Objective: fixed navigation trees, canonical screen IDs, start states and back-stack rules for every
+role. No production UI.
 
-Reference: phases/B/B00.txt; rules/B_SCOPE.txt; rules/D_SCOPE.txt; CONTROLLER.txt; the merged TXT
-line index (B00 = lines 743–750, D00 = 1238–1245, stride 11, card body 7 lines).
+Reference: phases/B/B01.txt; CONTROLLER navigation decision; rules/D_SCREEN_SAMPLE.txt
 
-Files/symbols: docs/busfleet/B00-AUDIT.md; requirements/REQUIREMENTS.tsv; requirements/ROLE_MATRIX.md;
-requirements/OPEN_QUESTIONS.md; .busfleet_ai/{PHASES,TASKS,EVIDENCE}.tsv; build skeleton
-(settings.gradle.kts, build.gradle.kts, app/); scripts/env.sh
+Files/symbols: docs/busfleet/B01-INFORMATION-ARCHITECTURE.md (S-* screen IDs);
+requirements/ROLE_MATRIX.md; requirements/REQUIREMENTS.tsv R-012..R-020
 
-Check/actual result: `gradle :app:assembleDebug` exit 0, "BUILD SUCCESSFUL in 4m 27s",
-APK app/build/outputs/apk/debug/app-debug.apk (E-007). Runtime/device tests NOT RUN: no /dev/kvm,
-no emulator, no adb device (E-009).
+Check/actual result: blueprint review against the B01 card passed; screen count ≈78 consistent with
+B00. Runtime navigation tests NOT RUN (no emulator/device).
 
-Blocker: none for documentation/build work. Device/runtime verification remains BLOCKED until an
-authorized phone or PC build runner is available.
+Blocker: none for documentation. Device/runtime verification stays BLOCKED (E-009).
 
-Next: finish B00-05 (sweep original reference prompts in bounded slices to catch clauses not present
-in the phase cards), close the B00 gate, then B01 — information architecture.
+Tracked debt: T-B00-05 — full sweep of the two original reference prompts (≈150 KB of the master TXT)
+is not complete; bounded sampling done. It must run before D-phase finance/security work, and is best
+run once the master TXT itself is committed to `requirements/`.
+
+Next: close B01 gate (B01-04), then B02 — design tokens and component library.
