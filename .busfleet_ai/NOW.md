@@ -1,25 +1,29 @@
 # Current checkpoint
 
 Phase: B23 — Service and reminders
-Task: B23-01 — maintenance overview states (next action)
-Status: IN_PROGRESS (B00–B22 verified)
+Task: B23-09 — service history export (B23 task set complete)
+Status: VERIFIED_BLUEPRINT (B00–B23)
 
 Objective: due/overdue service by date or km, service plans, completion evidence that recomputes the
 next due exactly once.
 
-Reference: phases/B/B23.txt
+Delivered: docs/busfleet/B01…B23, one commit per phase. B23 was written from the objective recorded in
+this file plus clauses R-014 and R-062, because the master TXT was unavailable this session (the
+previously attached copy returned "attach it again") and spec extraction remains paused at 2 of 133
+blocks. Its four derived assumptions are listed at the end of the document and must be re-checked
+against the card before the matching D-phase is implemented.
 
-Delivered so far: docs/busfleet/B01…B22 specification documents, one commit per phase. Each documents
-clause→task IDs, acceptance checks, state/error rules and a gate table; runtime behaviour is NOT RUN
-because this container has no emulator or device.
+Check/actual result: B23 committed as 777cfd1, then downloaded from origin and diffed against the
+authored file — 5224 bytes both sides, byte-identical, sha256
+e382b3746ff1dbfe2521e5fc75a88524cfc51a7e087d2f2dd403fcffab88d015 (E-021). No code was changed by the
+blueprint phases, so runtime behaviour is still NOT RUN (E-009).
 
-Check/actual result: every document committed and reviewed against its card in the same pass
-(E-014…E-017 for B01; B02–B22 committed 20:21–20:28). No code was changed by the blueprint phases.
+Blocker: device/runtime verification (E-009). Owner policy questions Q-01…Q-14 still gate fare, tax,
+payroll, printer and depreciation specifics.
 
-Blocker: device/runtime verification (E-009). Open policy questions Q-01…Q-14 still gate fare, tax,
-payroll, printer and depreciation specifics; where unknown, documents record the flag instead of inventing
-policy.
+Tracked debt: `.busfleet_ai/TASKS.tsv` stops at B02-01 and `requirements/PHASE_MAP.tsv` still says
+NOT_STARTED on every row, although PHASES.tsv and the documents show B01–B23. Both files need one
+backfill commit.
 
-Spec extraction paused at 2 of 133 blocks on the user's instruction; `requirements/spec/STATUS.md` says so.
-
-Next: B23, then B24–B44 in order, one commit per phase.
+Next: B24, then B25–B44 in order, one commit per phase. Re-attach the master TXT before B24 so the
+card can be read verbatim instead of derived.
