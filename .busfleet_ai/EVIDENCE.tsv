@@ -1,18 +1,21 @@
 evidence_id	task_id	check_type	command_or_review	exit_status	result_summary	log_path	limitations
-E-001	B00-01	environment	command -v java javac gradle kotlinc sdkmanager adb emulator node npm python3 git	0	java/javac/gradle/kotlinc/sdkmanager/adb/emulator MISSING; node v24.22.1, npm 11.19.1, python 3.12.3, git 2.43.0 present		audit snapshot before toolchain install
+E-001	B00-01	environment	command -v java javac gradle kotlinc sdkmanager adb emulator node npm python3 git	0	java/javac/gradle/kotlinc/sdkmanager/adb/emulator MISSING at audit time; node v24.22.1, npm 11.19.1, python 3.12.3, git 2.43.0 present		audit snapshot before toolchain install
 E-002	B00-01	environment	sudo -n true	1	"sudo: The no new privileges flag is set" - no system package installs		apt-get present but unusable
-E-003	B00-01	environment	curl https://dl.google.com/android/repository/repository2-3.xml	0	HTTP 200 - Google Android repository reachable		archive.ubuntu.com returned 404 through the proxy
+E-003	B00-01	environment	curl https://dl.google.com/android/repository/repository2-3.xml	0	HTTP 200 - Google Android repository reachable		
 E-004	B00-02	toolchain	curl adoptium JDK17 tarball + tar -xzf; java -version	0	openjdk 17.0.21.1 Temurin installed under $HOME/toolchain (no root)		
 E-005	B00-02	toolchain	sdkmanager --licenses; sdkmanager --install platform-tools platforms;android-34 build-tools;34.0.0	0	SDK installed, 418M; licenses pipe exit 141 is SIGPIPE from yes		
 E-006	B00-02	toolchain	curl gradle-8.9-bin.zip + unzip	0	Gradle 8.9 extracted		
-E-007	B00-02	build	gradle :app:assembleDebug --no-daemon --console=plain	0	BUILD SUCCESSFUL in 4m 27s; 35 tasks; APK 9.4 MB at app/build/outputs/apk/debug/app-debug.apk	/tmp/build1.log	compile-only proof; app never launched
-E-008	B00-01	repository	GITHUB_GET_REPOSITORY_CONTENT ajay34230/shekhawats-bus-app	0	Repo previously contained only README.md (41 bytes), branch main tip e71ff2d		
-E-009	B00-01	environment	ls /dev/kvm	2	No /dev/kvm - no emulator; adb has no device - runtime tests BLOCKED		device/emulator verification unavailable
+E-007	B00-02	build	gradle :app:assembleDebug --no-daemon --console=plain	0	BUILD SUCCESSFUL in 4m 27s; 35 tasks; APK 9.4 MB	/tmp/build1.log	compile-only; app never launched
+E-008	B00-01	repository	GITHUB_GET_REPOSITORY_CONTENT ajay34230/shekhawats-bus-app	0	Repo previously contained only README.md (41 bytes)		
+E-009	B00-01	environment	ls /dev/kvm; adb devices	2	No /dev/kvm, no adb device - runtime tests BLOCKED		device/emulator unavailable
 E-010	B00-01	environment	ls -a workspace; git log --oneline; git remote -v	0	Workspace held only .git (2 commits, no remote); no prior app source		
-E-011	B00-03	blueprint review	role matrix authored against CONTROLLER navigation + D_SCOPE	0	6 roles x capabilities mapped with enforcement layer and phase destination	requirements/ROLE_MATRIX.md	review-level, not a runtime authorization test
-E-012	B00-04	blueprint review	clause register derived from D_SCOPE, D_RULES_A 01-10, D_RULES_B 11-20, USER_CONSOLIDATED, D_SCREEN_SAMPLE, CONTROLLER	0	85 clause rows with IDs, owner roles and destinations; 14 unknown rules flagged	requirements/REQUIREMENTS.tsv	original reference prompts only sampled (T-B00-05)
-E-013	B00-05	blueprint review	bounded reads of the master TXT blocks (CONTROLLER 174-227, rules 361-615, phase cards B00-B44 region, state templates 619-739)	0	Phase cards, rule slices and consolidated user requirements reviewed in slices; no whole-file ingest		≈150 KB of original reference prompts deferred as T-B00-05
-E-014	B01-01	blueprint review	B01 card vs D_SCREEN_SAMPLE inventory	0	≈78 screens enumerated with canonical S-* IDs and owning phases	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md	
-E-015	B01-02	blueprint review	owner/conductor/manager/accountant/mechanic/driver/inspector trees vs ROLE_MATRIX	0	Every screen reachable by intended role; master data single canonical destination		
-E-016	B01-03	blueprint review	start states and back-stack rules written (fresh, locked, restored shift, return)	0	All four start states and tab/back/dirty-form rules defined		
-E-017	B01-04	blueprint review	B01 gate checklist reviewed	0	Gate clauses mapped to sections; runtime nav tests NOT RUN (no device)		gate review limited to documentation
+E-011	B00-03	blueprint review	role matrix vs CONTROLLER navigation + D_SCOPE	0	6 roles x capabilities with enforcement layer and phase destination	requirements/ROLE_MATRIX.md	review-level only
+E-012	B00-04	blueprint review	clause register from D_SCOPE, D_RULES_A/B, USER_CONSOLIDATED, D_SCREEN_SAMPLE, CONTROLLER	0	85 clause rows; 14 unknown rules flagged as open questions	requirements/REQUIREMENTS.tsv	original reference prompts only sampled
+E-013	B00-05	blueprint review	bounded reads of master TXT blocks	0	Controller, rule slices, phase cards and state templates reviewed in slices		built-in prompts deferred (T-B00-05)
+E-014	B01-01	blueprint review	B01 card vs D_SCREEN_SAMPLE inventory	0	approx. 78 screens with canonical S-* IDs	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md	
+E-015	B01-02	blueprint review	per-role trees vs ROLE_MATRIX	0	Every screen reachable by intended role; master data single canonical destination		
+E-016	B01-03	blueprint review	start states and back-stack rules	0	Four start states and tab/back/dirty-form rules defined		
+E-017	B01-04	blueprint review	B01 gate checklist	0	Gate clauses mapped to sections		runtime nav tests NOT RUN
+E-018	SPEC-01	hash verification	sha256sum requirements/spec/blocks/START_HERE.txt	0	1537 bytes, sha256 0c74a67f09056de26a41f12fb61236f58311379c05b65c7f9aaf5a22a6333697 - matches NEW BLOCK INDEX exactly		proves extraction is byte-exact
+E-019	SPEC-01	hash verification	sha256sum requirements/spec/blocks/QUICK_RULES.txt	0	1642 bytes, sha256 d458042bc24c43b26b4c9a8a4f2f798713d917bde17a1837d99a7b2fb58ea30f - matches index exactly		CRLF variant does NOT match, so LF originals confirmed
+E-020	SPEC-01	unit check	sed CRLF variant hashing	0	CRLF variants hashed differently (1542 B / 72164...) confirming the index covers LF bytes		
