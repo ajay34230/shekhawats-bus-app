@@ -1,0 +1,7 @@
+phase_id	task_id	source_pointer	dependency_ids	target	acceptance_test	status	evidence_id	blocker
+B00	B00-01	B00 inventory		workspace + toolchain	Record actual file, tool, memory, disk and build inventory with commands and exit codes	VERIFIED	E-001;E-002;E-003	
+B00	B00-02	B00 inventory tools	B00-01	Android toolchain	Native Kotlin/Compose debug APK produced by a real build command, exit 0	VERIFIED	E-004;E-005;E-006;E-007	
+B00	B00-03	B00 role matrix	B00-01	requirements/ROLE_MATRIX.md	Every role x capability cell has an owner, enforcement layer and blueprint phase	VERIFIED	E-011	
+B00	B00-04	B00 requirement IDs	B00-01	requirements/REQUIREMENTS.tsv	Every read rule clause has an ID, owner role and blueprint destination; unknowns flagged	VERIFIED	E-012	
+B00	B00-05	START_HERE item 4; CONTROLLER startup 1	B00-04	requirements/REQUIREMENTS.tsv	Full bounded sweep of both original reference prompts; no clause silently dropped	IN_PROGRESS		
+B00	B00-06	B00 gate	B00-05	docs/busfleet/B00-AUDIT.md	Gate review: every requirement owned + destination + unknown business rules flagged	NOT_STARTED		
