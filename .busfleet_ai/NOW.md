@@ -1,25 +1,26 @@
 # Current checkpoint
 
-Phase: B26 — Tyres and batteries
-Task: B26-16 — unique fitment and life-metric reconciliation (B26 task set complete)
-Status: VERIFIED_BLUEPRINT (B00–B26)
+Phase: B27 — Staff and duty
+Task: B27-16 — gate reconciliation (B27 task set complete)
+Status: VERIFIED_BLUEPRINT (B00–B27)
 
-Objective: one serial in one position at a time, an accessible alternative at parity with the wheel diagram,
-and life metrics that cannot be computed from a missing odometer reading.
+Objective: staff list, role/depot/status, restricted detail tabs, roster shifts with conflict and
+overlap detection, leave, attendance with reasoned corrections, privacy limits, gate.
 
-Delivered: docs/busfleet/B00…B26, one commit per phase. B26 was written directly from its card (offset
-141500 of the re-attached master) in commit a0e1408, 4029 B.
+Delivered: docs/busfleet/B25-INVENTORY.md, B26-TYRES-BATTERIES.md, B27-STAFF-DUTY.md, one commit
+per phase. TASKS register sharded into .busfleet_ai/TASKS.tsv (B00–B13), TASKS-B.tsv (B14–B22) and
+TASKS-C.tsv (B23–B27) because the combined 263-row register exceeds the GitHub contents API per-write
+ceiling; the integrity check passes across all three (0 duplicate IDs, 0 self-deps, 0 dangling deps,
+0 prefix mismatches). Cards read via cloud_read_document (B27 at offset 142760, E-026). No code
+changed, so runtime is still NOT RUN (E-009).
 
-Check/actual result: document re-read from the contents API at exactly 4029 B; the card was read with
-cloud_read_document (E-024). No code changed, so runtime is still NOT RUN (E-009).
+Check/actual result: B27 doc 6044 B (commit 2f73bb46); E-026 recorded; PHASES.tsv and
+requirements/PHASE_MAP.tsv flipped for B25–B27. Cross-reference integrity check on 263 rows: 0 errors.
 
-Task register: backfilled and now complete — TASKS.tsv carries per-task rows for every phase B00–B26
-(247 rows, 27 phases), committed in two staged writes (50a825c then c87baff, E-025). Each write replaced
-the whole file, so each was verified after commit: batch 1 landed at exactly 25644 B and batch 2 at
-38473 B, with no duplicate task ids and no dangling dependencies.
-
-Blocker: device/runtime verification (E-009). Owner policy questions Q-01…Q-14 still gate tax, fare,
+Blocker: device/runtime verification (E-009). Owner policy questions Q-01…Q-14 still gate fare, tax,
 payroll, printer and depreciation specifics.
 
-Next: B27 — Staff and duty (D29): staff list and restricted detail tabs, roster shifts with conflict and
-overlap rules, leave, attendance with manual corrections, and privacy limits on tracking.
+Tracked debt: TASKS register is sharded (3 files) pending a future consolidation (idea #2); evidence
+is phase-level, so 229 tasks carry no individual evidence row. Runtime/device verification blocked.
+
+Next: B28 — Payroll (D30): payroll runs, wage basis, deductions, approval and posting.

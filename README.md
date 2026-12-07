@@ -8,15 +8,15 @@ operator in India. **Kotlin + Jetpack Compose**, no server, no LLM, no paid APIs
 | Phase | State |
 |---|---|
 | B00 Audit and scope | VERIFIED WITH TRACKED DEBT — `docs/busfleet/B00-AUDIT.md` |
-| B01–B26 Blueprint | VERIFIED_BLUEPRINT — one document per phase, B27 next |
-| B27–B44 Blueprint | NOT_STARTED |
+| B01–B27 Blueprint | VERIFIED_BLUEPRINT — one document per phase, B28 next |
+| B28–B44 Blueprint | NOT_STARTED |
 | D00–D48 Development | NOT_STARTED |
 | D49–D52 | LOCKED (future scope, needs owner approval) |
 
 B01–B22 were written from their cards in earlier sessions. B23 was first derived from a summary while
-the master TXT was unavailable, then rewritten against its card once it was re-attached; B24, B25 and B26
-were written from their cards directly. Per-task detail for every phase lives in the phase document's
-*Task IDs* section.
+the master TXT was unavailable, then rewritten against its card once it was re-attached; B24 was written
+from its card directly. Per-task detail for every phase lives in the phase document's *Task IDs*
+section.
 
 Current state lives in `.busfleet_ai/` (`NOW.md`, `PHASES.tsv`, `TASKS.tsv`, `EVIDENCE.tsv`).
 Requirements traceability lives in `requirements/`.
@@ -48,6 +48,7 @@ loaded whole.
 ## Layout
 
 ```
+app/                     Android application module (toolchain probe only, no production UI yet)
 app/                     Android application module (toolchain probe only, no production UI yet)
 requirements/            clause register, role matrix, open business questions, phase map
 docs/busfleet/           per-phase audit and decision records
