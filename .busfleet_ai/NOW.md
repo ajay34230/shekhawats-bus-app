@@ -16,6 +16,8 @@ production app code changed. Only 15 of 23 blueprint paths exist, contents unfin
 POS and settlement drafts have 43 action and 37 field rows; 14 candidate rows have draft
 exact links (E-060). Other screens remain uncontracted.
 53 canonical B01 IDs are inventoried; the earlier ≈78 estimate is unsupported (E-049).
+The proposed print queue now has an A–H draft (E-064), without a canonical route or
+action/field registry rows.
 
 Blockers: complete semantic/source coverage, role/screen/action/state/data/test links and
 blueprint gates; owner policies Q-01–Q-14; no Android SDK, Gradle, emulator, device or printer
