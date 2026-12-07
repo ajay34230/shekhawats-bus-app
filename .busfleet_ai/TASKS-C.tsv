@@ -1,0 +1,77 @@
+B23	B23-01	docs/busfleet/B23-SERVICE-REMINDERS.md	B22-09	B23 service overview tabs	Due now/Upcoming/Overdue/Completed tabs plus bus health	VERIFIED_SPEC	E-022	
+B23	B23-02	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 due condition	Due by date or km, whichever comes first, with thresholds	VERIFIED_SPEC	E-022	
+B23	B23-03	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 service plan list	Plans per bus with next due, status and assigned staff	VERIFIED_SPEC	E-022	
+B23	B23-04	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 plan editor	Interval, last completed, next due, threshold, repeat, tasks/parts, staff	VERIFIED_SPEC	E-022	
+B23	B23-05	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 plan detail	History and next service	VERIFIED_SPEC	E-022	
+B23	B23-06	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 edit plan	Draft edits with validation	VERIFIED_SPEC	E-022	
+B23	B23-07	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 archive/restore	Archive keeps history; restore returns plan to active	VERIFIED_SPEC	E-022	
+B23	B23-08	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 duplicate plan	Copies intervals/thresholds/tasks/parts/staff, not history	VERIFIED_SPEC	E-022	
+B23	B23-09	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 schedule reminder	Recurrence, date or km, lead, scope, channel	VERIFIED_SPEC	E-022	
+B23	B23-10	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 snooze notification	Time/date picker; snooze never marks compliance or resets due	VERIFIED_SPEC	E-022	
+B23	B23-11	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 create work order	Hands plan tasks/parts to B24	VERIFIED_SPEC	E-022	
+B23	B23-12	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 mark complete	Requires actual evidence and actual km	VERIFIED_SPEC	E-022	
+B23	B23-13	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 recompute due once	Replayed save never advances next due twice	VERIFIED_SPEC	E-022	
+B23	B23-14	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 reminder click targets	Tap opens the exact plan/vehicle record; no duplicate alerts	VERIFIED_SPEC	E-022	
+B24	B24-01	docs/busfleet/B24-REPAIRS-WORKSHOP.md	B23-14	B24 issue list	Severity, status, bus, filters and search	VERIFIED_SPEC	E-022	
+B24	B24-02	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 create issue	Description, photo, time, optional location, severity	VERIFIED_SPEC	E-022	
+B24	B24-03	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 safely stopped guidance	Roadworthiness guidance never tells crew to continue	VERIFIED_SPEC	E-022	
+B24	B24-04	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 issue detail	Timeline, severity, resulting bus status	VERIFIED_SPEC	E-022	
+B24	B24-05	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 assign mechanic/vendor	Assignment recorded on the issue	VERIFIED_SPEC	E-022	
+B24	B24-06	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 convert to work order	Issue becomes a work order with its tasks/parts	VERIFIED_SPEC	E-022	
+B24	B24-07	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 tow and substitution	Tow recorded and replacement bus shown against affected trips	VERIFIED_SPEC	E-022	
+B24	B24-08	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 out of service	Bus marked out of service per R-062	VERIFIED_SPEC	E-022	
+B24	B24-09	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 resolve with inspection	Inspection and approval evidence required	VERIFIED_SPEC	E-022	
+B24	B24-10	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 work order board/list	Board and list views	VERIFIED_SPEC	E-022	
+B24	B24-11	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 work order detail	Tasks, labour, parts, draft item add/edit, issue/return parts	VERIFIED_SPEC	E-022	
+B24	B24-12	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 estimate vs actual	Variance flagged; invoice and warranty recorded	VERIFIED_SPEC	E-022	
+B24	B24-13	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 downtime	Resolved minus reported time, carried to reports	VERIFIED_SPEC	E-022	
+B24	B24-14	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 approve/close/reopen	Close blocked with unresolved safety-critical task; reopen authorized	VERIFIED_SPEC	E-022	
+B24	B24-15	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 safety-critical release + export	Alert cannot be hidden to release the bus; work order export	VERIFIED_SPEC	E-022	
+B25	B25-01	docs/busfleet/B25-INVENTORY.md		B25 stock list search and filters	Search by SKU, category and location; quantity, low-stock state and minimum alert shown	VERIFIED_SPEC	E-023	
+B25	B25-02	docs/busfleet/B25-INVENTORY.md		B25 item catalog add/edit	Category, unit, vendor, minimum threshold and per-item cost policy captured	VERIFIED_SPEC	E-023	
+B25	B25-03	docs/busfleet/B25-INVENTORY.md	B25-02	B25 item detail	Stock by location, movement ledger, warranty and linked orders on one screen	VERIFIED_SPEC	E-023	
+B25	B25-04	docs/busfleet/B25-INVENTORY.md	B25-02	B25 purchase receipt	Receipt posts quantity and purchase cost as separate postings	VERIFIED_SPEC	E-023	
+B25	B25-05	docs/busfleet/B25-INVENTORY.md	B25-02	B25 issue	Issue to bus, work order or staff requires a reference	VERIFIED_SPEC	E-023	
+B25	B25-06	docs/busfleet/B25-INVENTORY.md	B25-05	B25 return	Return reverses an issue back into its original location	VERIFIED_SPEC	E-023	
+B25	B25-07	docs/busfleet/B25-INVENTORY.md	B25-02	B25 transfer	Source/destination preview before commit; same location rejected	VERIFIED_SPEC	E-023	
+B25	B25-08	docs/busfleet/B25-INVENTORY.md	B25-02	B25 adjust with reason	Adjustment requires a reason and posts as its own ledger entry	VERIFIED_SPEC	E-023	
+B25	B25-09	docs/busfleet/B25-INVENTORY.md		B25 movement form	Quantity, unit, location and reference captured on every movement	VERIFIED_SPEC	E-023	
+B25	B25-10	docs/busfleet/B25-INVENTORY.md	B25-09	B25 negative/invalid rejection	Negative or invalid balance rejected as policy, never clamped	VERIFIED_SPEC	E-023	
+B25	B25-11	docs/busfleet/B25-INVENTORY.md	B25-02	B25 archive and restore	Archive blocked with stock on hand; ledger and history preserved	VERIFIED_SPEC	E-023	
+B25	B25-12	docs/busfleet/B25-INVENTORY.md	B25-02	B25 reorder reminder	Reminder from threshold plus vendor lead time, delivered to the inbox	VERIFIED_SPEC	E-023	
+B25	B25-13	docs/busfleet/B25-INVENTORY.md	B25-03	B25 export	Stock and ledger export honours the same filters as the list	VERIFIED_SPEC	E-023	
+B25	B25-14	docs/busfleet/B25-INVENTORY.md	B25-04	B25 purchase vs consumption split	Purchase and consumption post separately; no double expense	VERIFIED_SPEC	E-023	
+B25	B25-15	docs/busfleet/B25-INVENTORY.md	B25-08	B25 ledger append-only	Posted movements corrected by reversal only, never edited	VERIFIED_SPEC	E-023	
+B25	B25-16	docs/busfleet/B25-INVENTORY.md	B25-14	B25 stock value reconciliation	Stock value from the cost policy reconciles with the movement ledger	VERIFIED_SPEC	E-023	
+B26	B26-01	docs/busfleet/B26-TYRES-BATTERIES.md		B26 component screen diagram	Wheel positions with asset status, serial, km, warranty and inspection state	VERIFIED_SPEC	E-024	
+B26	B26-02	docs/busfleet/B26-TYRES-BATTERIES.md	B26-01	B26 accessible list alternative	Every position, datum and action available without the diagram	VERIFIED_SPEC	E-024	
+B26	B26-03	docs/busfleet/B26-TYRES-BATTERIES.md		B26 catalog filters	Fitted/spare/retread/scrap filters on tyres and batteries	VERIFIED_SPEC	E-024	
+B26	B26-04	docs/busfleet/B26-TYRES-BATTERIES.md		B26 add tyre asset	Serial, size, purchase, cost, warranty and expected life captured	VERIFIED_SPEC	E-024	
+B26	B26-05	docs/busfleet/B26-TYRES-BATTERIES.md		B26 add battery asset	Battery specification, position compatibility and warranty captured	VERIFIED_SPEC	E-024	
+B26	B26-06	docs/busfleet/B26-TYRES-BATTERIES.md	B26-04	B26 asset detail timeline	Fit/remove/rotate/repair/retread/scrap and inspection history in one timeline	VERIFIED_SPEC	E-024	
+B26	B26-07	docs/busfleet/B26-TYRES-BATTERIES.md	B26-01	B26 fit with confirmation	Target position and current occupant shown before commit; duplicates prevented	VERIFIED_SPEC	E-024	
+B26	B26-08	docs/busfleet/B26-TYRES-BATTERIES.md	B26-07	B26 remove and rotate	Odometer reading required; position becomes EMPTY on removal	VERIFIED_SPEC	E-024	
+B26	B26-09	docs/busfleet/B26-TYRES-BATTERIES.md	B26-08	B26 repair and retread	Retread only for a removed asset; cost added to the life calculation	VERIFIED_SPEC	E-024	
+B26	B26-10	docs/busfleet/B26-TYRES-BATTERIES.md	B26-08	B26 scrap	Scrapped asset can never be fitted again	VERIFIED_SPEC	E-024	
+B26	B26-11	docs/busfleet/B26-TYRES-BATTERIES.md	B26-06	B26 tread and pressure record	Out-of-range values flagged for confirmation, never silently saved	VERIFIED_SPEC	E-024	
+B26	B26-12	docs/busfleet/B26-TYRES-BATTERIES.md	B26-06	B26 inspection and renewal reminder	Inspection state and renewal lead delivered to the alert inbox	VERIFIED_SPEC	E-024	
+B26	B26-13	docs/busfleet/B26-TYRES-BATTERIES.md	B26-09	B26 cost per km	Asset cost plus retreads and repairs over kilometres run in fitted periods	VERIFIED_SPEC	E-024	
+B26	B26-14	docs/busfleet/B26-TYRES-BATTERIES.md	B26-06	B26 history and export	Asset history export honours the catalog filters	VERIFIED_SPEC	E-024	
+B26	B26-15	docs/busfleet/B26-TYRES-BATTERIES.md	B26-05	B26 battery install and replacement	Install and replacement with reason and warranty state; tyre flow not reused	VERIFIED_SPEC	E-024	
+B26	B26-16	docs/busfleet/B26-TYRES-BATTERIES.md	B26-07	B26 unique fitment and life metrics	No serial in two positions; per-asset life metrics reconcile with movements	VERIFIED_SPEC	E-024	
+B27	B27-01	docs/busfleet/B27-STAFF-DUTY.md		B27 staff list filters	Filter by role, depot and status and search by name, phone or employee code; next expiry shown	VERIFIED_SPEC	E-026	
+B27	B27-02	docs/busfleet/B27-STAFF-DUTY.md		B27 add/edit staff	Contact, license, expiry, wage basis and optional photo captured; payroll fields role-gated	VERIFIED_SPEC	E-026	
+B27	B27-03	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 archive/restore staff	Archive blocks pickers but keeps history; blocked on open shift or unposted payroll draft	VERIFIED_SPEC	E-026	
+B27	B27-04	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 detail tabs	Overview/Duty/Attendance/Documents/Payroll tabs, each role-gated and hidden not disabled	VERIFIED_SPEC	E-026	
+B27	B27-05	docs/busfleet/B27-STAFF-DUTY.md	B27-01	B27 roster calendar	Shifts by depot and role on a calendar with staff, bus/route and times	VERIFIED_SPEC	E-026	
+B27	B27-06	docs/busfleet/B27-STAFF-DUTY.md	B27-05	B27 assign/swap shifts	Assign and swap record both sides; overlap, double-bus and rest-gap conflicts blocked with clash shown	VERIFIED_SPEC	E-026	
+B27	B27-07	docs/busfleet/B27-STAFF-DUTY.md	B27-05	B27 leave workflow	Request, approve and reject with reasons; approved leave blocks assignment	VERIFIED_SPEC	E-026	
+B27	B27-08	docs/busfleet/B27-STAFF-DUTY.md	B27-06	B27 attendance check-in/out	Time, location and method recorded; missed check-in/out reminders	VERIFIED_SPEC	E-026	
+B27	B27-09	docs/busfleet/B27-STAFF-DUTY.md	B27-08	B27 manual correction	Correction requires reason and records original, corrected, corrector and time	VERIFIED_SPEC	E-026	
+B27	B27-10	docs/busfleet/B27-STAFF-DUTY.md	B27-08	B27 overtime notes	Overtime noted against the shift with hours and reason; feeds B28 without auto-post	VERIFIED_SPEC	E-026	
+B27	B27-11	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 reminders	Reminders for license expiry, leave and shifts delivered to the alert inbox	VERIFIED_SPEC	E-026	
+B27	B27-12	docs/busfleet/B27-STAFF-DUTY.md		B27 privacy limits	No forced biometrics or continuous tracking; single check-in event; consent required for more	VERIFIED_SPEC	E-026	
+B27	B27-13	docs/busfleet/B27-STAFF-DUTY.md	B27-06	B27 scope and overlap rules	Overlap, double assignment and rest-gap violations blocked before commit	VERIFIED_SPEC	E-026	
+B27	B27-14	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 historical crew links	Reassignment keeps links to old trips and buses; archive keeps history	VERIFIED_SPEC	E-026	
+B27	B27-15	docs/busfleet/B27-STAFF-DUTY.md	B27-04	B27 restricted Payroll tab	Payroll tab hidden for roles without pay permission; no data leaked	VERIFIED_SPEC	E-026	
+B27	B27-16	docs/busfleet/B27-STAFF-DUTY.md	B27-13	B27 gate reconciliation	Scope, overlap, privacy and historical crew links all recorded; runtime NOT RUN (E-009)	VERIFIED_SPEC	E-026	
