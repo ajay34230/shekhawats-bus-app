@@ -1,0 +1,34 @@
+{
+  "source": "requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184",
+  "unit": "INR paise",
+  "recognitionPolicy": "Fare revenue on ticket issue, pending UPI to clearing receivable",
+  "countedCashPaise": 35000,
+  "entries": [
+    {"id": "opening", "debit": {"Cash:Conductor": 20000}, "credit": {"OpeningEquity": 20000}},
+    {"id": "cashFares", "debit": {"Cash:Conductor": 100000}, "credit": {"FareRevenue": 100000}},
+    {"id": "pendingUpi", "debit": {"UPIClearingReceivable": 30000}, "credit": {"FareRevenue": 30000}},
+    {"id": "otherCashIncome", "debit": {"Cash:Conductor": 10000}, "credit": {"OtherRevenue": 10000}},
+    {"id": "cashRefund", "debit": {"FareRefundContraRevenue": 5000}, "credit": {"Cash:Conductor": 5000}},
+    {"id": "cashFuel", "debit": {"FuelExpense": 40000}, "credit": {"Cash:Conductor": 40000}},
+    {"id": "maintenanceCredit", "debit": {"MaintenanceExpense": 15000}, "credit": {"AccountsPayable": 15000}},
+    {"id": "bankDeposit", "debit": {"BankDepositClearing": 50000}, "credit": {"Cash:Conductor": 50000}}
+  ],
+  "expectedPaise": {
+    "Cash:Conductor": 35000,
+    "UPIClearingReceivable": 30000,
+    "BankDepositClearing": 50000,
+    "FareRefundContraRevenue": 5000,
+    "FuelExpense": 40000,
+    "MaintenanceExpense": 15000,
+    "OpeningEquity": -20000,
+    "FareRevenue": -130000,
+    "OtherRevenue": -10000,
+    "AccountsPayable": -15000,
+    "OperatingProfit": 80000,
+    "NetFareRevenue": 125000,
+    "TotalEarnedRevenue": 135000,
+    "DirectOperatingExpenses": 55000,
+    "ConfirmedCashCollectionNetRefund": 105000,
+    "CashVariance": 0
+  }
+}
