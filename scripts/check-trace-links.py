@@ -8,8 +8,6 @@ with (root / 'docs/blueprint/05_SCREEN_CATALOG.csv').open(newline='', encoding='
     screens = {row['screen_id'] for row in csv.DictReader(f)}
 with (root / 'docs/blueprint/06_ACTION_REGISTRY.csv').open(newline='', encoding='utf-8') as f:
     actions = {row['action_id']: row['screen_id'] for row in csv.DictReader(f)}
-with (root / 'docs/blueprint/screens/S-C-02.md').open(encoding='utf-8') as f:
-    screen_contract = f.read()
 with (root / 'docs/blueprint/01_REQUIREMENTS_TRACE.csv').open(newline='', encoding='utf-8') as f:
     trace = {row['requirement_id']: row for row in csv.DictReader(f)}
 with (root / 'requirements/trace_links.tsv').open(newline='', encoding='utf-8') as f:
@@ -19,7 +17,8 @@ for row in links:
     id_ = row['requirement_id']
     assert row['screen_id'] in screens
     assert actions[row['action_id']] == row['screen_id']
-    assert row['acceptance_test_id'] in screen_contract
+    screen_contract = (root / 'docs/blueprint/screens' / (row['screen_id'] + '.md'))
+    assert row['acceptance_test_id'] in screen_contract.read_text(encoding='utf-8')
     assert row['link_status'] == 'DRAFT_UNVERIFIED'
     assert all(trace[id_][field] == row[field] for field in
                ('screen_id', 'action_id', 'state_id', 'acceptance_test_id'))

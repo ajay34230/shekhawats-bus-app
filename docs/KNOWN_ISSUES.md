@@ -11,6 +11,6 @@
 9. B18 previously included deposits with the wrong sign in expected conductor cash. The written formula and example are corrected, but the ledger, database and UI still need implementation and tests.
 10. The B02 token draft lacks success/warning/info/disabled/outline/focus/selection/chart roles, and its nine measured color pairs do not establish full contrast compliance. Native component states and motion feedback still need per-component contracts and rendered checks.
 11. A mapping audit corrected 972 candidate destination cells that had assumed matching B and D phase numbers. Broad phase mapping is improved, but every cross-phase candidate and its exact screen/action/test link still requires review.
-12. The action and field registries currently contain only the conductor POS draft. Their presence is not coverage of the remaining 52 catalogued IDs or missing screens; exact role/action/data/test links need individual review.
+12. The action and field registries currently cover only conductor POS and cash settlement drafts. Their presence is not coverage of the remaining 51 catalogued IDs or missing screens; exact role/action/data/test links need individual review.
 
 Do not close an item by adding a document alone. Record the acceptance check and actual result in `.busfleet_ai/EVIDENCE.tsv`.
