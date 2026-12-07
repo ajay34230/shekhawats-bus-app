@@ -31,6 +31,21 @@ for section, role in ((owner, 'Owner'), (conductor, 'Conductor'), (start, 'TO_RE
                     records[screen_id]['roles'] = ';'.join(roles + [role])
                 if parent not in (records[screen_id]['parent'], 'TO_REVIEW'):
                     records[screen_id]['alternate_entry'] = parent
+metadata = root / 'docs/blueprint/screen_metadata.tsv'
+if metadata.exists():
+    with metadata.open(newline='', encoding='utf-8') as stream:
+        reader = csv.DictReader(stream, delimiter='\t')
+        if reader.fieldnames != fields:
+            raise ValueError('Screen metadata columns differ from the catalog')
+        seen = set()
+        for row in reader:
+            screen_id = row['screen_id']
+            if screen_id not in records or screen_id in seen:
+                raise ValueError(f'Unknown or duplicate screen metadata ID: {screen_id}')
+            if any(not row[field].strip() for field in fields):
+                raise ValueError(f'Incomplete metadata: {screen_id}')
+            seen.add(screen_id)
+            records[screen_id].update(row)
 out = root / 'docs/blueprint/05_SCREEN_CATALOG.csv'
 with out.open('w', newline='', encoding='utf-8') as stream:
     writer = csv.DictWriter(stream, fieldnames=fields, lineterminator='\n')

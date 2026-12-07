@@ -43,5 +43,6 @@ B10-08 rotation + large text + group/child/free/split paths.
 
 ## Gate
 
-Common task designed within 3 taps ✓ · group/child/free/split/failed-save mapped ✓ · rotation and
-large-text paths mapped ✓. Runtime verification **NOT RUN**.
+The draft `docs/blueprint/screens/S-C-02.md` maps the common, group/child/free/split,
+failed-save and adaptive paths. The ≤3-tap goal is not measured, every action and field
+link still needs review, and runtime verification is **NOT RUN**. B10 is **NOT VERIFIED**.

@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Validate draft trace link targets; never assert semantic completeness."""
+import csv
+from pathlib import Path
+
+root = Path(__file__).resolve().parent.parent
+with (root / 'docs/blueprint/05_SCREEN_CATALOG.csv').open(newline='', encoding='utf-8') as f:
+    screens = {row['screen_id'] for row in csv.DictReader(f)}
+with (root / 'docs/blueprint/06_ACTION_REGISTRY.csv').open(newline='', encoding='utf-8') as f:
+    actions = {row['action_id']: row['screen_id'] for row in csv.DictReader(f)}
+with (root / 'docs/blueprint/screens/S-C-02.md').open(encoding='utf-8') as f:
+    screen_contract = f.read()
+with (root / 'docs/blueprint/01_REQUIREMENTS_TRACE.csv').open(newline='', encoding='utf-8') as f:
+    trace = {row['requirement_id']: row for row in csv.DictReader(f)}
+with (root / 'requirements/trace_links.tsv').open(newline='', encoding='utf-8') as f:
+    links = list(csv.DictReader(f, delimiter='\t'))
+assert len({row['requirement_id'] for row in links}) == len(links)
+for row in links:
+    id_ = row['requirement_id']
+    assert row['screen_id'] in screens
+    assert actions[row['action_id']] == row['screen_id']
+    assert row['acceptance_test_id'] in screen_contract
+    assert row['link_status'] == 'DRAFT_UNVERIFIED'
+    assert all(trace[id_][field] == row[field] for field in
+               ('screen_id', 'action_id', 'state_id', 'acceptance_test_id'))
+    assert trace[id_]['status'] == 'CANDIDATE_UNVERIFIED'
+print(f'{len(links)} draft links have valid targets; no semantic signoff')
