@@ -12,4 +12,9 @@ The proposed `S-PRINT-01` queue now has an A–H screen draft with truthful phys
 status and safe retry/COPY boundaries. It remains outside the 53 canonical routes and
 has no action/field registry rows or runtime verification; B12 remains open.
 
+The reports/accounting UX draft adds KPI source/period/reconciliation and scoped export
+contracts; 16 of 23 mandatory blueprint paths now exist. Existence is not semantic
+completion: actual schema mapping, authorization, owner policies and runtime tests
+remain open.
+
 Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.
