@@ -7,11 +7,13 @@ Inventory: `requirements/REFERENCE_LINE_INVENTORY.tsv` (377 nonempty lines: 228 
 lines with candidate decomposition, 131 tentative headings, 18 research citations).
 `docs/blueprint/01_REQUIREMENTS_TRACE.csv` contains 4,943 candidate rows and no remaining
 coarse fragments. This is structural source coverage, not semantic completeness (E-045).
+`requirements/SEMANTIC_REVIEW.tsv` tracks 220 unreviewed lines, seven incomplete spot
+checks and one reviewed with open role/action/test issues; no full signoff (E-053).
 
 This session corrected three question pointers, the B18 drawer-transfer formula and further
 bank/negative-drawer/refund/print gaps found in independent review (E-041, E-046). No
-production app code changed. Only 8 of 23 blueprint paths exist, contents unfinished.
-53 canonical B01 IDs are inventoried; estimated 78-screen count needs reconciliation (E-038).
+production app code changed. Only 10 of 23 blueprint paths exist, contents unfinished.
+53 canonical B01 IDs are inventoried; the earlier ≈78 estimate is unsupported (E-049).
 
 Blockers: complete semantic/source coverage, role/screen/action/state/data/test links and
 blueprint gates; owner policies Q-01–Q-14; no Android SDK, Gradle, emulator, device or printer

@@ -61,22 +61,25 @@ checklist/printer). These sit outside the tab bar and are skipped when a shift i
 
 ## 6. Screen count
 
-Owner 52 · conductor 12 · shared master data 8 · other roles reuse · optional 5 (reserved seats,
-passes, parcels/charters, agents/depots, payroll module) → **≈78 distinct screens**, consistent with
-the B00 estimate.
+The prose estimates owner 52, conductor 12, shared master data 8 and optional modules, but
+those overlapping role entries do **not** establish a distinct-screen count. The explicit
+navigation map currently contains **53 unique canonical IDs** (`05_SCREEN_CATALOG.csv`).
+The earlier ≈78 estimate remains unsubstantiated: optional flows, nested detail/forms and
+modal surfaces must be enumerated and deduplicated before a final count or B01 gate claim.
 
 ## 7. Gate checklist
 
-| Gate clause | How it is satisfied |
+| Gate clause | Draft location and remaining check |
 |---|---|
-| Every screen reachable via its intended role | Tab/submenu mapping above; role scoping per ROLE_MATRIX |
-| No duplicate root routes | Master data appears once with canonical IDs, linked from two entries |
-| No forbidden links | Role trees restrict access; also enforced in use cases (R-038) |
+| Every screen reachable via its intended role | Tab/submenu draft above; enumerate missing optional/details, then trace every ID and role path |
+| No duplicate root routes | Shared master IDs are proposed; audit every actual route and deep link later |
+| No forbidden links | Role trees propose restrictions; use-case enforcement and deep-link denial are not implemented |
 | Exact tab names/icons/order | Tables in §1 and §2 |
-| Phone and tablet | Bottom tabs on compact; rail/two-pane on expanded (B02) |
+| Phone and tablet | Compact bottom tabs and expanded rail/two-pane are proposed; no rendered test |
 | Start states defined | §4 (fresh, locked, restored, return) |
 | Back stack / reselection / unsaved | §5 |
-| Alternative entries from alerts/search/records | §5, canonical-ID redirects |
+| Alternative entries from alerts/search/records | §5 proposes canonical redirects; enumerate patterns, arguments, stale IDs and return paths |
 
-**Verification method:** blueprint review against the source cards (done). Runtime navigation tests
-belong to D05/D42 and are **NOT RUN** — no emulator or device in this environment.
+**Status:** narrative review only. The canonical count, per-screen reachability and deep-link
+contracts remain open; B01 gate is **NOT VERIFIED**. Runtime navigation tests belong to
+D05/D42 and are **NOT RUN** — no emulator or device in this environment.
