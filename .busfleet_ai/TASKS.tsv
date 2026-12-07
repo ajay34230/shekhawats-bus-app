@@ -10,6 +10,94 @@ B01	B01-02	B01 per-role trees	B01-01	docs/busfleet/B01-INFORMATION-ARCHITECTURE.
 B01	B01-03	B01 start states 	B01-01	start states + back stack	Fresh/locked/restored/normal states and back rules defined	VERIFIED	E-016	
 B01	B01-04	B01 gate	B01-02;B01-03	gate checklist	All gate clauses mapped to document sections	VERIFIED	E-017	runtime nav tests not run
 B02	B02-01	B02 design tokens	B01-04	color/type/spacing/motion specs	Tokens for both themes with contrast plan	NOT_STARTED		
+B03	B03-01	docs/busfleet/B03-SETUP-LOGIN.md		Setup wizard steps and progress	Welcome, language, offline setup, business, branding, defaults, tax, owner, recovery, completion with per-step validation	VERIFIED_SPEC	E-025	
+B03	B03-02	docs/busfleet/B03-SETUP-LOGIN.md		Preserve entries and secure draft	Leaving mid-wizard resumes a secure draft with prior entries intact	VERIFIED_SPEC	E-025	
+B03	B03-03	docs/busfleet/B03-SETUP-LOGIN.md		Branding and business details	Logo picker with preview/remove; optional fields labelled optional	VERIFIED_SPEC	E-025	
+B03	B03-04	docs/busfleet/B03-SETUP-LOGIN.md		Operating defaults and tax state	Defaults saved; tax shown explicitly unconfigured, never assumed	VERIFIED_SPEC	E-025	
+B03	B03-05	docs/busfleet/B03-SETUP-LOGIN.md		First owner account	First owner created offline with no secret displayed	VERIFIED_SPEC	E-025	
+B03	B03-06	docs/busfleet/B03-SETUP-LOGIN.md	B03-05	User list and add/edit	Status and role shown, search works, scope editable within authorization	VERIFIED_SPEC	E-025	
+B03	B03-07	docs/busfleet/B03-SETUP-LOGIN.md	B03-06	Disable, reactivate, reset credentials	Disable blocks sign-in; reset is audited and shows no secret	VERIFIED_SPEC	E-025	
+B03	B03-08	docs/busfleet/B03-SETUP-LOGIN.md	B03-05	Last owner removal guard	Removing the last owner without a replacement is blocked	VERIFIED_SPEC	E-025	
+B03	B03-09	docs/busfleet/B03-SETUP-LOGIN.md	B03-05	Unlock and biometric opt-in	Unlock works; biometric is opt-in and reversible	VERIFIED_SPEC	E-025	
+B03	B03-10	docs/busfleet/B03-SETUP-LOGIN.md	B03-04	Backup recovery and authorized reset	Recovery and denial paths mapped entirely offline	VERIFIED_SPEC	E-025	
+B04	B04-01	docs/busfleet/B04-DASHBOARD.md		Dashboard header and chips	Business name/profile, alert bell, period/date and bus/route chips resolve to filters	VERIFIED_SPEC	E-025	
+B04	B04-02	docs/busfleet/B04-DASHBOARD.md		Summary grid	Two-column revenue, expense, operating profit and passenger count cards	VERIFIED_SPEC	E-025	
+B04	B04-03	docs/busfleet/B04-DASHBOARD.md		Payment breakdown and pending collections	Split by method; pending shown apart from confirmed	VERIFIED_SPEC	E-025	
+B04	B04-04	docs/busfleet/B04-DASHBOARD.md		Active buses, trips and attention items	Live counts plus service/document/cash-variance attention rows	VERIFIED_SPEC	E-025	
+B04	B04-05	docs/busfleet/B04-DASHBOARD.md		Chart, ranking and recent transactions	Line chart, bus/route ranking and recents with drill-down	VERIFIED_SPEC	E-025	
+B04	B04-06	docs/busfleet/B04-DASHBOARD.md	B04-02	KPI tap to filtered report	Each KPI opens its exact filtered report and returns to the dashboard	VERIFIED_SPEC	E-025	
+B04	B04-07	docs/busfleet/B04-DASHBOARD.md		Quick add sheet	Ticket, trip, income, expense, fuel, maintenance entries, role-filtered	VERIFIED_SPEC	E-025	
+B04	B04-08	docs/busfleet/B04-DASHBOARD.md		Customize and restore defaults	Reorder and hide optional cards; mandatory cards cannot be hidden	VERIFIED_SPEC	E-025	
+B04	B04-09	docs/busfleet/B04-DASHBOARD.md	B04-02	Missing data as N/A	Cards show N/A rather than invented statistics; demo data isolated	VERIFIED_SPEC	E-025	
+B05	B05-01	docs/busfleet/B05-FLEET-REGISTRY.md		Fleet list filters	Status chips All/Active/Available/On trip/Maintenance/Retired with search and sort	VERIFIED_SPEC	E-025	
+B05	B05-02	docs/busfleet/B05-FLEET-REGISTRY.md	B05-01	Bus card content	Name, seats, status, today's revenue if permitted, next service	VERIFIED_SPEC	E-025	
+B05	B05-03	docs/busfleet/B05-FLEET-REGISTRY.md	B05-01	Bus detail tabs	Header with registration/status/photo; Overview/Trips/Costs/Maintenance/Documents	VERIFIED_SPEC	E-025	
+B05	B05-04	docs/busfleet/B05-FLEET-REGISTRY.md		Bus form fields	Registration, code, model/type, capacity, fuel, depot, odometer, acquisition, notes, image	VERIFIED_SPEC	E-025	
+B05	B05-05	docs/busfleet/B05-FLEET-REGISTRY.md		Duplicate configuration	Copies configuration only, never registration or history	VERIFIED_SPEC	E-025	
+B05	B05-06	docs/busfleet/B05-FLEET-REGISTRY.md		Archive/restore and status change	Archive keeps history; restore returns the bus to the list	VERIFIED_SPEC	E-025	
+B05	B05-07	docs/busfleet/B05-FLEET-REGISTRY.md	B05-06	Active bus transition guard	Archive or retire of an active bus is rejected without a safe transition	VERIFIED_SPEC	E-025	
+B05	B05-08	docs/busfleet/B05-FLEET-REGISTRY.md	B05-03	Crew and odometer links	Assigned crew and odometer history reachable from the detail	VERIFIED_SPEC	E-025	
+B05	B05-09	docs/busfleet/B05-FLEET-REGISTRY.md	B05-01	Share details and reminder	Details shared on user action; reminder scheduled, not auto-sent	VERIFIED_SPEC	E-025	
+B06	B06-01	docs/busfleet/B06-STOPS-ROUTES.md		Stops list and form	Search by name/alias; form captures names/language, boarding point, optional coordinates, notes	VERIFIED_SPEC	E-025	
+B06	B06-02	docs/busfleet/B06-STOPS-ROUTES.md		Route list	Direction, stop count, distance, active fare version and status per route	VERIFIED_SPEC	E-025	
+B06	B06-03	docs/busfleet/B06-STOPS-ROUTES.md		Route builder timeline	Name/code plus ordered stops; add stop opens picker or create	VERIFIED_SPEC	E-025	
+B06	B06-04	docs/busfleet/B06-STOPS-ROUTES.md	B06-03	Reorder and edit stops	Drag plus accessible move, insert before/after, remove a single occurrence	VERIFIED_SPEC	E-025	
+B06	B06-05	docs/busfleet/B06-STOPS-ROUTES.md		Leg km, endpoints, reverse preview	Per-leg km, endpoint labels, reverse preview, duplicate variant, unsaved warning	VERIFIED_SPEC	E-025	
+B06	B06-06	docs/busfleet/B06-STOPS-ROUTES.md		Route detail tabs	Stops/Fares/Schedules/Performance/Versions with archive, duplicate, reverse, new version, export	VERIFIED_SPEC	E-025	
+B06	B06-07	docs/busfleet/B06-STOPS-ROUTES.md		Version compare and effective date	Comparison and effective date recorded; historical snapshots preserved	VERIFIED_SPEC	E-025	
+B06	B06-08	docs/busfleet/B06-STOPS-ROUTES.md	B06-03	Repeated occurrences	The same stop twice on a route is preserved and rendered in order	VERIFIED_SPEC	E-025	
+B06	B06-09	docs/busfleet/B06-STOPS-ROUTES.md	B06-04	No unverified distance	Geographic distance is never presented as verified unless measured	VERIFIED_SPEC	E-025	
+B07	B07-01	docs/busfleet/B07-FARE-EDITOR.md		Fare list grouping	Grouped by route/direction/effective date/status	VERIFIED_SPEC	E-025	
+B07	B07-02	docs/busfleet/B07-FARE-EDITOR.md		Matrix editor	Row origin and column destination with sticky headers and an accessible list alternative	VERIFIED_SPEC	E-025	
+B07	B07-03	docs/busfleet/B07-FARE-EDITOR.md	B07-02	Invalid cell explanation	Missing, zero or disabled cells state the reason instead of failing silently	VERIFIED_SPEC	E-025	
+B07	B07-04	docs/busfleet/B07-FARE-EDITOR.md		Category selection	Adult/Child/Concession/Free/Luggage/Return tabs or picker	VERIFIED_SPEC	E-025	
+B07	B07-05	docs/busfleet/B07-FARE-EDITOR.md		Pricing rules	Fixed, stage or distance rules with minimum, rounding and exceptions	VERIFIED_SPEC	E-025	
+B07	B07-06	docs/busfleet/B07-FARE-EDITOR.md	B07-02	Bulk change preview	Old/new/difference/count shown before applying; copy previous version available	VERIFIED_SPEC	E-025	
+B07	B07-07	docs/busfleet/B07-FARE-EDITOR.md		Import with errors	Import previews rows and reports errors before commit	VERIFIED_SPEC	E-025	
+B07	B07-08	docs/busfleet/B07-FARE-EDITOR.md		Draft, publish, approval	Draft save, publish with effective date, approval and missing-segment checklist	VERIFIED_SPEC	E-025	
+B07	B07-09	docs/busfleet/B07-FARE-EDITOR.md	B07-08	Fare simulator	Origin/destination/category/quantity produce an itemized result	VERIFIED_SPEC	E-025	
+B07	B07-10	docs/busfleet/B07-FARE-EDITOR.md		Published version immutability	Published versions cannot be edited; rollback happens through a new version	VERIFIED_SPEC	E-025	
+B08	B08-01	docs/busfleet/B08-TIMETABLE-DISPATCH.md		Calendar and list toggle	Date strip and list views switch without losing the selected date	VERIFIED_SPEC	E-025	
+B08	B08-02	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-01	Trip cards and filters	Route, time, bus, driver/conductor, state; filter by date/route/bus/depot/status	VERIFIED_SPEC	E-025	
+B08	B08-03	docs/busfleet/B08-TIMETABLE-DISPATCH.md		New schedule wizard	Service days, direction, stops/times, frequency and exceptions with generated-trip preview	VERIFIED_SPEC	E-025	
+B08	B08-04	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	Dispatch detail	Assignment, planned time/km, waybill and pre-trip status	VERIFIED_SPEC	E-025	
+B08	B08-05	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	Assign, substitute, delay, cancel	Reassignment and substitution recorded; delay and cancel keep history	VERIFIED_SPEC	E-025	
+B08	B08-06	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	Conflict dialog	Overlapping assignment shown with eligible alternatives before saving	VERIFIED_SPEC	E-025	
+B08	B08-07	docs/busfleet/B08-TIMETABLE-DISPATCH.md		Overnight business date	The business date stays visible for trips crossing midnight	VERIFIED_SPEC	E-025	
+B08	B08-08	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	Recurrence scope	Duplicate schedule and edit-future offer one/future/all scope where allowed	VERIFIED_SPEC	E-025	
+B09	B09-01	docs/busfleet/B09-SHIFT-LIFECYCLE.md		Start duty	Crew/bus/route/fare version, opening float, odometer, scheduled time, checklist, printer status; summary before Start	VERIFIED_SPEC	E-025	
+B09	B09-02	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-01	Active trip view	Current stage, time/status, boarding and drop totals, next stop, sell/stage/expense/report actions	VERIFIED_SPEC	E-025	
+B09	B09-03	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-02	Stage change	Ordered stops, prior stage locked, correction requires approval	VERIFIED_SPEC	E-025	
+B09	B09-04	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-02	Pause, resume, end	Each requires a reason; an accidental shift close is prevented	VERIFIED_SPEC	E-025	
+B09	B09-05	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-01	Closing wizard	Closing odometer, stage counts, ticket totals, cash count, deposits, variance, notes, waybill preview	VERIFIED_SPEC	E-025	
+B09	B09-06	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-05	Incomplete close blocked	Missing fields block close; an approved exception is documented	VERIFIED_SPEC	E-025	
+B09	B09-07	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-02	Reopen with permission	Reopen needs permission and a reason and remains visible in history	VERIFIED_SPEC	E-025	
+B09	B09-08	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-01	Restore after reboot	An active shift is restored after process death without losing state	VERIFIED_SPEC	E-025	
+B10	B10-01	docs/busfleet/B10-CONDUCTOR-POS.md		Ticketing header	Full-screen high-contrast bus/route/direction, shift, boarding stage, accurate printer/battery only	VERIFIED_SPEC	E-025	
+B10	B10-02	docs/busfleet/B10-CONDUCTOR-POS.md	B10-01	Destination tiles and list	Search plus 2-3 column tiles in route order with adult fare; list alternative for long names	VERIFIED_SPEC	E-025	
+B10	B10-03	docs/busfleet/B10-CONDUCTOR-POS.md		Adult/child counts	Steppers default 1 adult; more fare types, luggage and discount sheet	VERIFIED_SPEC	E-025	
+B10	B10-04	docs/busfleet/B10-CONDUCTOR-POS.md		Payment chips	Cash, UPI pending, credit, split if enabled; cash received/change collapsible	VERIFIED_SPEC	E-025	
+B10	B10-05	docs/busfleet/B10-CONDUCTOR-POS.md		Sticky total and issue action	Issue & print or Issue only per preference, plus last-ticket shortcut	VERIFIED_SPEC	E-025	
+B10	B10-06	docs/busfleet/B10-CONDUCTOR-POS.md	B10-05	Double tap and inline errors	Duplicate issue prevented; missing fare or unavailable destination shown inline, not as a toast	VERIFIED_SPEC	E-025	
+B10	B10-07	docs/busfleet/B10-CONDUCTOR-POS.md	B10-05	Post-issue confirmation	Serial, amount, passenger count, print status and next-sale reset; explicit repeat sale	VERIFIED_SPEC	E-025	
+B10	B10-08	docs/busfleet/B10-CONDUCTOR-POS.md	B10-06	Unusual value confirmation	Only high-value or override sales ask for confirmation	VERIFIED_SPEC	E-025	
+B10	B10-09	docs/busfleet/B10-CONDUCTOR-POS.md	B10-05	Three-tap sale and edge cases	Common sale within three taps; group/child/free/split/failed-save, rotation and large text mapped	VERIFIED_SPEC	E-025	
+B11	B11-01	docs/busfleet/B11-TICKET-RECEIPT.md		Immutable original header	Serial, journey, bus, time, fare lines, payment status and passenger counts unchanged	VERIFIED_SPEC	E-025	
+B11	B11-02	docs/busfleet/B11-TICKET-RECEIPT.md	B11-01	QR with truthful label	QR present with a verification label that does not overclaim	VERIFIED_SPEC	E-025	
+B11	B11-03	docs/busfleet/B11-TICKET-RECEIPT.md	B11-01	Sections	Receipt/Payment/Print history/Corrections	VERIFIED_SPEC	E-025	
+B11	B11-04	docs/busfleet/B11-TICKET-RECEIPT.md		Share and print	Share PDF/image and print/reprint from the ticket	VERIFIED_SPEC	E-025	
+B11	B11-05	docs/busfleet/B11-TICKET-RECEIPT.md	B11-04	Width previews	58mm, 80mm and A4 previews with English/Hindi and long stop names wrapping	VERIFIED_SPEC	E-025	
+B11	B11-06	docs/busfleet/B11-TICKET-RECEIPT.md	B11-02	Scan and manual lookup	Camera permission, torch when available, manual serial lookup	VERIFIED_SPEC	E-025	
+B11	B11-07	docs/busfleet/B11-TICKET-RECEIPT.md	B11-06	Unknown ID wording	Unknown ID reads not locally verifiable, never a counterfeit claim	VERIFIED_SPEC	E-025	
+B11	B11-08	docs/busfleet/B11-TICKET-RECEIPT.md	B11-03	Cancel and refund entry	Authorized cancel/refund from the ticket links the correction	VERIFIED_SPEC	E-025	
+B12	B12-01	docs/busfleet/B12-PRINTER-QUEUE.md		Printer list states	Paired/connected/disconnected with scan, add and permission rationale	VERIFIED_SPEC	E-025	
+B12	B12-02	docs/busfleet/B12-PRINTER-QUEUE.md		Adapter profile and preferences	Supported adapter, width, density, logo, font, default printer, auto-print	VERIFIED_SPEC	E-025	
+B12	B12-03	docs/busfleet/B12-PRINTER-QUEUE.md	B12-01	Test print and diagnostics	Test print, diagnostics and remove profile available	VERIFIED_SPEC	E-025	
+B12	B12-04	docs/busfleet/B12-PRINTER-QUEUE.md		Print queue rows	Job, serial, time, status and attempts listed	VERIFIED_SPEC	E-025	
+B12	B12-05	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	Delivery states	Queued, sent, confirmed-if-supported, unknown and failed kept distinct	VERIFIED_SPEC	E-025	
+B12	B12-06	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	Safe retry vs COPY	Explicit retry for safe cases; reprint is marked COPY; no automatic duplicate	VERIFIED_SPEC	E-025	
+B12	B12-07	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	Error sheets	Paper out/disconnect/permission/no printer keep the ticket saved and offer PDF share	VERIFIED_SPEC	E-025	
+B12	B12-08	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	Cancel unsent only	Only an unsent job can be cancelled	VERIFIED_SPEC	E-025	
 B23	B23-01	docs/busfleet/B23-SERVICE-REMINDERS.md	B22-09	B23 service overview tabs	Due now/Upcoming/Overdue/Completed tabs plus bus health	VERIFIED_SPEC	E-022	
 B23	B23-02	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 due condition	Due by date or km, whichever comes first, with thresholds	VERIFIED_SPEC	E-022	
 B23	B23-03	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 service plan list	Plans per bus with next due, status and assigned staff	VERIFIED_SPEC	E-022	
