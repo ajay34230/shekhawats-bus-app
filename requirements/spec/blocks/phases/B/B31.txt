@@ -1,0 +1,8 @@
+B31 | NOT_STARTED
+Source original lines 149–150
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B31 — Passes and concessions (D33 optional)
+Product list category/route/validity/quota/price/status, edit draft/version/archive, create pass holder minimal data, preview and issue/renew/revoke, QR/serial, validation screen validity/eligible route/remaining quota, history, reminders, refund if policy, share/print. Separate ride validation from revenue; don't assume cross-device quota synchronized. Gate: quota/expiry/repeat validation and offline limits.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+D48 | NOT_STARTED
+Source original lines 164–165
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 48 — Sync state machine and migration rehearsals (required offline preparation)
+Implement sync interface with offline/no-op adapter, persistent event queue, retry with exponential backoff, per-record sync state (local/pending/synced/conflict/error), transactionally apply pull and advance cursor, attachment hashes and resumable transfers design. Conflict policy: master records version-aware merge/manual review, server never silently overwrites issued tickets or posted entries; duplicate event IDs idempotent, distinct financial corrections compensating events, no duplicate journal posting. Authoritative trip writer and reserved-seat allocation, explicit handover and conflict queue; offline revocation cannot instantly take effect. Import first local database into isolated test tenant, dry-run count/sum reconciliation, backup and rollback. Gate: fake network tests duplicate/out-of-order events, partial batch failure, interrupted sync, stale master, conflicting seat and replay; never report simulated sync as production backend. STOP automatic implementation after this gate unless owner authorizes cloud deployment. Rebuild, re-run release regression and regenerate APK/checksum if Phase 47–48 changed production code. Deliver offline release plus contracts and migration plan; phases 49–52 are future work, not unfinished mandatory offline features.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

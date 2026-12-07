@@ -1,0 +1,8 @@
+D24 | NOT_STARTED
+Source original lines 110–111
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 24 — Fuel and odometer
+Record fuel kind (diesel/CNG/petrol/electric energy), supplier/station, odometer, litres/kg/kWh, unit price, total, receipt, full/partial, payment, driver/bus/trip. Define units by type; do not combine unlike units. Fuel cost per km, full-to-full mileage, partial-fill logic, trend, inconsistent meter/volume warning, fuel budget, linked expense. Meter replacement/reset audit. Gate: full-partial-full sample, missing data N/A, duplicate warning, zero km, ledger once.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

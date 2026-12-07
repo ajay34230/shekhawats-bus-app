@@ -1,0 +1,20 @@
+RESEARCH REFERENCES AND IMPLEMENTATION GUIDANCE
+These sources inform feature selection, not endorsement, copied code, verified vendor performance or legal advice. Recheck current platform/library and local regulatory requirements when implementing. Research conducted 6 December 2026; individual web pages are mutable.
+1. BR Ticket Admin and Printer (offline ticketing/stage lock/printing): https://www.brdata.in/
+2. EntityBus (conductor operations, stage fares and settlements): https://www.entitybus.com/
+3. Clancor ETM (stage fare, waybill and conductor flow): https://clancor.com/pages/bus-ticketing-machine ; https://clancor.com/blogs/insights/what-is-etm-machine-bus-ticket-machine
+4. TransitPOS (ticketing and reports): https://transport.inzoo.in/
+5. Softland India (fare calculation/trip reconciliation): https://web.softlandindia.co.in/products/bus-ticketing-solution/
+6. QwikBus (operator modules and route profitability): https://qwikbus.in/blog/what-is-bus-operator-software
+7. Fleetio (fuel, work orders, tyres, inventory, fleet reports): https://www.fleetio.com/features ; https://www.fleetio.com/features/digital-work-orders ; https://www.fleetio.com/features/tire-management
+8. SaveTrip (seat inventory, reservation, agents and cancellation): https://savetrip.in/bus-reservation-software/ ; https://savetrip.in/bus-fleet-management-software/
+9. Arohi (agent/counter collections and settlements): https://portal.arohi.co/
+10. Android offline-first architecture: https://developer.android.com/topic/architecture/data-layer/offline-first
+11. Android Bluetooth permissions: https://developer.android.com/develop/connectivity/bluetooth/bt-permissions
+12. Epson ESC/POS command reference (model-specific support): https://download4.epson.biz/sec_pubs/pos/reference_en/escpos/commands.html
+13. GTFS reference (future timetable interoperability): https://gtfs.org/documentation/schedule/reference/
+14. OWASP mobile security: https://mas.owasp.org/ ; https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Security_Cheat_Sheet.html
+15. CBIC tax invoice rules (passenger ticket provisions; check current consolidated rules and applicability): https://cbic-gst.gov.in/gst-invoice-rules.html
+16. Parivahan vehicle services: https://staging.parivahan.gov.in/vahaneservice/usermanual/ ; https://mparivahan.parivahan.gov.in/mstatic/english/ministry-advisory.html
+17. NPCI UPI FAQs (merchant QR and payment context): https://www.npci.org.in/what-we-do/upi/faqs
+18. MeitY acts/policies (DPDP requirements and phased commencement; review applicability): https://www.meity.gov.in/documents/act-and-policies

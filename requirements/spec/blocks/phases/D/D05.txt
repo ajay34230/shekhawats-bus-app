@@ -1,0 +1,8 @@
+D05 | NOT_STARTED
+Source original lines 70–71
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 05 — Offline accounts and authorization
+Roles owner/admin, manager, conductor, driver, accountant, mechanic, inspector/read-only; custom permissions optional. Local users, salted KDF-backed credential/PIN, lockout/backoff, session timeout, optional biometric, admin reset, disable user, scope by depot/bus/shift, permission matrix. Audit login failures, approval and sensitive exports without recording secrets. Gate: conductor cannot change fares, view unauthorized payroll, void without permission or access hidden actions via navigation/domain calls.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

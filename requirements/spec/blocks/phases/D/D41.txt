@@ -1,0 +1,8 @@
+D41 | NOT_STARTED
+Source original lines 148–149
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 41 — Backup, restore and migration
+Portable encrypted backup via vetted authenticated encryption library and user-controlled password/recovery key (do not tie portable backup solely to device Keystore), format/version/org IDs, manifest/checksums, consistent DB snapshot incl attachments and pending events, size/time and progress. User-chosen destination via SAF, optional local scheduled backup when storage access and platform allow, reminder and rotate copies. Restore into staging, verify password/authentication/checksums/schema, show record counts and org identity, explicit replace vs controlled merge, rollback on failure, preview and log. Do not blindly merge posted ledger; new device registration/series to avoid duplicate IDs after restore; original device may still operate so warn and require reassignment. Backup before upgrade; no destructive fallback migrations. Test wrong password, corrupt/truncated archive, missing attachment, older schema, disk full, repeated restore, new phone. Gate: verified exact record counts and financial totals, attachments and pending jobs preserved; restored copy cannot replay sales as new revenue.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

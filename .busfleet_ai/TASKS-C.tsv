@@ -75,3 +75,15 @@ B27	B27-13	docs/busfleet/B27-STAFF-DUTY.md	B27-06	B27 scope and overlap rules	Ov
 B27	B27-14	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 historical crew links	Reassignment keeps links to old trips and buses; archive keeps history	VERIFIED_SPEC	E-026	
 B27	B27-15	docs/busfleet/B27-STAFF-DUTY.md	B27-04	B27 restricted Payroll tab	Payroll tab hidden for roles without pay permission; no data leaked	VERIFIED_SPEC	E-026	
 B27	B27-16	docs/busfleet/B27-STAFF-DUTY.md	B27-13	B27 gate reconciliation	Scope, overlap, privacy and historical crew links all recorded; runtime NOT RUN (E-009)	VERIFIED_SPEC	E-026	
+B28	B28-01	docs/busfleet/B28-PAYROLL.md		B28 period and staff overview	Periods, staff and paid/due totals scoped by role	VERIFIED_SPEC	E-027
+B28	B28-02	docs/busfleet/B28-PAYROLL.md		B28 wage basis	Salary/shift/trip inputs and policy traced	VERIFIED_SPEC	E-027
+B28	B28-03	docs/busfleet/B28-PAYROLL.md		B28 itemized preview	Allowances/overtime/deductions/reimbursements in integer paise; missing rules block approval	VERIFIED_SPEC	E-027
+B28	B28-04	docs/busfleet/B28-PAYROLL.md		B28 approval and posting	Authorized atomic idempotent posting	VERIFIED_SPEC	E-027
+B28	B28-05	docs/busfleet/B28-PAYROLL.md		B28 payment	Partial/full payments bounded and linked without duplicate posting	VERIFIED_SPEC	E-027
+B28	B28-06	docs/busfleet/B28-PAYROLL.md		B28 advances	Advance and recoveries linked without duplicate cash outflow	VERIFIED_SPEC	E-027
+B28	B28-07	docs/busfleet/B28-PAYROLL.md		B28 payslip	PDF and print preview; real print status and no payment on reprint	VERIFIED_SPEC	E-027
+B28	B28-08	docs/busfleet/B28-PAYROLL.md		B28 correction	Authorized linked reversal with reason and history	VERIFIED_SPEC	E-027
+B28	B28-09	docs/busfleet/B28-PAYROLL.md		B28 reminders	Due reminders track outstanding amount and permissions	VERIFIED_SPEC	E-027
+B28	B28-10	docs/busfleet/B28-PAYROLL.md		B28 confidentiality	Permissions enforced at UI domain and storage and exports audited	VERIFIED_SPEC	E-027
+B28	B28-11	docs/busfleet/B28-PAYROLL.md		B28 statutory rules	No hardcoded deductions; owner/accountant review	VERIFIED_SPEC	E-027
+B28	B28-12	docs/busfleet/B28-PAYROLL.md		B28 gate	Sample arithmetic, duplicate payment, recovery, reversal and confidentiality tests specified; runtime NOT RUN	VERIFIED_SPEC	E-027

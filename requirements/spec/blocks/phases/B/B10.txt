@@ -1,0 +1,8 @@
+B10 | NOT_STARTED
+Source original lines 107–108
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B10 — Conductor POS (D11–12)
+Full-screen high-contrast ticketing. Top compact bus/route/direction, shift, current boarding stage, printer/battery indicators only if accurate; tap current stage opens controlled picker. Next region destination search and 2–3 column large destination tiles sorted by route order, show stop and adult fare, favorites/recent only if valid; list alternative for long names/large font. Bottom region adult/child counts with +/- and editable quantity, more fare types/luggage/discount sheet, default 1 adult, payment chips cash/UPI pending/credit/split if enabled, cash received/change collapsible. Sticky bottom total and Issue & print / Issue only action according to preference, last ticket shortcut. Confirm only unusual high value/override, not routine sales. Prevent double tap, handle missing fare and unavailable destination inline; do not hide issues in toast. On issue commit, show serial, amount, passenger count, print status, next sale reset per policy; keep destination only if user opted in; explicit repeat sale, no reissue through reprint. Quick buttons for common amounts, clear selection confirmation when dirty. Gate: common ticket task designed within 3 taps after setup, group/child/free/split/failed save, screen rotation and large-text paths mapped.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

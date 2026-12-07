@@ -1,0 +1,8 @@
+D18 | NOT_STARTED
+Source original lines 98–99
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 18 — Manual income
+Add/view/edit drafts/void posted income by bus/route/trip/date/depot/source, amount, payment split, payer optional, reason, reference, attachments. Categories charter, parcel, ad revenue, contract, counter, miscellaneous; manual ticket sales reconciliation only with explicit duplicate warning. Recurring templates and quick add. Gate: receipt linked once to ledger; route filter and independent totals.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+B09 | NOT_STARTED
+Source original lines 105–106
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B09 — Shift and trip lifecycle (D10,16)
+Start duty: select crew/bus/route/fare version, opening float, odometer, scheduled time, pre-trip checklist, printer status; summary and Start. Active trip top current stage, time/status, boarding/drop totals, next stop, actions sell/stage update/expense/report issue; pause/resume/end with reason. Stage change shows ordered stops, lock prior stage, correction approval; no accidental shift close. Closing wizard: closing odometer, stage counts, ticket totals, cash count, deposits, variance, notes, waybill preview, explicit close; incomplete fields block close, approved exception documented. Reopen with permission/reason and visible history. Gate: active state restored after reboot and closed-state controls defined.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

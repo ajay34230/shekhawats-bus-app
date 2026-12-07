@@ -1,0 +1,8 @@
+D17 | NOT_STARTED
+Source original lines 96–97
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 17 — Canonical finance ledger
+Implement balanced journal or equivalently provable double-entry core with accounts for cash by drawer, bank, UPI clearing, receivable/payable, revenue, tax, expense, loan and equity/opening balances. Draft/posted/reversed lifecycle, source uniqueness, atomic posting and clear account definitions. Migration must not duplicate prior ticket events. Gate: trial balance equals zero, replay-safe, independent expected totals, financial history survives edits.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

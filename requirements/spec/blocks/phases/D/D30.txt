@@ -1,0 +1,8 @@
+D30 | NOT_STARTED
+Source original lines 122–123
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 30 — Payroll, allowances and advances
+Optional salary/shift/trip pay, allowances, overtime, deductions, advances, reimbursements, pay period, approval, payslip, paid/unpaid/partial, ledger link and outstanding. Configurable rules with owner/accountant review; no hardcoded statutory deductions. Gate: sample payroll, advance deduction not double counted, pay twice prevented, authorized reversal.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

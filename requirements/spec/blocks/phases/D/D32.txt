@@ -1,0 +1,8 @@
+D32 | NOT_STARTED
+Source original lines 128–129
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 32 — Reserved seating and coach layout (optional)
+Layout editor with rows/columns, aisle, seater/sleeper upper/lower berths, seat number, accessible/blocked seat, capacity and preview. Booking by trip and boarding/dropping segment; availability per segment, seat moves, holds with expiry, group bookings, boarding manifest, no-show, cancellation and reschedule under fare policy. Optional passenger name/contact only if needed, consent/privacy and retention controls. In offline mode single writer or preallocated non-overlapping inventory by device; no shared live inventory claims. Gate: overlapping segments blocked, adjacent segments allowed, expired hold handled, cancellation releases correct range, seat move atomic.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+D11 | NOT_STARTED
+Source original lines 82–83
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 11 — Fast conductor ticketing interface
+Dedicated large high-contrast screen with active bus, trip, current stop, last ticket, printer status, daily count. Default boarding stop, destination quick grid sorted along route, favorites/recent, adult/child counters and quantity, luggage, fare breakdown, cash received/change calculator, payment selection and one explicit ISSUE action. Back/forward stage with permission; optional stage lock prevents sales from prior stage without override/reason. Save without printing or issue+print configurable. Block duplicate taps and show pending/success/error. Aim common ticket within 3 taps after trip setup; measure with real task. Gate: 20 varied sales, group and missing fare, no network, no double ticket.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

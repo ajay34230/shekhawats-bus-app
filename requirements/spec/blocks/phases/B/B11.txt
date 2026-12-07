@@ -1,0 +1,8 @@
+B11 | NOT_STARTED
+Source original lines 109–110
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B11 — Ticket receipt, digital ticket, QR (D13)
+Ticket detail shows immutable original header, serial, journey, bus, time, fare lines, payment status, passenger counts, footer and QR with truthful verification label. Tabs or sections Receipt/Payment/Print history/Corrections. Actions share PDF/image, print/reprint, scan/lookup, cancel/refund as authorized; preview widths 58/80mm and A4, sample with English/Hindi, long stop names and line wrap. QR scan screen camera permission/torch if available/manual lookup; unknown ID shows not locally verifiable, not counterfeit claim. Gate: every receipt field, privacy rule, offline lookup and print path specified.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

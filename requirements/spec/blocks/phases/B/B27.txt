@@ -1,0 +1,8 @@
+B27 | NOT_STARTED
+Source original lines 141–142
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B27 — Staff and duty (D29)
+Staff list role/depot/status, search; add/edit contact/license/expiry/wage basis as authorized, photo optional, archive/restore. Detail Overview/Duty/Attendance/Documents/Payroll (restricted). Calendar roster shifts, assign/swap, conflicts, leave request/approve/reject, attendance check-in/out/manual correction reason, overtime notes, reminders. Avoid intrusive tracking, no forced biometrics. Gate: scope, overlap, privacy and historical crew links.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+D33 | NOT_STARTED
+Source original lines 130–131
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 33 — Passes, concessions and multi-ride products (optional)
+Configurable day/week/month pass, route/zone eligibility, validity dates, ride quota, free and concession products; local issue/renew/revoke, QR or serial lookup, boarding validation event, duplicate-use warning. Cash revenue recognized on sale according to policy, rides not duplicate revenue. No statewide smart-card integration unless authorized. Gate: expiry, invalid route, quota, repeat validation and revenue calculation.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

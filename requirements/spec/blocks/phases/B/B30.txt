@@ -1,0 +1,8 @@
+B30 | NOT_STARTED
+Source original lines 147–148
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B30 — Reserved seating and bookings (D32 optional)
+Coach layout editor row/column/aisle/seat/berth/accessible/blocked, preview and validation, accessible list alternative. Trip booking screen origin/destination, seat map with available/held/booked/blocked/unknown legend, segment-specific availability, selection count, fare summary and booking form minimal passenger details. Hold timer only if genuine expiry, group selection, move seat, cancel/partial refund/reschedule/no-show, manifest/check-in, print/share, history. Offline allocation and single writer clearly shown; no live availability claim. Gate: overlap/adjacency, hold expiry and atomic move/void.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+B35 | NOT_STARTED
+Source original lines 157–158
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B35 — Alerts, reminders and inbox (D25,31,37,40)
+Bell count unread and critical separately; notification center tabs All/Unread/Critical/Upcoming, filter by type/bus/date, cards icon/title/due/source/priority; tap opens exact record, mark read/unread, snooze (time/date picker), dismiss noncritical, complete via source action, clear read with confirmation, restore hidden preferences. Reminder management list add/edit/delete own reminder, recurrence, date/km, lead, scope and channel; predefined alerts for service, documents, loan, dues, settlements, low stock, unverified payments, schedule, backup, printer jobs. Critical safety notices cannot be permanently hidden; notification permission denied leaves inbox working. Gate: duplicate alert prevention, timezone/reboot/OS limitation, no sensitive lock-screen content by default.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

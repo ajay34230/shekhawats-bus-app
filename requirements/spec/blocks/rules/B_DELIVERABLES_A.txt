@@ -1,0 +1,12 @@
+MANDATORY BLUEPRINT DELIVERABLES (CREATE REAL FILES, NOT JUST CHAT SUMMARIES)
+Create docs/blueprint/ and an index. Use Markdown and machine-readable CSV/JSON when helpful. Create:
+- 00_INDEX.md: reading order, versions, status, exact relative links, scope and assumptions.
+- 01_REQUIREMENTS_TRACE.csv: one row per atomic original and companion requirement; columns requirement_id, source_file, original_phase, exact requirement/summary, role, module, screen_id, action_id, state_id, acceptance_test_id, status, evidence, reason_if_NA. Multiple rows if one requirement maps to multiple actions. No requirement may vanish in a summary.
+- 02_ROLE_ACCESS_MATRIX.csv: role x feature x action x scope; allowed, restricted, approval-required, denied, reason and enforcement point.
+- 03_INFORMATION_ARCHITECTURE.md: complete role-based sitemap, navigation graph, tabs, nested destinations, route IDs, deep links, argument types, entry/back behavior, permission checks and unsaved changes behavior. Identify all hidden/optional features.
+- 04_DESIGN_SYSTEM.md and design_tokens.json: semantic color, typography, dimensions, shape, icon, surface, motion, state and component definitions in dp/sp/ms; examples in both themes, responsive and accessibility variants.
+- 05_SCREEN_CATALOG.csv: screen_id, title, roles, parent, entry, type, original_phase, feature_flags, primary_action, data_dependencies, alternate_entry, offline_mode, status.
+- screens/<screen_id>.md: one specification per actual distinct screen, sheet/dialog or complex reusable component. Include wireframe, all fields, interactions and states. A single module summary is not a screen specification.
+- 06_ACTION_REGISTRY.csv: action_id, screen_id, label, icon, placement, visibility, enabled_when, permission, input, validation, target, side_effects, confirmation, feedback, undo_or_reversal, failure, audit, offline, test_id. Every button, menu item, clickable row/card, gesture and notification action gets an entry.
+- 07_FIELD_REGISTRY.csv: field_id, screen_id, label, datatype, required_when, default, input_widget, options_source, min/max, formatting, validation, help, role, sensitive, storage, historical_effect, test_id. Do not use unbounded numeric or free-text fields when structured fields are available.
+- 08_STATE_MACHINES.md: all entity lifecycles; valid transitions, guard, permission, atomic changes, illegal transitions, race handling, status presentation.

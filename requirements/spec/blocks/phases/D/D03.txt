@@ -1,0 +1,8 @@
+D03 | NOT_STARTED
+Source original lines 66–67
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 03 — Design system and navigation
+Build accessible Material 3 theme, dark/light/system, typography, icons, spacing, responsive cards, charts style, reusable inputs, date/amount controls, skeleton/empty/error states, keyboard handling, confirmation dialogs, toast/snackbar, reduce motion. Navigation for owner: Home, Ticketing, Operations, Finance, More; conductor: active trip, sell, history/settlement, settings permitted. Search and deep link into records. Gate: all scaffold destinations either implemented or hidden by flags, no fake action, screen rotation/back tests.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

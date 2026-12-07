@@ -1,0 +1,8 @@
+B32 | NOT_STARTED
+Source original lines 151–152
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B32 — Parcels and charters (D34 optional)
+Parcel list booking/dispatch/delivered/returned/cancelled, add sender/receiver only required, description/weight/route/charges/payment, label/receipt, load/unload/handover proof, issue/damage report, refund/cancel, due/reminder, history. Charter request/calendar, vehicle/time/km/quote/advance/balance, confirm assignment conflict, contract/receipt, record extra charges/cancel/refund, settlement and report. Gate: financial links and custody/assignment states.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

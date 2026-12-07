@@ -1,0 +1,8 @@
+D21 | NOT_STARTED
+Source original lines 104–105
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 21 — Payment recording and reconciliation
+Offline cash primary; optional UPI merchant QR from verified configuration, manual transaction reference and evidence, mark UNVERIFIED/PENDING until operator confirms via independent bank/PSP evidence; distinguish manual confirmation from provider-confirmed. Split payments, credit and outstanding, reversal/refund tracking. No auto-confirm from screenshot or intent callback. Future provider adapter, signed webhook verification, idempotency and server reconciliation contract only; no online gateway active by default. Gate: duplicate ref warnings, partial payments, pending excluded from confirmed collection, no sensitive payment credentials.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

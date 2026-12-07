@@ -1,0 +1,8 @@
+B12 | NOT_STARTED
+Source original lines 111–112
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B12 — Printer settings and job queue (D14)
+Printer list paired/connected/disconnected, scan/add, permission rationale, supported adapter/profile, test print, width/density/logo/font, default printer, auto-print toggle, remove profile, diagnostics. Print queue with job/serial/time/status/attempts; distinguish queued, sent, confirmed if supported, unknown and failed; explicit safe retry vs reprint COPY. No automatic duplicate print on uncertain delivery. Error sheets paper out/disconnect/permission/no printer -> keep ticket saved and share PDF fallback; cancel only unsent job. Gate: adapter capability states and physical test matrix recorded, no unsupported cutter/battery claims.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

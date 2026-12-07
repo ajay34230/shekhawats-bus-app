@@ -1,0 +1,8 @@
+D28 | NOT_STARTED
+Source original lines 118–119
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 28 — Tyres, batteries and component life
+Unique tyre ID/serial, brand/size, purchase cost, fitment position, install/remove odometer, rotation, tread/pressure inspections, repair/retread/scrap, warranty, cost/km and expected life. Battery ID, installation, warranty, replacement; optional component assets. Gate: tyre cannot occupy two positions simultaneously; movement history and lifespan calculation accurate.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

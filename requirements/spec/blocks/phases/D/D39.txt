@@ -1,0 +1,8 @@
+D39 | NOT_STARTED
+Source original lines 142–143
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 39 — Exports, printing and bulk import
+Export tickets, waybill, daily sales, cashbook, expense ledger, profit/loss, maintenance/fuel, staff authorized reports, receivables and document expiry to PDF/CSV; optional XLSX only with reviewed library. A4 pagination/repeated headings, date range, company branding, generated time, report basis and totals; thermal trip/shift summaries. Use Android Storage Access Framework and share sheet, export warning for personal data, spreadsheet formula injection prevention, encoding UTF-8, escaping and round-trip tests. CSV import masters/fare matrix/legacy transactions via preview, schema mapping, validation, dry-run, duplicate detection, batch IDs, explicit confirm, atomic import or documented rejected rows, error file. No silent overwrite. Gate: export matches screen and independent dataset, Hindi PDFs legible, malicious formula cells escaped, invalid CSV leaves DB consistent.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

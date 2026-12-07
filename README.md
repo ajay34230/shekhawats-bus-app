@@ -8,8 +8,8 @@ operator in India. **Kotlin + Jetpack Compose**, no server, no LLM, no paid APIs
 | Phase | State |
 |---|---|
 | B00 Audit and scope | VERIFIED WITH TRACKED DEBT — `docs/busfleet/B00-AUDIT.md` |
-| B01–B27 Blueprint | VERIFIED_BLUEPRINT — one document per phase, B28 next |
-| B28–B44 Blueprint | NOT_STARTED |
+| B01–B28 Blueprint | VERIFIED_BLUEPRINT — document coverage only; B29 next |
+| B29–B44 Blueprint | NOT_STARTED |
 | D00–D48 Development | NOT_STARTED |
 | D49–D52 | LOCKED (future scope, needs owner approval) |
 
@@ -41,8 +41,7 @@ device, so runtime, device and printer behaviour are unverified and recorded as 
 ## Source of truth
 
 The binding specification is `BusFleet_Pro_Freebuff_Complete_Master.txt` (133 embedded blocks:
-B00–B44 blueprint, D00–D48 development, D49–D52 locked). It is **not** committed in this repository
-yet — see `requirements/README.md`. Phase cards are read in bounded slices by the line index, never
+B00–B44 blueprint, D00–D48 development, D49–D52 locked). Its 133 verified blocks are stored under `requirements/spec/blocks/`; see `requirements/spec/STATUS.md`. Phase cards are read in bounded slices by the line index, never
 loaded whole.
 
 ## Layout

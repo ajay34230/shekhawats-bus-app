@@ -1,0 +1,8 @@
+B02 | NOT_STARTED
+Source original lines 91–92
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B02 — Design tokens and components (D03,40)
+Produce color, typography, grid, spacing, icon and motion specifications. Component library: app bars, nav, filter chips, segmented tabs, summary cards, status pill, list row, timeline, date range, bus/route/stop selector, amount input, quantity stepper, search, empty/error state, attachment gallery, sheet, confirmation dialog, sticky action, chart/table, accessible seat tile, printer status, sync state, notification. Provide variants for both themes, touch/keyboard/large text. Gate: all required states specified and contrast testing plan.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

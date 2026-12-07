@@ -1,0 +1,8 @@
+B34 | NOT_STARTED
+Source original lines 155–156
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B34 — Safety inspections and incidents (D36)
+Checklist templates by vehicle type, add/edit/version/archive, checklist before trip with Pass/Fail/Not applicable + reason/evidence, required tasks, final approval; defect severity and work order link. Incident form time/location optional, bus/trip, facts, injury/damage only necessary, private attachment, status/follow-up, authorized export. Alert on unsafe bus, no interaction while driving; call emergency contact only explicit user action. Gate: critical failure blocks dispatch according to policy, records retained and access restricted.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

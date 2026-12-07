@@ -1,0 +1,8 @@
+D36 | NOT_STARTED
+Source original lines 136–137
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 36 — Safety inspections and incident management
+Configurable pre/post-trip checklist for tyres, brakes, lights, wipers, emergency exits, extinguisher, first aid, leaks, documents and other operator-defined checks; pass/fail/not applicable, photos optional, remarks, responsible person. Critical defect flags and dispatch safety hold; authorized release requires repair and reinspection, not routine bypass. Incident/breakdown log, severity, date, trip, response, downtime and follow-up. No distracting controls for driver while vehicle moving. Gate: failed critical checklist prevents ordinary dispatch, maintenance resolution traceable, sensitive incident records restricted.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

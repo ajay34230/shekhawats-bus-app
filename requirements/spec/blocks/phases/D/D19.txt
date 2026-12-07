@@ -1,0 +1,8 @@
+D19 | NOT_STARTED
+Source original lines 100–101
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 19 — Expenses and reimbursements
+Custom categories fuel, maintenance, tyres, toll/FASTag, parking, permits, tax, wages, allowance, commission, insurance, EMI interest, cleaning, rent, fines, office, utilities, misc. Date/service date, bus/route/trip, vendor, quantity/rate/tax, payment mode, due, receipt photo, paid by, reimbursable, approved status, notes. Split expense across buses/routes with validated allocations; draft CRUD, posted reversal, duplicate receipt detection warning. Gate: cash vs credit vs owner-paid expenses correct; linked module not double counted.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

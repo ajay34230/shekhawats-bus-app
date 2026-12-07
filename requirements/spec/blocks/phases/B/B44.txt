@@ -1,0 +1,8 @@
+B44 | NOT_STARTED
+Source original lines 175–176
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B44 — Blueprint signoff and implementation handoff
+Produce final index, design tokens, complete screen and action catalogs, wireframes, decisions/assumptions, unresolved owner-specific rules, risk register, QA plan and phase mapping. Recheck both prompts incrementally by source clause and coverage matrix; never load them whole. List what is only specified vs actually prototyped, what needs real hardware/owner verification. Finish blueprint before implementing production screens. Then automatically start original D00–48 if the kickoff instruction authorizes implementation; otherwise stop at blueprint delivery. During each original phase, read both prompts and related B artifacts, implement one coherent slice, test, update screenshots/evidence and correct mismatches. Do not activate D49–52 without authorization. After D48, repeat regression and generate APK only if actual build environment allows; label unverified hardware/pilot clearly.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

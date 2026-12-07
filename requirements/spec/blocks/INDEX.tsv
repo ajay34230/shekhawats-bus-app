@@ -1,0 +1,123 @@
+id	path	master_start_line	master_end_line	description
+D_SCOPE	rules/D_SCOPE.txt	181	195	Global reference
+D_RULES_A	rules/D_RULES_A.txt	197	209	Global reference
+D_RULES_B	rules/D_RULES_B.txt	211	222	Global reference
+D_DOCS	rules/D_DOCS.txt	224	227	Global reference
+D_DATA	rules/D_DATA.txt	229	238	Global reference
+D_INVARIANTS	rules/D_INVARIANTS.txt	240	250	Global reference
+D_SCREEN_SAMPLE	rules/D_SCREEN_SAMPLE.txt	252	260	Global reference
+D_FINANCE_FIXTURE	rules/D_FINANCE_FIXTURE.txt	262	265	Global reference
+D_FINAL_GATE	rules/D_FINAL_GATE.txt	267	279	Global reference
+D_RESEARCH	rules/D_RESEARCH.txt	281	302	Global reference
+B_SCOPE	rules/B_SCOPE.txt	304	310	Global reference
+B_RULES_A	rules/B_RULES_A.txt	312	322	Global reference
+B_RULES_B	rules/B_RULES_B.txt	324	333	Global reference
+B_DELIVERABLES_A	rules/B_DELIVERABLES_A.txt	335	348	Global reference
+B_DELIVERABLES_B	rules/B_DELIVERABLES_B.txt	350	363	Global reference
+B_SCREEN_TEMPLATE	rules/B_SCREEN_TEMPLATE.txt	365	375	Global reference
+B_VISUAL	rules/B_VISUAL.txt	377	380	Global reference
+B_NAVIGATION	rules/B_NAVIGATION.txt	382	387	Global reference
+B_MOTION	rules/B_MOTION.txt	389	392	Global reference
+B_ACTIONS	rules/B_ACTIONS.txt	394	407	Global reference
+B_PHASE_RULES	rules/B_PHASE_RULES.txt	409	412	Global reference
+B_STATE_CHECKS	rules/B_STATE_CHECKS.txt	414	422	Global reference
+B_FINAL_GATE	rules/B_FINAL_GATE.txt	424	427	Global reference
+USER_CONSOLIDATED	rules/USER_CONSOLIDATED.txt	429	437	Global reference
+B00	phases/B/B00.txt	439	442	B00 — Audit and scope (D00–02)
+B01	phases/B/B01.txt	444	447	B01 — Information architecture (D03–05)
+B02	phases/B/B02.txt	449	452	B02 — Design tokens and components (D03,40)
+B03	phases/B/B03.txt	454	457	B03 — Setup and login (D04–05)
+B04	phases/B/B04.txt	459	462	B04 — Owner dashboard (D37–38)
+B05	phases/B/B05.txt	464	467	B05 — Fleet registry (D06)
+B06	phases/B/B06.txt	469	472	B06 — Stops and routes (D07)
+B07	phases/B/B07.txt	474	477	B07 — Fare editor (D08)
+B08	phases/B/B08.txt	479	482	B08 — Timetable and dispatch (D09)
+B09	phases/B/B09.txt	484	487	B09 — Shift and trip lifecycle (D10,16)
+B10	phases/B/B10.txt	489	492	B10 — Conductor POS (D11–12)
+B11	phases/B/B11.txt	494	497	B11 — Ticket receipt, digital ticket, QR (D13)
+B12	phases/B/B12.txt	499	502	B12 — Printer settings and job queue (D14)
+B13	phases/B/B13.txt	504	507	B13 — Ticket history and corrections (D15)
+B14	phases/B/B14.txt	509	512	B14 — Passenger flow and waybill (D16)
+B15	phases/B/B15.txt	514	517	B15 — Finance ledger and overview (D17,23)
+B16	phases/B/B16.txt	519	522	B16 — Income (D18)
+B17	phases/B/B17.txt	524	527	B17 — Expenses (D19)
+B18	phases/B/B18.txt	529	532	B18 — Cashbook and conductor settlement (D20)
+B19	phases/B/B19.txt	534	537	B19 — Payments and reconciliation (D21)
+B20	phases/B/B20.txt	539	542	B20 — Customers, vendors, dues (D22)
+B21	phases/B/B21.txt	544	547	B21 — Profit and reports (D23,38)
+B22	phases/B/B22.txt	549	552	B22 — Fuel and odometer (D24)
+B23	phases/B/B23.txt	554	557	B23 — Service and reminders (D25)
+B24	phases/B/B24.txt	559	562	B24 — Repairs, breakdowns and workshop (D26)
+B25	phases/B/B25.txt	564	567	B25 — Inventory (D27)
+B26	phases/B/B26.txt	569	572	B26 — Tyres and batteries (D28)
+B27	phases/B/B27.txt	574	577	B27 — Staff and duty (D29)
+B28	phases/B/B28.txt	579	582	B28 — Payroll (D30)
+B29	phases/B/B29.txt	584	587	B29 — Documents and vehicle financing (D31)
+B30	phases/B/B30.txt	589	592	B30 — Reserved seating and bookings (D32 optional)
+B31	phases/B/B31.txt	594	597	B31 — Passes and concessions (D33 optional)
+B32	phases/B/B32.txt	599	602	B32 — Parcels and charters (D34 optional)
+B33	phases/B/B33.txt	604	607	B33 — Agents, counters and depots (D35 optional)
+B34	phases/B/B34.txt	609	612	B34 — Safety inspections and incidents (D36)
+B35	phases/B/B35.txt	614	617	B35 — Alerts, reminders and inbox (D25,31,37,40)
+B36	phases/B/B36.txt	619	622	B36 — Settings and customization (D04,05,14,40–42)
+B37	phases/B/B37.txt	624	627	B37 — Backup, restore, import/export (D39,41)
+B38	phases/B/B38.txt	629	632	B38 — Security and audit (D42)
+B39	phases/B/B39.txt	634	637	B39 — Support and error recovery (D40–46)
+B40	phases/B/B40.txt	639	642	B40 — Future cloud boundaries (D47–52)
+B41	phases/B/B41.txt	644	647	B41 — Adaptive layout and visual polish (D03,40,44)
+B42	phases/B/B42.txt	649	652	B42 — Full journeys and prototype (all D)
+B43	phases/B/B43.txt	654	657	B43 — Exhaustive action coverage audit (all D)
+B44	phases/B/B44.txt	659	662	B44 — Blueprint signoff and implementation handoff
+D00	phases/D/D00.txt	664	667	PHASE 00 — Discovery and initial setup
+D01	phases/D/D01.txt	669	672	PHASE 01 — Project skeleton and build
+D02	phases/D/D02.txt	674	677	PHASE 02 — Domain, persistence and sync-ready foundation
+D03	phases/D/D03.txt	679	682	PHASE 03 — Design system and navigation
+D04	phases/D/D04.txt	684	687	PHASE 04 — Offline onboarding and business configuration
+D05	phases/D/D05.txt	689	692	PHASE 05 — Offline accounts and authorization
+D06	phases/D/D06.txt	694	697	PHASE 06 — Bus registry
+D07	phases/D/D07.txt	699	702	PHASE 07 — Stop master and route building
+D08	phases/D/D08.txt	704	707	PHASE 08 — Fare matrix and passenger categories
+D09	phases/D/D09.txt	709	712	PHASE 09 — Timetables and dispatch
+D10	phases/D/D10.txt	714	717	PHASE 10 — Start shift and trip lifecycle
+D11	phases/D/D11.txt	719	722	PHASE 11 — Fast conductor ticketing interface
+D12	phases/D/D12.txt	724	727	PHASE 12 — Ticket transaction and identity
+D13	phases/D/D13.txt	729	732	PHASE 13 — Digital tickets and offline QR
+D14	phases/D/D14.txt	734	737	PHASE 14 — Thermal printer integration
+D15	phases/D/D15.txt	739	742	PHASE 15 — Ticket history, cancellation and refunds
+D16	phases/D/D16.txt	744	747	PHASE 16 — Passenger tracking and waybill close
+D17	phases/D/D17.txt	749	752	PHASE 17 — Canonical finance ledger
+D18	phases/D/D18.txt	754	757	PHASE 18 — Manual income
+D19	phases/D/D19.txt	759	762	PHASE 19 — Expenses and reimbursements
+D20	phases/D/D20.txt	764	767	PHASE 20 — Cash management and settlement
+D21	phases/D/D21.txt	769	772	PHASE 21 — Payment recording and reconciliation
+D22	phases/D/D22.txt	774	777	PHASE 22 — Receivables, payables and suppliers
+D23	phases/D/D23.txt	779	782	PHASE 23 — Finance dashboards and profit calculation
+D24	phases/D/D24.txt	784	787	PHASE 24 — Fuel and odometer
+D25	phases/D/D25.txt	789	792	PHASE 25 — Service schedules and reminders
+D26	phases/D/D26.txt	794	797	PHASE 26 — Workshop, repairs and breakdowns
+D27	phases/D/D27.txt	799	802	PHASE 27 — Spare parts and inventory
+D28	phases/D/D28.txt	804	807	PHASE 28 — Tyres, batteries and component life
+D29	phases/D/D29.txt	809	812	PHASE 29 — Staff, duty and attendance
+D30	phases/D/D30.txt	814	817	PHASE 30 — Payroll, allowances and advances
+D31	phases/D/D31.txt	819	822	PHASE 31 — Vehicle documents, loans and fixed costs
+D32	phases/D/D32.txt	824	827	PHASE 32 — Reserved seating and coach layout (optional)
+D33	phases/D/D33.txt	829	832	PHASE 33 — Passes, concessions and multi-ride products (optional)
+D34	phases/D/D34.txt	834	837	PHASE 34 — Parcel and charter operations (optional)
+D35	phases/D/D35.txt	839	842	PHASE 35 — Agents, counters and depot management (optional)
+D36	phases/D/D36.txt	844	847	PHASE 36 — Safety inspections and incident management
+D37	phases/D/D37.txt	849	852	PHASE 37 — Owner dashboard, alerts and insight
+D38	phases/D/D38.txt	854	857	PHASE 38 — Analytics and operational KPIs
+D39	phases/D/D39.txt	859	862	PHASE 39 — Exports, printing and bulk import
+D40	phases/D/D40.txt	864	867	PHASE 40 — UX polish, language and accessibility
+D41	phases/D/D41.txt	869	872	PHASE 41 — Backup, restore and migration
+D42	phases/D/D42.txt	874	877	PHASE 42 — Security, privacy and audit review
+D43	phases/D/D43.txt	879	882	PHASE 43 — Automated testing and regression suite
+D44	phases/D/D44.txt	884	887	PHASE 44 — Performance, resilience and device acceptance
+D45	phases/D/D45.txt	889	892	PHASE 45 — End-to-end owner pilot and accounting validation
+D46	phases/D/D46.txt	894	897	PHASE 46 — Release package and handover
+D47	phases/D/D47.txt	899	902	PHASE 47 — Finalize data/API contracts (required offline preparation)
+D48	phases/D/D48.txt	904	907	PHASE 48 — Sync state machine and migration rehearsals (required offline preparation)
+D49	phases/D/D49.txt	909	912	PHASE 49 — OPTIONAL cloud backend (only after owner approval)
+D50	phases/D/D50.txt	914	917	PHASE 50 — OPTIONAL live multi-device synchronization
+D51	phases/D/D51.txt	919	922	PHASE 51 — OPTIONAL owner web portal and integrations
+D52	phases/D/D52.txt	924	927	PHASE 52 — OPTIONAL passenger booking and SaaS productization

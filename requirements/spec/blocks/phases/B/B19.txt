@@ -1,0 +1,8 @@
+B19 | NOT_STARTED
+Source original lines 125–126
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B19 — Payments and reconciliation (D21)
+Payment list method/status/amount/date/source, tabs Pending/Confirmed/Refunded; detail allocation, external reference/evidence, manual verification identity/time, provider confirmation reserved. Merchant QR settings with preview and verification warning. Record split/partial/credit, attach evidence, confirm manually only from independent evidence, reject/mark failed, reverse/refund, duplicate reference warning, record refund disbursement. Gate: no screenshot or intent return auto-confirms; pending excluded from confirmed cash.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

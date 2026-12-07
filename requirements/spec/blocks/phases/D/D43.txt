@@ -1,0 +1,8 @@
+D43 | NOT_STARTED
+Source original lines 152–153
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 43 — Automated testing and regression suite
+Unit tests: money rounding, fare engine and effective dates, ticket/seat/cancellation states, cash/ledger reconciliation, service/fuel formulas, permissions, IDs, outbox, imports. Room instrumented tests: atomicity, uniqueness, migrations, restore integrity. UI tests for onboarding, owner add bus/route/fare, conductor trip and sale, history/reprint, refund, expenses, cash close, reports, backup. Use fixed date fixtures and isolated DB. Negative tests: denied permissions, empty route, invalid amount, overlap, double tap, printer timeout, no disk, offline reboot, large input, malicious CSV, unauthorized deep link, stale device assignment. Gate: all required tests pass; skipped tests explicitly explained with manual plan; no failing test disabled to pass CI.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+B18 | NOT_STARTED
+Source original lines 123–124
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B18 — Cashbook and conductor settlement (D20)
+Cash drawer list and balance, transaction ledger with source/destination. Shift settlement detail expected cash, actual counted, denomination optional, opening float, cash fares/refunds/expenses/deposits, difference, reasons, approval. Add deposit/transfer with destination, verify amount, preview unchanged revenue; handover receipt print. Close/reopen authorized, shortage/excess review, outstanding with conductor, history. Gate: drawer transfer not income, exact reconciliation and failure states.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

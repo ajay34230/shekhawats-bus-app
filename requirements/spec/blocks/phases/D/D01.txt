@@ -1,0 +1,8 @@
+D01 | NOT_STARTED
+Source original lines 62–63
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 01 — Project skeleton and build
+Create native project, choose supported min/target SDK and JDK/AGP from verified compatibility matrix; version pinning; use debug and release flavors, offline and optional integration variants as appropriate. CI compile, lint, unit test, reproducible setup. Gate: clean checkout builds and launches on emulator, documented commands.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

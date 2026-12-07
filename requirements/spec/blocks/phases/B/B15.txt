@@ -1,0 +1,8 @@
+B15 | NOT_STARTED
+Source original lines 117–118
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B15 — Finance ledger and overview (D17,23)
+Finance overview period/context chips, gross, discount/refund, net revenue, tax liability, confirmed collection, pending/credit, expense, operating profit, overhead/interest, cash balance, unallocated. Account list and journal list with debit/credit/source/status; detail balanced lines, linked source, audit, draft edit/delete/post, posted reversal with reason and approval. Report assumptions/definitions help, separate cash vs accrual views if implemented. Drill from each value to source records, no duplicate ledger entry on opening detail. Gate: all money definitions, integer paise, period boundaries and reconciliation test mapped.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

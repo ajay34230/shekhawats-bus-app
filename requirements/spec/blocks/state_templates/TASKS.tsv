@@ -1,0 +1,2 @@
+phase_id	task_id	source_pointer	dependency_ids	target	acceptance_test	status	evidence_id	blocker
+B00	B00-01	B00 inventory		workspace	Record actual file and tool inventory and constraints	NOT_STARTED		

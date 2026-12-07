@@ -1,0 +1,8 @@
+B40 | NOT_STARTED
+Source original lines 167–168
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B40 — Future cloud boundaries (D47–52)
+Specify but do not activate: device enrollment, sync settings and last synced timestamp, local/pending/synced/conflict/error indicators, queue details, retry, conflict resolution preview, migration dry run, data reconciliation, owner web responsive nav, live tracking stale timestamp, passenger booking/payment status, tenant management. Core offline UI never shows fake sync data. Cloud menu feature-flagged; no account server mandatory. Conflicts involving money/seat/trip cannot offer silent overwrite; permission and manual review. Gate: future screen contracts clearly separated and no live deploy.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

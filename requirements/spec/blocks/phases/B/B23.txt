@@ -1,0 +1,8 @@
+B23 | NOT_STARTED
+Source original lines 133–134
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B23 — Service and reminders (D25)
+Maintenance overview Due now/Upcoming/Overdue/Completed, bus health, due by date or km whichever first. Service plan list and editor interval, last completed, next due, thresholds, repeat, tasks/parts, assigned staff; detail history and next service, edit/archive/restore, duplicate plan, schedule reminder, snooze notification, create work order, mark service complete with actual evidence and km. Completion recomputes due only once; snooze not compliance. Gate: exact reminders, due conditions and notification click targets.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

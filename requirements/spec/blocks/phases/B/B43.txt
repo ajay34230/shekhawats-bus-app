@@ -1,0 +1,8 @@
+B43 | NOT_STARTED
+Source original lines 173–174
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B43 — Exhaustive action coverage audit (all D)
+Compare original requirement trace against screen/action/field/state registries. Programmatically validate unique IDs, referential links, action -> screen/use case/test, reachable destinations, role restrictions, feature flags and no blank dispositions. For every entity apply action policy, record N/A reasons. Verify every menu action and gesture, including system back, external share, permission denial, validation, edit, hide/show, reminder, filter, bulk, print, export and error retry. Find gaps and add missing contracts; do not reduce scope. Gate: zero unclassified requirements, zero orphan IDs, zero unresolved critical design contradictions. Record actual coverage counts, not guessed percentages.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

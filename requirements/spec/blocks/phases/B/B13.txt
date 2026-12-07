@@ -1,0 +1,8 @@
+B13 | NOT_STARTED
+Source original lines 113–114
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B13 — Ticket history and corrections (D15)
+List date/bus/route/conductor/payment/status chips, search serial, row shows origin-destination, count, fare, status/time; group by business date; details above. Cancellation/refund form original amount, eligible remaining, passenger lines, reason, method, authorized approver, preview financial/seat effects, confirm. Refund pending vs disbursed separate. Show linked original and correction, print/share amended receipt; never edit original or delete. Bulk export, no bulk void by default. Gate: partial/full/repeated refund and closed trip permission covered.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

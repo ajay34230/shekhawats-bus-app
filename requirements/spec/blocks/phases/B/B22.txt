@@ -1,0 +1,8 @@
+B22 | NOT_STARTED
+Source original lines 131–132
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B22 — Fuel and odometer (D24)
+Fuel dashboard cost/mileage trends, bus filter, recent fills, budget and anomalies; add entry bus/fuel type/station/time/odometer/quantity/unit/price/total/full-partial/payment/receipt. Show computed amount and warning for inconsistent odometer, duplicate receipt or implausible fill; no fabricated mileage. Detail edit draft/reverse posted fuel expense, attach receipt, mark full fill via authorized correction, odometer correction/reset with reason, reminder, export. Full-to-full intervals chart/table; different fuel units separate. Gate: partial-fill and missing data formulas/financial links.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

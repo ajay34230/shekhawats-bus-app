@@ -1,0 +1,8 @@
+B25 | NOT_STARTED
+Source original lines 137–138
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B25 — Inventory (D27)
+Stock list search SKU/category/location, qty/low stock, min alert; add catalog/units/vendor/threshold/cost policy. Item detail stock by location, movement ledger, warranty, linked orders. Actions purchase receipt, issue, return, transfer, adjust with reason, reorder reminder, archive/restore, export; purchase and consumption accounting distinct. Movement form qty/unit/location/reference; transfer preview source/dest, reject invalid/negative as policy. Gate: stock movement and accounting consistency.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

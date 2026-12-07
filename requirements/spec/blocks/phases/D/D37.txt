@@ -1,0 +1,8 @@
+D37 | NOT_STARTED
+Source original lines 138–139
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 37 — Owner dashboard, alerts and insight
+Home shows today's net ticket revenue, total earned revenue, confirmed collections, expenses, operating profit, tickets/persons, active trips, buses available/out-of-service, due services/documents, cash discrepancies and pending payments. Date selector, per-bus/route cards, comparison arrows, charts for trend and category, drill-down; favorite quick actions. Show last data update, device scope and offline badge. Alert on expenses above configured limits, missing shift close, variance, repeated refunds, mileage anomalies, late maintenance, negative balance and overdue receivables; label anomalies as review, not accusations. Gate: every card opens correct filtered list and totals match ledger; empty state realistic; role scope respected.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

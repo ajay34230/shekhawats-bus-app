@@ -1,0 +1,8 @@
+B03 | NOT_STARTED
+Source original lines 93–94
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B03 — Setup and login (D04–05)
+Screens: welcome, language, offline setup, business details, branding, operating defaults, tax configuration (explicit unconfigured), first owner account, backup recovery, completion, unlock/biometric opt-in, reset via authorized recovery, user management. Wizard: progress top, content middle, Back/Next bottom, preserve entries; validation per step; exit resumes secure draft. Logo picker preview/remove, optional fields labeled. User list status/role, search, add, edit scope, disable/reactivate, reset credentials, audit. No self-removal of last owner without replacement; no secret shown. Gate: setup and login flow defined entirely offline, recovery and denial mapped.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

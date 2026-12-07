@@ -1,0 +1,8 @@
+B42 | NOT_STARTED
+Source original lines 171–172
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B42 — Full journeys and prototype (all D)
+Produce annotated wireframes and optional clickable prototype for complete workflows: owner setup -> bus/route/fare -> dispatch; conductor open shift -> 3 ticket types -> print failure/reprint -> refund -> close; accountant income/expense -> fuel -> cash deposit -> report; mechanic fault -> work order -> inventory -> service close; manager reminder -> renewal; backup/restore; optional seat booking and future sync conflict. Include each click, window, expected state and back path. Label sample data and simulated interactions. Review task count and errors; gate: no path terminates unexpectedly or requires nonexistent control.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

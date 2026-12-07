@@ -1,0 +1,8 @@
+D47 | NOT_STARTED
+Source original lines 162–163
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 47 — Finalize data/API contracts (required offline preparation)
+Define versioned OpenAPI schema and DTO mappings for org, device, identity, masters, trips, tickets, financial events, attachments, backups and reporting. Define outbox event envelope (eventId, orgId, deviceId, deviceSequence, entityId, operation, baseRevision, payload version, occurredAt, checksum as appropriate); server acknowledgement, pagination/cursor, batch limits, retry/backoff and schema compatibility. Create local fake/test server only in test scope. Gate: contract tests, local app unchanged in airplane mode, no active backend required.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

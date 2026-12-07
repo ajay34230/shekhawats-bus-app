@@ -1,0 +1,8 @@
+D31 | NOT_STARTED
+Source original lines 124–125
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 31 — Vehicle documents, loans and fixed costs
+RC, insurance, permit type/route, fitness, PUC, road tax, licence, policy number, issue/expiry, issuer, attachment, reminders and expiry dashboard. No auto verification claims. Configurable dispatch warnings/blocking for expired required docs, documented override where lawful. Vehicle acquisition, loan lender/principal/interest/EMI/due, insurance renewal, fixed recurring expense, depreciation optional estimate. Principal/interest split; no EMI duplicate expense. Gate: expiring/expired documents, paid installment and interest posting, schedule changes history.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

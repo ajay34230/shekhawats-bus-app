@@ -1,0 +1,8 @@
+B17 | NOT_STARTED
+Source original lines 121–122
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B17 — Expenses (D19)
+Expense list categories/filter/date/vendor/payment/approval, summary by category and quick add. Form service/payment dates, bus/route/trip, category, qty/rate/tax configured, amount, vendor, paid by, reimbursement, credit/due, attachments, reference, allocations with sum validation. Category management add/edit/archive/reorder; templates duplicate as draft. Detail receipt, approval/reject, draft edit/delete, post/reverse, mark reimbursement paid with linked transaction, reminders, share/export, linked fuel/work order/payroll. Gate: fuel and expense screen do not post twice; split and outstanding shown.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.
