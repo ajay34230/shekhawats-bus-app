@@ -43,4 +43,7 @@ B21-08 unallocated line · B21-09 export/print/share · B21-10 N/A and zero-base
 
 ## Gate
 
-All report formulas and source mapping ✓ · boundary dates ✓ · zero baseline ✓. Runtime **NOT RUN**.
+Formula/source mapping, boundary dates, zero baseline, reconciliation and export
+behavior have a draft in `docs/blueprint/11_REPORTS_AND_ACCOUNTING_UX.md`. Owner
+policies, actual Room/journal mappings, accessibility and boundary/runtime tests are
+unverified. B21 **OPEN**; no report or export runtime test has run.

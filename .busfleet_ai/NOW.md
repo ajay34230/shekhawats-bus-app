@@ -23,5 +23,8 @@ Blockers: complete semantic/source coverage, role/screen/action/state/data/test 
 blueprint gates; owner policies Q-01–Q-14; no Android SDK, Gradle, emulator, device or printer
 in this workspace. Prior compile evidence is historical only.
 
+The B21 reports/accounting UX draft now exists; 16/23 required blueprint paths exist,
+with schema/formula/runtime review still open (E-065).
+
 Next: semantically review candidate rows against exact source, resolve overlaps and map
 screen/action/state/data/test contracts before B00-06. Read `docs/PLAN.md` and source slices.
