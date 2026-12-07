@@ -1,0 +1,215 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVREF-038-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Create and maintain README.md with setup instructions	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain README.md build instructions	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain README.md quick start	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Create and maintain AGENTS.md execution protocol	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Record relevant commands in AGENTS.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Keep MASTER_PROMPT.txt containing the original text	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/PLAN.md phase IDs and dependencies	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/PROGRESS.md phase-by-phase evidence	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/REQUIREMENTS_TRACE.md requirement IDs implementation files tests and states	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/ARCHITECTURE.md architecture diagram and dependency rules	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/DATA_DICTIONARY.md tables fields and constraints	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/DECISIONS.md architectural decision records	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/KNOWN_ISSUES.md severity reproducer and owner	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/TEST_PLAN.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/TEST_RESULTS.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/SECURITY.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/PRINTER_MATRIX.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/FINANCE_RULES.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/CLOUD_MIGRATION.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/API_CONTRACT.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/USER_GUIDE_EN.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain docs/USER_GUIDE_HI.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain CHANGELOG.md	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain LICENSE as appropriate	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain THIRD_PARTY_NOTICES as appropriate	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain sample CSV templates	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain test fixtures	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain redacted screenshots	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain machine-readable phase manifest with not_started in_progress blocked and verified states	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Record exact acceptance evidence and do not use untested checkboxes	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Use fewer than suggested modules only with justification	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain dependency direction UI to use cases to repository interfaces to local/remote adapters	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Do not execute SQL directly from UI	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain Gradle wrapper	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Maintain version catalog	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Provide CI build	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Provide CI lint	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Prefer Kotlin coroutines and Flow	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Prefer Compose Navigation	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Prefer Room	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Prefer DataStore	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Prefer WorkManager	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Choose and explain dependency injection method	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Avoid vendor lock-in	developer	B00;B44/D00;D46	PLANNED
+DEVREF-038-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:38	Consider suggested app core model database domain security design system printing export sync-contract and feature modules	developer	B00/D00	PLANNED
+DEVREF-041-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent organization in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent depot or branch in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent business settings in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent device registration in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent user in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent role in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent permission in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent crew assignment in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent audit event in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent document attachment in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent notification or reminder in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent backup manifest in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent sequence allocation in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent sync outbox in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-041-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:41	Represent import batch in the domain model	owner/admin	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-042-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent vehicle in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent seat layout in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent seat in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent vehicle document in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent asset status history in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent meter readings in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent employee in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent driver license in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent duty or shift in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent attendance in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent wage policy in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent advance in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-042-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Represent payroll run in the domain model	owner/manager	B05;B26;B27;B28;B29/D06;D28;D29;D30;D31	PLANNED
+DEVREF-043-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent stop in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent route in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent route version in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent ordered route-stop occurrence in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent direction or service pattern in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent timetable in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent service calendar in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent fare table and version in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent fare rule in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent passenger category in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent fare product in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent concession policy in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent stage lock in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent dispatch or waybill in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent trip in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent trip stop event in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent crew in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent bus substitution in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent inspection in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-043-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Represent issue in the domain model	owner/conductor	B06;B07;B08;B09;B34/D07;D08;D09;D10;D36	PLANNED
+DEVREF-044-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent ticket in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent ticket line or party in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent ticket status history in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent fare snapshot in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent payment allocation in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent refund or void in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent boarding event in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent validation in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent print job and attempt in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent reprint in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent ticket batch in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent pass and usage in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent seat reservation and segment occupancy in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent booking in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent optional passenger in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent manifest in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent agent in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent commission in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent parcel record in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-044-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:44	Represent charter contract in the domain model	owner/conductor	B10;B11;B12;B13;B14;B30;B31;B32;B33/D12;D13;D14;D15;D16;D32;D33;D34;D35	PLANNED
+DEVREF-045-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent account in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent journal entry and line or equivalent balanced ledger in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent category in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent revenue source in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent expense in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent attachment in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent cash drawer or shift in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent settlement in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent deposit or transfer in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent bank and UPI reconciliation in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent counterparty in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent invoice or bill in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent receivable or payable in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent credit payment in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent opening balance in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent recurring expense in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent loan or installment in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-045-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Represent allocation rule or budget in the domain model	owner/accountant	B15;B16;B17;B18;B19;B20;B21;B29/D17;D18;D19;D20;D21;D22;D23;D31	PLANNED
+DEVREF-046-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent fuel entry in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent supplier in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent fuel type in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent fuel quantity and price in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent tank or full flag in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent fuel cost in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent meter reading in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent receipt in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent maintenance plan in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent service task in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent work order in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent labor in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent issue in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent parts catalog in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent stock movement in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent purchase in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent vendor in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent tire and fitment history in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent battery in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent warranty in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent safety inspection in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent breakdown in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent incident in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-046-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:46	Represent downtime in the domain model	owner/manager/mechanic	B22;B23;B24;B25;B26;B34/D24;D25;D26;D27;D28;D36	PLANNED
+DEVREF-042-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle registration	owner/manager	B05/D06	PLANNED
+DEVREF-042-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle fleet code	owner/manager	B05/D06	PLANNED
+DEVREF-042-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle make and model	owner/manager	B05/D06	PLANNED
+DEVREF-042-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle type	owner/manager	B05/D06	PLANNED
+DEVREF-042-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle capacity	owner/manager	B05/D06	PLANNED
+DEVREF-042-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle fuel type	owner/manager	B05/D06	PLANNED
+DEVREF-042-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Allow optional vehicle chassis and engine information	owner/manager	B05/D06	PLANNED
+DEVREF-042-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle status	owner/manager	B05/D06	PLANNED
+DEVREF-042-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle acquisition information	owner/manager	B05/D06	PLANNED
+DEVREF-042-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:42	Store vehicle odometer	owner/manager	B05/D06	PLANNED
+DEVREF-043-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Store stop code	owner/conductor	B06/D07	PLANNED
+DEVREF-043-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Store stop local labels	owner/conductor	B06/D07	PLANNED
+DEVREF-043-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:43	Allow optional stop coordinates	owner/conductor	B06/D07	PLANNED
+DEVREF-045-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Store financial source references	owner/accountant	B15/D17	PLANNED
+DEVREF-045-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:45	Enforce unique posting keys	owner/accountant	B15/D17	PLANNED
+DEVREF-047-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Store organizationId for each entity requiring replication	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Store immutable id for each entity requiring replication	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Store revision for each entity requiring replication	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Store createdAt for each entity requiring replication	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Store updatedAt for each entity requiring replication	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Store actor and deviceId for each entity requiring replication	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Store lifecycle state for each entity requiring replication	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Use archive or tombstone only where appropriate	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Make ledger events append-only	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Make ticket events append-only	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Do not tombstone-delete ledger history	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Do not tombstone-delete ticket history	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Use foreign keys	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Enforce unique business constraints	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Index organization	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Index date	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Index bus	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Index route	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Index trip	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Index status	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Handle null values explicitly	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Check amounts	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Enforce status transitions	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Keep sensitive attachments private	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Checksum sensitive attachments	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Limit sensitive attachment size	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Type sensitive attachments	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-047-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:47	Link sensitive attachments to relevant records	developer/security engineer	B00;B38;B40/D02;D42;D47	PLANNED
+DEVREF-050-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Treat a route as a reusable plan	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Define ordered stop occurrences using direction or service pattern	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Treat a trip as a dated actual run	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Treat a shift as staff duty	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Treat business day as a reporting bucket	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Use waybill to group assigned duty and trips	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Allow the same physical stop to occur twice on a circular route	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Use stop occurrence IDs for circular-route occurrences	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Apply fares to valid ordered segments	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Block ticket sale if the fare is missing	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Never silently treat a missing fare as zero	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Do not apply fare changes retroactively	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Allow different fares in reverse direction	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Define per-person rounding explicitly	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Define group rounding explicitly	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED
+DEVREF-050-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:50	Test these route fare trip shift reporting and waybill business rules	owner/conductor/accountant	B06;B07;B09;B14;B15/D07;D08;D10;D16;D17	PLANNED

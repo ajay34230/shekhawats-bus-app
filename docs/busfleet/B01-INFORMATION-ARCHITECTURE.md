@@ -39,7 +39,7 @@ checklist/printer). These sit outside the tab bar and are skipped when a shift i
 - **Accountant**: `S-FIN-01…11`, `S-AUDIT-01`, read-only Fleet/Trips.
 - **Mechanic**: `S-FLEET-05`, `S-FLEET-06`, `S-FLEET-08`, `S-FLEET-09`, `S-SAFETY-01` (read assigned bus).
 - **Driver**: `S-C-01` read-only current trip + own fuel/expense entry; no ticketing.
-- **Inspector**: `S-SAFETY-01`, `S-SAFETY-02` only.
+- **Inspector (read-only)** uses ticket history and detail (`S-TRIP-05` → `S-TRIP-06`) for authorized ticket lookups, inspections (`S-SAFETY-01`) for authorized inspection records, and the trip list and detail (`S-TRIP-03` → `S-TRIP-04`) for relevant trip records. Lists and search results include only records within the inspector's scope. Opening a detail from a list, QR lookup, deep link or restored session rechecks the session and record authorization. Business-record mutations and incident access are denied. B34 still needs to specify inspection detail navigation within the inspections destination. See `rules/B_NAVIGATION.txt`, line 3, and `requirements/ROLE_MATRIX.md`.
 
 ## 4. App start states
 

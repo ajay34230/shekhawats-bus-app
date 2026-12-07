@@ -1,26 +1,21 @@
 # Current checkpoint
 
-Phase: B27 — Staff and duty
-Task: B27-16 — gate reconciliation (B27 task set complete)
-Status: VERIFIED_BLUEPRINT (B00–B27)
+Phase B00 — audit and scope. Active task B00-05 semantic and mapping review; B00-06 gate BLOCKED.
 
-Objective: staff list, role/depot/status, restricted detail tabs, roster shifts with conflict and
-overlap detection, leave, attendance with reasoned corrections, privacy limits, gate.
+Source: the two original prompts in `requirements/spec/blocks/original_reference_only/`.
+Inventory: `requirements/REFERENCE_LINE_INVENTORY.tsv` (377 nonempty lines: 228 substantive
+lines with candidate decomposition, 131 tentative headings, 18 research citations).
+`docs/blueprint/01_REQUIREMENTS_TRACE.csv` contains 4,943 candidate rows and no remaining
+coarse fragments. This is structural source coverage, not semantic completeness (E-045).
 
-Delivered: docs/busfleet/B25-INVENTORY.md, B26-TYRES-BATTERIES.md, B27-STAFF-DUTY.md, one commit
-per phase. TASKS register sharded into .busfleet_ai/TASKS.tsv (B00–B13), TASKS-B.tsv (B14–B22) and
-TASKS-C.tsv (B23–B27) because the combined 263-row register exceeds the GitHub contents API per-write
-ceiling; the integrity check passes across all three (0 duplicate IDs, 0 self-deps, 0 dangling deps,
-0 prefix mismatches). Cards read via cloud_read_document (B27 at offset 142760, E-026). No code
-changed, so runtime is still NOT RUN (E-009).
+This session corrected three question pointers, the B18 drawer-transfer formula and further
+bank/negative-drawer/refund/print gaps found in independent review (E-041, E-046). No
+production app code changed. Only 8 of 23 blueprint paths exist, contents unfinished.
+53 canonical B01 IDs are inventoried; estimated 78-screen count needs reconciliation (E-038).
 
-Check/actual result: B27 doc 6044 B (commit 2f73bb46); E-026 recorded; PHASES.tsv and
-requirements/PHASE_MAP.tsv flipped for B25–B27. Cross-reference integrity check on 263 rows: 0 errors.
+Blockers: complete semantic/source coverage, role/screen/action/state/data/test links and
+blueprint gates; owner policies Q-01–Q-14; no Android SDK, Gradle, emulator, device or printer
+in this workspace. Prior compile evidence is historical only.
 
-Blocker: device/runtime verification (E-009). Owner policy questions Q-01…Q-14 still gate fare, tax,
-payroll, printer and depreciation specifics.
-
-Tracked debt: TASKS register is sharded (3 files) pending a future consolidation (idea #2); evidence
-is phase-level, so 229 tasks carry no individual evidence row. Runtime/device verification blocked.
-
-Next: B28 — Payroll (D30): payroll runs, wage basis, deductions, approval and posting.
+Next: semantically review candidate rows against exact source, resolve overlaps and map
+screen/action/state/data/test contracts before B00-06. Read `docs/PLAN.md` and source slices.

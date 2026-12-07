@@ -1,0 +1,83 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVREF-021-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Derive all displayed totals from canonical records	owner/accountant	B15;B21;B43/D17;D23	PLANNED
+DEVREF-021-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Do not rely on manually duplicated counters as the source of totals	owner/accountant	B15;B21;B43/D17;D23	PLANNED
+DEVREF-021-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Do not use float or double for money	developer/accountant	B15;B43/D17	PLANNED
+DEVREF-021-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Represent monetary values as 64-bit integer paise	developer/accountant	B15;B43/D17	PLANNED
+DEVREF-021-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Check monetary arithmetic for overflow	developer/accountant	B15;B43/D17	PLANNED
+DEVREF-021-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Represent decimal quantities with defined scale	developer/accountant	B15;B43/D17	PLANNED
+DEVREF-021-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Apply deterministic rounding	developer/accountant	B15;B43/D17	PLANNED
+DEVREF-021-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Support signed financial adjustments	owner/accountant	B15;B43/D17	PLANNED
+DEVREF-021-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Format money with currency-aware formatting	owner/accountant	B02;B21/D03;D23	PLANNED
+DEVREF-021-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Store explicit event timestamps	developer	B15;B38/D17;D42	PLANNED
+DEVREF-021-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Store the local business date for reporting	owner/accountant	B15;B21/D17;D23	PLANNED
+DEVREF-021-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Do not assume midnight or UTC date is the reporting date	owner/accountant	B15;B21/D17;D23	PLANNED
+DEVREF-021-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Preserve historical fare snapshots	owner/conductor	B07;B10/D08;D12	PLANNED
+DEVREF-021-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Preserve historical tax snapshots	owner/accountant	B10;B15/D12;D17	PLANNED
+DEVREF-021-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Preserve historical route snapshots	owner/conductor	B06;B10/D07;D12	PLANNED
+DEVREF-021-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Preserve historical bus snapshots	owner/conductor	B05;B10/D06;D12	PLANNED
+DEVREF-021-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Preserve historical crew snapshots	owner/conductor	B10;B27/D12;D29	PLANNED
+DEVREF-021-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:21	Prevent future fare edits from changing old tickets	owner/conductor	B07;B10;B13/D08;D12;D15	PLANNED
+DEVREF-022-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Execute multi-table changes atomically	developer	B00;B15;B43/D02;D17	PLANNED
+DEVREF-022-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Enforce uniqueness constraints	developer	B00;B43/D02	PLANNED
+DEVREF-022-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Enforce foreign keys	developer	B00;B43/D02	PLANNED
+DEVREF-022-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Enforce domain invariants	developer	B00;B43/D02	PLANNED
+DEVREF-022-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Provide database migrations	developer	B00;B37;B43/D02;D41	PLANNED
+DEVREF-022-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Maintain appropriate database indices	developer	B00;B43/D02	PLANNED
+DEVREF-022-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Enforce transaction boundaries	developer	B00;B43/D02	PLANNED
+DEVREF-022-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Test simultaneous taps	tester	B10;B43/D11;D12	PLANNED
+DEVREF-022-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Test crash recovery	tester	B09;B43/D10;D41	PLANNED
+DEVREF-022-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Test replay handling	tester	B10;B15;B43/D12;D17	PLANNED
+DEVREF-022-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Generate stable UUIDs locally	developer	B00;B40/D02;D47	PLANNED
+DEVREF-022-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Maintain a separate human-readable unique ticket series	owner/conductor	B10;B11/D12;D13	PLANNED
+DEVREF-022-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Do not require internet to generate identity	developer	B00;B10/D02;D12	PLANNED
+DEVREF-022-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Do not require internet to calculate fares	owner/conductor	B07;B10/D08;D11	PLANNED
+DEVREF-022-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Do not reuse ticket serials after restore	owner/conductor	B10;B37/D12;D41	PLANNED
+DEVREF-022-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:22	Do not reuse ticket serials after cancellation	owner/conductor	B10;B13/D12;D15	PLANNED
+DEVREF-023-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support onboarding in airplane mode	owner	B03;B44/D04	PLANNED
+DEVREF-023-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support unlocking in airplane mode	all roles	B03;B44/D05	PLANNED
+DEVREF-023-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support master-data setup in airplane mode	owner	B03;B44/D04	PLANNED
+DEVREF-023-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support fare configuration in airplane mode	owner	B07;B44/D08	PLANNED
+DEVREF-023-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support trips in airplane mode	owner/conductor	B09;B44/D10	PLANNED
+DEVREF-023-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support ticket issuance in airplane mode	conductor	B10;B44/D11;D12	PLANNED
+DEVREF-023-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support reports in airplane mode	owner/accountant	B21;B44/D23;D38	PLANNED
+DEVREF-023-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support printing in airplane mode	owner/conductor	B12;B44/D14	PLANNED
+DEVREF-023-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support local backup in airplane mode	owner/admin	B37;B44/D41	PLANNED
+DEVREF-023-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support local restore in airplane mode	owner/admin	B37;B44/D41	PLANNED
+DEVREF-023-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Support alerts in airplane mode	all roles	B35;B44/D37	PLANNED
+DEVREF-023-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Do not require cloud authentication	all roles	B03;B38;B44/D05;D42	PLANNED
+DEVREF-023-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Do not require remote fonts	all roles	B02;B41;B44/D03;D40	PLANNED
+DEVREF-023-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Do not include analytics SDKs	developer	B38;B44/D42	PLANNED
+DEVREF-023-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Do not include ads	developer	B38;B44/D42	PLANNED
+DEVREF-023-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Do not include tracking pixels	developer	B38;B44/D42	PLANNED
+DEVREF-023-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Do not require online map tiles	developer	B41;B44/D40	PLANNED
+DEVREF-023-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Do not require payment APIs	owner/accountant	B19;B44/D21	PLANNED
+DEVREF-023-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Omit internet permission from the base offline release if feasible	developer	B38;B44/D42	PLANNED
+DEVREF-023-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:23	Use a separate build variant or explicit opt-in for optional integrations	owner/developer	B40;B44/D47	PLANNED
+DEVREF-024-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Apply least-privilege access	security engineer	B38/D42	PLANNED
+DEVREF-024-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Enforce local role authorization in the domain/use-case layer	security engineer	B38/D42	PLANNED
+DEVREF-024-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Do not treat hidden UI buttons as sufficient authorization	security engineer	B38/D42	PLANNED
+DEVREF-024-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Use a password or PIN key-derivation function	security engineer	B03;B38/D05;D42	PLANNED
+DEVREF-024-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Rate-limit password or PIN attempts	security engineer	B03;B38/D05;D42	PLANNED
+DEVREF-024-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Provide optional biometric unlock using platform APIs	owner/security engineer	B03;B38/D05;D42	PLANNED
+DEVREF-024-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Keep encryption keys in Android Keystore	security engineer	B38/D42	PLANNED
+DEVREF-024-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Define safe export policies	owner/security engineer	B37;B38/D39;D42	PLANNED
+DEVREF-024-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Define safe backup policies	owner/security engineer	B37;B38/D41;D42	PLANNED
+DEVREF-024-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Store private files privately	security engineer	B37;B38/D41;D42	PLANNED
+DEVREF-024-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Do not store credentials in plaintext	security engineer	B03;B38/D05;D42	PLANNED
+DEVREF-024-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Keep personal data out of logs	security engineer	B38/D42	PLANNED
+DEVREF-024-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Do not implement proprietary cryptography	security engineer	B38/D42	PLANNED
+DEVREF-024-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Do not create a backdoor master PIN	security engineer	B03;B38/D05;D42	PLANNED
+DEVREF-024-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Document limitations from offline device compromise and root access	security engineer	B38/D42	PLANNED
+DEVREF-024-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Document limitations from device-clock tampering	security engineer	B38/D42	PLANNED
+DEVREF-024-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:24	Do not claim the offline app is tamper-proof	security engineer	B38/D42	PLANNED
+DEVREF-025-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Use stable supported dependencies	developer	B00;B44/D02;D46	PLANNED
+DEVREF-025-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Use compatible dependency versions	developer	B00;B44/D02;D46	PLANNED
+DEVREF-025-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Check dependency licenses	developer	B00;B44/D02;D46	PLANNED
+DEVREF-025-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Maintain reproducible builds	developer	B00;B44/D02;D46	PLANNED
+DEVREF-025-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Require explicit approval before paid SDKs or services	owner/developer	B00;B44/D02;D46	PLANNED
+DEVREF-025-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Evaluate whether dependencies are abandoned	developer/security reviewer	B00;B38/D02;D42	PLANNED
+DEVREF-025-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Evaluate dependency CVEs	developer/security reviewer	B38/D42	PLANNED
+DEVREF-025-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Evaluate dependency platform restrictions	developer/security reviewer	B00;B38/D02;D42	PLANNED
+DEVREF-025-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Evaluate dependency commercial licensing	developer/security reviewer	B00;B38/D02;D42	PLANNED
+DEVREF-025-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Maintain dependency lock or version catalog	developer	B00;B44/D02;D46	PLANNED
+DEVREF-025-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:25	Maintain third-party notices	developer	B00;B44/D02;D46	PLANNED

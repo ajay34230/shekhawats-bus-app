@@ -1,0 +1,333 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-131-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Configure day pass	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Configure week pass	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Configure month pass	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Configure route eligibility	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Configure zone eligibility	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Set pass validity dates	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Set ride quota	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Support free pass product	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Support concession pass product	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Issue pass locally	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Renew pass locally	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Revoke pass locally	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Look up pass by QR code or serial	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Record boarding validation event	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Warn on duplicate use	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Recognize cash revenue at sale according to policy	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Prevent pass rides from duplicating revenue	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Do not claim statewide smart-card integration without authorization	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Reject expired pass	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Reject invalid route	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Enforce ride quota	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Check repeated validation	ticketing accountant	B31/D33	PLANNED
+DEVATOM-131-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:131	Verify pass revenue calculation	ticketing accountant	B31/D33	PLANNED
+DEVATOM-133-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Create parcel waybill	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record minimally required sender contact	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record minimally required recipient contact	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record parcel origin	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record parcel destination	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record parcel weight	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record parcel size	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record parcel charge	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record parcel payment	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Track parcel pickup status	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Track parcel delivery status	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Optionally record delivery proof	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record prohibited-goods acknowledgement	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Print parcel receipt	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Exclude regulated-goods workflow unless approved	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Create charter contract	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record charter party contact	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Assign charter bus	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record charter dates	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record planned charter distance	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record charter quote	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record charter deposit	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record charter balance	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record charter cancellation	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Record charter expenses	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Issue charter invoice	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Recognize parcel payment correctly	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Recognize charter deposit correctly	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Distinguish cash receipt from earned revenue	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-133-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:133	Prevent overlapping charter bus assignment	parcel and charter accountant	B32/D34	PLANNED
+DEVATOM-135-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Manage branch	agent accountant	B33/D35	PLANNED
+DEVATOM-135-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Manage depot	agent accountant	B33/D35	PLANNED
+DEVATOM-135-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Manage counter	agent accountant	B33/D35	PLANNED
+DEVATOM-135-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Record agent identity	agent accountant	B33/D35	PLANNED
+DEVATOM-135-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Restrict permitted trips	agent accountant	B33/D35	PLANNED
+DEVATOM-135-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Configure dated commission policy	agent accountant	B33/D35	PLANNED
+DEVATOM-135-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Record ticket source	agent accountant	B33/D35	PLANNED
+DEVATOM-135-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Record ticket channel	agent accountant	B33/D35	PLANNED
+DEVATOM-135-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Set agent credit limit	agent accountant	B33/D35	PLANNED
+DEVATOM-135-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Calculate agent balance	agent accountant	B33/D35	PLANNED
+DEVATOM-135-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Produce agent statement	agent accountant	B33/D35	PLANNED
+DEVATOM-135-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Record remittance	agent accountant	B33/D35	PLANNED
+DEVATOM-135-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Track commission payable	agent accountant	B33/D35	PLANNED
+DEVATOM-135-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Settle agent account	agent accountant	B33/D35	PLANNED
+DEVATOM-135-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Do not claim centralized balance across offline devices	agent accountant	B33/D35	PLANNED
+DEVATOM-135-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Restrict agent to assigned scope	agent accountant	B33/D35	PLANNED
+DEVATOM-135-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Apply commission once	agent accountant	B33/D35	PLANNED
+DEVATOM-135-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Reverse commission on cancellation	agent accountant	B33/D35	PLANNED
+DEVATOM-135-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:135	Reconcile agent balance to ledger	agent accountant	B33/D35	PLANNED
+DEVATOM-137-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Configure pre-trip checklist	safety operations	B34/D36	PLANNED
+DEVATOM-137-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Configure post-trip checklist	safety operations	B34/D36	PLANNED
+DEVATOM-137-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect tyres	safety operations	B34/D36	PLANNED
+DEVATOM-137-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect brakes	safety operations	B34/D36	PLANNED
+DEVATOM-137-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect lights	safety operations	B34/D36	PLANNED
+DEVATOM-137-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect wipers	safety operations	B34/D36	PLANNED
+DEVATOM-137-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect emergency exits	safety operations	B34/D36	PLANNED
+DEVATOM-137-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect fire extinguisher	safety operations	B34/D36	PLANNED
+DEVATOM-137-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect first aid	safety operations	B34/D36	PLANNED
+DEVATOM-137-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect leaks	safety operations	B34/D36	PLANNED
+DEVATOM-137-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Inspect documents	safety operations	B34/D36	PLANNED
+DEVATOM-137-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Support operator-defined inspection item	safety operations	B34/D36	PLANNED
+DEVATOM-137-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record pass result	safety operations	B34/D36	PLANNED
+DEVATOM-137-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record fail result	safety operations	B34/D36	PLANNED
+DEVATOM-137-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record not-applicable result	safety operations	B34/D36	PLANNED
+DEVATOM-137-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Optionally attach checklist photos	safety operations	B34/D36	PLANNED
+DEVATOM-137-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record inspection remarks	safety operations	B34/D36	PLANNED
+DEVATOM-137-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record responsible person	safety operations	B34/D36	PLANNED
+DEVATOM-137-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Flag critical defects	safety operations	B34/D36	PLANNED
+DEVATOM-137-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Hold dispatch for critical defect	safety operations	B34/D36	PLANNED
+DEVATOM-137-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Require authorized release after repair	safety operations	B34/D36	PLANNED
+DEVATOM-137-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Require reinspection before safety release	safety operations	B34/D36	PLANNED
+DEVATOM-137-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Prevent routine safety bypass	safety operations	B34/D36	PLANNED
+DEVATOM-137-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Log incident or breakdown	safety operations	B34/D36	PLANNED
+DEVATOM-137-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record incident severity	safety operations	B34/D36	PLANNED
+DEVATOM-137-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record incident date	safety operations	B34/D36	PLANNED
+DEVATOM-137-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Link incident to trip	safety operations	B34/D36	PLANNED
+DEVATOM-137-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record incident response	safety operations	B34/D36	PLANNED
+DEVATOM-137-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record incident downtime	safety operations	B34/D36	PLANNED
+DEVATOM-137-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Record incident follow-up	safety operations	B34/D36	PLANNED
+DEVATOM-137-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Avoid distracting driver controls while moving	safety operations	B34/D36	PLANNED
+DEVATOM-137-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Block ordinary dispatch after critical failure	safety operations	B34/D36	PLANNED
+DEVATOM-137-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Trace maintenance resolution	safety operations	B34/D36	PLANNED
+DEVATOM-137-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:137	Restrict sensitive incident records	safety operations	B34/D36	PLANNED
+DEVATOM-139-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show today net ticket revenue	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show total earned revenue	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show confirmed collections	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show expenses	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show operating profit	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show ticket count	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show person count	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show active trips	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show available buses	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show out-of-service buses	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show due service	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show due documents	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show cash discrepancies	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show pending payments	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Select dashboard date	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show per-bus card	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show per-route card	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show comparison arrows	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Chart trends	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Chart categories	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Provide dashboard drill-down	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Configure favorite quick actions	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show last data update	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show device scope	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show offline badge	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Alert on expense above configured limit	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Alert on missing shift close	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Alert on cash variance	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Alert on repeated refunds	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Alert on mileage anomaly	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Alert on late maintenance	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Alert on negative balance	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Alert on overdue receivables	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Label anomalies for review without accusation	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Open correct filtered list from every card	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Reconcile dashboard totals with ledger	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Show realistic empty state	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-139-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:139	Respect role scope on dashboard	owner dashboard analyst	B35/D37	PLANNED
+DEVATOM-141-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report revenue by bus	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report revenue by route	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report revenue by trip	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report revenue by day	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report expense by bus	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report expense by route	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report expense by trip	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report expense by day	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report profit by bus	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report profit by route	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report profit by trip	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report profit by day	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report conductor collection	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report stop-to-stop demand matrix	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report passenger categories	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report fare types	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Calculate cancellation and refund ratio	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report segment peak occupancy when reliable	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Calculate distance-weighted load factor when reliable	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report kilometres run	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report trip completion	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report delays	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report downtime	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Compare utilization with availability	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Calculate maintenance cost per kilometre	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report fuel efficiency	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Calculate cost per kilometre	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Calculate revenue per kilometre	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Calculate break-even with documented fixed and variable costs	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report expense category	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report payment reconciliation	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Show report chart	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Show report table	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Drill down from reports	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Filter by date	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Filter by bus	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Filter by route	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Filter by trip	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Filter by staff	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Filter by depot	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Filter by channel	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Save report filters	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Compare report periods	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Define passenger-kilometre calculation	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Define available seat-kilometre calculation	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Report standing riders separately or define their denominator	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Avoid false precision from estimated boarding or alighting	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-48	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Verify no-data fixture calculations	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-49	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Handle zero denominators	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-50	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Handle financial reversals	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-51	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Handle route changes	analytics accountant	B21/D38	PLANNED
+DEVATOM-141-52	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:141	Handle date boundaries	analytics accountant	B21/D38	PLANNED
+DEVATOM-143-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export tickets to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export tickets to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export waybills to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export waybills to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export daily sales to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export daily sales to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export cashbook to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export cashbook to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export expense ledger to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export expense ledger to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export profit and loss to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export profit and loss to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export maintenance and fuel to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export maintenance and fuel to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export authorized staff reports to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export authorized staff reports to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export receivables to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export receivables to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export document expiry to PDF	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Export document expiry to CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Offer XLSX only with reviewed library	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Paginate A4 reports	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Repeat report headings across pages	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Include date range	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Include company branding	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Include generated time	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Include report basis	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Include report totals	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Print thermal trip summaries	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Print thermal shift summaries	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Use Android Storage Access Framework for export	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Use Android share sheet for export	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Warn about personal data in exports	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Prevent spreadsheet formula injection	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Encode CSV in UTF-8	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Escape CSV correctly	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Round-trip test CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Preview CSV import	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Map import schema	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Validate imported rows	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Dry-run import	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Detect import duplicates	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Assign import batch IDs	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Require explicit import confirmation	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Import atomically or document rejected rows	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Produce import error file	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Prevent silent overwrite	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-48	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Compare export with screen totals	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-49	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Compare export with independent dataset	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-50	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Ensure Hindi PDF is legible	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-51	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Escape malicious formula cells	export and import engineer	B37/D39	PLANNED
+DEVATOM-143-52	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:143	Keep database consistent on invalid CSV	export and import engineer	B37/D39	PLANNED
+DEVATOM-145-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Provide English interface resources	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Provide Hindi interface resources	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Print local-language ticket labels	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Format rupee amounts with proper grouping	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Support 12-hour time setting	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Support 24-hour time setting	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Scale text	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Provide 48dp touch targets	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Support TalkBack	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Maintain text and control contrast	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Support keyboard focus	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Support screen reader focus	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Adapt landscape layout	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Adapt tablet layout	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Support dark mode	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Support light mode	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Honor reduced motion	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Avoid expensive animation in ticketing path	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Use subtle chart entrance	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Animate progress transitions	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Provide state-change feedback	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Optionally provide issue-ticket haptic feedback	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Show skeleton only during real loading	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Preserve fast conductor workflow	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Validate every action	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Validate every form	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Validate overflow menus	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Validate back navigation	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Validate filter reset	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Validate error recovery	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Inventory every screen	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Trace navigation paths	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Capture small-display screenshots	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Capture large-display screenshots	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Audit Hindi interface	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Audit English interface	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-145-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:145	Perform accessibility audit	Android UX designer	B36/B41/D40	PLANNED
+DEVATOM-149-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Create portable encrypted backup with vetted authenticated encryption	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Accept user-controlled backup password or recovery key	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Avoid relying solely on device Keystore for portability	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Record backup format	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Record backup version	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Record organization ID	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Include manifest	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Include integrity checksums	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Take consistent database snapshot	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Include attachments	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Include pending events	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Show backup size	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Show backup duration	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Show backup progress	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Choose destination through SAF	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Optionally schedule local backup when platform and storage access permit	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Remind user to back up	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Rotate backup copies	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Restore into staging	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Verify backup password and authentication	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Verify checksums	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Verify schema	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Preview record counts	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Preview organization identity	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Choose explicit replacement versus controlled merge	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Rollback restore on failure	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Preview restore	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Log restore	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Prevent blind merge of posted ledger	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Register new device or numbering series after restore	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Warn original device may still operate	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Require device reassignment when needed	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Back up before upgrade	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Avoid destructive migration fallback	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Test wrong password	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Test corrupt archive	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Test truncated archive	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Test missing attachment	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Test older schema	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Test disk full	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Test repeated restore	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Test new phone	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Verify exact restored record counts	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Verify restored financial totals	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Preserve attachments after restore	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Preserve pending jobs after restore	backup and migration engineer	B37/D41	PLANNED
+DEVATOM-149-47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:149	Prevent restored copy replaying sales as new revenue	backup and migration engineer	B37/D41	PLANNED

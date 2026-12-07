@@ -1,0 +1,82 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-051-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Treat each ticket as one unique sale.	conductor	B11	PLANNED
+DEVATOM-051-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Reprinting a ticket must not create another ticket or revenue.	conductor	B12	PLANNED
+DEVATOM-051-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Sharing a ticket must not create another ticket or revenue.	conductor	B11	PLANNED
+DEVATOM-051-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Retrying a ticket print must not create another ticket or revenue.	conductor	B12	PLANNED
+DEVATOM-051-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Persist the ticket, payment allocation, journal, audit and print queue transactionally before sending printer bytes.	conductor	B12	PLANNED
+DEVATOM-051-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Show print success as unknown when the printer supplies no confirmation.	conductor	B12	PLANNED
+DEVATOM-051-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Distinguish queued, sent, confirmed, unknown and failed print states.	conductor	B12	PLANNED
+DEVATOM-051-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Reprint the existing ticket with a COPY label.	conductor	B12	PLANNED
+DEVATOM-051-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Track the reprint count for the existing ticket.	conductor	B12	PLANNED
+DEVATOM-051-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:51	Never infer physical printing from a successful write alone.	conductor	B12	PLANNED
+DEVATOM-052-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Count passengers as persons rather than number of tickets.	conductor	B14	PLANNED
+DEVATOM-052-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Separately count paid and free passengers.	conductor	B14	PLANNED
+DEVATOM-052-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Separately count pass passengers and reserved passengers who have not boarded.	conductor	B14	PLANNED
+DEVATOM-052-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Track boarding and alighting per route segment using explicit or estimated counts.	conductor	B14	PLANNED
+DEVATOM-052-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Report confidence in segment passenger counts.	conductor	B14	PLANNED
+DEVATOM-052-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Prevent negative occupancy.	conductor	B14	PLANNED
+DEVATOM-052-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Apply capacity limits based on legal and operator configuration.	owner	B14	PLANNED
+DEVATOM-052-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Model named seat inventory by route segments with half-open intervals.	owner	B30	PLANNED
+DEVATOM-052-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Treat seat segments [A,C) and [C,D) as nonoverlapping.	owner	B30	PLANNED
+DEVATOM-052-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Treat seat segments [A,C) and [B,D) as overlapping.	owner	B30	PLANNED
+DEVATOM-052-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Use one authoritative device per trip or explicit seat allocations when offline.	owner	B30	PLANNED
+DEVATOM-052-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Do not guarantee global seat availability without connectivity.	owner	B30	PLANNED
+DEVATOM-052-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:52	Prevent selling an overlapping reserved seat within the same authority.	owner	B30	PLANNED
+DEVATOM-053-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Calculate net fare revenue as gross fare sales minus discounts and refunds.	accountant	B15	PLANNED
+DEVATOM-053-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Apply the saved tax-inclusive or tax-exclusive policy to the fare split.	accountant	B15	PLANNED
+DEVATOM-053-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Account for each canceled or void amount once.	accountant	B15	PLANNED
+DEVATOM-053-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Show other earned revenue separately from fare revenue.	accountant	B16	PLANNED
+DEVATOM-053-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Show fare amount and tax.	accountant	B19	PLANNED
+DEVATOM-053-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Show cash and pending versus confirmed UPI amounts or status.	accountant	B19	PLANNED
+DEVATOM-053-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Show credit, due and refund status.	accountant	B19	PLANNED
+DEVATOM-053-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Keep ledger entries balanced.	accountant	B15	PLANNED
+DEVATOM-053-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Record deposits as transfers, not revenue.	accountant	B18	PLANNED
+DEVATOM-053-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Deduct cash paid for expenses from the drawer exactly once.	accountant	B18	PLANNED
+DEVATOM-053-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Do not classify loan principal repayment as operating expense.	accountant	B29	PLANNED
+DEVATOM-053-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Classify loan interest as expense.	accountant	B29	PLANNED
+DEVATOM-053-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Distinguish recognition of income or expense from actual payment.	accountant	B15	PLANNED
+DEVATOM-053-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:53	Prevent duplicate posting from linked source modules.	accountant	B15	PLANNED
+DEVATOM-054-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Calculate expected cash as opening float plus cash receipts and cash-in transfers, less cash refunds, paid cash expenses and cash-out transfers.	accountant	B18	PLANNED
+DEVATOM-054-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Record physically counted cash.	conductor	B18	PLANNED
+DEVATOM-054-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Calculate variance against expected cash.	accountant	B18	PLANNED
+DEVATOM-054-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Record the reason for a cash variance.	conductor	B18	PLANNED
+DEVATOM-054-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Treat a deposit or hand-over as a transfer.	accountant	B18	PLANNED
+DEVATOM-054-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Do not count the same deposit or hand-over twice.	accountant	B18	PLANNED
+DEVATOM-054-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Require explicit reopen permission or an adjustment event to change a closed shift or trip.	owner	B09	PLANNED
+DEVATOM-054-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Audit changes to closed shifts and trips.	owner	B09	PLANNED
+DEVATOM-054-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Permit bank verification to occur later than the initial record.	accountant	B19	PLANNED
+DEVATOM-054-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:54	Clearly mark unconfirmed amounts.	accountant	B19	PLANNED
+DEVATOM-055-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Attribute trip revenue by explicit trip ID.	accountant	B21	PLANNED
+DEVATOM-055-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Attribute trip expenses by explicit trip ID.	accountant	B21	PLANNED
+DEVATOM-055-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Allocate bus-level or overhead amounts only with a selected documented kilometer, time, equal or custom rule.	accountant	B21	PLANNED
+DEVATOM-055-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Keep unallocated costs visible.	accountant	B21	PLANNED
+DEVATOM-055-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Calculate profit from earned net revenue less direct costs and separately displayed allocated overhead.	accountant	B21	PLANNED
+DEVATOM-055-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Do not present cash surplus as profit.	accountant	B21	PLANNED
+DEVATOM-055-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Label operating margin.	accountant	B21	PLANNED
+DEVATOM-055-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Label finance costs.	accountant	B21	PLANNED
+DEVATOM-055-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Label estimated depreciation when enabled.	accountant	B21	PLANNED
+DEVATOM-055-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Document the revenue-per-kilometer definition.	accountant	B21	PLANNED
+DEVATOM-055-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Document expense-per-kilometer definition.	accountant	B21	PLANNED
+DEVATOM-055-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Document occupancy and utilization definitions.	accountant	B21	PLANNED
+DEVATOM-055-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Show N/A for zero distance or missing data instead of infinity or zero.	accountant	B21	PLANNED
+DEVATOM-055-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:55	Use precise units and validate metric denominators.	accountant	B21	PLANNED
+DEVATOM-056-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Calculate full-to-full fuel efficiency as distance since prior full fill divided by all liters added since that fill, including partial fills.	owner	B22	PLANNED
+DEVATOM-056-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Reset the efficiency interval after a meter change or data gap.	owner	B22	PLANNED
+DEVATOM-056-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Flag efficiency as unreliable for missing or partial intervals.	owner	B22	PLANNED
+DEVATOM-056-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Do not assert fuel theft solely from an anomaly.	owner	B22	PLANNED
+DEVATOM-056-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Post each fuel expense once.	accountant	B22	PLANNED
+DEVATOM-056-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Use the selected costing method for stock fuel consumption only when the stock feature is enabled.	accountant	B22	PLANNED
+DEVATOM-056-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Do not post duplicate expense for stock fuel consumption.	accountant	B22	PLANNED
+DEVATOM-056-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Mark service due at whichever configured time or kilometer threshold occurs first.	mechanic	B23	PLANNED
+DEVATOM-056-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Preserve historical odometer adjustments.	owner	B22	PLANNED
+DEVATOM-056-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:56	Flag odometer anomalies.	owner	B22	PLANNED
+DEVATOM-057-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Persist device identifiers across normal restarts.	owner	B11	PLANNED
+DEVATOM-057-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Persist receipt sequences across normal restarts.	owner	B11	PLANNED
+DEVATOM-057-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	After restore, create a fresh device and receipt series or reconcile counters.	owner	B37	PLANNED
+DEVATOM-057-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Prevent replay when restoring data.	owner	B37	PLANNED
+DEVATOM-057-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Snapshot business timezone and cutoff for reporting.	accountant	B21	PLANNED
+DEVATOM-057-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Record clock anomalies.	owner	B38	PLANNED
+DEVATOM-057-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Preserve event order using a device sequence.	owner	B40	PLANNED
+DEVATOM-057-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Do not treat the offline clock as authoritative.	owner	B40	PLANNED
+DEVATOM-057-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Do not rely on wall-clock time alone for uniqueness.	owner	B11	PLANNED
+DEVATOM-057-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:57	Do not rely on wall-clock time alone to resolve synchronization conflicts.	owner	B40	PLANNED

@@ -17,7 +17,7 @@ user-initiated share (SMS/WhatsApp handoff — **the app never sends messages it
 ## Rules
 
 - A party with an outstanding balance cannot be archived; the refusal names the balance.
-- Ageing is computed from the due date with the business date (Q-04), shown as a bucket, never as a
+- Ageing is computed from the due date with the business date (Q-07), shown as a bucket, never as a
   precise "days overdue" guess when the due date is absent.
 - Partial payments reduce the balance and appear in the statement in order.
 - Statements are read-only exports; nothing in them mutates history.

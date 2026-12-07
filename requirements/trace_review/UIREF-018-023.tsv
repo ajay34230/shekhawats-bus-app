@@ -1,0 +1,82 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-018-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant loading states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant empty states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant offline states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant error states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant validation states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant disabled states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant permission-denied states for every screen.	security reviewer	B38	PLANNED
+REVIEW-UIREF-018-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant conflict states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant stale states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant saved states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant success states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant unsaved states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Specify relevant destructive states for every screen.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Avoid misleading blank screens.	UI designer	B41	PLANNED
+REVIEW-UIREF-018-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Use real source data for every chart.	report designer	B21	PLANNED
+REVIEW-UIREF-018-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Identify the period for every chart.	report designer	B21	PLANNED
+REVIEW-UIREF-018-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Identify the units for every chart.	report designer	B21	PLANNED
+REVIEW-UIREF-018-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Provide a table alternative for every chart.	accessibility reviewer	B21	PLANNED
+REVIEW-UIREF-018-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Display unknown values as N/A instead of zero.	report designer	B21	PLANNED
+REVIEW-UIREF-018-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Prevent errors from revealing secret information.	security reviewer	B38	PLANNED
+REVIEW-UIREF-018-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:18	Prevent notifications from revealing secret information.	security reviewer	B35	PLANNED
+REVIEW-UIREF-019-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Do not invent fare values.	owner	B07	PLANNED
+REVIEW-UIREF-019-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Do not invent tax rates.	owner / accountant	B15	PLANNED
+REVIEW-UIREF-019-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Do not invent local regulations.	owner / adviser	B00	PLANNED
+REVIEW-UIREF-019-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Do not invent supported printer commands.	printer reviewer	B12	PLANNED
+REVIEW-UIREF-019-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Do not invent benchmark results.	QA reviewer	B44	PLANNED
+REVIEW-UIREF-019-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Clearly label example data.	UI designer	B42	PLANNED
+REVIEW-UIREF-019-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Confirm printer capability before production.	owner / printer reviewer	B12	PLANNED
+REVIEW-UIREF-019-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Confirm owner policies before production.	owner	B00	PLANNED
+REVIEW-UIREF-019-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Confirm taxes before production.	owner / accountant	B15	PLANNED
+REVIEW-UIREF-019-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Confirm legal requirements before production.	owner / adviser	B00	PLANNED
+REVIEW-UIREF-019-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Design defaults to be editable.	UI designer	B36	PLANNED
+REVIEW-UIREF-019-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Explain applicable limitations.	project lead	B44	PLANNED
+REVIEW-UIREF-019-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:19	Record applicable decisions.	project lead	B44	PLANNED
+REVIEW-UIREF-020-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Prefer reusable Compose design components.	Android developer	B02	PLANNED
+REVIEW-UIREF-020-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Prefer reusable navigation contracts.	Android developer	B01	PLANNED
+REVIEW-UIREF-020-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Prefer shared formatting.	Android developer	B02	PLANNED
+REVIEW-UIREF-020-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Prefer reusable state machines.	Android developer	B02	PLANNED
+REVIEW-UIREF-020-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Avoid screen-specific copies of generic logic.	Android developer	B02	PLANNED
+REVIEW-UIREF-020-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Use accessible Android semantic labels.	accessibility reviewer	B41	PLANNED
+REVIEW-UIREF-020-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Use native Android controls.	Android developer	B02	PLANNED
+REVIEW-UIREF-020-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Use open-source assets with documented licenses.	project lead	B02	PLANNED
+REVIEW-UIREF-020-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Do not require paid SDKs.	project lead	B00	PLANNED
+REVIEW-UIREF-020-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Do not require analytics.	project lead	B00	PLANNED
+REVIEW-UIREF-020-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Do not require advertisements.	project lead	B00	PLANNED
+REVIEW-UIREF-020-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:20	Do not require an external font service.	project lead	B02	PLANNED
+REVIEW-UIREF-021-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Keep brand editable where appropriate.	owner	B36	PLANNED
+REVIEW-UIREF-021-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Keep languages editable where appropriate.	owner	B36	PLANNED
+REVIEW-UIREF-021-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Keep density editable where appropriate.	owner	B36	PLANNED
+REVIEW-UIREF-021-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Keep default filters editable where appropriate.	owner	B36	PLANNED
+REVIEW-UIREF-021-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Keep quick actions editable where appropriate.	owner	B36	PLANNED
+REVIEW-UIREF-021-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Keep notification preferences editable where appropriate.	owner	B36	PLANNED
+REVIEW-UIREF-021-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Keep ticket templates editable where appropriate.	owner	B36	PLANNED
+REVIEW-UIREF-021-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Prevent personalization from hiding required controls.	UI designer	B36	PLANNED
+REVIEW-UIREF-021-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Prevent personalization from hiding critical alerts.	UI designer	B35	PLANNED
+REVIEW-UIREF-021-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Prevent personalization from hiding legally necessary information.	UI designer	B36	PLANNED
+REVIEW-UIREF-021-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Use shared semantic tokens for dark mode.	UI designer	B02	PLANNED
+REVIEW-UIREF-021-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:21	Do not build an incompatible separate dark-mode layout.	UI designer	B02	PLANNED
+REVIEW-UIREF-022-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Complete blueprint documentation before implementation.	project lead	B44	PLANNED
+REVIEW-UIREF-022-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Complete wireframes before implementation.	project lead	B44	PLANNED
+REVIEW-UIREF-022-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Complete interaction contracts before implementation.	project lead	B44	PLANNED
+REVIEW-UIREF-022-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Follow the original development phases in order after blueprint completion.	project lead	B44	PLANNED
+REVIEW-UIREF-022-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Validate the corresponding blueprint contract before each development phase.	project lead	B44	PLANNED
+REVIEW-UIREF-022-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Inspect every implemented screen after its development phase.	QA reviewer	B44	PLANNED
+REVIEW-UIREF-022-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Update evidence after each development phase.	QA reviewer	B44	PLANNED
+REVIEW-UIREF-022-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Do not issue a final APK until original release gates are satisfied.	release reviewer	B44	PLANNED
+REVIEW-UIREF-022-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Do not claim a physical printer test passed without running it.	QA reviewer	B12	PLANNED
+REVIEW-UIREF-022-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Do not claim a physical device test passed without running it.	QA reviewer	B44	PLANNED
+REVIEW-UIREF-022-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:22	Do not claim an owner pilot passed without running it.	owner / QA reviewer	B44	PLANNED
+REVIEW-UIREF-023-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Do not sacrifice feature coverage to save tokens.	project lead	B43	PLANNED
+REVIEW-UIREF-023-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Do not sacrifice correctness to save tokens.	project lead	B43	PLANNED
+REVIEW-UIREF-023-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Do not sacrifice security to save tokens.	security reviewer	B38	PLANNED
+REVIEW-UIREF-023-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Keep project updates concise.	project lead	B00	PLANNED
+REVIEW-UIREF-023-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Use stable identifiers.	project lead	B00	PLANNED
+REVIEW-UIREF-023-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Reference canonical documents instead of duplicating them.	project lead	B00	PLANNED
+REVIEW-UIREF-023-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Save progress after each phase.	project lead	B00	PLANNED
+REVIEW-UIREF-023-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Do not invent token statistics.	project lead	B44	PLANNED
+REVIEW-UIREF-023-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Do not invent test output.	QA reviewer	B44	PLANNED
+REVIEW-UIREF-023-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Do not invent screenshots.	QA reviewer	B44	PLANNED
+REVIEW-UIREF-023-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Do not invent file links.	project lead	B44	PLANNED
+REVIEW-UIREF-023-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:23	Do not invent commits.	project lead	B44	PLANNED

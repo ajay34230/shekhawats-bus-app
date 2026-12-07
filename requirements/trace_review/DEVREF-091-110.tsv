@@ -1,0 +1,145 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-091-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Search ticket history by receipt serial.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Search ticket history by route.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Search ticket history by bus.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Filter ticket history by date.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Filter ticket history by status.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Filter ticket history by conductor.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Show immutable issued ticket details.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Reprint an existing ticket without creating a sale.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Share an existing ticket with permission.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Display original and subsequent print attempts.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Permit partial passenger cancellation only under configured policy and authority.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Permit full void with an authorized reason.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Permit refund with an authorized reason and approval.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Record refund method and pending versus paid status distinctly.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Post linked revenue and refund-obligation reversal atomically once; post separate drawer movement only when refund disbursement is verified.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Prevent refunds above the eligible net collected and policy-allowed amount.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Restore the eligible reserved-seat segment once on cancellation.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Preserve the original issued ticket and link adjustment records.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Reject repeat refunds that exceed the eligible balance.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Keep the same ticket and revenue when reprinting after printer loss.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Require authorized audited adjustments to closed trips.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-091-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:91	Verify full and partial refund fixtures independently.	owner;manager;conductor;accountant	B13	PLANNED
+DEVATOM-093-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Record passenger boarding events by stage.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Record passenger alighting events by stage.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Count passengers by stage using persons rather than ticket count.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Count group riders in occupancy.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Count pass riders in occupancy.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Count free riders in occupancy.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Permit optional manual actual passenger counts.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Label inferred occupancy as estimated.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Limit named passenger manifests to reserved services with purpose.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Chart stop-wise boarding and alighting.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Summarize a trip or shift waybill.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Include ticket series range and voids in the waybill.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Capture shift cash count at close.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Generate a close report with the authorized totals.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Capture final odometer and end time.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Capture delays with a reason.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Record handover and variance with approvals.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Verify boarding and alighting across a sample round trip.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Verify cancellation and midnight crossover in waybill totals.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Print or export the waybill with correct permissions.	owner;manager;conductor	B14	PLANNED
+DEVATOM-093-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:93	Reconcile waybill totals to source tickets.	owner;manager;conductor	B14	PLANNED
+DEVATOM-097-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Use a balanced double-entry journal or an equivalently provable core.	owner;accountant	B15	PLANNED
+DEVATOM-097-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Define separate cash accounts by drawer.	owner;accountant	B15	PLANNED
+DEVATOM-097-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Define bank account and UPI clearing account.	owner;accountant	B15	PLANNED
+DEVATOM-097-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Define receivable and payable accounts.	owner;accountant	B15	PLANNED
+DEVATOM-097-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Define revenue, tax, expense, loan and equity or opening-balance accounts.	owner;accountant	B15	PLANNED
+DEVATOM-097-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Define a draft, posted and reversed ledger lifecycle.	owner;accountant	B15	PLANNED
+DEVATOM-097-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Enforce one posting per source reference.	owner;accountant	B15	PLANNED
+DEVATOM-097-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Make multi-line posting atomic.	owner;accountant	B15	PLANNED
+DEVATOM-097-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Define each account and debit or credit convention.	owner;accountant	B15	PLANNED
+DEVATOM-097-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Prevent migration from duplicating prior ticket events.	owner;accountant	B15	PLANNED
+DEVATOM-097-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Check that the trial balance nets to zero.	owner;accountant	B15	PLANNED
+DEVATOM-097-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Reject replay of an already posted source.	owner;accountant	B15	PLANNED
+DEVATOM-097-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Compare independent expected totals with posted ledger lines.	owner;accountant	B15	PLANNED
+DEVATOM-097-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:97	Keep financial history across permitted corrections and edits.	owner;accountant	B15	PLANNED
+DEVATOM-099-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Create a draft manual income record.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	View manual income records.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Edit a draft manual income record.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Void a posted manual income with linked correction.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Record explicit bus, route, trip, date, depot and source where applicable.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Record money in integer paise and a payment allocation.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Allow an optional payer with a documented purpose.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Capture income reason, reference and attachments.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Support charter, parcel, advertisement, contract, counter and miscellaneous categories when enabled.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Warn before entering a manual ticket sale that might duplicate ticket income.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Permit a recurring-income template without automatic duplicate posting.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Provide a quick-add income entry with validation.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Post each manual receipt to the ledger at most once.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Filter by route without losing unrelated records.	owner;manager;accountant	B16	PLANNED
+DEVATOM-099-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:99	Reconcile manual income totals independently with ledger records.	owner;manager;accountant	B16	PLANNED
+DEVATOM-101-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Configure expense categories including fuel, maintenance, tyres, toll and parking.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Configure expense categories including permits, tax, wages, allowance and commission.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Configure expense categories including insurance, interest, cleaning, rent, fines, office, utilities and miscellaneous.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Capture transaction date separately from service date.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Associate an expense with bus, route and trip when applicable.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Capture vendor and optional receipt photo.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Record quantity and rate with defined precision.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Record configured tax separately without guessing rates.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Record payment mode, outstanding due and actual payer.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Record reimbursable status, approval status and notes.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Split an expense among buses or routes with allocations that sum to the posted amount.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Create, view, edit and delete only permitted expense drafts.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Reverse a posted expense through linked audit entries.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Warn on possible duplicate receipts.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Distinguish cash, credit and owner-paid expenses in cashbook and ledger.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-101-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:101	Avoid posting a linked fuel or workshop expense a second time.	owner;manager;accountant;authorized conductor	B17	PLANNED
+DEVATOM-103-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Show a cashbook per drawer or authorized context.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Record opening float.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Record cash-in and cash-out transfers with both source and destination accounts.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Record driver and conductor deposits.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Record shift handover and bank deposit.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Record cashier-to-cashier transfers.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Optionally capture physical cash denomination counts.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Show expected cash and actual physical cash distinctly.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Calculate shortage or excess as an explicit variance.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Require distinct authorized manager approval with actor, amount, reason and time before closing a nonzero cash variance.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Show outstanding cash held by a conductor.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Lock a closed settlement against silent changes.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Print a settlement from a saved record without posting again.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Exclude transfers from revenue.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Prevent negative drawer balances unless a configured authorized exception applies.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-103-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:103	Reconcile a fixture including cash ticket, pending UPI, refund, fuel expense, deposit and variance to the paise.	owner;manager;accountant;conductor	B18	PLANNED
+DEVATOM-105-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Allow offline cash payment recording as the primary path.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Show a merchant UPI QR only after verified local configuration.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Record a manual transaction reference and evidence separately from a confirmed payment.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Keep unverified or pending UPI entries outside confirmed collection.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Distinguish manual operator confirmation from external provider confirmation.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Support split payments and outstanding credit.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Track reversal and refund status.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Never confirm payment from a screenshot or intent callback alone.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Define but do not activate a future provider adapter by default.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Require signed webhook verification in a future approved provider.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Design provider idempotency and server reconciliation as future contracts.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Warn about duplicate manual payment references.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Handle partial payments without overstating confirmed collection.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-105-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Store no sensitive UPI PIN or card secrets.	owner;accountant;authorized conductor	B19	PLANNED
+DEVATOM-107-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Keep customers, agents and vendors with optional contact details.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Record opening balance with a provenance entry.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	List outstanding invoices and bills.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Apply partial payments to an outstanding item once.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Record due dates and compute ageing using configured business day.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Provide scoped statements and due reminders.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Record auditable adjustments and credit notes.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Link expenses and sales without reposting existing financial events.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Use only user-initiated sharing rather than aggressive automatic messaging.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Reconcile outstanding balances after a partial repayment.	owner;manager;accountant	B20	PLANNED
+DEVATOM-107-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:107	Reconcile statement and report balances after a credit note.	owner;manager;accountant	B20	PLANNED
+DEVATOM-109-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Filter finance dashboards by daily, weekly, monthly, quarterly, half-yearly, yearly and custom periods.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Filter or group by bus, route, segment, trip, depot, conductor, category and payment method.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Show gross revenue and earned net revenue separately.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Show confirmed collection and pending or credit balances separately.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Show refunds separately from sales.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Show cash balance separately from operating profit.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Show operating costs, interest and overhead separately.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Apply only documented allocation settings and show unallocated costs.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Compare prior periods with N/A when a baseline is zero or absent.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Drill from every metric to its source records without posting new entries.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Reconcile exported totals to the same canonical source records.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Verify independent sample totals and business-day boundaries.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Expose report assumptions instead of implying an audited profit figure.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-109-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:109	Prevent double counting of linked source transactions.	owner;accountant;manager within scope	B21	PLANNED
+DEVATOM-105-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:105	Require independent bank or PSP evidence before an authorized operator manually confirms UPI payment.	owner;accountant;authorized conductor	B19	PLANNED

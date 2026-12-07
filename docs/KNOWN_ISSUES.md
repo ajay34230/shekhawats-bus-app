@@ -1,0 +1,15 @@
+# Known gaps and blockers
+
+1. B00-05: original reference prompt sweep and atomic requirement mapping are incomplete. Candidate rows are not a verified final trace.
+2. B00-06: earlier status said verified despite incomplete B00-05; task dependency and status were corrected. Existing phase-overview labels for B01–B27 still need a screen-contract audit.
+3. Required blueprint files and contracts are missing; run `python3 scripts/check-blueprint-deliverables.py` for a current inventory. Existence alone does not prove content completeness.
+4. Inspector access needed explicit record-scoped reads and was added to the design matrix/B01 navigation. There is no domain enforcement implementation yet.
+5. Owner policies Q-01–Q-14 are unresolved. Payroll, tax, fares, refunds, printer details and finance reporting cannot assume settings.
+6. This execution environment lacks Gradle, Android SDK, emulator and device; a previous build is historical. Physical printer behavior and release acceptance are unverified.
+7. Business-day policy Q-07 is still unresolved; four phase documents had incorrectly referred to Q-04, which is luggage/parcel charges. The references were corrected, but policy configuration and behavior are unverified.
+8. The earlier B02 overview proposes bright blue `#0B5FFF` for primary actions, while the original visual rule proposes navy `#132C46` and teal `#087E72`. The draft token file follows the original visual rule; design review and full component contrast checks remain pending.
+9. B18 previously included deposits with the wrong sign in expected conductor cash. The written formula and example are corrected, but the ledger, database and UI still need implementation and tests.
+10. The B02 token draft lacks success/warning/info/disabled/outline/focus/selection/chart roles, and its nine measured color pairs do not establish full contrast compliance. Native component states and motion feedback still need per-component contracts and rendered checks.
+11. A mapping audit corrected 972 candidate destination cells that had assumed matching B and D phase numbers. Broad phase mapping is improved, but every cross-phase candidate and its exact screen/action/test link still requires review.
+
+Do not close an item by adding a document alone. Record the acceptance check and actual result in `.busfleet_ai/EVIDENCE.tsv`.

@@ -1,0 +1,248 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-111-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Record fuel kind including diesel, CNG, petrol, or electric energy	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Record fuel supplier or station	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Record odometer at fuel event	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Record quantity as litres, kilograms, or kilowatt-hours	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Record unit price	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Record fuel total	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Attach fuel receipt	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Record full versus partial fill	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Record fuel payment	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Link fuel event to driver	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Link fuel event to bus	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Link fuel event to trip	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Define fuel quantity units by type	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Do not aggregate unlike fuel quantity units	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Calculate fuel cost per kilometre	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Calculate full-to-full mileage	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Handle partial fills in mileage logic	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Show fuel consumption trend	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Warn on inconsistent odometer	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Warn on inconsistent fuel volume	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Support fuel budget	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Link fuel cost to expense ledger once	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Audit odometer replacement	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Audit odometer reset	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Verify full-partial-full mileage sample	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Show N/A for missing mileage data	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Warn on duplicate fuel entry	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Handle zero kilometre distance safely	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Verify fuel ledger posts only once	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-113-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Configure service plan per bus	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Support service interval by time	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Support service interval by distance	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Record last service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Calculate next service due	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Configure reminder thresholds with 30, 7, and 1 day defaults or equivalent kilometre thresholds	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track engine oil service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track filter service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track brake service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track coolant service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track transmission service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track alignment service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track air conditioning service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track battery service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track tyre service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Track fire extinguisher service	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Support user-defined service item	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Show due status	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Show overdue status	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Show complete status	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Snooze service reminder	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Provide offline in-app service reminder	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Provide OS notification when permission allows	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Avoid promising exact alarm timing	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Trigger service due at whichever time or distance threshold comes first	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Reset only completed service tasks	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Verify reminder behavior after reboot	maintenance engineer	B23/D25	PLANNED
+DEVATOM-113-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:113	Verify reminder behavior after app reopen	maintenance engineer	B23/D25	PLANNED
+DEVATOM-115-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Report issue with severity	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record bus safety status	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Attach issue photo	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record breakdown time	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record breakdown location	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record towing	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record emergency contact	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Support open work-order state	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Support assigned work-order state	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Support in-progress work-order state	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Support awaiting-parts work-order state	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Support completed work-order state	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Support approved work-order state	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record work-order tasks	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record labor	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record parts	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record vendor	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record invoice	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Calculate downtime	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Track warranty	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Track repeat fault history	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Place unsafe bus out of service	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Require explicit release approval	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record route substitution	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Record disruption event	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Post work-order cost to ledger once	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Verify defect-to-order workflow	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Verify parts-to-expense workflow	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Verify inspection before release	workshop engineer	B24/D26	PLANNED
+DEVATOM-115-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:115	Verify downtime report	workshop engineer	B24/D26	PLANNED
+DEVATOM-117-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Catalog SKU	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Track stock location	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Track inventory unit	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Configure minimum stock threshold	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Record purchase receipt movement	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Record issue movement	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Record return movement	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Record transfer movement	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Record adjustment movement	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Track vendor	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Track warranty	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Use movement ledger for stock changes	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Prevent direct stock edits	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Prevent negative stock unless documented rule allows	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Choose FIFO or weighted-average costing when inventory accounting enabled	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Test selected inventory costing method	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Define inventory purchase accounting	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Define inventory consumption accounting	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Prevent double expense posting	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Verify purchase ten, issue three, return one yields eight	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Link stock movement to work order	inventory accountant	B25/D27	PLANNED
+DEVATOM-117-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:117	Alert on low stock	inventory accountant	B25/D27	PLANNED
+DEVATOM-119-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Assign unique tyre identifier or serial	component engineer	B26/D28	PLANNED
+DEVATOM-119-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre brand	component engineer	B26/D28	PLANNED
+DEVATOM-119-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre size	component engineer	B26/D28	PLANNED
+DEVATOM-119-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre purchase cost	component engineer	B26/D28	PLANNED
+DEVATOM-119-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre fitment position	component engineer	B26/D28	PLANNED
+DEVATOM-119-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre installation odometer	component engineer	B26/D28	PLANNED
+DEVATOM-119-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre removal odometer	component engineer	B26/D28	PLANNED
+DEVATOM-119-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre rotation	component engineer	B26/D28	PLANNED
+DEVATOM-119-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tread inspection	component engineer	B26/D28	PLANNED
+DEVATOM-119-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record pressure inspection	component engineer	B26/D28	PLANNED
+DEVATOM-119-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre repair	component engineer	B26/D28	PLANNED
+DEVATOM-119-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre retread	component engineer	B26/D28	PLANNED
+DEVATOM-119-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record tyre scrap	component engineer	B26/D28	PLANNED
+DEVATOM-119-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Track tyre warranty	component engineer	B26/D28	PLANNED
+DEVATOM-119-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Calculate tyre cost per kilometre	component engineer	B26/D28	PLANNED
+DEVATOM-119-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Estimate tyre expected life	component engineer	B26/D28	PLANNED
+DEVATOM-119-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Assign battery identifier	component engineer	B26/D28	PLANNED
+DEVATOM-119-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record battery installation	component engineer	B26/D28	PLANNED
+DEVATOM-119-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Track battery warranty	component engineer	B26/D28	PLANNED
+DEVATOM-119-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Record battery replacement	component engineer	B26/D28	PLANNED
+DEVATOM-119-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Support optional component assets	component engineer	B26/D28	PLANNED
+DEVATOM-119-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Prevent tyre occupying two positions simultaneously	component engineer	B26/D28	PLANNED
+DEVATOM-119-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Preserve tyre movement history	component engineer	B26/D28	PLANNED
+DEVATOM-119-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:119	Verify tyre lifespan calculation	component engineer	B26/D28	PLANNED
+DEVATOM-121-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record staff profile	staff operations	B27/D29	PLANNED
+DEVATOM-121-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record staff role	staff operations	B27/D29	PLANNED
+DEVATOM-121-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Optionally record emergency contact	staff operations	B27/D29	PLANNED
+DEVATOM-121-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record driving licence class	staff operations	B27/D29	PLANNED
+DEVATOM-121-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record driving licence expiry	staff operations	B27/D29	PLANNED
+DEVATOM-121-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record wage basis	staff operations	B27/D29	PLANNED
+DEVATOM-121-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Assign staff depot	staff operations	B27/D29	PLANNED
+DEVATOM-121-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Assign staff bus	staff operations	B27/D29	PLANNED
+DEVATOM-121-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record employment status	staff operations	B27/D29	PLANNED
+DEVATOM-121-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Manage staff roster	staff operations	B27/D29	PLANNED
+DEVATOM-121-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Assign shifts	staff operations	B27/D29	PLANNED
+DEVATOM-121-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record attendance	staff operations	B27/D29	PLANNED
+DEVATOM-121-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record overtime notes	staff operations	B27/D29	PLANNED
+DEVATOM-121-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Record leave	staff operations	B27/D29	PLANNED
+DEVATOM-121-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Support driver swaps	staff operations	B27/D29	PLANNED
+DEVATOM-121-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Warn on duty conflicts	staff operations	B27/D29	PLANNED
+DEVATOM-121-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Restrict sensitive payroll from conductor access	staff operations	B27/D29	PLANNED
+DEVATOM-121-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Do not mandate biometric attendance	staff operations	B27/D29	PLANNED
+DEVATOM-121-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Do not mandate intrusive tracking	staff operations	B27/D29	PLANNED
+DEVATOM-121-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Warn on overlapping shifts	staff operations	B27/D29	PLANNED
+DEVATOM-121-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Preserve trip records when staff archived	staff operations	B27/D29	PLANNED
+DEVATOM-121-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:121	Enforce role restrictions	staff operations	B27/D29	PLANNED
+DEVATOM-123-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Optionally calculate salary pay	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Optionally calculate shift pay	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Optionally calculate trip pay	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Record allowances	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Calculate overtime	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Record deductions	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Track advances	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Track reimbursements	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Set pay period	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Approve payroll	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Generate payslip	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Track paid payroll status	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Track unpaid payroll status	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Track partial payroll status	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Link payroll to ledger	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Calculate outstanding payroll	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Configure payroll rules	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Require owner or accountant review of payroll rules	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Avoid hardcoded statutory deductions	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Verify sample payroll	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Prevent advance deduction being counted twice	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Prevent duplicate payroll payment	payroll accountant	B28/D30	PLANNED
+DEVATOM-123-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:123	Require authorization for payroll reversal	payroll accountant	B28/D30	PLANNED
+DEVATOM-125-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record vehicle registration certificate	documents and finance	B29/D31	PLANNED
+DEVATOM-125-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record insurance	documents and finance	B29/D31	PLANNED
+DEVATOM-125-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record permit type	documents and finance	B29/D31	PLANNED
+DEVATOM-125-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record permit route	documents and finance	B29/D31	PLANNED
+DEVATOM-125-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record fitness document	documents and finance	B29/D31	PLANNED
+DEVATOM-125-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record PUC document	documents and finance	B29/D31	PLANNED
+DEVATOM-125-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record road tax	documents and finance	B29/D31	PLANNED
+DEVATOM-125-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record licence	documents and finance	B29/D31	PLANNED
+DEVATOM-125-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record policy number	documents and finance	B29/D31	PLANNED
+DEVATOM-125-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record document issue date	documents and finance	B29/D31	PLANNED
+DEVATOM-125-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record document expiry date	documents and finance	B29/D31	PLANNED
+DEVATOM-125-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record document issuer	documents and finance	B29/D31	PLANNED
+DEVATOM-125-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Attach document	documents and finance	B29/D31	PLANNED
+DEVATOM-125-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Remind on document expiry	documents and finance	B29/D31	PLANNED
+DEVATOM-125-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Show expiry dashboard	documents and finance	B29/D31	PLANNED
+DEVATOM-125-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Do not claim automatic document verification	documents and finance	B29/D31	PLANNED
+DEVATOM-125-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Configure dispatch warning for expired required documents	documents and finance	B29/D31	PLANNED
+DEVATOM-125-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Configure dispatch blocking for expired required documents	documents and finance	B29/D31	PLANNED
+DEVATOM-125-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Document lawful dispatch override	documents and finance	B29/D31	PLANNED
+DEVATOM-125-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record vehicle acquisition	documents and finance	B29/D31	PLANNED
+DEVATOM-125-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record loan lender	documents and finance	B29/D31	PLANNED
+DEVATOM-125-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record loan principal	documents and finance	B29/D31	PLANNED
+DEVATOM-125-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record loan interest	documents and finance	B29/D31	PLANNED
+DEVATOM-125-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record EMI	documents and finance	B29/D31	PLANNED
+DEVATOM-125-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record loan due date	documents and finance	B29/D31	PLANNED
+DEVATOM-125-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Track insurance renewal	documents and finance	B29/D31	PLANNED
+DEVATOM-125-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Record fixed recurring expense	documents and finance	B29/D31	PLANNED
+DEVATOM-125-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Optionally estimate depreciation	documents and finance	B29/D31	PLANNED
+DEVATOM-125-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Split loan principal from interest	documents and finance	B29/D31	PLANNED
+DEVATOM-125-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Prevent EMI expense duplication	documents and finance	B29/D31	PLANNED
+DEVATOM-125-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Verify expiring document	documents and finance	B29/D31	PLANNED
+DEVATOM-125-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Verify expired document	documents and finance	B29/D31	PLANNED
+DEVATOM-125-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Verify paid installment	documents and finance	B29/D31	PLANNED
+DEVATOM-125-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Verify interest posting	documents and finance	B29/D31	PLANNED
+DEVATOM-125-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:125	Preserve schedule change history	documents and finance	B29/D31	PLANNED
+DEVATOM-129-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Edit coach layout rows	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Edit coach layout columns	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Edit coach aisle	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Support seater layout	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Support sleeper upper berth	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Support sleeper lower berth	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Number seats	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Mark accessible seat	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Mark blocked seat	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Validate capacity	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Preview layout	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Book by trip	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Book by boarding segment	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Book by dropping segment	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Calculate availability per segment	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Move assigned seat	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Hold seat with expiry	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Support group bookings	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Generate boarding manifest	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Record no-show	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Cancel booking under fare policy	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Reschedule booking under fare policy	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Collect optional passenger name only when needed	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Collect optional passenger contact only when needed	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Apply passenger consent controls	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Apply passenger privacy controls	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Apply passenger retention controls	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Use single writer for offline inventory or preallocate non-overlapping inventory by device	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Do not claim shared live inventory offline	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Reject overlapping seat segments	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Allow adjacent seat segments	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Expire seat holds correctly	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Release correct segment range on cancellation	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Make seat move atomic	ticketing and seating	B30/D32	PLANNED

@@ -1,0 +1,190 @@
+capability,role,permission_text,decision_status,enforcement_point
+Onboarding / business setup,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Onboarding / business setup,Manager,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Onboarding / business setup,Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Onboarding / business setup,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Onboarding / business setup,Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Onboarding / business setup,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Onboarding / business setup,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"User management, roles, credentials",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"User management, roles, credentials",Manager,add/edit non-owner,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"User management, roles, credentials",Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"User management, roles, credentials",Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"User management, roles, credentials",Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"User management, roles, credentials",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"User management, roles, credentials",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Unlock / biometric opt-in,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Unlock / biometric opt-in,Manager,own,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Unlock / biometric opt-in,Conductor,own,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Unlock / biometric opt-in,Driver,own,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Unlock / biometric opt-in,Accountant,own,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Unlock / biometric opt-in,Mechanic,own,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Unlock / biometric opt-in,Inspector (read-only),unlock own session,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Dashboard, analytics, drill-down",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Dashboard, analytics, drill-down",Manager,scoped (no payroll/loans),DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Dashboard, analytics, drill-down",Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Dashboard, analytics, drill-down",Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Dashboard, analytics, drill-down",Accountant,full finance view,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Dashboard, analytics, drill-down",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Dashboard, analytics, drill-down",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fleet registry, status, documents",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fleet registry, status, documents",Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fleet registry, status, documents",Conductor,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fleet registry, status, documents",Driver,read assigned,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fleet registry, status, documents",Accountant,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fleet registry, status, documents",Mechanic,read assigned,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fleet registry, status, documents",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Stops / routes / fare versions,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Stops / routes / fare versions,Manager,"edit, publish needs owner",DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Stops / routes / fare versions,Conductor,read effective fare,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Stops / routes / fare versions,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Stops / routes / fare versions,Accountant,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Stops / routes / fare versions,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Stops / routes / fare versions,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Timetable, dispatch, crew roster",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Timetable, dispatch, crew roster",Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Timetable, dispatch, crew roster",Conductor,read own trips,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Timetable, dispatch, crew roster",Driver,read own trips,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Timetable, dispatch, crew roster",Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Timetable, dispatch, crew roster",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Timetable, dispatch, crew roster",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Trip record lookup,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Trip record lookup,Manager,scoped,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Trip record lookup,Conductor,own trips,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Trip record lookup,Driver,assigned trips,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Trip record lookup,Accountant,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Trip record lookup,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Trip record lookup,Inspector (read-only),read authorized trip records,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Start / close shift, trip lifecycle",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Start / close shift, trip lifecycle",Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Start / close shift, trip lifecycle",Conductor,own shift,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Start / close shift, trip lifecycle",Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Start / close shift, trip lifecycle",Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Start / close shift, trip lifecycle",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Start / close shift, trip lifecycle",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ticket lookup,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ticket lookup,Manager,scoped,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ticket lookup,Conductor,own trips,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ticket lookup,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ticket lookup,Accountant,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ticket lookup,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ticket lookup,Inspector (read-only),read authorized tickets,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Issue tickets, stage change",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Issue tickets, stage change",Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Issue tickets, stage change",Conductor,own trip only,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Issue tickets, stage change",Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Issue tickets, stage change",Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Issue tickets, stage change",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Issue tickets, stage change",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reprint / copy marking,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reprint / copy marking,Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reprint / copy marking,Conductor,own trip,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reprint / copy marking,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reprint / copy marking,Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reprint / copy marking,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reprint / copy marking,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Cancel / refund a posted ticket,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Cancel / refund a posted ticket,Manager,request + approve,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Cancel / refund a posted ticket,Conductor,request only,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Cancel / refund a posted ticket,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Cancel / refund a posted ticket,Accountant,approve if policy,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Cancel / refund a posted ticket,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Cancel / refund a posted ticket,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ledger corrections / reversals,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ledger corrections / reversals,Manager,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ledger corrections / reversals,Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ledger corrections / reversals,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ledger corrections / reversals,Accountant,full with audit,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ledger corrections / reversals,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Ledger corrections / reversals,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Income / expense entry,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Income / expense entry,Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Income / expense entry,Conductor,permitted trip expenses only,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Income / expense entry,Driver,fuel/expense own trip,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Income / expense entry,Accountant,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Income / expense entry,Mechanic,parts/labour,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Income / expense entry,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Cashbook, settlement, variance",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Cashbook, settlement, variance",Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Cashbook, settlement, variance",Conductor,own shift count,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Cashbook, settlement, variance",Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Cashbook, settlement, variance",Accountant,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Cashbook, settlement, variance",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Cashbook, settlement, variance",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Receivables / payables / payments,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Receivables / payables / payments,Manager,scoped,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Receivables / payables / payments,Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Receivables / payables / payments,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Receivables / payables / payments,Accountant,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Receivables / payables / payments,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Receivables / payables / payments,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Payroll, loans, EMI",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Payroll, loans, EMI",Manager,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Payroll, loans, EMI",Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Payroll, loans, EMI",Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Payroll, loans, EMI",Accountant,full if granted,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Payroll, loans, EMI",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Payroll, loans, EMI",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fuel logs, efficiency",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fuel logs, efficiency",Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fuel logs, efficiency",Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fuel logs, efficiency",Driver,own trip entry,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fuel logs, efficiency",Accountant,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fuel logs, efficiency",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Fuel logs, efficiency",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Maintenance, work orders, inventory",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Maintenance, work orders, inventory",Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Maintenance, work orders, inventory",Conductor,report issue,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Maintenance, work orders, inventory",Driver,report issue,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Maintenance, work orders, inventory",Accountant,read cost,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Maintenance, work orders, inventory",Mechanic,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Maintenance, work orders, inventory",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Tyres / batteries / vendors,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Tyres / batteries / vendors,Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Tyres / batteries / vendors,Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Tyres / batteries / vendors,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Tyres / batteries / vendors,Accountant,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Tyres / batteries / vendors,Mechanic,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Tyres / batteries / vendors,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Safety inspections / incidents,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Safety inspections / incidents,Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Safety inspections / incidents,Conductor,report,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Safety inspections / incidents,Driver,report,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Safety inspections / incidents,Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Safety inspections / incidents,Mechanic,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Safety inspections / incidents,Inspector (read-only),read authorized inspections only,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reports / export,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reports / export,Manager,scoped,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reports / export,Conductor,own trip report,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reports / export,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reports / export,Accountant,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reports / export,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Reports / export,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Backup / restore,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Backup / restore,Manager,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Backup / restore,Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Backup / restore,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Backup / restore,Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Backup / restore,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Backup / restore,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Printer profiles / diagnostics,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Printer profiles / diagnostics,Manager,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Printer profiles / diagnostics,Conductor,own device,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Printer profiles / diagnostics,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Printer profiles / diagnostics,Accountant,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Printer profiles / diagnostics,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Printer profiles / diagnostics,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Audit log,Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Audit log,Manager,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Audit log,Conductor,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Audit log,Driver,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Audit log,Accountant,read,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Audit log,Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+Audit log,Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Settings, branding, language, taxes",Owner,full,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Settings, branding, language, taxes",Manager,theme/language only,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Settings, branding, language, taxes",Conductor,own preferences,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Settings, branding, language, taxes",Driver,own,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Settings, branding, language, taxes",Accountant,tax policies,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Settings, branding, language, taxes",Mechanic,no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope
+"Settings, branding, language, taxes",Inspector (read-only),no,DESIGN_UNVERIFIED,Domain/use-case layer; record scope

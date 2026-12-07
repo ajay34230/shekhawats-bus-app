@@ -1,0 +1,106 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-046-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:46	Record in 18_PROTOTYPE_REVIEW.md: usability task results	UX researcher / QA reviewer	B44	PLANNED
+REVIEW-UIREF-046-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:46	Record in 18_PROTOTYPE_REVIEW.md: known limitations	UX researcher / QA reviewer	B44	PLANNED
+REVIEW-UIREF-046-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:46	Record in 18_PROTOTYPE_REVIEW.md: screenshots only if genuinely generated	UX researcher / QA reviewer	B44	PLANNED
+REVIEW-UIREF-046-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:46	Record in 18_PROTOTYPE_REVIEW.md: prototype references only if genuinely generated	UX researcher / QA reviewer	B44	PLANNED
+REVIEW-UIREF-046-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:46	Record in 18_PROTOTYPE_REVIEW.md: changes	UX researcher / QA reviewer	B44	PLANNED
+REVIEW-UIREF-046-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:46	Record in 18_PROTOTYPE_REVIEW.md: verification	UX researcher / QA reviewer	B44	PLANNED
+REVIEW-UIREF-047-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:47	Record in 19_BLUEPRINT_SIGNOFF.md: coverage counts	project lead / owner	B44	PLANNED
+REVIEW-UIREF-047-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:47	Record in 19_BLUEPRINT_SIGNOFF.md: missed requirements	project lead / owner	B44	PLANNED
+REVIEW-UIREF-047-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:47	Record in 19_BLUEPRINT_SIGNOFF.md: unresolved owner choices	project lead / owner	B44	PLANNED
+REVIEW-UIREF-047-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:47	Record in 19_BLUEPRINT_SIGNOFF.md: phase gates	project lead / owner	B44	PLANNED
+REVIEW-UIREF-047-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:47	Record in 19_BLUEPRINT_SIGNOFF.md: implementation handoff	project lead / owner	B44	PLANNED
+REVIEW-UIREF-047-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:47	Record in 19_BLUEPRINT_SIGNOFF.md: blockers	project lead / owner	B44	PLANNED
+REVIEW-UIREF-047-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:47	Record in 19_BLUEPRINT_SIGNOFF.md: explicit deferred features	project lead / owner	B44	PLANNED
+REVIEW-UIREF-047-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:47	Never mark a planned screen implemented	project lead / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-048-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Maintain or cross-link canonical project documentation: docs/PLAN.md	project lead	B00/B44	PLANNED
+REVIEW-UIREF-048-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Maintain or cross-link canonical project documentation: docs/PROGRESS.md	project lead	B00/B44	PLANNED
+REVIEW-UIREF-048-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Maintain or cross-link canonical project documentation: docs/REQUIREMENTS_TRACE.md	project lead	B00/B44	PLANNED
+REVIEW-UIREF-048-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Maintain or cross-link canonical project documentation: docs/DECISIONS.md	project lead	B00/B44	PLANNED
+REVIEW-UIREF-048-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Maintain or cross-link canonical project documentation: docs/KNOWN_ISSUES.md	project lead	B00/B44	PLANNED
+REVIEW-UIREF-048-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Preserve existing canonical files when their names differ	project lead	B00/B44	PLANNED
+REVIEW-UIREF-048-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Cross-link existing canonical files rather than maintaining conflicting copies	project lead	B00/B44	PLANNED
+REVIEW-UIREF-048-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Record after each micro-phase: completed micro-phase	project lead / QA reviewer	B00-B44	PLANNED
+REVIEW-UIREF-048-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Record after each micro-phase: changed files	project lead / QA reviewer	B00-B44	PLANNED
+REVIEW-UIREF-048-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Record after each micro-phase: checks run	project lead / QA reviewer	B00-B44	PLANNED
+REVIEW-UIREF-048-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Record after each micro-phase: status	project lead / QA reviewer	B00-B44	PLANNED
+REVIEW-UIREF-048-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Record after each micro-phase: next phase	project lead / QA reviewer	B00-B44	PLANNED
+REVIEW-UIREF-048-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Record after each micro-phase: actual commit when available	project lead / QA reviewer	B00-B44	PLANNED
+REVIEW-UIREF-048-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Use PLANNED, SPECIFIED, REVIEWED, IMPLEMENTED, VERIFIED, BLOCKED, DEFERRED, or N/A statuses with evidence	project lead / QA reviewer	B00-B44/D00-D48	PLANNED
+REVIEW-UIREF-048-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:48	Treat blueprint completion separately from application completion	project lead / QA reviewer	B44/D48	PLANNED
+REVIEW-UIREF-051-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:51	Identify on every screen: screen ID	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-051-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:51	Identify on every screen: screen name	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-051-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:51	Identify on every screen: purpose	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-051-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:51	Identify on every screen: role	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-051-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:51	Identify on every screen: original phase	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-051-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:51	Identify on every screen: requirement IDs	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-051-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:51	Identify on every screen: feature flag	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-051-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:51	Identify on every screen: permission scope	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-052-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: all entry sources	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: notification entry	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: deep link entry	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: search entry	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: destination arguments	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: bottom-tab ownership	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: navigation-stack ownership	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: back behavior	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: close behavior	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: cancel behavior	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: draft recovery	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: return destination	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Describe for every screen entry/exit: focus restoration	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Document whether tab reselect scrolls to top or restores position	UX architect	B01/B03-B44	PLANNED
+REVIEW-UIREF-052-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:52	Prevent duplicate top-level destinations on the navigation stack	UX architect	B01	PLANNED
+REVIEW-UIREF-053-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Show on annotated phone portrait wireframe: top app bar	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Show on annotated phone portrait wireframe: contextual filter or summary	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Show on annotated phone portrait wireframe: main content	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Show on annotated phone portrait wireframe: section order	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Show on annotated phone portrait wireframe: sticky bottom action or floating action	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Show on annotated phone portrait wireframe: system insets	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Specify screen layout behavior for: tablet adaptation	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Specify screen layout behavior for: landscape adaptation	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Specify screen layout behavior for: scrolling owner	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Specify screen layout behavior for: keyboard	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Specify screen layout behavior for: font scaling	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Document exact region placement: left	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Document exact region placement: right	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Document exact region placement: top	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Document exact region placement: bottom	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Document exact region placement: sticky regions	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Use one main vertical scroll container except deliberately nested orthogonal controls	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Do not hide fields beneath the keyboard	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-053-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:53	Do not hide fields beneath bottom navigation	UX architect	B02/B03-B44	PLANNED
+REVIEW-UIREF-054-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: element ID	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: text or translation key	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: component	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: visual emphasis	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: alignment	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: enabled condition	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: visibility condition	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: accessibility name	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Include in each ordered element table: value source	UX architect / accessibility reviewer	B03-B44	PLANNED
+REVIEW-UIREF-054-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Specify every field	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-054-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Specify every control	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-054-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Specify every menu	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-054-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Specify every gesture	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-054-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:54	Do not use vague etcetera in final screen contracts	UX architect	B03-B44	PLANNED
+REVIEW-UIREF-055-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: exact use case	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: validation	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: confirmation when needed	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: pending state	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: atomic data update	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: success handling	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: error handling	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: derived-data refresh	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	For each applicable action specify: return destination	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Identify screen state or guard: loading	UX architect / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-055-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Identify screen state or guard: error	UX architect / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-055-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Identify screen state or guard: no permission	UX architect / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-055-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Identify screen state or guard: offline	UX architect / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-055-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Identify screen state or guard: stale	UX architect / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-055-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Identify screen state or guard: unsaved	UX architect / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-055-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Identify screen state or guard: double-tap guard	UX architect / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-055-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Identify screen state or guard: retry semantics	UX architect / QA reviewer	B03-B44	PLANNED
+REVIEW-UIREF-055-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Show before and after state	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Show before and after data effects	UX architect / domain engineer	B03-B44	PLANNED
+REVIEW-UIREF-055-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:55	Show before and after audit effects	UX architect / domain engineer	B03-B44	PLANNED

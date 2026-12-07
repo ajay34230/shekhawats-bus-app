@@ -1,0 +1,9 @@
+# Progress checkpoint
+
+Active phase: **B00-05 reference-prompt sweep, in progress**. B00-06 is blocked until B00-05 and the required mapping pass. B01–B27 phase overviews exist, but their reported completion labels do not establish mandatory per-screen contract coverage. B28–B44 and D00–D48 have not been completed in this branch. D49–D52 are locked future scope.
+
+The uploaded master contains 133 indexed blocks, all checked by size and SHA-256 via `python3 scripts/verify-master-spec.py`. Both original reference prompts have 377 nonempty source lines in `requirements/REFERENCE_LINE_INVENTORY.tsv`: 228 substantive lines now have candidate decomposition, 131 are tentatively classified as headings, and 18 are research citations. The initial coarse source fragments cited 227 lines. `docs/blueprint/01_REQUIREMENTS_TRACE.csv` now has 4,943 candidate rows and no coarse remainder; semantic completeness has not passed review, and screen/action/state/test columns remain unresolved. It must not be counted as finished traceability.
+
+The existing app still displays the temporary toolchain probe. A prior README reports a successful debug build in another environment; the current environment has Java but no Gradle, Android SDK, emulator or device. This session has not built or run an APK. B01 currently names 53 canonical screen IDs; its approximate 78-screen estimate remains unverified. Only 8 of 23 mandatory blueprint paths currently exist, with content still pending review. Design token and state-machine drafts were added; no screen or transition has a runtime test.
+
+Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.

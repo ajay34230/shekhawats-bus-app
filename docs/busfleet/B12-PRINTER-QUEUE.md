@@ -9,7 +9,7 @@ supported adapter and profile name, test print, width, density, logo, font size,
 auto-print toggle, remove profile, diagnostics (last error, last successful print).
 
 An adapter is listed only if it can actually be supported; no cutter, battery-level or "confirmed
-delivery" capability is claimed for a device that does not report it (Q-05 names the real hardware).
+delivery" capability is claimed for a device that does not report it (Q-06 names the real hardware).
 
 ## Job queue
 

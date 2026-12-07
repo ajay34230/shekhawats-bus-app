@@ -3,7 +3,7 @@ B00	B00-02	B00 inventory tools	B00-01	Android toolchain	Native Kotlin/Compose de
 B00	B00-03	B00 role matrix	B00-01	requirements/ROLE_MATRIX.md	Every role x capability has owner, enforcement layer and phase	VERIFIED	E-011	
 B00	B00-04	B00 requirement IDs	B00-01	requirements/REQUIREMENTS.tsv	Every read clause has an ID, owner role and destination; unknowns flagged	VERIFIED	E-012	
 B00	B00-05	START_HERE item 4	B00-04	requirements/REQUIREMENTS.tsv	Bounded sweep of reference material; residual tracked, not silently dropped	PARTIAL	E-013	T-B00-05 reference prompts only sampled
-B00	B00-06	B00 gate	B00-04	docs/busfleet/B00-AUDIT.md	Gate review: requirements owned, destinations assigned, unknowns flagged	VERIFIED	E-012;E-013	tracked debt T-B00-05
+B00	B00-06	B00 gate	B00-04;B00-05	docs/busfleet/B00-AUDIT.md	Gate review: requirements owned, destinations assigned, unknowns flagged	BLOCKED	E-012;E-013;E-027	B00-05 original-prompt sweep incomplete; requirement trace missing
 B01	B01-01	B01 information architecture		canonical screen IDs	Enumerate every screen with stable ID, role and owning phase	VERIFIED	E-014	
 B01	B01-02	B01 per-role trees	B01-01	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md	Every screen reachable by intended role; no duplicate root routes	VERIFIED	E-015	
 B01	B01-03	B01 start states 	B01-01	start states + back stack	Fresh/locked/restored/normal states and back rules defined	VERIFIED	E-016	

@@ -1,0 +1,62 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-026-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Keep the UI premium and consistent without decorative complexity.	designer	B02	PLANNED
+DEVATOM-026-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Provide fast, large conductor controls.	conductor	B10	PLANNED
+DEVATOM-026-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Provide richer analytics for the owner.	owner	B21	PLANNED
+DEVATOM-026-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Provide accessible UI controls and interaction.	all users	B41	PLANNED
+DEVATOM-026-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Provide Hindi and English text.	all users	B02	PLANNED
+DEVATOM-026-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Keep required visual assets offline.	all users	B02	PLANNED
+DEVATOM-026-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Support operation on low-end Android devices.	all users	B41	PLANNED
+DEVATOM-026-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Adapt layouts to different device sizes.	all users	B41	PLANNED
+DEVATOM-026-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Provide dark and light themes.	all users	B02	PLANNED
+DEVATOM-026-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Honor reduced-motion preferences.	all users	B41	PLANNED
+DEVATOM-026-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Give all actions clear loading, empty, error, success, and unavailable states when applicable.	all users	B43	PLANNED
+DEVATOM-026-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Provide accessible labels for actions.	all users	B43	PLANNED
+DEVATOM-026-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:26	Provide actionable error messages for actions.	all users	B43	PLANNED
+DEVATOM-027-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:27	Allow a conductor to sell a common fare without navigating multiple menus.	conductor	B10	PLANNED
+DEVATOM-027-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:27	Optimize ticketing for one-handed use.	conductor	B10	PLANNED
+DEVATOM-027-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:27	Avoid requiring driver interaction while driving.	driver	B34	PLANNED
+DEVATOM-027-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:27	Avoid unsafe distractions.	driver	B34	PLANNED
+DEVATOM-027-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:27	Do not automatically track location without permission.	staff	B38	PLANNED
+DEVATOM-027-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:27	Do not collect unnecessary sensitive information.	all users	B38	PLANNED
+DEVATOM-028-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test real workflows without network connectivity.	QA	B42	PLANNED
+DEVATOM-028-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test recovery from process death.	QA	B42	PLANNED
+DEVATOM-028-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test recovery after device reboot.	QA	B42	PLANNED
+DEVATOM-028-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test rotation during workflows.	QA	B41	PLANNED
+DEVATOM-028-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test workflow behavior with low storage.	QA	B39	PLANNED
+DEVATOM-028-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test printer disconnection.	QA	B12	PLANNED
+DEVATOM-028-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test printer paper-out behavior.	QA	B12	PLANNED
+DEVATOM-028-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test repeated or double taps.	QA	B43	PLANNED
+DEVATOM-028-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test power interruption recovery.	QA	B42	PLANNED
+DEVATOM-028-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test canceled ticket workflows.	QA	B13	PLANNED
+DEVATOM-028-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test missing-fare handling.	QA	B07	PLANNED
+DEVATOM-028-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test refunds.	QA	B13	PLANNED
+DEVATOM-028-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test fare changes and historical fares.	QA	B07	PLANNED
+DEVATOM-028-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test overnight trips.	QA	B09	PLANNED
+DEVATOM-028-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test equal stop names on different routes.	QA	B06	PLANNED
+DEVATOM-028-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test cross-month dates.	QA	B42	PLANNED
+DEVATOM-028-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test leap-year dates.	QA	B42	PLANNED
+DEVATOM-028-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Maintain test fixtures.	QA	B44	PLANNED
+DEVATOM-028-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Use deterministic clocks for tests.	QA	B44	PLANNED
+DEVATOM-028-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:28	Test migrations from every supported released schema.	QA	B37	PLANNED
+DEVATOM-029-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Do not mark a payment paid from displaying a QR code.	accountant	B19	PLANNED
+DEVATOM-029-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Do not mark a payment paid from a screenshot.	accountant	B19	PLANNED
+DEVATOM-029-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Do not mark a payment paid from an Android intent return.	accountant	B19	PLANNED
+DEVATOM-029-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Do not mark a payment paid solely from a customer assertion.	accountant	B19	PLANNED
+DEVATOM-029-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Record cash while offline.	conductor	B19	PLANNED
+DEVATOM-029-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Distinguish manually verified payments.	accountant	B19	PLANNED
+DEVATOM-029-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Distinguish pending payments.	accountant	B19	PLANNED
+DEVATOM-029-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Distinguish externally confirmed payments.	accountant	B19	PLANNED
+DEVATOM-029-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Do not store UPI PINs.	all users	B19	PLANNED
+DEVATOM-029-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Do not store card secrets.	all users	B19	PLANNED
+DEVATOM-029-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:29	Do not fabricate payment gateway integration.	all users	B19	PLANNED
+DEVATOM-030-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Do not hardcode tax rates.	accountant	B15	PLANNED
+DEVATOM-030-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Do not hardcode transport rules.	owner	B00	PLANNED
+DEVATOM-030-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Make relevant policies configurable.	owner	B15	PLANNED
+DEVATOM-030-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Support effective dates for configured policies.	accountant	B15	PLANNED
+DEVATOM-030-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Support explicit policy exemptions.	accountant	B15	PLANNED
+DEVATOM-030-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Require operator and accountant review of tax and transport rules.	owner	B15	PLANNED
+DEVATOM-030-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Store ticket snapshots.	conductor	B11	PLANNED
+DEVATOM-030-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Store tax snapshots on tickets.	accountant	B11	PLANNED
+DEVATOM-030-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Do not claim GST compliance without local verification.	owner	B15	PLANNED
+DEVATOM-030-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Do not claim ticket legal validity without local verification.	owner	B11	PLANNED
+DEVATOM-030-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:30	Make printed emergency and vehicle information optional and appropriate to the region.	owner	B11	PLANNED

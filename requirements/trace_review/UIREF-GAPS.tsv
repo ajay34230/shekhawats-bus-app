@@ -1,0 +1,293 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-005-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Produce implementation-ready blueprint before production screens	architect	B00	PLANNED
+REVIEW-UIREF-005-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Design every role	architect	B00	PLANNED
+REVIEW-UIREF-005-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Design every screen and tab	architect	B00	PLANNED
+REVIEW-UIREF-005-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Design every section and card	architect	B00	PLANNED
+REVIEW-UIREF-005-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Design every field and button	architect	B00	PLANNED
+REVIEW-UIREF-005-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Design every menu, sheet, and dialog	architect	B00	PLANNED
+REVIEW-UIREF-005-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Design every notification	architect	B00	PLANNED
+REVIEW-UIREF-005-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Design every state and transition	architect	B00	PLANNED
+REVIEW-UIREF-005-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Map action effects to domain logic	architect	B00	PLANNED
+REVIEW-UIREF-005-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Map action effects to database	architect	B00	PLANNED
+REVIEW-UIREF-005-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Use premium professional transport product design	architect	B00	PLANNED
+REVIEW-UIREF-005-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Support conductor use in moving bus	architect	B00	PLANNED
+REVIEW-UIREF-005-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Support use in bright sunlight	architect	B00	PLANNED
+REVIEW-UIREF-005-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Support owner review on phone	architect	B00	PLANNED
+REVIEW-UIREF-005-G15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Support owner review on tablet	architect	B00	PLANNED
+REVIEW-UIREF-005-G16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Keep original master prompt authoritative	architect	B00	PLANNED
+REVIEW-UIREF-005-G17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Read original master prompt fully	architect	B00	PLANNED
+REVIEW-UIREF-005-G18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Treat original phases 00 through 48 as mandatory offline scope	architect	B00	PLANNED
+REVIEW-UIREF-005-G19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Treat phases 49 through 52 as future authorized cloud scope	architect	B00	PLANNED
+REVIEW-UIREF-005-G20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Preserve original prompts unless owner authorizes revision	architect	B00	PLANNED
+REVIEW-UIREF-005-G21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Resolve contradictions with safest documented interpretation	architect	B00	PLANNED
+REVIEW-UIREF-005-G22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Trace decisions for apparent contradictions	architect	B00	PLANNED
+REVIEW-UIREF-005-G23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Avoid unauthorized internet or cloud activation	architect	B00	PLANNED
+REVIEW-UIREF-005-G24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:5	Avoid fees and unauthorized integrations	architect	B00	PLANNED
+REVIEW-UIREF-066-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show title or business name in top bar	designer	B02	PLANNED
+REVIEW-UIREF-066-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show back on nested screen	designer	B02	PLANNED
+REVIEW-UIREF-066-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show relevant right top bar action only	designer	B02	PLANNED
+REVIEW-UIREF-066-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show business switch for multiple businesses	designer	B02	PLANNED
+REVIEW-UIREF-066-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show owner home date period	designer	B02	PLANNED
+REVIEW-UIREF-066-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show owner home bus and route filter	designer	B02	PLANNED
+REVIEW-UIREF-066-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Open notification center from alert bell	designer	B02	PLANNED
+REVIEW-UIREF-066-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Open account or settings from profile	designer	B02	PLANNED
+REVIEW-UIREF-066-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Expand list search inline	designer	B02	PLANNED
+REVIEW-UIREF-066-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Open filter sheet with Apply, Reset, and Cancel	designer	B02	PLANNED
+REVIEW-UIREF-066-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show active filter count and clear chips	designer	B02	PLANNED
+REVIEW-UIREF-066-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Offer sort sheet or menu	designer	B02	PLANNED
+REVIEW-UIREF-066-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Retain filters when returning	designer	B02	PLANNED
+REVIEW-UIREF-066-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use one primary action on simple lists	designer	B02	PLANNED
+REVIEW-UIREF-066-G15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use sticky bottom action on forms	designer	B02	PLANNED
+REVIEW-UIREF-066-G16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Keep floating action button clear of essential content	designer	B02	PLANNED
+REVIEW-UIREF-066-G17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use sections or steps only for genuinely complex forms	designer	B02	PLANNED
+REVIEW-UIREF-066-G18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Scroll error summary to first invalid field	designer	B02	PLANNED
+REVIEW-UIREF-066-G19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Identify required fields	designer	B02	PLANNED
+REVIEW-UIREF-066-G20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use name and status detail header	designer	B02	PLANNED
+REVIEW-UIREF-066-G21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show detail summary and grouped metadata	designer	B02	PLANNED
+REVIEW-UIREF-066-G22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use detail tabs only when helpful	designer	B02	PLANNED
+REVIEW-UIREF-066-G23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Link detail history	designer	B02	PLANNED
+REVIEW-UIREF-066-G24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Show detail action bar	designer	B02	PLANNED
+REVIEW-UIREF-066-G25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Order overflow secondary actions consistently	designer	B02	PLANNED
+REVIEW-UIREF-066-G26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Place destructive overflow actions last with divider	designer	B02	PLANNED
+REVIEW-UIREF-066-G27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use modal bottom sheet for quick choices	designer	B02	PLANNED
+REVIEW-UIREF-066-G28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use full-screen interface for complex editing	designer	B02	PLANNED
+REVIEW-UIREF-066-G29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use dialog for critical confirmation	designer	B02	PLANNED
+REVIEW-UIREF-066-G30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use anchored menu for short secondary list	designer	B02	PLANNED
+REVIEW-UIREF-066-G31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Avoid stacked sheets and dialogs	designer	B02	PLANNED
+REVIEW-UIREF-066-G32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Avoid multiple scroll traps	designer	B02	PLANNED
+REVIEW-UIREF-066-G33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Close transient interface first on system back	designer	B02	PLANNED
+REVIEW-UIREF-066-G34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Prompt save, discard, or continue for dirty form	designer	B02	PLANNED
+REVIEW-UIREF-066-G35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Return to prior list or detail after save with changed item visible	designer	B02	PLANNED
+REVIEW-UIREF-066-G36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Announce save success accessibly	designer	B02	PLANNED
+REVIEW-UIREF-066-G37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Never silently close active shift from POS back	designer	B02	PLANNED
+REVIEW-UIREF-066-G38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Provide explicit trip or shift close action	designer	B02	PLANNED
+REVIEW-UIREF-066-G39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:66	Use entity ID instead of private payload in offline deep link	designer	B02	PLANNED
+REVIEW-UIREF-069-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Treat motion durations as provisional low-end-device targets	designer	B02	PLANNED
+REVIEW-UIREF-069-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Respect platform animation scale	designer	B02	PLANNED
+REVIEW-UIREF-069-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Respect reduced-motion preference	designer	B02	PLANNED
+REVIEW-UIREF-069-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Use consistent easing by transition type	designer	B02	PLANNED
+REVIEW-UIREF-069-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Target 180–240 ms navigation transition	designer	B02	PLANNED
+REVIEW-UIREF-069-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Target 120–180 ms tab indicator	designer	B02	PLANNED
+REVIEW-UIREF-069-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Target 200–280 ms sheet transition	designer	B02	PLANNED
+REVIEW-UIREF-069-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Target 150–200 ms dialog transition	designer	B02	PLANNED
+REVIEW-UIREF-069-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Show immediate pressed feedback	designer	B02	PLANNED
+REVIEW-UIREF-069-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Target 100–160 ms selection feedback	designer	B02	PLANNED
+REVIEW-UIREF-069-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Target 160–220 ms expand and collapse	designer	B02	PLANNED
+REVIEW-UIREF-069-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Use stable keys for list movement animation	designer	B02	PLANNED
+REVIEW-UIREF-069-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Show form error immediately	designer	B02	PLANNED
+REVIEW-UIREF-069-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Avoid repeated error shake	designer	B02	PLANNED
+REVIEW-UIREF-069-G15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Provide readable actionable snackbar with accessibility announcement	designer	B02	PLANNED
+REVIEW-UIREF-069-G16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Animate charts only after real data change	designer	B02	PLANNED
+REVIEW-UIREF-069-G17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Do not animate fabricated counts	designer	B02	PLANNED
+REVIEW-UIREF-069-G18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Do not show zero before data load	designer	B02	PLANNED
+REVIEW-UIREF-069-G19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Show skeleton only for real waits	designer	B02	PLANNED
+REVIEW-UIREF-069-G20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Avoid artificial loading delays	designer	B02	PLANNED
+REVIEW-UIREF-069-G21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Use static placeholder under reduced motion	designer	B02	PLANNED
+REVIEW-UIREF-069-G22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Use determinate progress only for known progress	designer	B02	PLANNED
+REVIEW-UIREF-069-G23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Label indeterminate progress	designer	B02	PLANNED
+REVIEW-UIREF-069-G24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Allow safe cancellation of progress	designer	B02	PLANNED
+REVIEW-UIREF-069-G25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Show ticket pressed state	designer	B02	PLANNED
+REVIEW-UIREF-069-G26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Disable duplicate ticket submission while committing	designer	B02	PLANNED
+REVIEW-UIREF-069-G27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Display issued serial and fare immediately after commit	designer	B02	PLANNED
+REVIEW-UIREF-069-G28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Show brief ticket success feedback only after commit	designer	B02	PLANNED
+REVIEW-UIREF-069-G29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Make ticket haptic optional and settings-aware	designer	B02	PLANNED
+REVIEW-UIREF-069-G30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Show printer state separately from issue success	designer	B02	PLANNED
+REVIEW-UIREF-069-G31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Avoid confetti and bouncing money	designer	B02	PLANNED
+REVIEW-UIREF-069-G32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Avoid long POS animations and mandatory audio	designer	B02	PLANNED
+REVIEW-UIREF-069-G33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Specify feedback for financial post and approval	designer	B02	PLANNED
+REVIEW-UIREF-069-G34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Specify feedback for refund and destructive action	designer	B02	PLANNED
+REVIEW-UIREF-069-G35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Specify feedback for save and retry	designer	B02	PLANNED
+REVIEW-UIREF-069-G36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Specify feedback for notification read and snooze	designer	B02	PLANNED
+REVIEW-UIREF-069-G37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Specify feedback for search and filter	designer	B02	PLANNED
+REVIEW-UIREF-069-G38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Specify feedback for keyboard and QR scan	designer	B02	PLANNED
+REVIEW-UIREF-069-G39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Specify feedback for permission outcome	designer	B02	PLANNED
+REVIEW-UIREF-069-G40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Specify feedback for sync status and export	designer	B02	PLANNED
+REVIEW-UIREF-069-G41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Show success only after actual effect	designer	B02	PLANNED
+REVIEW-UIREF-069-G42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Avoid flashing, parallax, and continuous animation	designer	B02	PLANNED
+REVIEW-UIREF-069-G43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Make success, selection, and warning haptics optional	designer	B02	PLANNED
+REVIEW-UIREF-069-G44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Avoid haptic on every keystroke	designer	B02	PLANNED
+REVIEW-UIREF-069-G45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Announce screen-reader updates once	designer	B02	PLANNED
+REVIEW-UIREF-069-G46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Avoid stealing accessibility focus	designer	B02	PLANNED
+REVIEW-UIREF-069-G47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Disable audio by default	designer	B02	PLANNED
+REVIEW-UIREF-069-G48	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Allow user-controlled ticket sound only if appropriate	designer	B02	PLANNED
+REVIEW-UIREF-069-G49	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Keep issue action and errors visible through loading and feedback	designer	B02	PLANNED
+REVIEW-UIREF-069-G50	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Keep interactions interruptible	designer	B02	PLANNED
+REVIEW-UIREF-069-G51	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Keep work off UI thread	designer	B02	PLANNED
+REVIEW-UIREF-069-G52	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:69	Test jank and real-device frame timing	designer	B02	PLANNED
+REVIEW-UIREF-072-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:72	Validate create permission	qa	B43	PLANNED
+REVIEW-UIREF-072-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:72	Default bus, route, and date from context	qa	B43	PLANNED
+REVIEW-UIREF-072-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:72	Save explicit draft where applicable	qa	B43	PLANNED
+REVIEW-UIREF-072-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:72	Prevent repeated create submission	qa	B43	PLANNED
+REVIEW-UIREF-072-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:72	Show required create fields and source	qa	B43	PLANNED
+REVIEW-UIREF-072-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:72	Avoid invented create values	qa	B43	PLANNED
+REVIEW-UIREF-072-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:72	Keep database unchanged on cancel except explicit draft	qa	B43	PLANNED
+REVIEW-UIREF-073-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:73	Populate edit form from current record	qa	B43	PLANNED
+REVIEW-UIREF-073-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:73	Show record revision in edit	qa	B43	PLANNED
+REVIEW-UIREF-073-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:73	Show versioned master change history	qa	B43	PLANNED
+REVIEW-UIREF-073-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:73	Reject stale edit updates	qa	B43	PLANNED
+REVIEW-UIREF-073-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:73	Allow new version where appropriate	qa	B43	PLANNED
+REVIEW-UIREF-073-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:73	Allow future effective date where appropriate	qa	B43	PLANNED
+REVIEW-UIREF-073-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:73	Label final-record action Correct or Reverse instead of Edit	qa	B43	PLANNED
+REVIEW-UIREF-074-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Delete only unused draft or disposable preference	qa	B43	PLANNED
+REVIEW-UIREF-074-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Check dependencies before delete	qa	B43	PLANNED
+REVIEW-UIREF-074-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Identify deleted entity and consequences	qa	B43	PLANNED
+REVIEW-UIREF-074-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Confirm delete	qa	B43	PLANNED
+REVIEW-UIREF-074-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Audit delete where required	qa	B43	PLANNED
+REVIEW-UIREF-074-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Preserve history when archiving master	qa	B43	PLANNED
+REVIEW-UIREF-074-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Exclude archived master from new assignment	qa	B43	PLANNED
+REVIEW-UIREF-074-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Revalidate uniqueness on restore	qa	B43	PLANNED
+REVIEW-UIREF-074-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Revalidate conflicts on restore	qa	B43	PLANNED
+REVIEW-UIREF-074-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Require reason and scope for void or cancellation	qa	B43	PLANNED
+REVIEW-UIREF-074-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Preview bulk destructive action and count	qa	B43	PLANNED
+REVIEW-UIREF-074-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Check permission for bulk destructive action	qa	B43	PLANNED
+REVIEW-UIREF-074-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Report each bulk destructive result	qa	B43	PLANNED
+REVIEW-UIREF-074-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:74	Disallow bulk irreversible posted-money changes by default	qa	B43	PLANNED
+REVIEW-UIREF-075-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Duplicate template into draft with new ID	qa	B43	PLANNED
+REVIEW-UIREF-075-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Remove transaction and serial data from duplicate	qa	B43	PLANNED
+REVIEW-UIREF-075-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Remove history and approval from duplicate	qa	B43	PLANNED
+REVIEW-UIREF-075-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Remove payment state from duplicate	qa	B43	PLANNED
+REVIEW-UIREF-075-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Show copied fields	qa	B43	PLANNED
+REVIEW-UIREF-075-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Limit duplicate to templates or master configuration	qa	B43	PLANNED
+REVIEW-UIREF-075-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Prevent issued ticket duplication	qa	B43	PLANNED
+REVIEW-UIREF-075-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Create new reviewed sale for repeat sale	qa	B43	PLANNED
+REVIEW-UIREF-075-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:75	Prevent reprint from creating new sale	qa	B43	PLANNED
+REVIEW-UIREF-076-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Limit hide, favorite, pin, and reorder to allowed preferences	qa	B43	PLANNED
+REVIEW-UIREF-076-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Provide Manage hidden items	qa	B43	PLANNED
+REVIEW-UIREF-076-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Provide reset defaults	qa	B43	PLANNED
+REVIEW-UIREF-076-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Keep mandatory safety notice visible	qa	B43	PLANNED
+REVIEW-UIREF-076-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Keep mandatory financial notice visible	qa	B43	PLANNED
+REVIEW-UIREF-076-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Keep mandatory compliance notice visible	qa	B43	PLANNED
+REVIEW-UIREF-076-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Keep mandatory conflict notice visible	qa	B43	PLANNED
+REVIEW-UIREF-076-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Provide accessible up and down reorder actions	qa	B43	PLANNED
+REVIEW-UIREF-076-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:76	Persist preference order or master order appropriately	qa	B43	PLANNED
+REVIEW-UIREF-077-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Support reminder date and time triggers	notifications	B35	PLANNED
+REVIEW-UIREF-077-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Support odometer reminder trigger	notifications	B35	PLANNED
+REVIEW-UIREF-077-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Support optional recurrence	notifications	B35	PLANNED
+REVIEW-UIREF-077-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Set reminder lead time	notifications	B35	PLANNED
+REVIEW-UIREF-077-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Set recipient scope	notifications	B35	PLANNED
+REVIEW-UIREF-077-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Set reminder priority	notifications	B35	PLANNED
+REVIEW-UIREF-077-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Toggle reminder enabled state	notifications	B35	PLANNED
+REVIEW-UIREF-077-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Edit reminder as permitted	notifications	B35	PLANNED
+REVIEW-UIREF-077-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Snooze reminder as permitted	notifications	B35	PLANNED
+REVIEW-UIREF-077-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Dismiss reminder as permitted	notifications	B35	PLANNED
+REVIEW-UIREF-077-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Complete reminder as permitted	notifications	B35	PLANNED
+REVIEW-UIREF-077-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Delete reminder as permitted	notifications	B35	PLANNED
+REVIEW-UIREF-077-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Link reminder to source record	notifications	B35	PLANNED
+REVIEW-UIREF-077-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Distinguish dismissal from completion	notifications	B35	PLANNED
+REVIEW-UIREF-077-G15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Recompute due after source date change	notifications	B35	PLANNED
+REVIEW-UIREF-077-G16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Prevent snooze from creating false compliance	notifications	B35	PLANNED
+REVIEW-UIREF-077-G17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Keep notification permission optional	notifications	B35	PLANNED
+REVIEW-UIREF-077-G18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Keep in-app inbox available	notifications	B35	PLANNED
+REVIEW-UIREF-077-G19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:77	Explain OS delivery limits while device off or force-stopped	notifications	B35	PLANNED
+REVIEW-UIREF-078-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Use indexed local search	qa	B43	PLANNED
+REVIEW-UIREF-078-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Trim search query	qa	B43	PLANNED
+REVIEW-UIREF-078-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Match case-insensitively	qa	B43	PLANNED
+REVIEW-UIREF-078-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Use Hindi and English aliases where relevant	qa	B43	PLANNED
+REVIEW-UIREF-078-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Filter by date	qa	B43	PLANNED
+REVIEW-UIREF-078-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Filter by bus	qa	B43	PLANNED
+REVIEW-UIREF-078-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Filter by route	qa	B43	PLANNED
+REVIEW-UIREF-078-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Filter by status	qa	B43	PLANNED
+REVIEW-UIREF-078-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Show applied filter state in chips	qa	B43	PLANNED
+REVIEW-UIREF-078-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Reset filters to default	qa	B43	PLANNED
+REVIEW-UIREF-078-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Use stable sort tie-breaker	qa	B43	PLANNED
+REVIEW-UIREF-078-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Offer clear filters on no results	qa	B43	PLANNED
+REVIEW-UIREF-078-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Preserve selection during pagination	qa	B43	PLANNED
+REVIEW-UIREF-078-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Preserve position and scope during pagination	qa	B43	PLANNED
+REVIEW-UIREF-078-G15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Show bulk selection count	qa	B43	PLANNED
+REVIEW-UIREF-078-G16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:78	Explain clearing selection on scope change	qa	B43	PLANNED
+REVIEW-UIREF-079-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Check permission and scope before share, export, or print	qa	B43	PLANNED
+REVIEW-UIREF-079-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Preview output	qa	B43	PLANNED
+REVIEW-UIREF-079-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Show output format and fields	qa	B43	PLANNED
+REVIEW-UIREF-079-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Summarize date and filter range	qa	B43	PLANNED
+REVIEW-UIREF-079-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Show output filename	qa	B43	PLANNED
+REVIEW-UIREF-079-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Show progress and success or failure	qa	B43	PLANNED
+REVIEW-UIREF-079-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Allow cancellation where possible	qa	B43	PLANNED
+REVIEW-UIREF-079-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Use Android Sharesheet	qa	B43	PLANNED
+REVIEW-UIREF-079-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Use private temporary files	qa	B43	PLANNED
+REVIEW-UIREF-079-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Redact sensitive output by default	qa	B43	PLANNED
+REVIEW-UIREF-079-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Require available recipient app to share	qa	B43	PLANNED
+REVIEW-UIREF-079-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Explain that sending may require internet	qa	B43	PLANNED
+REVIEW-UIREF-079-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Keep export from changing balances	qa	B43	PLANNED
+REVIEW-UIREF-079-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Mark reprint COPY	qa	B43	PLANNED
+REVIEW-UIREF-079-G15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Log reprint attempt	qa	B43	PLANNED
+REVIEW-UIREF-079-G16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:79	Prevent printer failure from issuing second ticket	qa	B43	PLANNED
+REVIEW-UIREF-080-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:80	Reload local data immediately	qa	B43	PLANNED
+REVIEW-UIREF-080-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:80	Avoid fake network spinner on local refresh	qa	B43	PLANNED
+REVIEW-UIREF-080-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:80	Reuse idempotency token when retrying committed request	qa	B43	PLANNED
+REVIEW-UIREF-080-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:80	Distinguish pending, failed, and unknown outcome	qa	B43	PLANNED
+REVIEW-UIREF-080-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:80	Show next safe action for uncertain outcome	qa	B43	PLANNED
+REVIEW-UIREF-080-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:80	Hide cloud sync control until enabled	qa	B43	PLANNED
+REVIEW-UIREF-081-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:81	Show actor, scope, amount, and reason for approval action	qa	B43	PLANNED
+REVIEW-UIREF-081-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:81	Check approval, rejection, lock, and unlock permissions	qa	B43	PLANNED
+REVIEW-UIREF-081-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:81	Show approval history	qa	B43	PLANNED
+REVIEW-UIREF-081-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:81	Make approval state change atomic	qa	B43	PLANNED
+REVIEW-UIREF-081-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:81	Block deep-link permission bypass	qa	B43	PLANNED
+REVIEW-UIREF-081-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:81	Return rejection to explicit state with reason	qa	B43	PLANNED
+REVIEW-UIREF-081-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:81	Limit reopening to allowed lifecycle transitions	qa	B43	PLANNED
+REVIEW-UIREF-082-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Show payment amount and allocation	finance	B43	PLANNED
+REVIEW-UIREF-082-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Show remaining due	finance	B43	PLANNED
+REVIEW-UIREF-082-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Show payment method	finance	B43	PLANNED
+REVIEW-UIREF-082-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Show confirmation evidence	finance	B43	PLANNED
+REVIEW-UIREF-082-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Distinguish pending from confirmed payment	finance	B43	PLANNED
+REVIEW-UIREF-082-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Link payment or refund to source record	finance	B43	PLANNED
+REVIEW-UIREF-082-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Limit refund to eligible original amount	finance	B43	PLANNED
+REVIEW-UIREF-082-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Confirm actual refund disbursement separately	finance	B43	PLANNED
+REVIEW-UIREF-082-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Support partial refund requests	finance	B43	PLANNED
+REVIEW-UIREF-082-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Handle repeated refund requests	finance	B43	PLANNED
+REVIEW-UIREF-082-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Do not claim paid from QR	finance	B43	PLANNED
+REVIEW-UIREF-082-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:82	Do not claim paid from screenshot	finance	B43	PLANNED
+REVIEW-UIREF-085-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Map each blueprint phase to original development phases	architect	B00	PLANNED
+REVIEW-UIREF-085-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Expand named screens into individual screen contracts	architect	B00	PLANNED
+REVIEW-UIREF-085-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Cover each action, field, and status in screen contract	architect	B00	PLANNED
+REVIEW-UIREF-085-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Cover each permission, animation, and negative test	architect	B00	PLANNED
+REVIEW-UIREF-085-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Treat screen descriptions as minimum scope	architect	B00	PLANNED
+REVIEW-UIREF-085-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Read corresponding original phase verbatim	architect	B00	PLANNED
+REVIEW-UIREF-085-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Add missing screens and actions from original	architect	B00	PLANNED
+REVIEW-UIREF-085-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Review blueprint artifacts at each gate	architect	B00	PLANNED
+REVIEW-UIREF-085-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Avoid claiming blueprint review proves app function	architect	B00	PLANNED
+REVIEW-UIREF-085-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Preserve consistent components	architect	B00	PLANNED
+REVIEW-UIREF-085-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Preserve canonical navigation	architect	B00	PLANNED
+REVIEW-UIREF-085-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Keep disabled optional module screens out of live app	architect	B00	PLANNED
+REVIEW-UIREF-085-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:85	Specify gated layout for future optional module activation	architect	B00	PLANNED
+REVIEW-UIREF-088-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Inventory repository and existing modules	architect	B00	PLANNED
+REVIEW-UIREF-088-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Inventory original phase requirements	architect	B00	PLANNED
+REVIEW-UIREF-088-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Inventory existing navigation	architect	B00	PLANNED
+REVIEW-UIREF-088-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Record owner constraints	architect	B00	PLANNED
+REVIEW-UIREF-088-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Create requirement IDs	architect	B00	PLANNED
+REVIEW-UIREF-088-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Create role matrix	architect	B00	PLANNED
+REVIEW-UIREF-088-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Distinguish walk-up stage fare from reserved intercity service	architect	B00	PLANNED
+REVIEW-UIREF-088-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Distinguish cash from manually verified UPI	architect	B00	PLANNED
+REVIEW-UIREF-088-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Distinguish one writer per trip from independent devices	architect	B00	PLANNED
+REVIEW-UIREF-088-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Distinguish one company from future tenants	architect	B00	PLANNED
+REVIEW-UIREF-088-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Record optional modules and defaults	architect	B00	PLANNED
+REVIEW-UIREF-088-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Justify any scope reduction	architect	B00	PLANNED
+REVIEW-UIREF-088-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Estimate screen count	architect	B00	PLANNED
+REVIEW-UIREF-088-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Map every original phase	architect	B00	PLANNED
+REVIEW-UIREF-088-G15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Assign owner and planned destination to each requirement	architect	B00	PLANNED
+REVIEW-UIREF-088-G16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:88	Flag unknown business rules	architect	B00	PLANNED
+REVIEW-UIREF-090-G01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Draw owner navigation tree	designer	B01	PLANNED
+REVIEW-UIREF-090-G02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Draw conductor navigation tree	designer	B01	PLANNED
+REVIEW-UIREF-090-G03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Draw manager navigation tree	designer	B01	PLANNED
+REVIEW-UIREF-090-G04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Draw accountant navigation tree	designer	B01	PLANNED
+REVIEW-UIREF-090-G05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Draw mechanic navigation tree	designer	B01	PLANNED
+REVIEW-UIREF-090-G06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Draw driver navigation tree	designer	B01	PLANNED
+REVIEW-UIREF-090-G07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Draw inspector navigation tree	designer	B01	PLANNED
+REVIEW-UIREF-090-G08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Design phone and tablet navigation	designer	B01	PLANNED
+REVIEW-UIREF-090-G09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define navigation stacks	designer	B01	PLANNED
+REVIEW-UIREF-090-G10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Name tabs and icons exactly	designer	B01	PLANNED
+REVIEW-UIREF-090-G11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define submenus	designer	B01	PLANNED
+REVIEW-UIREF-090-G12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define alternate entry from alerts	designer	B01	PLANNED
+REVIEW-UIREF-090-G13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define alternate entry from search	designer	B01	PLANNED
+REVIEW-UIREF-090-G14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define alternate entry from records	designer	B01	PLANNED
+REVIEW-UIREF-090-G15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define fresh-install app start	designer	B01	PLANNED
+REVIEW-UIREF-090-G16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define locked app start	designer	B01	PLANNED
+REVIEW-UIREF-090-G17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define restored-shift app start	designer	B01	PLANNED
+REVIEW-UIREF-090-G18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define normal-return app start	designer	B01	PLANNED
+REVIEW-UIREF-090-G19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define back stack behavior	designer	B01	PLANNED
+REVIEW-UIREF-090-G20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define app links	designer	B01	PLANNED
+REVIEW-UIREF-090-G21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define tab reselection behavior	designer	B01	PLANNED
+REVIEW-UIREF-090-G22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define unsaved change behavior	designer	B01	PLANNED
+REVIEW-UIREF-090-G23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Define state restoration	designer	B01	PLANNED
+REVIEW-UIREF-090-G24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Ensure each screen reachable through intended role	designer	B01	PLANNED
+REVIEW-UIREF-090-G25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Avoid duplicate root routes	designer	B01	PLANNED
+REVIEW-UIREF-090-G26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:90	Block forbidden links	designer	B01	PLANNED

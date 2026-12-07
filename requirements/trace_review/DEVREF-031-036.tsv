@@ -1,0 +1,67 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-031-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Report gross revenue as a distinct amount.	accountant	B15;B21	PLANNED
+DEVATOM-031-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Distinguish discounts from gross revenue in financial reporting.	accountant	B15;B21	PLANNED
+DEVATOM-031-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Distinguish refunds from gross revenue in financial reporting.	accountant	B13;B15	PLANNED
+DEVATOM-031-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Track tax liability separately from revenue.	accountant	B15;B21	PLANNED
+DEVATOM-031-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Track cash collected separately from revenue.	accountant	B18	PLANNED
+DEVATOM-031-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Distinguish deposits from cash collected.	accountant	B18	PLANNED
+DEVATOM-031-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Identify expenses separately from other financial amounts.	accountant	B17	PLANNED
+DEVATOM-031-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Distinguish loan principal from other financial amounts.	accountant	B29	PLANNED
+DEVATOM-031-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Distinguish interest from loan principal.	accountant	B29	PLANNED
+DEVATOM-031-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Identify outstanding credit separately from collected amounts.	accountant	B20	PLANNED
+DEVATOM-031-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Prevent duplicate accounting when a ticket generates a linked ledger entry.	developer;accountant	B10;B15	PLANNED
+DEVATOM-031-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Prevent duplicate accounting when a fuel record generates a linked ledger entry.	developer;accountant	B22;B15	PLANNED
+DEVATOM-031-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Prevent duplicate accounting when payroll generates a linked ledger entry.	developer;accountant	B28;B15	PLANNED
+DEVATOM-031-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Prevent duplicate accounting when workshop activity generates a linked ledger entry.	developer;accountant	B24;B15	PLANNED
+DEVATOM-031-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Prevent duplicate accounting when a settlement generates a linked ledger entry.	developer;accountant	B18;B15	PLANNED
+DEVATOM-031-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Distinguish cash-basis reporting from accrued reporting if the respective views are implemented.	accountant	B21	PLANNED
+DEVATOM-031-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:31	Label estimated profit so that it cannot be mistaken for audited net profit.	accountant	B21	PLANNED
+DEVATOM-032-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Keep the application responsive during user interaction.	developer	B41	PLANNED
+DEVATOM-032-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Move I/O work to background execution.	developer	B41	PLANNED
+DEVATOM-032-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Page large lists.	developer	B41	PLANNED
+DEVATOM-032-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Use indexed database queries.	developer	B41	PLANNED
+DEVATOM-032-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Keep full-table loads out of the UI.	developer	B41	PLANNED
+DEVATOM-032-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Keep printer I/O off the main thread.	developer	B12	PLANNED
+DEVATOM-032-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Keep network I/O off the main thread.	developer	B40;B41	PLANNED
+DEVATOM-032-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Keep database I/O off the main thread.	developer	B41	PLANNED
+DEVATOM-032-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Measure actual performance against the stated targets.	qa	B41	PLANNED
+DEVATOM-032-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:32	Identify unmeasured targets as goals when reporting performance.	qa	B41;B44	PLANNED
+DEVATOM-033-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Use stable record identifiers in the cloud-ready design.	developer	B40	PLANNED
+DEVATOM-033-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Scope records to their organization in the cloud-ready design.	developer	B40	PLANNED
+DEVATOM-033-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Include record revision metadata in the cloud-ready design.	developer	B40	PLANNED
+DEVATOM-033-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Represent deletions with tombstones in the cloud-ready design.	developer	B40	PLANNED
+DEVATOM-033-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Give each outbox event an identifier.	developer	B40	PLANNED
+DEVATOM-033-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Define conflict resolution by entity type.	developer	B40	PLANNED
+DEVATOM-033-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Design future API operations to be idempotent.	developer	B40	PLANNED
+DEVATOM-033-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Use local data as the source of truth for the UI.	developer	B40	PLANNED
+DEVATOM-033-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Prohibit last-write-wins conflict resolution for money records.	developer;accountant	B15;B40	PLANNED
+DEVATOM-033-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Prohibit last-write-wins conflict resolution for seat reservations.	developer	B30;B40	PLANNED
+DEVATOM-033-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Retain traceability for acknowledged events.	developer	B40	PLANNED
+DEVATOM-033-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Keep migration to a future backend optional.	owner;developer	B40	PLANNED
+DEVATOM-033-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:33	Keep core operations available without an internet connection.	developer	B40	PLANNED
+DEVATOM-034-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	List files changed at the end of each phase.	developer	B44	PLANNED
+DEVATOM-034-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Record the build command used at each phase checkpoint.	developer	B44	PLANNED
+DEVATOM-034-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Record the actual build outcome at each phase checkpoint.	developer	B44	PLANNED
+DEVATOM-034-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Record which tests passed at each phase checkpoint.	qa	B44	PLANNED
+DEVATOM-034-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Record which tests failed at each phase checkpoint.	qa	B44	PLANNED
+DEVATOM-034-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Record which tests were not run at each phase checkpoint.	qa	B44	PLANNED
+DEVATOM-034-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	List known limitations at each phase checkpoint.	developer	B44	PLANNED
+DEVATOM-034-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	List required device checks at each phase checkpoint.	qa	B44	PLANNED
+DEVATOM-034-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Identify the next phase at each phase checkpoint.	developer	B44	PLANNED
+DEVATOM-034-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Record the actual commit ID for the phase when available.	developer	B44	PLANNED
+DEVATOM-034-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Report token counts only when a factual basis exists.	developer	B44	PLANNED
+DEVATOM-034-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Report only genuine test evidence.	qa	B44	PLANNED
+DEVATOM-034-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:34	Keep progress reports concise to conserve tokens.	developer	B44	PLANNED
+DEVATOM-035-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Require passing results for all core gates before completion.	qa	B44	PLANNED
+DEVATOM-035-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Require the final feature trace before completion.	developer	B44	PLANNED
+DEVATOM-035-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Require a release APK before completion.	developer	B44	PLANNED
+DEVATOM-035-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Require release documentation before completion.	developer	B44	PLANNED
+DEVATOM-035-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Require a successful clean-installation test before completion.	qa	B44	PLANNED
+DEVATOM-035-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Require a successful upgrade test before completion.	qa	B44	PLANNED
+DEVATOM-035-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Require a successful restore test before completion.	qa	B37;B44	PLANNED
+DEVATOM-035-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Report emulator checks separately from tests run on real hardware.	qa	B44	PLANNED
+DEVATOM-035-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Flag release acceptance as pending when a physical printer is unavailable.	qa	B12;B44	PLANNED
+DEVATOM-035-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Flag release acceptance as pending when a physical phone is unavailable.	qa	B44	PLANNED
+DEVATOM-035-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Provide a human verification script for printer checks when a physical printer is unavailable.	qa	B12;B44	PLANNED
+DEVATOM-035-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Provide a human verification script for phone checks when a physical phone is unavailable.	qa	B44	PLANNED
+DEVATOM-035-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:35	Avoid promising that the released software is entirely bug-free.	developer	B44	PLANNED

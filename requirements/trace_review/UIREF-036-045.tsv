@@ -1,0 +1,94 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-036-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Create 08_STATE_MACHINES.md.	UI architect	B43	PLANNED
+REVIEW-UIREF-036-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Document all entity lifecycles.	UI architect	B43	PLANNED
+REVIEW-UIREF-036-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Document valid transitions for entity lifecycles.	UI architect	B43	PLANNED
+REVIEW-UIREF-036-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Document transition guards.	UI architect	B43	PLANNED
+REVIEW-UIREF-036-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Document transition permissions.	UI architect	B43	PLANNED
+REVIEW-UIREF-036-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Document atomic changes associated with transitions.	UI architect	B43	PLANNED
+REVIEW-UIREF-036-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Document illegal transitions.	UI architect	B43	PLANNED
+REVIEW-UIREF-036-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Document race handling.	UI architect	B43	PLANNED
+REVIEW-UIREF-036-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:36	Document status presentation.	UI architect	B43	PLANNED
+REVIEW-UIREF-037-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Create 09_MOTION_AND_FEEDBACK.md.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Maintain a motion and haptic registry.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Record each feedback trigger.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Record each feedback duration.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Record each feedback easing.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Record each feedback behavior.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Record each reduced-motion behavior.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Record each feedback priority.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Record testing for each feedback item.	UI designer	B02	PLANNED
+REVIEW-UIREF-037-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:37	Include all action categories in the registry, not only navigation.	UI designer	B02	PLANNED
+REVIEW-UIREF-038-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Create 10_REMINDERS_AND_NOTIFICATIONS.md.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document alert types.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document due calculations.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document recurrence.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document channels.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document reminder and notification actions.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document scheduling.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document limitations.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document permissions.	UI architect	B35	PLANNED
+REVIEW-UIREF-038-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:38	Document offline behavior.	UI architect	B35	PLANNED
+REVIEW-UIREF-039-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Create 11_REPORTS_AND_ACCOUNTING_UX.md.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document KPI definitions.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document accounting and report formulas.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document source tables.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document report filters.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document report drill-down.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document report period grouping.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document report exports.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document report assumptions.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document report reconciliation.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-039-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:39	Document report confidentiality.	financial UX designer	B21	PLANNED
+REVIEW-UIREF-040-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:40	Create 12_TICKETING_PRINTING_UX.md.	ticketing UX designer	B10	PLANNED
+REVIEW-UIREF-040-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:40	Document the conductor task flow.	ticketing UX designer	B10	PLANNED
+REVIEW-UIREF-040-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:40	Document ticket templates.	ticketing UX designer	B10	PLANNED
+REVIEW-UIREF-040-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:40	Document ticket QR behavior.	ticketing UX designer	B10	PLANNED
+REVIEW-UIREF-040-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:40	Document printer profiles.	ticketing UX designer	B10	PLANNED
+REVIEW-UIREF-040-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:40	Document printer error states.	ticketing UX designer	B10	PLANNED
+REVIEW-UIREF-040-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:40	Document printer retry states.	ticketing UX designer	B10	PLANNED
+REVIEW-UIREF-040-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:40	Document printer reprint states.	ticketing UX designer	B10	PLANNED
+REVIEW-UIREF-041-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Create 13_ACCESSIBILITY_LOCALIZATION.md.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-041-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Document the English string inventory.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-041-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Document the Hindi string inventory.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-041-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Document font tests.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-041-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Document layout tests.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-041-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Document screen-reader flows.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-041-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Document large-text checks.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-041-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Document motion accessibility checks.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-041-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:41	Document contrast checks.	accessibility and localization reviewer	B41	PLANNED
+REVIEW-UIREF-042-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:42	Create 14_OFFLINE_CLOUD_BOUNDARIES.md.	offline architecture reviewer	B40	PLANNED
+REVIEW-UIREF-042-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:42	Document data-state labels.	offline architecture reviewer	B40	PLANNED
+REVIEW-UIREF-042-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:42	Document import and export boundaries.	offline architecture reviewer	B40	PLANNED
+REVIEW-UIREF-042-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:42	Document queue concepts.	offline architecture reviewer	B40	PLANNED
+REVIEW-UIREF-042-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:42	Document conflict concepts.	offline architecture reviewer	B40	PLANNED
+REVIEW-UIREF-042-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:42	Document future navigation controlled by feature flags.	offline architecture reviewer	B40	PLANNED
+REVIEW-UIREF-043-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:43	Create 15_USER_JOURNEYS.md.	UI architect	B42	PLANNED
+REVIEW-UIREF-043-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:43	Document complete end-to-end happy-path walkthroughs.	UI architect	B42	PLANNED
+REVIEW-UIREF-043-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:43	Document complete end-to-end failure walkthroughs.	UI architect	B42	PLANNED
+REVIEW-UIREF-043-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:43	Document every click in user journeys.	UI architect	B42	PLANNED
+REVIEW-UIREF-043-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:43	Document every outcome in user journeys.	UI architect	B42	PLANNED
+REVIEW-UIREF-044-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Create 16_QA_MATRIX.csv.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include test ID in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include requirement/action/state in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include role in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include prerequisites in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include steps in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include expected UI in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include expected data in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include negative tests in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include offline coverage in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include accessibility coverage in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include device in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include evidence in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-044-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:44	Include result in QA matrix.	QA lead	B43	PLANNED
+REVIEW-UIREF-045-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Create 17_WIREFRAMES.md.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Create the wireframes/ directory.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Provide annotated low-fidelity phone portrait diagrams.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Provide annotated low-fidelity tablet landscape diagrams.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Provide annotated low-fidelity diagrams for accessible text scale.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Provide actual static SVG or HTML prototypes when tools permit.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Clearly label prototypes as designs.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Use local assets for prototypes.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Separate reusable templates.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Separate unique screen variants.	UI designer	B42	PLANNED
+REVIEW-UIREF-045-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:45	Do not substitute screenshots for behavior specifications.	UI designer	B42	PLANNED

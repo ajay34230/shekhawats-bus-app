@@ -1,0 +1,96 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-006-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Provide an installable Android application.	developer	B44	PLANNED
+DEVATOM-006-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Design the application for a small private bus operator in India.	owner	B00	PLANNED
+DEVATOM-006-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Deliver a production-oriented application; release readiness requires all final gates.	developer	B44	PLANNED
+DEVATOM-006-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Enable the owner to run the business without internet, subject to documented offline acceptance.	owner	B42;B44	PLANNED
+DEVATOM-006-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Let the owner record passengers.	owner	B14	PLANNED
+DEVATOM-006-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Let the owner issue a digital ticket.	owner	B11	PLANNED
+DEVATOM-006-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Let the owner issue a physical ticket.	owner	B12	PLANNED
+DEVATOM-006-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Let the owner configure fares by route.	owner	B07	PLANNED
+DEVATOM-006-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Let the owner configure fares by stage.	owner	B07	PLANNED
+DEVATOM-006-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Let the owner monitor income.	owner	B16	PLANNED
+DEVATOM-006-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Let the owner monitor expenses.	owner	B17	PLANNED
+DEVATOM-006-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Show the owner profitability per trip.	owner	B21	PLANNED
+DEVATOM-006-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Show the owner profitability per route.	owner	B21	PLANNED
+DEVATOM-006-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Show the owner profitability per bus.	owner	B21	PLANNED
+DEVATOM-006-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Provide an integration boundary for an optional future cloud backend.	developer	B40	PLANNED
+DEVATOM-006-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Preserve the domain model when connecting a future backend.	developer	B40	PLANNED
+DEVATOM-006-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Preserve the user interface when connecting a future backend.	developer	B40	PLANNED
+DEVATOM-006-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Preserve existing data when connecting a future backend.	developer	B40	PLANNED
+DEVATOM-006-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:6	Do not deliver merely a prototype or a dashboard with dummy buttons.	developer	B43	PLANNED
+DEVATOM-009-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Use BusFleet Pro as the working title.	owner	B00	PLANNED
+DEVATOM-009-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the operator's brand.	owner	B36	PLANNED
+DEVATOM-009-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the operator's logo.	owner	B36	PLANNED
+DEVATOM-009-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the receipt footer.	owner	B36	PLANNED
+DEVATOM-009-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the business address.	owner	B03	PLANNED
+DEVATOM-009-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the business phone number.	owner	B03	PLANNED
+DEVATOM-009-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the currency.	owner	B36	PLANNED
+DEVATOM-009-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the language.	owner	B36	PLANNED
+DEVATOM-009-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of financial settings.	owner	B36	PLANNED
+DEVATOM-009-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Use India as the initial country.	owner	B03	PLANNED
+DEVATOM-009-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Use INR as the initial currency.	owner	B03	PLANNED
+DEVATOM-009-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Use Asia/Kolkata as the initial time zone.	owner	B03	PLANNED
+DEVATOM-009-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Include English among the initial language choices.	owner	B03	PLANNED
+DEVATOM-009-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Include Hindi among the initial language choices.	owner	B03	PLANNED
+DEVATOM-009-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the financial year. The operator's year start is unresolved (Q-07).	owner	B36	PLANNED
+DEVATOM-009-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Allow configuration of the business-day cutoff. The operator's cutoff is unresolved (Q-07).	owner	B36	PLANNED
+DEVATOM-009-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Verify local tax requirements before deployment. The operator's applicable tax rules are unresolved (Q-01).	owner;competent adviser	B36;B44	PLANNED
+DEVATOM-009-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Verify local permit requirements before deployment. Applicable permit rules are unresolved (Q-12).	owner;competent adviser	B29;B44	PLANNED
+DEVATOM-009-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Verify locally applicable fare rules with the owner and competent advisers before deployment; operator-specific fare structure is separately tracked by Q-02.	owner;competent adviser	B07;B44	PLANNED
+DEVATOM-009-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Verify local passenger-data requirements before deployment. The required passenger fields remain undetermined.	owner;competent adviser	B38;B44	PLANNED
+DEVATOM-009-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Keep the GST rate configurable without a hard-coded rate (Q-01).	owner	B36	PLANNED
+DEVATOM-009-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:9	Make no claim of legal compliance.	owner	B44	PLANNED
+DEVATOM-010-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Support Android phones as an initial device target.	developer	B41	PLANNED
+DEVATOM-010-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Support Android tablets as an initial device target.	developer	B41	PLANNED
+DEVATOM-010-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Build the application natively for Android.	developer	B44	PLANNED
+DEVATOM-010-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Use Kotlin for the native Android application.	developer	B44	PLANNED
+DEVATOM-010-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Use Jetpack Compose for the native interface.	developer	B02	PLANNED
+DEVATOM-010-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Allow only one authoritative ticket-issuing device for each trip in the initial release.	owner;conductor	B09	PLANNED
+DEVATOM-010-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Allow the owner's phone to serve as the trip's authoritative ticket device.	owner	B09	PLANNED
+DEVATOM-010-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Support multiple buses on one device.	owner	B05	PLANNED
+DEVATOM-010-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Do not assume independent offline devices share live data while disconnected.	developer	B40	PLANNED
+DEVATOM-010-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Explicitly assign the ticket device for each trip.	owner	B08;B09	PLANNED
+DEVATOM-010-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Provide explicit data import for records from other devices.	owner	B37	PLANNED
+DEVATOM-010-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Plan synchronization between devices as future functionality.	developer	B40	PLANNED
+DEVATOM-010-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Never promise live remote tracking while disconnected.	owner	B40	PLANNED
+DEVATOM-010-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:10	Never promise centralized live data while disconnected.	owner	B40	PLANNED
+DEVATOM-011-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Execute development stages A through E in their specified order, subject to the optional deployment gate.	developer	B44	PLANNED
+DEVATOM-011-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Schedule the application foundation in Stage A (D00–D16).	developer	B00;B44	PLANNED
+DEVATOM-011-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Deliver working ticketing within Stage A (D00–D16).	developer	B00;B44	PLANNED
+DEVATOM-011-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Schedule finance functionality in Stage B (D17–D31).	developer	B00;B44	PLANNED
+DEVATOM-011-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Schedule fleet functionality in Stage B (D17–D31).	developer	B00;B44	PLANNED
+DEVATOM-011-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Schedule advanced operations in Stage C (D32–D40).	developer	B00;B44	PLANNED
+DEVATOM-011-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Schedule the owner experience in Stage C (D32–D40).	developer	B00;B44	PLANNED
+DEVATOM-011-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Schedule reliability work in Stage D (D41–D46).	developer	B00;B44	PLANNED
+DEVATOM-011-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Plan Stage D for reliability and release work; D46 is a candidate and final release requires D47–D48 and final acceptance gates.	developer	B00;B44	PLANNED
+DEVATOM-011-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Schedule cloud-ready contracts in Stage E (D47–D48 under the controller).	developer	B40	PLANNED
+DEVATOM-011-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Keep Stage E deployment separate and optional (D49–D52 are locked pending explicit authorization).	owner;developer	B40	PLANNED
+DEVATOM-011-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Exclude cloud deployment from the initial release unless explicitly approved by the owner.	owner	B40	PLANNED
+DEVATOM-011-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Exclude external providers from the initial release unless explicitly approved by the owner.	owner	B40	PLANNED
+DEVATOM-011-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Exclude paid services from the initial release unless explicitly approved by the owner.	owner	B40	PLANNED
+DEVATOM-011-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:11	Start cloud architecture preparation in D02, before Stage E.	developer	B00;B40	PLANNED
+DEVATOM-012-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Gate the reserved-seat module with a feature flag.	owner;developer	B30;B36	PLANNED
+DEVATOM-012-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Gate the parcel module with a feature flag.	owner;developer	B32;B36	PLANNED
+DEVATOM-012-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Gate the payroll module with a feature flag.	owner;developer	B28;B36	PLANNED
+DEVATOM-012-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Gate the depot module with a feature flag.	owner;developer	B33;B36	PLANNED
+DEVATOM-012-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Gate the GST module with a feature flag.	owner;developer	B36	PLANNED
+DEVATOM-012-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Gate the tracking module with a feature flag.	owner;developer	B36;B40	PLANNED
+DEVATOM-012-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Apply feature flags to other comparable optional modules.	owner;developer	B36	PLANNED
+DEVATOM-012-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Keep the core application simple for a small operator.	owner	B01	PLANNED
+DEVATOM-012-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Require working functionality for every enabled feature.	developer	B43	PLANNED
+DEVATOM-012-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Keep deferred advanced functionality clearly disabled; obtain required owner approval for deferral.	owner;developer	B36	PLANNED
+DEVATOM-012-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:12	Document each owner-approved deferral of advanced functionality.	owner;developer	B44	PLANNED
+DEVATOM-013-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Support passenger fares on local stage-carriage routes.	owner;conductor	B07;B10	PLANNED
+DEVATOM-013-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Support passenger fares on intercity routes.	owner;conductor	B07;B10	PLANNED
+DEVATOM-013-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Include optional named reservations in the initial scope.	owner	B30	PLANNED
+DEVATOM-013-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Allow the schema to represent multiple buses.	developer	B05	PLANNED
+DEVATOM-013-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Allow the schema to represent multiple operators. Multi-company operation in the interface remains an open policy (Q-14).	developer	B40	PLANNED
+DEVATOM-013-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Support offline user management.	owner	B03	PLANNED
+DEVATOM-013-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Support offline ticketing.	owner;conductor	B10	PLANNED
+DEVATOM-013-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Support offline financial entries.	owner;accountant	B15	PLANNED
+DEVATOM-013-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Support offline maintenance work.	owner;mechanic	B23;B24	PLANNED
+DEVATOM-013-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Support offline backup.	owner	B37	PLANNED
+DEVATOM-013-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Omit the passenger name for an ordinary anonymous walk-up fare unless a genuine collection requirement is established.	owner;conductor	B10;B38	PLANNED
+DEVATOM-013-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Omit the passenger phone number for an ordinary anonymous walk-up fare unless a genuine collection requirement is established.	owner;conductor	B10;B38	PLANNED
+DEVATOM-013-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Exclude a passenger-facing application from the offline release.	owner	B00;B40	PLANNED
+DEVATOM-013-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:13	Exclude a payment gateway from the offline release.	owner	B19;B40	PLANNED

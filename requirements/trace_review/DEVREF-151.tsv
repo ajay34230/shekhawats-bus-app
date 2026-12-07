@@ -1,0 +1,49 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-151-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model a lost phone	security architect	B38/D42	PLANNED
+DEVATOM-151-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model shared PINs	security architect	B38/D42	PLANNED
+DEVATOM-151-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model rooted devices	security architect	B38/D42	PLANNED
+DEVATOM-151-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model offline device-clock changes	security architect	B38/D42	PLANNED
+DEVATOM-151-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model exported PDFs	security architect	B38/D42	PLANNED
+DEVATOM-151-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model restored backups	security architect	B38/D42	PLANNED
+DEVATOM-151-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model unauthorized staff	security architect	B38/D42	PLANNED
+DEVATOM-151-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model replayed QR codes	security architect	B38/D42	PLANNED
+DEVATOM-151-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model tampered app binaries	security architect	B38/D42	PLANNED
+DEVATOM-151-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Threat-model future APIs	security architect	B38/D42	PLANNED
+DEVATOM-151-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Enforce authorization checks in use cases	security engineer	B38/D42	PLANNED
+DEVATOM-151-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Enforce authorization checks in data access	security engineer	B38/D42	PLANNED
+DEVATOM-151-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Encrypt sensitive data at rest where needed	security engineer	B38/D42	PLANNED
+DEVATOM-151-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Evaluate supported SQLCipher or equivalent for sensitive data where needed	security engineer	B38/D42	PLANNED
+DEVATOM-151-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Document limitations of selected data-at-rest encryption	security engineer	B38/D42	PLANNED
+DEVATOM-151-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Use Android Keystore for applicable cryptographic key storage	security engineer	B38/D42	PLANNED
+DEVATOM-151-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Use an appropriate key derivation function for passwords or PINs	security engineer	B38/D42	PLANNED
+DEVATOM-151-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Share files securely	security engineer	B38/D42	PLANNED
+DEVATOM-151-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Exclude appropriate data from automatic backups	security engineer	B38/D42	PLANNED
+DEVATOM-151-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Redact sensitive information from logs	security engineer	B38/D42	PLANNED
+DEVATOM-151-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Provide session locking	security engineer	B38/D42	PLANNED
+DEVATOM-151-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Do not embed hardcoded cryptographic keys	security engineer	B38/D42	PLANNED
+DEVATOM-151-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Do not expose debug endpoints	security engineer	B38/D42	PLANNED
+DEVATOM-151-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Record actor in each audit event	security engineer	B38/D42	PLANNED
+DEVATOM-151-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Record device in each audit event	security engineer	B38/D42	PLANNED
+DEVATOM-151-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Record time in each audit event	security engineer	B38/D42	PLANNED
+DEVATOM-151-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Record business date in each audit event	security engineer	B38/D42	PLANNED
+DEVATOM-151-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Record action in each audit event	security engineer	B38/D42	PLANNED
+DEVATOM-151-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Record affected entity in each audit event	security engineer	B38/D42	PLANNED
+DEVATOM-151-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Record appropriately redacted before-and-after changes in each audit event	security engineer	B38/D42	PLANNED
+DEVATOM-151-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Record reason in each audit event	security engineer	B38/D42	PLANNED
+DEVATOM-151-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Make audit records append-only by application design	security engineer	B38/D42	PLANNED
+DEVATOM-151-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Restrict audit export to authorized users	security engineer	B38/D42	PLANNED
+DEVATOM-151-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Use audit hash chaining only if designed correctly	security engineer	B38/D42	PLANNED
+DEVATOM-151-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Do not claim audit hash chaining proves integrity against local administrator or root	security engineer	B38/D42	PLANNED
+DEVATOM-151-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Minimize personal data collected and retained	privacy owner	B38/D42	PLANNED
+DEVATOM-151-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Define the purpose of personal-data processing	privacy owner	B38/D42	PLANNED
+DEVATOM-151-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Define personal-data retention policy	privacy owner	B38/D42	PLANNED
+DEVATOM-151-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Define deletion and anonymization policy while preserving required financial records	privacy owner	B38/D42	PLANNED
+DEVATOM-151-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Provide a privacy notice	privacy owner	B38/D42	PLANNED
+DEVATOM-151-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Review applicable India DPDP requirements with the qualified owner or adviser before deployment	owner/adviser	B38/D42	PLANNED
+DEVATOM-151-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Review applicable transport rules with the qualified owner or adviser before deployment	owner/adviser	B38/D42	PLANNED
+DEVATOM-151-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Complete an OWASP MASVS checklist supported by evidence	security reviewer	B38/D42	PLANNED
+DEVATOM-151-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Verify unauthorized users cannot read protected data	security reviewer	B38/D42	PLANNED
+DEVATOM-151-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Verify unauthorized users cannot change protected data	security reviewer	B38/D42	PLANNED
+DEVATOM-151-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Verify unauthorized users cannot export protected data	security reviewer	B38/D42	PLANNED
+DEVATOM-151-47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Review dependencies for security findings	security reviewer	B38/D42	PLANNED
+DEVATOM-151-48	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:151	Remediate serious dependency findings	security engineer	B38/D42	PLANNED
