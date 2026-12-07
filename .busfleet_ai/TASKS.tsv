@@ -154,19 +154,3 @@ B26	B26-13	docs/busfleet/B26-TYRES-BATTERIES.md	B26-09	B26 cost per km	Asset cos
 B26	B26-14	docs/busfleet/B26-TYRES-BATTERIES.md	B26-06	B26 history and export	Asset history export honours the catalog filters	VERIFIED_SPEC	E-024	
 B26	B26-15	docs/busfleet/B26-TYRES-BATTERIES.md	B26-05	B26 battery install and replacement	Install and replacement with reason and warranty state; tyre flow not reused	VERIFIED_SPEC	E-024	
 B26	B26-16	docs/busfleet/B26-TYRES-BATTERIES.md	B26-07	B26 unique fitment and life metrics	No serial in two positions; per-asset life metrics reconcile with movements	VERIFIED_SPEC	E-024	
-B27	B27-01	docs/busfleet/B27-STAFF-DUTY.md		B27 staff list filters	Filter by role, depot and status and search by name, phone or employee code; next expiry shown	VERIFIED_SPEC	E-026	
-B27	B27-02	docs/busfleet/B27-STAFF-DUTY.md		B27 add/edit staff	Contact, license, expiry, wage basis and optional photo captured; payroll fields role-gated	VERIFIED_SPEC	E-026	
-B27	B27-03	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 archive/restore staff	Archive blocks pickers but keeps history; blocked on open shift or unposted payroll draft	VERIFIED_SPEC	E-026	
-B27	B27-04	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 detail tabs	Overview/Duty/Attendance/Documents/Payroll tabs, each role-gated and hidden not disabled	VERIFIED_SPEC	E-026	
-B27	B27-05	docs/busfleet/B27-STAFF-DUTY.md	B27-01	B27 roster calendar	Shifts by depot and role on a calendar with staff, bus/route and times	VERIFIED_SPEC	E-026	
-B27	B27-06	docs/busfleet/B27-STAFF-DUTY.md	B27-05	B27 assign/swap shifts	Assign and swap record both sides; overlap, double-bus and rest-gap conflicts blocked with clash shown	VERIFIED_SPEC	E-026	
-B27	B27-07	docs/busfleet/B27-STAFF-DUTY.md	B27-05	B27 leave workflow	Request, approve and reject with reasons; approved leave blocks assignment	VERIFIED_SPEC	E-026	
-B27	B27-08	docs/busfleet/B27-STAFF-DUTY.md	B27-06	B27 attendance check-in/out	Time, location and method recorded; missed check-in/out reminders	VERIFIED_SPEC	E-026	
-B27	B27-09	docs/busfleet/B27-STAFF-DUTY.md	B27-08	B27 manual correction	Correction requires reason and records original, corrected, corrector and time	VERIFIED_SPEC	E-026	
-B27	B27-10	docs/busfleet/B27-STAFF-DUTY.md	B27-08	B27 overtime notes	Overtime noted against the shift with hours and reason; feeds B28 without auto-post	VERIFIED_SPEC	E-026	
-B27	B27-11	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 reminders	Reminders for license expiry, leave and shifts delivered to the alert inbox	VERIFIED_SPEC	E-026	
-B27	B27-12	docs/busfleet/B27-STAFF-DUTY.md		B27 privacy limits	No forced biometrics or continuous tracking; single check-in event; consent required for more	VERIFIED_SPEC	E-026	
-B27	B27-13	docs/busfleet/B27-STAFF-DUTY.md	B27-06	B27 scope and overlap rules	Overlap, double assignment and rest-gap violations blocked before commit	VERIFIED_SPEC	E-026	
-B27	B27-14	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 historical crew links	Reassignment keeps links to old trips and buses; archive keeps history	VERIFIED_SPEC	E-026	
-B27	B27-15	docs/busfleet/B27-STAFF-DUTY.md	B27-04	B27 restricted Payroll tab	Payroll tab hidden for roles without pay permission; no data leaked	VERIFIED_SPEC	E-026	
-B27	B27-16	docs/busfleet/B27-STAFF-DUTY.md	B27-13	B27 gate reconciliation	Scope, overlap, privacy and historical crew links all recorded; runtime NOT RUN (E-009)	VERIFIED_SPEC	E-026	
