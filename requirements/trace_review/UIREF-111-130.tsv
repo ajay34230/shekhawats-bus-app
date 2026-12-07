@@ -2,7 +2,7 @@ id	source_line	requirement	owner_role	blueprint_destination	status
 REVIEW-UIREF-112-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show paired printer state	designer	B12	PLANNED
 REVIEW-UIREF-112-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show connected printer state	designer	B12	PLANNED
 REVIEW-UIREF-112-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show disconnected printer state	designer	B12	PLANNED
-REVIEW-UIREF-112-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Provide printer scan and add actions	designer	B12	PLANNED
+REVIEW-UIREF-112-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Provide a printer scan action.	designer	B12	PLANNED
 REVIEW-UIREF-112-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain Bluetooth permission rationale	designer	B12	PLANNED
 REVIEW-UIREF-112-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show supported printer adapter and profile	designer	B12	PLANNED
 REVIEW-UIREF-112-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Provide test print action	designer	B12	PLANNED
@@ -24,10 +24,10 @@ REVIEW-UIREF-112-22	requirements/spec/blocks/original_reference_only/BusFleet_Pr
 REVIEW-UIREF-112-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Offer explicit safe retry	designer	B12	PLANNED
 REVIEW-UIREF-112-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Label reprints as COPY	designer	B12	PLANNED
 REVIEW-UIREF-112-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Prevent automatic duplicate prints when delivery is uncertain	designer	B12	PLANNED
-REVIEW-UIREF-112-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain paper out recovery	designer	B12	PLANNED
-REVIEW-UIREF-112-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain printer disconnect recovery	designer	B12	PLANNED
-REVIEW-UIREF-112-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain printer permission recovery	designer	B12	PLANNED
-REVIEW-UIREF-112-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain no printer recovery	designer	B12	PLANNED
+REVIEW-UIREF-112-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show an error sheet with paper out recovery	designer	B12	PLANNED
+REVIEW-UIREF-112-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show an error sheet with printer disconnect recovery	designer	B12	PLANNED
+REVIEW-UIREF-112-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show an error sheet with printer permission recovery	designer	B12	PLANNED
+REVIEW-UIREF-112-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show an error sheet with no printer recovery	designer	B12	PLANNED
 REVIEW-UIREF-112-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Keep ticket saved after printer error	designer	B12	PLANNED
 REVIEW-UIREF-112-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Offer PDF share fallback after printer error	designer	B12	PLANNED
 REVIEW-UIREF-112-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Allow cancellation only for unsent jobs	designer	B12	PLANNED
@@ -326,3 +326,4 @@ REVIEW-UIREF-130-43	requirements/spec/blocks/original_reference_only/BusFleet_Pr
 REVIEW-UIREF-130-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Map every report formula and source	reporting	B21	PLANNED
 REVIEW-UIREF-130-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Test boundary dates in reports	reporting	B21	PLANNED
 REVIEW-UIREF-130-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Handle zero baseline behavior	reporting	B21	PLANNED
+REVIEW-UIREF-112-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Provide an add-printer action after scan or permitted paired-device selection.	designer	B12	PLANNED

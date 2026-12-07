@@ -41,9 +41,9 @@ DEVREF-054	10	UNREVIEWED		Check every clause, role, phase, action, state and neg
 DEVREF-055	14	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-056	10	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-057	10	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-061	15	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-063	9	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-065	13	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-061	15	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
+DEVREF-063	11	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
+DEVREF-065	13	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 DEVREF-067	14	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-069	13	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-071	27	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
@@ -55,17 +55,17 @@ DEVREF-081	21	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, act
 DEVREF-083	20	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-085	22	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-087	16	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-089	21	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-089	23	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 DEVREF-091	22	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-093	21	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-097	14	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-099	15	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-101	16	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-103	16	REVIEWED_WITH_OPEN_ISSUES	E-053	Resolve action-specific role scope and map cashbook/settlement UI states and tests before signoff
-DEVREF-105	15	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-105	19	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 DEVREF-107	11	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-109	14	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-111	29	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-111	29	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 DEVREF-113	28	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-115	30	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-117	22	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
@@ -73,7 +73,7 @@ DEVREF-119	24	UNREVIEWED		Check every clause, role, phase, action, state and neg
 DEVREF-121	22	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-123	23	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-125	35	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-129	34	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-129	34	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 DEVREF-131	23	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-133	30	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-135	19	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
@@ -177,7 +177,7 @@ UIREF-080	6	UNREVIEWED		Check every clause, role, phase, action, state and negat
 UIREF-081	7	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-082	12	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-085	13	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-UIREF-088	16	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+UIREF-088	16	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 UIREF-090	26	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-092	35	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-094	33	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
@@ -189,7 +189,7 @@ UIREF-104	23	UNREVIEWED		Check every clause, role, phase, action, state and nega
 UIREF-106	25	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-108	35	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-110	20	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-UIREF-112	36	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+UIREF-112	37	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 UIREF-114	34	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-116	28	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-118	31	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case

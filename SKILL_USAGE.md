@@ -17,6 +17,12 @@ following a skill alone.
   browser guidance apply only to web components, never as a substitute for Android testing.
 - Review: use independent review where real tools permit; avoid simultaneous edits to the same files.
 
-Current work: source inventory and SHA-256 verification of the master; B27 document audit.
-No skill-driven application implementation, Android runtime test, full security audit or UI
-redesign has yet been completed in this session.
+Current work: B00 source inventory/trace and B01/B02/B10/B18/B23/B35/B40 blueprint
+drafts. The Impeccable native adaptation guidance and ECC accessibility guidance were
+read for the proposed Material 3 design, size-class layout, large text, focus, TalkBack,
+contrast and reduced-motion contracts (`04_DESIGN_SYSTEM.md`, `09_MOTION_AND_FEEDBACK.md`,
+`13_ACCESSIBILITY_LOCALIZATION.md`, `screens/S-C-02.md`). The optional Impeccable binary
+launcher was not run. Independent reviewers compared finance, printer, POS and settlement
+drafts with the original source and identified corrections recorded in E-046–E-061.
+No Android runtime test, full security audit, real UI inspection or production UI redesign
+has been completed. Structural check scripts and a financial design fixture are not app tests.
