@@ -49,7 +49,6 @@ loaded whole.
 
 ```
 app/                     Android application module (toolchain probe only, no production UI yet)
-app/                     Android application module (toolchain probe only, no production UI yet)
 requirements/            clause register, role matrix, open business questions, phase map
 docs/busfleet/           per-phase audit and decision records
 .busfleet_ai/            persistent execution state (NOW/TASKS/EVIDENCE/PHASES)
