@@ -1,0 +1,8 @@
+D40 | NOT_STARTED
+Source original lines 144–145
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 40 — UX polish, language and accessibility
+English/Hindi interface with resources, local labels on tickets, proper ₹ grouping and 12/24h settings, scalable text, 48dp touch targets, TalkBack and contrast, keyboard and screen reader focus, landscape/tablet layouts, dark/light mode, reduced motion, no expensive animation in ticket path. Premium micro-interactions: subtle chart entrance, progress transitions, state-change feedback, haptic optional on issue, skeleton only real loading; maintain conductor speed. Validate every action, form, overflow menu, back navigation, filter reset and error recovery. Gate: full screen inventory and navigation trace, screenshots on small/large displays, Hindi/English and accessibility audit.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+D44 | NOT_STARTED
+Source original lines 154–155
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 44 — Performance, resilience and device acceptance
+Benchmark representative low/mid-range Android phone (target 3–4GB RAM where available), emulator separately, e.g. 50 buses, 200 routes, 200k tickets, 50k financial events synthetic data. Measure cold start, ticket commit latency, search/filter latency, report generation, battery, RAM, DB size, export and backup. Targets (not claims): local sale commit P95 <500ms on agreed device, fast ticket UI, typical day report <2s, no ANR, no OOM; record hardware and fixture. Optimize indexes/paging and background workers. Physical test with selected 58/80mm printer: 100 tickets/reprints, paper out, disconnect, reconnect, power loss and Hindi print; record printer model, connection, firmware, outcomes. Test airplane mode clean setup and multi-day workflow, force-stop, reboot, restore. Gate: measured performance and functional pass or documented release blocker; no simulated test represented as real device result.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

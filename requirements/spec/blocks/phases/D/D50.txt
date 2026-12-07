@@ -1,0 +1,8 @@
+D50 | LOCKED
+Source original lines 168–169
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 50 — OPTIONAL live multi-device synchronization
+Enroll multiple conductors/admin devices, allocate trip/device ticket series and permissions, publish signed or authenticated versioned fares/masters, incremental upload/download, retry queue, conflict center, last sync and pending counts, manual sync, offline continuation. For reservations, server authoritative atomic seat holds with per-segment overlap constraints when online; offline sales only within assigned non-overlapping allocation, otherwise disable reserved booking or mark request pending (not confirmed). Prevent two devices from concurrently closing same trip; reconcile independent cash drawers. Device revocation on reconnection; documented offline limitations. Gate: two devices with intermittent network, duplicate/reorder/replay, lost device, clock drift, seat collision, partial upload and reconciliation. No data loss or duplicate revenue in tests.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+B28 | NOT_STARTED
+Source original lines 143–144
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B28 — Payroll (D30)
+Pay period list, summary total/due/paid, staff rows; draft payroll calculator salary/shift/trip pay/allowance/overtime/deduction/advance/reimbursement, itemized rule and preview. Approve/post, partial/full payment, payslip PDF/print, advance record and recovery, reverse/correct with reason, due reminders, export restricted. No hardcoded statutory deduction. Gate: pay once, advance not double counted, confidentiality.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

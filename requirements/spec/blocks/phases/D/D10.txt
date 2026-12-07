@@ -1,0 +1,8 @@
+D10 | NOT_STARTED
+Source original lines 80–81
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 10 — Start shift and trip lifecycle
+Open duty/shift and waybill, choose bus/route/direction/fare version, conductor/driver, opening float, meter, pre-trip checks, planned time; activate trip, record stages, pause/resume or cancel with reason, complete trip with closing km and passenger/financial summary. Active session restored after reboot. Prevent contradictory state transitions. Gate: cannot issue tickets for closed trip; reopen only permission + reason; crash recovery verified.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

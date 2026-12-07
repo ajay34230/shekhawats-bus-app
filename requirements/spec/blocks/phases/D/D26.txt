@@ -1,0 +1,8 @@
+D26 | NOT_STARTED
+Source original lines 114–115
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 26 — Workshop, repairs and breakdowns
+Issue reporting with severity, bus status, photo, breakdown time/location, towing, emergency contact, work order lifecycle (open/assigned/in progress/awaiting parts/completed/approved), tasks/labor/parts/vendor/invoice, downtime, warranty and repeat fault history. Out-of-service safety state and explicit release approval; route substitution and disruption event. Link work-order cost to ledger once. Gate: defect -> order -> parts -> expense -> inspection -> release and downtime report.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

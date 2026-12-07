@@ -1,0 +1,8 @@
+D15 | NOT_STARTED
+Source original lines 90–91
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 15 — Ticket history, cancellation and refunds
+Search by serial/route/bus/date/status/conductor; detail, reprint, share, print attempts, partial passenger cancellation if permitted, full void/refund, reason/approval, refund method and pending vs paid. Reverse ledger atomically; cannot refund beyond original net collected/allowed amount; cancellation restores eligible seat segment exactly once. Issued data immutable, show original and linked adjustment. Gate: full, partial, repeat refund denial, lost printer ticket reprint unchanged, closed trip adjustment.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

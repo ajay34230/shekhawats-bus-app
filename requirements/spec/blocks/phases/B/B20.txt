@@ -1,0 +1,8 @@
+B20 | NOT_STARTED
+Source original lines 127–128
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B20 — Customers, vendors, dues (D22)
+Party list with tabs Receivables/Payables/All, balance/ageing, search, add contact only necessary; detail statement, invoices/bills, payments, due dates, notes, reminders; add linked bill/credit, record partial payment, adjustment, draft edit/archive/restore, export statement and user-initiated share, no unsolicited messages. Prevent archive from hiding outstanding balances. Gate: ageing/due/partial payment correct and history visible.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

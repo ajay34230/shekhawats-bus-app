@@ -1,0 +1,8 @@
+B37 | NOT_STARTED
+Source original lines 161–162
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B37 — Backup, restore, import/export (D39,41)
+Data center shows database size, last successful backup and status, local export location choice via system picker, encrypted backup passphrase guidance, backup now, schedule reminder, list/verify/import/delete backup files with warnings. Restore wizard choose file, validate version/hash/key, show counts/dates/org, warn overwrite/merge policy and active shifts, create safety backup, confirm, progress, success/relaunch, error/rollback. Never expose keys. CSV import choose mapping, preview invalid/duplicate rows, validation report, atomic or explicitly partial mode with summary, export template/errors. Export center select report/format/range/columns/redaction, preview, progress/share/open; clean temporary files. Gate: no fabricated restore or backup success, no data loss on interrupted operation.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

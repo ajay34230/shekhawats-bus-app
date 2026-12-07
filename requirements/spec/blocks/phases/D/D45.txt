@@ -1,0 +1,8 @@
+D45 | NOT_STARTED
+Source original lines 156–157
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 45 — End-to-end owner pilot and accounting validation
+Provide test scenario: configure 2 buses, 2 routes with 5 stops, 2 fare versions, 2 shifts; issue adult/child/group/free, print/reprint, pending UPI, void/partial refund, cash expense, fuel full/partial/full, repair, service reminder, cash deposit and close shift, route/bus profit reports, encrypted backup and restore. Use manually computed fixture in docs and have owner/accountant validate business/tax settings. Run on actual intended device and printer if available; otherwise mark acceptance pending. Include owner, conductor and accountant walkthrough checklist; corrections then rerun entire affected suite. Gate: reconciliation difference zero in fixture, no critical defects, sign-off requirements documented.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+D34 | NOT_STARTED
+Source original lines 132–133
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 34 — Parcel and charter operations (optional)
+Parcel waybill with sender/recipient minimum required contact, origin/destination, weight/size, charge, payment, pickup/delivery status, proof optional, prohibited-goods acknowledgement, printable receipt; no regulated goods handling workflows unless approved. Charter contract, party contact, bus, dates, planned km, quote/deposit/balance, cancellation, expenses and invoice. Gate: parcel payment and charter deposit recognized correctly, cash vs earned revenue distinction, no overlapping bus assignment.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

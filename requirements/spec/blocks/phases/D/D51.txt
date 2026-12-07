@@ -1,0 +1,8 @@
+D51 | LOCKED
+Source original lines 170–171
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 51 — OPTIONAL owner web portal and integrations
+Responsive web dashboard for fleets, routes, sales, live sync status, reports, staff, maintenance, document expiries, permissions and audit; real data only. Optional authorized GPS/telematics adapter (location consent, retention, stale timestamps, no tracking claim without telemetry), GTFS schedule export, service alerts, payment gateway/UPI provider with verified webhooks/refunds, accounting integration and external ticket marketplaces only by approved contracts/API access. Costs, credentials and provider availability explicitly documented. Gate: authenticated RBAC, tenant isolation, API validation, actual integrations tested with sandbox before live; offline app still works.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

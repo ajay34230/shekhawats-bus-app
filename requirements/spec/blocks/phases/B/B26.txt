@@ -1,0 +1,8 @@
+B26 | NOT_STARTED
+Source original lines 139–140
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B26 — Tyres and batteries (D28)
+Bus component screen diagram or accessible list of wheel positions, asset status, tyre/battery serial, km/warranty/inspection. Catalog list filters fitted/spare/retread/scrap; add asset, detail timeline, fit/remove/rotate/repair/retread/scrap, tread/pressure record, inspection and renewal reminders, cost/km, history/export; confirmation prevents duplicate fitment. Battery position/install/replacement/warranty workflow. Gate: unique fitment and life metrics, accessibility alternative.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

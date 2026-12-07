@@ -1,0 +1,8 @@
+D14 | NOT_STARTED
+Source original lines 88–89
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 14 — Thermal printer integration
+Adapter interface and profiles for paired Bluetooth Classic SPP, supported BLE/vendor SDK, optional USB/network printers separately. Android runtime permission flows (Android 12+ and older as applicable), scan/select/connect, test page, paper width/dot density, fonts/logo/QR, Hindi bitmap fallback, feed/cut only if supported, reconnect, timeout, durable queue. Track sent/confirmed/unknown/failed; auto-retry only safe pre-send failures; uncertain print needs explicit reprint decision. Reprint marks COPY and audit; never sell twice. Provide PDF fallback and no printer requirement. Gate: fake transport unit tests, emulator permission tests and physical printer matrix for actual models; no fake hardware pass.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

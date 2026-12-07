@@ -1,0 +1,8 @@
+D38 | NOT_STARTED
+Source original lines 140–141
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 38 — Analytics and operational KPIs
+Report library: revenue/expense/profit per bus/route/trip/day, conductor collection, stop-to-stop demand matrix, passenger categories, fare type, cancellation/refund ratio, occupancy segment peak and distance-weighted load factor when data reliable, km run, trip completion and delay, downtime, utilization vs availability, maintenance cost/km, fuel efficiency, cost/km, revenue/km, break-even analysis with documented fixed/variable costs, expense category and payment reconciliation. Chart + table + drill-down, filters date/bus/route/trip/staff/depot/channel, saved filters and compare periods. Define passenger-km and available seat-km carefully; report standing riders separately or explicitly define denominator. No false exact numbers from estimated boarding/alighting. Gate: independent fixture calculations incl no data, zero denominators, reversals, route changes and date boundaries.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

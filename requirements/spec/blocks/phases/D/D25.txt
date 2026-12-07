@@ -1,0 +1,8 @@
+D25 | NOT_STARTED
+Source original lines 112–113
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 25 — Service schedules and reminders
+Per bus service plan with time/km interval, last service, next due, thresholds (default configurable 30/7/1 days or km). Engine oil, filters, brakes, coolant, transmission, alignment, AC, battery, tyres, fire extinguisher and user-defined items. Due/overdue/complete status, snooze, offline in-app and OS notification when permitted; do not guarantee exact alarm timing. Gate: time vs km due whichever first, reset only completed tasks, reboot/app reopen reminders.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

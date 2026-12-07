@@ -1,0 +1,8 @@
+B01 | NOT_STARTED
+Source original lines 89–90
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B01 — Information architecture (D03–05)
+Draw full owner/conductor/manager/accountant/mechanic/driver/inspector trees, phone and tablet, navigation stacks, exact tab names/icons, submenus, alternative entries from alerts/search/records. Define app start from fresh install, locked app, restored shift and normal return; back stack behavior, app links, tab reselection, unsaved changes and state restoration. Gate: every screen reachable through intended role; no duplicate root routes or forbidden links.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+D52 | LOCKED
+Source original lines 172–173
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 52 — OPTIONAL passenger booking and SaaS productization
+Public route search and availability, booking/seat choice, fare disclosure, payment, verified digital ticket, cancellations/refunds, passenger support, accessible multilingual web/app, optional tracking and alerts. Multi-operator onboarding, subscription plans if approved, data export/deletion, separate tenants and retention, operations support, monitoring and disaster recovery. No live payment claim without provider verification; no overbooking; no mandatory PII beyond policy. Production rollout with pilot, feature flags, migration/rollback, operational playbooks and security review. Gate: full staging end-to-end, load/security testing, financial settlement, legal/owner review and explicit authorization before release.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

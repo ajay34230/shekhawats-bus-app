@@ -1,0 +1,8 @@
+B38 | NOT_STARTED
+Source original lines 163–164
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B38 — Security and audit (D42)
+Profile/session lock, password/PIN change, biometric settings, local user scope and permission review; audit screen restricted search/filter actor/action/entity/date, read-only detail before/after appropriately redacted, linked correction, export with permission; device information and activity. Confirm sensitive exports and backup actions. Clear local demo data only separate database. No 'delete audit log' button. Gate: role bypass/deep-link denial, sensitive fields/notifications, safe recovery and root/clock limitations documented.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

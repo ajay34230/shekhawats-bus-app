@@ -1,0 +1,8 @@
+D07 | NOT_STARTED
+Source original lines 74–75
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 07 — Stop master and route building
+Add/edit/archive stops with English/Hindi names, alias, optional coordinates and boarding points; stop picker search, reusable master. Route creation via ordered occurrences, reorder, distance between stops, loop routes, one-way, return variant, alternate pattern, duplicate route, route version. Route preview as stop timeline; no internet map needed. Validate continuity and distance; do not silently calculate from straight-line. Gate: forward/reverse, duplicate stop occurrence, invalid order and archived stop handling.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

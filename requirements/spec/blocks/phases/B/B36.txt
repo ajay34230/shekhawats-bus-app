@@ -1,0 +1,8 @@
+B36 | NOT_STARTED
+Source original lines 159–160
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B36 — Settings and customization (D04,05,14,40–42)
+Settings grouped Business & branding, Ticketing & fares, Finance & tax, Language & appearance, Notifications, Devices & printers, Users & security, Data & backups, Modules, About & support. Each setting detail has description, current value, effect, validation, save/revert default, role scope; destructive configuration changes require preview and audit. Customize dashboard/quick destination favorites, date default, currency only as safely supported, ticket size/logo/footer, default payment and print, theme/system, text scale, reduced motion/haptics/sound, language, permission management, export redaction and session timeout. Module toggle checks dependencies and active records; disabling preserves data. Hide unused modules via flag; do not hide mandatory controls. Gate: no setting without a real effect or documented future gating.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

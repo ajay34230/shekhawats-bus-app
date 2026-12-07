@@ -1,0 +1,8 @@
+B21 | NOT_STARTED
+Source original lines 129–130
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B21 — Profit and reports (D23,38)
+Reports hub grouped Finance/Operations/Fleet/Staff/Commercial; saved report presets, date range day/week/month/quarter/half/year/custom, compare period, bus/route/segment/trip/depot/conductor/category/payment, financial year and business day. Display report definition, chart plus accessible table, totals and unallocated costs, drill exact entries, sort, export PDF/CSV, print/share, save preset, remove preset, reset filter. Route performance includes passenger count, revenue, expense, km, cost/km, revenue/km and operating profit; bus comparison and utilization; show missing data N/A; no arbitrary allocation unless policy selected. Gate: all report formula and source mapping, boundary date and zero baseline behavior.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

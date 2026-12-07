@@ -1,0 +1,8 @@
+B14 | NOT_STARTED
+Source original lines 115–116
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B14 — Passenger flow and waybill (D16)
+Stage timeline with board/alight event entry, count steppers, manual actual vs estimated indicator; capacity/standing warning according to configured policy, correct events with audit, occupancy chart and table, reserved manifest only when enabled. Waybill detail summary shift, bus/crew, serial range, voids, sales per category/payment, passengers, kms, cash variance; print/export, share, open ticket subset, authorized amendment. Gate: boarded vs ticketed vs onboard distinguish, counts not invented.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

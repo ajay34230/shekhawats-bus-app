@@ -1,0 +1,8 @@
+D49 | LOCKED
+Source original lines 166–167
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 49 — OPTIONAL cloud backend (only after owner approval)
+Implement PostgreSQL schema with tenant isolation, org/depot permissions, server-side auth and device enrolment, secure password hashing, token refresh/revocation, TLS, rate limiting, input validation, RBAC, audit, idempotent API, transactional outbox processing, backups/restore, migrations and observability. Select self-hosted or managed platform based on approved budget; no hardcoded cloud secrets. Never trust client-supplied org/role/amount without server validation. Prevent IDOR/BOLA across tenants and enforce every endpoint access. Keep local operational modes. Gate: cross-tenant security tests, offline-to-online import reconciliation, server backup/restore and concurrency tests; staging before production.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

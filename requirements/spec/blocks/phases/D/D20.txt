@@ -1,0 +1,8 @@
+D20 | NOT_STARTED
+Source original lines 102–103
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 20 — Cash management and settlement
+Cashbook, opening float, cash in/out, driver/conductor deposits, shift handover, bank deposit, cashier transfers, physical count denominations optional, expected vs actual, shortage/excess, manager approval, outstanding cash with conductor, closing lock, print settlement. Transfers not revenue, clear source-to-destination account, no negative drawer without explicit allowed exception. Gate: sample with cash ticket, UPI, refund, fuel expense, deposit and variance reconciled to paise.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+B07 | NOT_STARTED
+Source original lines 101–102
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B07 — Fare editor (D08)
+Fare list grouped route/direction/effective date/status. Matrix editor row origin/column destination, sticky headers, horizontally scrollable with accessible list alternative, cells editable via sheet, invalid/disabled cells explained. Category tabs or picker Adult/Child/Concession/Free/Luggage/Return; rules setup for fixed/stage/distance, minimum/rounding, exceptions. Bulk change preview old/new/difference/count, copy previous version, import preview/errors, save draft/publish effective date/approval, missing segments checklist, fare simulator origin/destination/category/quantity with itemized result. Published version immutable; rollback via new version. Gate: every missing/zero/invalid fare state and historical receipt behavior specified.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

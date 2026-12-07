@@ -1,0 +1,8 @@
+D00 | NOT_STARTED
+Source original lines 60–61
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 00 — Discovery and initial setup
+Inspect environment, repository and owner workflows. Write assumptions and decision list (local/stage vs intercity, number of buses, current printer, fare policy, roles, languages, tax configuration, seats, cash process). Proceed with safe configurable defaults rather than blocking entire project on unanswered preferences. Build phase manifest and requirement IDs. Gate: requirements trace exists, initial build baseline recorded, no unauthorized external services.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,11 @@
+FINAL ACCEPTANCE CHECKLIST
+[ ] Core operations from fresh installation without internet; data persists across process death and reboot.
+[ ] Owner can add, edit, archive buses, routes, stops, fares, crew, expense/income categories; historical references retained.
+[ ] Conductor can start trip, sell correct stage-based ticket, print/share, search and reprint; no duplicated sale from retry.
+[ ] Cash/UPI-pending/credit/refund states distinct; shift/waybill closing and reports reconcile; adjustments audited.
+[ ] Daily/monthly/custom reports drill into transactions; per-bus/route/trip profit and allocated/unallocated costs correct.
+[ ] Fuel and maintenance, service/document reminders, staff permissions, optional modules work when enabled.
+[ ] Backup/restore and schema upgrades preserve data and avoid receipt duplication.
+[ ] Security, accessibility, multilingual, low-end performance, physical printer and pilot checks recorded honestly.
+[ ] APK, checksum, manuals, source and progress/trace documents delivered when build environment permits.
+[ ] Cloud contracts, stable IDs, sync/outbox and migration rehearsal ready; no compulsory backend; optional future phases clearly separated.

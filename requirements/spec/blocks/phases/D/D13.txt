@@ -1,0 +1,8 @@
+D13 | NOT_STARTED
+Source original lines 86–87
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 13 — Digital tickets and offline QR
+Render professional ticket on screen, image and PDF (58/80mm or A4 sheet). Store immutable printable data or deterministic renderer version. QR includes opaque ticket ID and minimal signed payload only if cryptographic verification design implemented, not passenger name/phone; public key distribution/rotation and revocation limitations documented. Otherwise label QR local lookup, not proof of authenticity. Offline scan and manual serial lookup; show unknown/unverifiable when not locally available. Share via Android Sharesheet, explicit permission; no claim WhatsApp sends offline. Gate: multilingual fonts, PDF opens, QR readable, no unnecessary PII.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

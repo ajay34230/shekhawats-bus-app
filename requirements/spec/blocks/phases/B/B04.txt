@@ -1,0 +1,8 @@
+B04 | NOT_STARTED
+Source original lines 95–96
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B04 — Owner dashboard (D37–38)
+Header business name/profile, alert bell, period/date, bus/route chips; summary grid 2 columns (revenue, expense, operating profit, passenger count), payment breakdown and pending collections, active buses/trips, attention items (service, documents, cash variance), line chart, bus/route ranking, recent transactions; customize order and hide optional cards only. Tap each KPI to exact filtered report and reconcile back. Quick add sheet: ticket, trip, income, expense, fuel, maintenance; role-filtered. Long press/reorder via edit dashboard, restore defaults. Charts tap to drill down; no artificial statistics; N/A for missing data. Gate: every card/filter/alert has route and source definition; demo data isolated.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

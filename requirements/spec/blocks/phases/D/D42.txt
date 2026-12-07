@@ -1,0 +1,8 @@
+D42 | NOT_STARTED
+Source original lines 150–151
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 42 — Security, privacy and audit review
+Threat model for lost phone, shared PIN, rooted device, offline time change, exported PDF, restored backup, unauthorized staff, replayed QR, tampered app and future API. Permission checks at use case/data access, encryption at rest for sensitive data (evaluate supported SQLCipher or equivalent where needed; document limitations), Keystore, KDF, secure file sharing, auto backup exclusions, log redaction, session lock, no hardcoded keys, no exposed debug endpoints. Audit actor/device/time/business date/action/entity/before-after redacted changes/reason, append-only by app design, export authorized audit; hash chaining only if correctly designed and do not claim proof against local admin/root. Data minimization, purpose, retention and deletion/anonymization policy preserving lawful financial records, privacy notice. Review applicable India DPDP and transport rules with qualified owner/adviser before deploy. Gate: OWASP MASVS checklist with evidence; no unauthorized data read/change/export; dependency review and remediate serious findings.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

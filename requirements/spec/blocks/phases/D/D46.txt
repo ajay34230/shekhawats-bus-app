@@ -1,0 +1,8 @@
+D46 | NOT_STARTED
+Source original lines 158–159
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 46 — Release package and handover
+Build signed release APK using owner-controlled signing key (never commit/share credentials), optional AAB for Play distribution if asked, SHA-256 checksum, versionCode/versionName, migration policy, installation instructions, user guide English/Hindi, printer pairing/setup, backup/restore, data privacy, troubleshooting and known issues. Provide APK if build environment permits; otherwise exact reproducible build instructions and explain blocker. Create clean repo/tag and release notes; no public upload unless approved. Review every requirement and button against traceability; explicit done/blocked/deferred list with counts. Gate: clean install, upgrade from prior release, backup and restore, all required tests and actual pilot acceptance or explicitly provisional build. Do not claim production-ready if physical printer or pilot remains unverified.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

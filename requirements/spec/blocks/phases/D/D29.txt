@@ -1,0 +1,8 @@
+D29 | NOT_STARTED
+Source original lines 120–121
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 29 — Staff, duty and attendance
+Staff records, role, emergency contact optional, driving license class/expiry, wage basis, depot/bus, employment status. Roster, shift assignment, attendance, overtime notes, leave, driver swaps and conflict checks. Keep sensitive payroll separate from conductor. No biometric attendance mandate or intrusive tracking. Gate: overlap warning and archived staff preserve trips; role restrictions enforced.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

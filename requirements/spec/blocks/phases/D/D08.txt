@@ -1,0 +1,8 @@
+D08 | NOT_STARTED
+Source original lines 76–77
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 08 — Fare matrix and passenger categories
+Editable origin-destination matrix for each route version/direction, manual flat/stage/distance fare with configured rounding/minimum, explicit per-category fares (adult/child/senior/student/concession/free), luggage/group/return fare and effective dates. CSV import/export preview; copy prior matrix and bulk change with confirmation. Validate all saleable segments or explicitly disable them; show missing-cell report. Version fares; approval/audit and sample fare simulator. Gate: A-B/A-C different rates, reverse route, child exception, fare change old ticket unchanged, zero authorized free vs missing price.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

@@ -1,0 +1,8 @@
+D23 | NOT_STARTED
+Source original lines 108–109
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 23 — Finance dashboards and profit calculation
+Daily/weekly/monthly/quarterly/half-year/year/custom; by bus, route, segment, trip, depot, conductor, category, payment mode. Gross vs net, confirmed collection, pending/credit, refunds, cash balance, operating cost, operating profit, interest/overhead, allocation settings and unallocated bucket. Compare prior periods with N/A for zero baseline. Drill into exact source records, reconcile exports. Gate: independent sample data totals and boundary dates; no double counting; report assumptions visible.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

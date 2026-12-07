@@ -1,0 +1,8 @@
+B08 | NOT_STARTED
+Source original lines 103–104
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B08 — Timetable and dispatch (D09)
+Calendar/date strip and list toggle; trip cards show route, time, bus, driver/conductor, state; search/filter by date/route/bus/depot/status. New schedule wizard service days, direction, stops/times, frequency, exceptions; preview generated trips. Dispatch detail assignment, planned time/km, waybill, pre-trip status; assign/reassign, substitute vehicle, delay, cancel, duplicate schedule, edit future recurrence with scope choice one/future/all where allowed. Conflict dialog shows overlapping assignment and eligible alternatives. Overnight business date visible. Gate: calendar navigation and conflict/cancellation consequences mapped.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

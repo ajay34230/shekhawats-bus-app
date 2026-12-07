@@ -1,0 +1,8 @@
+B06 | NOT_STARTED
+Source original lines 99–100
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B06 — Stops and routes (D07)
+Stops list searchable by name/alias; form names/language, boarding point, coordinates optional, notes. Route list with direction, stop count, distance, active fare version, status. Route builder: name/code, ordered stop timeline, Add stop opens picker/create, drag and accessible move, insert before/after, remove occurrence, per-leg km, endpoint labels, reverse preview, duplicate variant, unsaved warning. Route detail tabs Stops/Fares/Schedules/Performance/Versions; archive, duplicate, reverse, new version, export; version comparison and effective date. Preserve repeated occurrences and historical snapshots. Gate: loop/reverse and archive dependencies covered; no unverified geographic distance.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

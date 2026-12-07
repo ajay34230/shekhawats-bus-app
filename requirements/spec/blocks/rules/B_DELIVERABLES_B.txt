@@ -1,0 +1,12 @@
+- 09_MOTION_AND_FEEDBACK.md: motion and haptic registry including trigger, duration, easing, behavior, reduced motion, priority and testing. Include all action categories, not only navigation.
+- 10_REMINDERS_AND_NOTIFICATIONS.md: alert types, due calculation, recurrence, channels, actions, scheduling, limitations, permissions and offline behavior.
+- 11_REPORTS_AND_ACCOUNTING_UX.md: KPI definitions, formulas, source tables, filters, drill-down, period grouping, export, assumptions, reconciliation and confidentiality.
+- 12_TICKETING_PRINTING_UX.md: conductor task flow, ticket templates, QR, printer profiles and error/retry/reprint states.
+- 13_ACCESSIBILITY_LOCALIZATION.md: English/Hindi string inventory, font and layout tests, screen reader flows, large text, motion and contrast.
+- 14_OFFLINE_CLOUD_BOUNDARIES.md: data state labels, import/export, queue/conflict concepts, future navigation with feature flags.
+- 15_USER_JOURNEYS.md: complete end-to-end walkthroughs, both happy paths and failures, every click and outcome.
+- 16_QA_MATRIX.csv: test ID, requirement/action/state, role, prerequisites, steps, expected UI, expected data, negative tests, offline, accessibility, device, evidence, result.
+- 17_WIREFRAMES.md and wireframes/: annotated low-fidelity diagrams in phone portrait, tablet landscape and accessible text scale. Provide actual static SVG or HTML prototypes if tools permit, clearly labeled as designs, with local assets. Separate reusable templates and unique screen variants. Do not substitute screenshots for behavior specifications.
+- 18_PROTOTYPE_REVIEW.md: usability task results, known limitations, screenshots or prototype references if genuinely generated, changes and verification.
+- 19_BLUEPRINT_SIGNOFF.md: coverage counts, missed requirements, unresolved owner choices, phase gates, handoff to implementation, blockers and explicit deferred features. Never mark a planned screen as implemented.
+Maintain docs/PLAN.md, docs/PROGRESS.md, docs/REQUIREMENTS_TRACE.md, docs/DECISIONS.md and docs/KNOWN_ISSUES.md as required in the original prompt. If existing filenames differ, preserve canonical files and cross-link rather than maintaining conflicting copies. Record completed micro-phase, changed files, checks run, status, next phase and commit if available. Use status PLANNED / SPECIFIED / REVIEWED / IMPLEMENTED / VERIFIED / BLOCKED / DEFERRED / N/A with evidence. Blueprint completion is not application completion.

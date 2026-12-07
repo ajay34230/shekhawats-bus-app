@@ -1,0 +1,8 @@
+D27 | NOT_STARTED
+Source original lines 116–117
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 27 — Spare parts and inventory
+Catalog SKU, stock locations, units, min threshold, purchase receipt/issue/return/transfer/adjustment, vendor and warranty. Movement ledger, no direct stock edits, no negative stock unless documented rule, costing FIFO or weighted-average chosen and tested if accounting enabled. Inventory purchase vs consumption accounting clearly defined; no expense twice. Gate: purchase 10, issue 3, return 1 => 8; work order linkage, stock low alert.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

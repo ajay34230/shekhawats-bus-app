@@ -1,0 +1,8 @@
+B29 | NOT_STARTED
+Source original lines 145–146
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B29 — Documents and vehicle financing (D31)
+Documents list bus/staff/type/status/expiry, detail issue/expiry/issuer/attachment, add/edit/version/renew/archive, view/download/share permission, reminder leads, expired dispatch rule and authorized lawful override. Loan list lender/principal/balance/next EMI, detail schedule split principal/interest, record installment/partial/late fee, edit future schedule with history, reminder, payoff/statement, recurring fixed cost template. Depreciation labeled estimate if enabled. Gate: expiry and EMI split no double counting.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

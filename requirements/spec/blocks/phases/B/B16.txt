@@ -1,0 +1,8 @@
+B16 | NOT_STARTED
+Source original lines 119–120
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B16 — Income (D18)
+Income list date/category/bus/route/trip/payment/status, running filtered total, add. Form amount/date/source/category, allocation, payer optional, payment split, reference, notes, receipt attachment, recurrence template, validation and duplicate warning. Detail links ledger/source/attachment/payment, edit draft, duplicate template, post/reverse, share receipt/export, set due/reminder for credit. Ticket income automatically read-only source; manual reconciliation warns duplication. Gate: one canonical event, route attribution and correction flows.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

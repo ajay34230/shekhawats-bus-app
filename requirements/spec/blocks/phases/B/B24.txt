@@ -1,0 +1,8 @@
+B24 | NOT_STARTED
+Source original lines 135–136
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B24 — Repairs, breakdowns and workshop (D26)
+Issue list severity/status/bus, create issue with description/photo/time/location optional, safely stopped guidance. Detail timeline, severity, bus status, assign mechanic/vendor, convert to work order, tow and substitution record, mark out-of-service, resolve with inspection/approval. Work order board/list and detail tasks, labor, parts, estimate/actual, invoice, warranty, downtime, status; add/edit draft items, issue/return parts, approve, close, reopen authorized, export. Safety-critical release cannot be achieved by hiding alert. Gate: defect-to-repair-to-release and linked financial costs.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

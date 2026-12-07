@@ -1,0 +1,8 @@
+B41 | NOT_STARTED
+Source original lines 169–170
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B41 — Adaptive layout and visual polish (D03,40,44)
+Review every screen in narrow phone portrait, large font, landscape, tablet two-pane, dark/light/system, English/Hindi; nested sheets, keyboard, rotation, split screen. Specify long text wrapping, numeric alignment, table sticky headers, cards and safe areas. Ensure conductor primary action remains reachable. Check premium consistency and remove decorative clutter. Gate: every screen has responsive variant and accessible focus order.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

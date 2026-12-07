@@ -1,0 +1,8 @@
+B39 | NOT_STARTED
+Source original lines 165–166
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B39 — Support and error recovery (D40–46)
+Help searchable offline topics, onboarding tour optional replay/skip, printer troubleshooting, fare/finance glossary, keyboard/accessibility, diagnostic export redacted with preview and user choice, app version/license/privacy/known limitations. Global error state with readable reason/retry/back/help; recovery from failed migrations/low storage/DB errors without silently resetting data. App update only through authorized distribution; show version/migration notes. Gate: all failure scenarios lead to a safe recovery path.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

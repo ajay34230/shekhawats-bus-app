@@ -1,0 +1,8 @@
+D04 | NOT_STARTED
+Source original lines 68–69
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 04 — Offline onboarding and business configuration
+Local setup wizard: business name/logo/contact/address, timezone, currency INR, ticket header/footer, financial year, business day cutoff, language, tax mode (unset until configured), operator/depot and first admin account. Demo mode separate. Setup recovery and export recovery instructions. Gate: complete from clean install in airplane mode; no default insecure credential; settings persist.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

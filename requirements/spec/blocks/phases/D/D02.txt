@@ -1,0 +1,8 @@
+D02 | NOT_STARTED
+Source original lines 64–65
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 02 — Domain, persistence and sync-ready foundation
+Define entities, repositories, use cases, transaction runner, validation errors, money/quantity/date types, ID generation, org scoping, migrations, outbox and revision metadata. Room schema exported/versioned, DAO tests and migration fixtures. Local UI reads from Room Flow, no API dependency. Gate: atomic insert/rollback, foreign key and uniqueness tests, offline process restart persistence.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

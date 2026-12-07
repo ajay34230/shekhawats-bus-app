@@ -1,0 +1,8 @@
+D06 | NOT_STARTED
+Source original lines 72–73
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 06 — Bus registry
+List/search/filter by registration, fleet code, type (seater/sleeper/AC/non-AC/mini), make/model, seats/standing capacity, fuel, odometer, depot, photos, acquisition, active/maintenance/retired status. Add/edit/archive with dependency checks; dashboard detail and event timeline. Gate: unique registration per operator, archived bus not assignable, historical trips preserved.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

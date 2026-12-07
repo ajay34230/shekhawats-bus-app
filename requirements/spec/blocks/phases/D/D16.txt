@@ -1,0 +1,8 @@
+D16 | NOT_STARTED
+Source original lines 92–93
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 16 — Passenger tracking and waybill close
+Record board/alight events, counts per stage, group/pass/free riders, optional manual actual counts, estimated occupancy label where inferred, passenger manifest for reserved service only, stop-wise boarding/drop chart, waybill summary, ticket series range/voids, shift cash count and close report. Capture final km/time/delays, handover/variance, approvals. Gate: sample round trip with passengers boarding/leaving, cancellation, midnight crossover, print/export waybill; totals reconcile with tickets.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

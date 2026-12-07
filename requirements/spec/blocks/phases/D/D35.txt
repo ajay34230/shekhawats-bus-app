@@ -1,0 +1,8 @@
+D35 | NOT_STARTED
+Source original lines 134–135
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 35 — Agents, counters and depot management (optional)
+Branch/depot/counter, agent identity, permitted trips, commission policy with effective dates, ticket source and channel, agent credit limit, balance/statement, remittance, commission payable and settlement. No offline claims of central balance across devices. Restrict assigned scope. Gate: commission applied once, cancellation reversal, agent balance matches ledger.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

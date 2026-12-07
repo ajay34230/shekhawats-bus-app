@@ -1,0 +1,8 @@
+D22 | NOT_STARTED
+Source original lines 106–107
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 22 — Receivables, payables and suppliers
+Customers/agents/vendors with optional contact and opening balance; outstanding invoices/bills, partial payments, due dates, ageing, statements, reminders, adjustments/credits. Link expenses and sales without reposting. No aggressive automatic messages; user-initiated share. Gate: partial repayment and credit note show correct balance and report.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

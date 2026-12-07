@@ -1,0 +1,8 @@
+B00 | NOT_STARTED
+Source original lines 87–88
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B00 — Audit and scope (D00–02)
+Inventory repository, existing modules, original phase requirements, existing navigation and owner constraints. Create requirement IDs and role matrix; distinguish walk-up stage fare vs reserved intercity service, cash vs manually verified UPI, one writer per trip vs independent devices, one company vs future tenants. Record optional modules and defaults; no scope reductions without justification. Create a screen count estimate and map every original phase; gate: every requirement has an owner and planned blueprint destination, unknown business rules explicitly flagged.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

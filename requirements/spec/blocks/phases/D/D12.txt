@@ -1,0 +1,8 @@
+D12 | NOT_STARTED
+Source original lines 84–85
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 12 — Ticket transaction and identity
+Implement the minimal canonical journal posting interface and balanced ticket postings now (Phase 17 expands and verifies it, never recreates prior postings). Implement transactional issue use case with stable UUID, human-readable org/device/series/sequence, version snapshot, passenger line quantities, fare/discount/tax breakdown, trip/route/bus/crew, timestamp, payment allocations, audit, ledger source entry and print job. Unique request token protects retry/double tap. Drafts separate from issued. Test concurrent requests, serial rollover, restart, database full/rollback; never issue ticket if transaction fails. Gate: ticket count/ledger exactly once under replay.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

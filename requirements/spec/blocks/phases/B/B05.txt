@@ -1,0 +1,8 @@
+B05 | NOT_STARTED
+Source original lines 97–98
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+B05 — Fleet registry (D06)
+Fleet list: status chips All/Active/Available/On trip/Maintenance/Retired, search registration/code, sort, bus card with name, seats, status, today's revenue if permitted, next service; add. Detail: header registration/status/photo, Overview/Trips/Costs/Maintenance/Documents tabs; link assigned crew, odometer and history. Form: registration, code, model/type, capacity, fuel kind, depot, odometer, acquisition, notes, image. Actions edit, duplicate configuration (not registration/history), archive/restore, status, share details, reminder; reject archive/retire active bus without safe transition. Gate: bus detail links all related records and preserves history.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.

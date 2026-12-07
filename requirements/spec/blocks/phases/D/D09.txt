@@ -1,0 +1,8 @@
+D09 | NOT_STARTED
+Source original lines 78–79
+Read only one atomic clause at a time if needed. Apply CONTROLLER.txt and relevant rule slices.
+
+PHASE 09 — Timetables and dispatch
+Schedule template, calendar, weekdays/holidays, start/end, service frequency, stop arrival/departure, trip generation, bus and crew assignment, depot, dispatch/waybill, planned km, opening float. Overlap conflict checks; cancelled/delayed/reassigned trip with reason, bus substitutions preserve history. Support overnight service day. Gate: same bus cannot be double-booked without authorized documented exception; schedules generate correct business dates.
+
+MICROTASK: enumerate clauses and assign IDs; take the first ready atomic task, record acceptance, implement or document, verify, persist evidence. Repeat in fresh turns. Phase gate requires all mandatory clauses; no fake pass.
