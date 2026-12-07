@@ -1,0 +1,185 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-056-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for view.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for create.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for edit.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for delete.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for archive.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for restore.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for duplicate.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for hide.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for pin.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for favorite.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for reorder.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for reminder.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for snooze.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for search.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for filter.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for sort.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for share.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for export.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for print.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for reprint.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for bulk.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for approve.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for reject.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for void.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for refund.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for reverse.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for pay.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify action applicability for retry.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Give a reason for each N/A action.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify overflow contents in exact order.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Specify destructive action grouping.	UI architect	B43	PLANNED
+REVIEW-UIREF-056-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:56	Keep hidden actions discoverable through an appropriate alternative path.	UI architect	B43	PLANNED
+REVIEW-UIREF-057-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify motion for entry.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify motion for exit.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify motion for list update.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify motion for form focus.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify motion for selection.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify motion for progress.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify motion for error.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify motion for success.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Specify accessibility fallback for motion.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Identify when animation impedes work.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Use immediate feedback where animation impedes work.	UI designer	B02	PLANNED
+REVIEW-UIREF-057-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:57	Do not use long animation before issue or save.	UI designer	B02	PLANNED
+REVIEW-UIREF-058-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Define concrete acceptance task scripts.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Specify expected destination.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Specify expected state.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Specify expected financial effect.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Include permission-denial acceptance cases.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Include offline acceptance cases.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Include process-death acceptance cases.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Include localization acceptance cases.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Include large-font acceptance cases.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Include test IDs.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Include expected test output.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Link acceptance cases to the original phase.	QA lead	B43	PLANNED
+REVIEW-UIREF-058-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:58	Do not mark tests verified before running them.	QA lead	B43	PLANNED
+REVIEW-UIREF-061-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use Material 3 with a custom premium brand identity.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Treat deep navy #132C46 as a light-theme primary starting value.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Treat refined teal #087E72 as a starting value.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Treat clean white/ivory #F6F8FB as a surface starting value.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Treat near-black #18283B as a text starting value.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Treat muted slate #52667D as a starting value.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use green for positive semantics.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use amber for warning semantics.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use red for critical semantics.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Treat #101923 and #182738 as dark-surface starting values.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use appropriately lighter teal and text in the dark theme.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Treat listed color values as starting points, not pre-verified contrast pairs.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for on-primary.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for on-surface.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for border.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for focus.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for disabled.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for surface-container.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for chart palettes.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for selection.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for success.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for warning.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define a separate semantic color for danger.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Verify WCAG 4.5:1 contrast for normal text where applicable.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Verify 3:1 contrast for large text where applicable.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Verify 3:1 contrast for essential non-text indicators where applicable.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Do not communicate meaning by color alone.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Combine color with text, icon, or pattern.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Respect user branding without breaking contrast.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Avoid overusing gradients.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use at most a subtle header tint instead of a gradient per card.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Do not require remote resources.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Default to system sans-serif.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use Hindi-capable bundled or system fonts.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use tabular numerals for accounts.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define display typography at a starting range of 30–34sp.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define page titles at a starting range of 22–24sp.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define section typography at a starting range of 18–20sp.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define body typography at a starting range of 14–16sp.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define labels at a starting range of 12–14sp.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Define conductor fare typography at a starting range of 28–36sp.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Adjust typography for text scaling.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Do not shrink important values to illegible text.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use a 4dp base spacing scale: 4/8/12/16/20/24/32.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use a 16dp default page gutter.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use a 24dp tablet page gutter.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use 16dp card padding.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-48	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use a 12–16dp card radius.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-49	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use moderate elevation only where hierarchy warrants it.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-50	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use a minimum 48dp touch target.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-51	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use conductor destination and issue controls of 56–72dp or larger.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-52	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use generous touch rows and dividers in lists.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-53	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Keep thumbnail/icon placement consistent in list rows.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-54	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Keep title placement consistent in list rows.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-55	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Keep supporting metadata placement consistent in list rows.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-56	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Keep trailing amount/status placement consistent in list rows.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-57	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Include overflow on list rows where necessary.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-58	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use consistent vector line icons.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-59	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Use filled icon states for selections.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-60	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Provide text labels for non-obvious icons.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-61	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Do not use decorative emojis as production navigation icons.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-62	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Make the logo configurable.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-63	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Avoid oversized permanent branding.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-64	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Offer dark, light and system theme modes in setup and settings.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-65	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Offer reduced motion in setup and settings.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-66	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Respect system bar contrast.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-67	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Respect edge-to-edge insets.	UI designer	B02	PLANNED
+REVIEW-UIREF-061-68	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:61	Respect keyboard IME.	UI designer	B02	PLANNED
+REVIEW-UIREF-064-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Legacy source lists owner/admin tabs Home, Ticketing, Operations, Finance and More; consolidated CONTROLLER overrides the labels with Home, Fleet, Trips, Finance and More.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Give each owner/admin primary destination an icon and label.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Show selected navigation state.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Preserve scroll position per tab.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Preserve filters per tab.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Use a navigation rail on expanded widths.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Allow an optional two-pane list/detail layout on expanded widths.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Never show bottom navigation and navigation rail simultaneously.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Hide global navigation when necessary on critical full-screen POS, setup, seat map and editor.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide explicit back on full-screen destinations.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide explicit save/close on full-screen destinations.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Preserve Active trips, Tickets and optionally Reservations ticketing subsections under the consolidated Trips navigation.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide role-appropriate toolbar search in ticketing.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide date/bus filters in ticketing.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide role-appropriate new ticket/trip action.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Open dedicated POS for conductor launch.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Preserve Fleet, Routes & stops, Schedules, Fuel, Maintenance, Inventory, Staff and Safety destinations under consolidated navigation.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide an appropriate pinned current bus and alert count for operations access.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Open each operations module in its own list/detail stack, not an extra global tab.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Preserve Finance overview, income, expenses and settlements.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide secondary Finance links for Cashbook, Payments, Dues, Payroll, Loans and Reports.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Allow horizontally scrollable Finance chips.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Show the selected Finance chip.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide accessible labels for Finance chips.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Avoid twelve competing Finance tabs.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide business/profile access under More.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Group More modules by Operations, Commercial, Reports, Settings and Support.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide global search under More.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Provide favorites under More.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Restrict admin-only settings to authorized users.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Do not duplicate full screens reached from multiple paths.	UI architect	B01	PLANNED
+REVIEW-UIREF-064-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:64	Use canonical screen IDs with contextual entry parameters.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Legacy source lists conductor tabs Sell, Trip, Tickets and More; consolidated CONTROLLER overrides them with Current Trip, Issue Ticket, Ticket History, Settlement and Settings.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Retain stages within the conductor trip workflow.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Retain passenger counts within the conductor trip workflow.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Retain waybill access within the conductor trip workflow.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Retain close-shift access within the conductor workflow.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Retain authorized expenses, printer and help access for conductors.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Show the bus, route and stage in the conductor workflow.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Show shift status in the conductor workflow.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Do not expose profit or other unauthorized data to conductors.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Use the same POS when an owner sells tickets.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Provide drivers with pre-trip checks.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Provide drivers with assigned duty.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Allow a driver to report issues while safely stopped.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Provide drivers access to contact a supervisor.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Avoid distracting a driver while driving.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Provide mechanic navigation for Work orders, Fleet issues, Parts and More.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Provide accountant navigation for Finance, Reports, Settlements and More.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Provide authorized ticket lookup to inspector/read-only roles.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Provide authorized inspections to inspector/read-only roles.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Provide relevant trip records to inspector/read-only roles.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Prevent mutations by inspector/read-only roles.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Keep manager roles configurable by scope.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Define the exact role-specific navigation graph.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Define root behavior by role.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Return from lock screen to a permitted destination after unlock.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Recheck session for deep links.	UI architect	B01	PLANNED
+REVIEW-UIREF-065-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:65	Recheck record scope for deep links.	UI architect	B01	PLANNED

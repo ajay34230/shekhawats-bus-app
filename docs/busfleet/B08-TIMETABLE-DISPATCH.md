@@ -32,7 +32,7 @@ permission, with a reason and an audit entry.
 ## Business date
 
 Overnight services are shown against the business date, not the wall-clock date, and the business date
-is visible on the calendar header (depends on Q-04 cutoff).
+is visible on the calendar header (depends on Q-07 cutoff).
 
 ## Task IDs
 

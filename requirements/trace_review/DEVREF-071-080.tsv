@@ -1,0 +1,140 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVREF-071-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support owner/admin role	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support manager role	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support conductor role	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support driver role	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support accountant role	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support mechanic role	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support inspector/read-only role	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support optional custom permissions	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support local users	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Protect local credentials and PINs with a salted key-derivation function	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Apply credential lockout or backoff	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Apply session timeout	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support optional biometric authentication	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Support administrator account reset	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Allow user disablement	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Scope permissions by depot	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Scope permissions by bus	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Scope permissions by shift	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Maintain a permission matrix	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Audit login failures without recording secrets	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Audit approvals without recording secrets	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Audit sensitive exports without recording secrets	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Test that conductors cannot change fares	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Test that conductors cannot view unauthorized payroll	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Test that conductors cannot void without permission	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Test that conductors cannot access hidden actions through navigation calls	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-071-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:71	Test that conductors cannot access restricted actions through domain calls	owner/admin	B03;B38/D05;D42	PLANNED
+DEVREF-073-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Provide a bus list	owner/manager	B05/D06	PLANNED
+DEVREF-073-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Search and filter buses by registration	owner/manager	B05/D06	PLANNED
+DEVREF-073-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Search and filter buses by fleet code	owner/manager	B05/D06	PLANNED
+DEVREF-073-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Search and filter buses by vehicle type	owner/manager	B05/D06	PLANNED
+DEVREF-073-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Support seater vehicle type	owner/manager	B05/D06	PLANNED
+DEVREF-073-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Support sleeper vehicle type	owner/manager	B05/D06	PLANNED
+DEVREF-073-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Support AC vehicle type	owner/manager	B05/D06	PLANNED
+DEVREF-073-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Support non-AC vehicle type	owner/manager	B05/D06	PLANNED
+DEVREF-073-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Support mini vehicle type	owner/manager	B05/D06	PLANNED
+DEVREF-073-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain bus make and model	owner/manager	B05/D06	PLANNED
+DEVREF-073-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain seated capacity	owner/manager	B05/D06	PLANNED
+DEVREF-073-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain standing capacity	owner/manager	B05/D06	PLANNED
+DEVREF-073-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain bus fuel type	owner/manager	B05/D06	PLANNED
+DEVREF-073-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain bus odometer	owner/manager	B05/D06	PLANNED
+DEVREF-073-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain bus depot	owner/manager	B05/D06	PLANNED
+DEVREF-073-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain bus photos	owner/manager	B05/D06	PLANNED
+DEVREF-073-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain bus acquisition information	owner/manager	B05/D06	PLANNED
+DEVREF-073-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain active status	owner/manager	B05/D06	PLANNED
+DEVREF-073-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain maintenance status	owner/manager	B05/D06	PLANNED
+DEVREF-073-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Maintain retired status	owner/manager	B05/D06	PLANNED
+DEVREF-073-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Add buses	owner/manager	B05/D06	PLANNED
+DEVREF-073-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Edit buses	owner/manager	B05/D06	PLANNED
+DEVREF-073-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Archive buses with dependency checks	owner/manager	B05/D06	PLANNED
+DEVREF-073-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Show bus dashboard detail	owner/manager	B05/D06	PLANNED
+DEVREF-073-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Show bus event timeline	owner/manager	B05/D06	PLANNED
+DEVREF-073-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Enforce unique vehicle registration per operator	owner/manager	B05/D06	PLANNED
+DEVREF-073-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Prevent archived buses being assigned	owner/manager	B05/D06	PLANNED
+DEVREF-073-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:73	Preserve historical trips when a bus is archived	owner/manager	B05/D06	PLANNED
+DEVREF-075-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Add stops	owner/manager	B06/D07	PLANNED
+DEVREF-075-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Edit stops	owner/manager	B06/D07	PLANNED
+DEVREF-075-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Archive stops	owner/manager	B06/D07	PLANNED
+DEVREF-075-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Maintain English stop names	owner/manager	B06/D07	PLANNED
+DEVREF-075-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Maintain Hindi stop names	owner/manager	B06/D07	PLANNED
+DEVREF-075-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Maintain stop aliases	owner/manager	B06/D07	PLANNED
+DEVREF-075-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Allow optional stop coordinates	owner/manager	B06/D07	PLANNED
+DEVREF-075-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Maintain boarding points	owner/manager	B06/D07	PLANNED
+DEVREF-075-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Search stops in stop picker	owner/manager	B06/D07	PLANNED
+DEVREF-075-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Reuse stop master records	owner/manager	B06/D07	PLANNED
+DEVREF-075-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Create routes with ordered stop occurrences	owner/manager	B06/D07	PLANNED
+DEVREF-075-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Reorder route stop occurrences	owner/manager	B06/D07	PLANNED
+DEVREF-075-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Record distance between stops	owner/manager	B06/D07	PLANNED
+DEVREF-075-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Support loop routes	owner/manager	B06/D07	PLANNED
+DEVREF-075-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Support one-way routes	owner/manager	B06/D07	PLANNED
+DEVREF-075-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Support return variants	owner/manager	B06/D07	PLANNED
+DEVREF-075-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Support alternate service patterns	owner/manager	B06/D07	PLANNED
+DEVREF-075-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Duplicate routes	owner/manager	B06/D07	PLANNED
+DEVREF-075-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Version routes	owner/manager	B06/D07	PLANNED
+DEVREF-075-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Preview route as stop timeline	owner/manager	B06/D07	PLANNED
+DEVREF-075-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Make route preview usable without an internet map	owner/manager	B06/D07	PLANNED
+DEVREF-075-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Validate route continuity	owner/manager	B06/D07	PLANNED
+DEVREF-075-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Validate route distance	owner/manager	B06/D07	PLANNED
+DEVREF-075-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Do not silently derive distances from straight-line calculation	owner/manager	B06/D07	PLANNED
+DEVREF-075-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Test forward route	owner/manager	B06/D07	PLANNED
+DEVREF-075-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Test reverse route	owner/manager	B06/D07	PLANNED
+DEVREF-075-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Test duplicate stop occurrence	owner/manager	B06/D07	PLANNED
+DEVREF-075-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Test invalid route stop order	owner/manager	B06/D07	PLANNED
+DEVREF-075-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:75	Test archived-stop handling	owner/manager	B06/D07	PLANNED
+DEVREF-077-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Edit origin-destination fare matrix by route version	owner/manager	B07/D08	PLANNED
+DEVREF-077-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Edit origin-destination fare matrix by direction	owner/manager	B07/D08	PLANNED
+DEVREF-077-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Support manually entered flat fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Support manually entered stage fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Support manually entered distance fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure fare rounding	owner/manager	B07/D08	PLANNED
+DEVREF-077-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure fare minimum	owner/manager	B07/D08	PLANNED
+DEVREF-077-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure explicit adult fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure explicit child fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure explicit senior fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure explicit student fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure explicit concession fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure explicit free fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure luggage fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure group fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure return fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Configure fare effective dates	owner/manager	B07/D08	PLANNED
+DEVREF-077-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Preview CSV fare matrix import	owner/manager	B07/D08	PLANNED
+DEVREF-077-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Preview CSV fare matrix export	owner/manager	B07/D08	PLANNED
+DEVREF-077-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Copy a prior fare matrix	owner/manager	B07/D08	PLANNED
+DEVREF-077-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Confirm bulk fare changes	owner/manager	B07/D08	PLANNED
+DEVREF-077-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Validate every saleable segment or explicitly disable it	owner/manager	B07/D08	PLANNED
+DEVREF-077-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Show missing fare-cell report	owner/manager	B07/D08	PLANNED
+DEVREF-077-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Version fare configurations	owner/manager	B07/D08	PLANNED
+DEVREF-077-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Require fare approval	owner/manager	B07/D08	PLANNED
+DEVREF-077-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Audit fare changes	owner/manager	B07/D08	PLANNED
+DEVREF-077-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Provide sample fare simulator	owner/manager	B07/D08	PLANNED
+DEVREF-077-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Test differing A-B and A-C rates	owner/manager	B07/D08	PLANNED
+DEVREF-077-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Test reverse route fares	owner/manager	B07/D08	PLANNED
+DEVREF-077-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Test child fare exceptions	owner/manager	B07/D08	PLANNED
+DEVREF-077-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Verify fare changes do not alter historical tickets	owner/manager	B07/D08	PLANNED
+DEVREF-077-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Distinguish authorized zero-priced free fare from missing price	owner/manager	B07/D08	PLANNED
+DEVREF-079-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Maintain schedule templates	owner/manager	B08/D09	PLANNED
+DEVREF-079-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Provide schedule calendar	owner/manager	B08/D09	PLANNED
+DEVREF-079-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Configure weekday service	owner/manager	B08/D09	PLANNED
+DEVREF-079-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Configure holiday service	owner/manager	B08/D09	PLANNED
+DEVREF-079-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Configure schedule start and end	owner/manager	B08/D09	PLANNED
+DEVREF-079-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Configure service frequency	owner/manager	B08/D09	PLANNED
+DEVREF-079-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Configure stop arrival times	owner/manager	B08/D09	PLANNED
+DEVREF-079-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Configure stop departure times	owner/manager	B08/D09	PLANNED
+DEVREF-079-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Generate trips from schedules	owner/manager	B08/D09	PLANNED
+DEVREF-079-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Assign buses	owner/manager	B08/D09	PLANNED
+DEVREF-079-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Assign crew	owner/manager	B08/D09	PLANNED
+DEVREF-079-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Assign depot	owner/manager	B08/D09	PLANNED
+DEVREF-079-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Manage dispatch and waybill	owner/manager	B08/D09	PLANNED
+DEVREF-079-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Record planned distance	owner/manager	B08/D09	PLANNED
+DEVREF-079-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Record opening float	owner/manager	B08/D09	PLANNED
+DEVREF-079-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Check scheduling overlap conflicts	owner/manager	B08/D09	PLANNED
+DEVREF-079-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Record cancellation with reason	owner/manager	B08/D09	PLANNED
+DEVREF-079-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Record delay with reason	owner/manager	B08/D09	PLANNED
+DEVREF-079-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Record reassignment with reason	owner/manager	B08/D09	PLANNED
+DEVREF-079-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Preserve history for bus substitutions	owner/manager	B08/D09	PLANNED
+DEVREF-079-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Support overnight service days	owner/manager	B08/D09	PLANNED
+DEVREF-079-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Prevent double booking the same bus without an authorized documented exception	owner/manager	B08/D09	PLANNED
+DEVREF-079-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Test schedules generate correct business dates	owner/manager	B08/D09	PLANNED

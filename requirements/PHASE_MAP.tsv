@@ -1,5 +1,5 @@
 phase	kind	block_start_line	block_end_line	status
-B00	blueprint	743	750	VERIFIED_WITH_TRACKED_DEBT
+B00	blueprint	743	750	IN_PROGRESS
 B01	blueprint	754	761	VERIFIED_BLUEPRINT
 B02	blueprint	765	772	VERIFIED_BLUEPRINT
 B03	blueprint	776	783	VERIFIED_BLUEPRINT

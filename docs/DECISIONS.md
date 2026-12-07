@@ -1,0 +1,11 @@
+# Decisions and unresolved policy
+
+- Target: native Android Kotlin/Jetpack Compose, offline core operation. `AGENTS.md` and the indexed master take precedence over older phase kickoff wording.
+- One authoritative writer per trip until explicit device allocation or validated synchronization exists. Separate offline devices do not imply shared live data.
+- Use a single canonical ledger, integer paise, idempotent sale/post operations, archived masters and linked corrections. A reprint must never become a new sale.
+- Owner bottom navigation uses Home, Fleet, Trips, Finance, More; role-specific navigation follows the controller. Inspector is read-only and record-scoped.
+- A successful build of the temporary probe is not application acceptance. Final release requires all mandatory gates and actual hardware checks.
+- Business policies Q-01–Q-14 are unknown and remain in `../requirements/OPEN_QUESTIONS.md`; no rate, tax, printer model or statutory deduction may be guessed.
+- Future cloud deployment phases D49–D52 remain locked.
+
+The above are existing master decisions and open questions, not claims of working application behavior.

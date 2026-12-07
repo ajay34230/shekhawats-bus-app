@@ -35,7 +35,7 @@ not create or duplicate a ledger entry — navigation is read-only.
 
 ## Period boundaries
 
-Business day start (Q-04) determines which date a late-night entry belongs to; period totals use the
+Business day start (Q-07) determines which date a late-night entry belongs to; period totals use the
 business date, and the boundary is shown in the header when a range crosses it.
 
 ## Task IDs

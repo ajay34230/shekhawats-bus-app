@@ -1,0 +1,83 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-016-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Inspect the repository before editing it.	developer	B00	PLANNED
+DEVATOM-016-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Inspect the existing branches before editing.	developer	B00	PLANNED
+DEVATOM-016-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Inspect existing source code before editing.	developer	B00	PLANNED
+DEVATOM-016-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Inspect project assets before editing.	developer	B00	PLANNED
+DEVATOM-016-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Inspect licenses before editing.	developer	B00	PLANNED
+DEVATOM-016-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Inspect existing tests before editing.	developer	B00	PLANNED
+DEVATOM-016-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Check available tools before editing.	developer	B00	PLANNED
+DEVATOM-016-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Initialize the project if the repository is empty.	developer	B00	PLANNED
+DEVATOM-016-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Preserve unrelated files when making changes.	developer	B00	PLANNED
+DEVATOM-016-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Record the baseline before any migration or major refactor.	developer	B00;B44	PLANNED
+DEVATOM-016-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Create a backup or tag before any migration or major refactor.	developer	B00;B44	PLANNED
+DEVATOM-016-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Keep secrets out of uploads.	developer	B38;B44	PLANNED
+DEVATOM-016-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:16	Require an explicit owner request before making the repository public.	owner	B00	PLANNED
+DEVATOM-017-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Read applicable master instructions before starting, using the bounded initial read required by CONTROLLER.txt lines 4 and 12 in place of loading the full prompt.	developer	B00	PLANNED
+DEVATOM-017-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Revisit relevant master sections before each micro-phase through the targeted reads specified in CONTROLLER.txt line 12.	developer	B44	PLANNED
+DEVATOM-017-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Review the relevant part of docs/PLAN.md before each micro-phase.	developer	B44	PLANNED
+DEVATOM-017-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Review the relevant part of docs/PROGRESS.md before each micro-phase.	developer	B44	PLANNED
+DEVATOM-017-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Review the relevant part of docs/REQUIREMENTS_TRACE.md before each micro-phase.	developer	B44	PLANNED
+DEVATOM-017-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Review the relevant part of docs/DECISIONS.md before each micro-phase.	developer	B44	PLANNED
+DEVATOM-017-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Review the relevant part of docs/KNOWN_ISSUES.md before each micro-phase.	developer	B44	PLANNED
+DEVATOM-017-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Recover project state from durable records independently of chat memory.	developer	B44	PLANNED
+DEVATOM-017-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Keep each implementation phase small.	developer	B44	PLANNED
+DEVATOM-017-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:17	Work on one implementation phase at a time to avoid parallel unfinished modules.	developer	B44	PLANNED
+DEVATOM-018-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Define acceptance tests for each phase.	qa	B44	PLANNED
+DEVATOM-018-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Implement the schema specified for the phase.	developer	B44	PLANNED
+DEVATOM-018-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Implement the domain logic specified for the phase.	developer	B44	PLANNED
+DEVATOM-018-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Implement the interface specified for the phase after the blueprint gate.	developer	B44	PLANNED
+DEVATOM-018-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Integrate the components specified for the phase.	developer	B44	PLANNED
+DEVATOM-018-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Run the tests for each phase.	qa	B44	PLANNED
+DEVATOM-018-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Compile the project for each development phase.	developer	B44	PLANNED
+DEVATOM-018-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Manually exercise the phase functionality where possible.	qa	B44	PLANNED
+DEVATOM-018-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Fix failures found during phase verification.	developer	B44	PLANNED
+DEVATOM-018-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Update the project documents for each phase.	developer	B44	PLANNED
+DEVATOM-018-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Commit a coherent set of changes for each phase.	developer	B44	PLANNED
+DEVATOM-018-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Allow automatic advancement only after the current phase gate passes.	developer	B44	PLANNED
+DEVATOM-018-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Record the exact reproduction steps for each blocker.	developer	B44	PLANNED
+DEVATOM-018-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Record the relevant logs for each blocker.	developer	B44	PLANNED
+DEVATOM-018-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Record fixes attempted for each blocker.	developer	B44	PLANNED
+DEVATOM-018-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Identify the input required to resolve each blocker.	developer	B44	PLANNED
+DEVATOM-018-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	While blocked, continue independent work only if its prerequisites are satisfied.	developer	B44	PLANNED
+DEVATOM-018-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:18	Keep blocked work visibly incomplete.	developer	B44	PLANNED
+DEVATOM-019-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Account explicitly for every requirement in project tracking.	developer	B00;B44	PLANNED
+DEVATOM-019-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Preserve working logic rather than substituting a mock.	developer	B44	PLANNED
+DEVATOM-019-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Preserve required features when resolving test failures.	developer	B44	PLANNED
+DEVATOM-019-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Report only genuine test output.	qa	B44	PLANNED
+DEVATOM-019-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Keep errors visible to the people who need to act on them.	developer	B39	PLANNED
+DEVATOM-019-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Give every visible button a working action.	developer	B43	PLANNED
+DEVATOM-019-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Generate reports from real records in the active database.	developer	B21	PLANNED
+DEVATOM-019-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Claim device-test results only for tests actually run on a device.	qa	B44	PLANNED
+DEVATOM-019-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Claim physical printer-test results only for tests actually run with a printer.	qa	B12;B44	PLANNED
+DEVATOM-019-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Connect each screen to its intended navigation flow.	developer	B01;B43	PLANNED
+DEVATOM-019-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Identify demo data clearly as demonstration content.	developer	B36	PLANNED
+DEVATOM-019-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Store demonstration data in a separate demo database.	developer	B36;B38	PLANNED
+DEVATOM-019-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:19	Keep fake transactions out of the production database.	developer	B15;B38	PLANNED
+DEVATOM-020-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Provide a working create action on each applicable operational screen for authorized roles.	developer	B43	PLANNED
+DEVATOM-020-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Provide a working view action on each applicable operational screen for authorized roles.	developer	B43	PLANNED
+DEVATOM-020-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Provide working search on operational screens that show searchable records.	developer	B43	PLANNED
+DEVATOM-020-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Provide working filters on operational screens that show filterable records.	developer	B43	PLANNED
+DEVATOM-020-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Provide a working edit action on operational screens for records and roles that permit editing.	developer	B43	PLANNED
+DEVATOM-020-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Provide a working remove action where the record lifecycle permits removal.	developer	B43	PLANNED
+DEVATOM-020-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Provide a working archive action where the record lifecycle calls for archiving.	developer	B43	PLANNED
+DEVATOM-020-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Provide a working void action where the record lifecycle calls for voiding.	developer	B43	PLANNED
+DEVATOM-020-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Allow authorized deletion of eligible drafts.	developer	B43	PLANNED
+DEVATOM-020-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Correct a finalized ticket through a reversal or amendment linked to the original.	developer	B13	PLANNED
+DEVATOM-020-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent hard deletion of finalized tickets.	developer	B13	PLANNED
+DEVATOM-020-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent silent edits to finalized tickets.	developer	B13	PLANNED
+DEVATOM-020-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Correct a posted financial transaction through a reversal or amendment linked to the original.	developer	B15	PLANNED
+DEVATOM-020-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent hard deletion of posted financial transactions.	developer	B15	PLANNED
+DEVATOM-020-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent silent edits to posted financial transactions.	developer	B15	PLANNED
+DEVATOM-020-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Correct a closed trip through a reversal or amendment linked to the original.	developer	B09	PLANNED
+DEVATOM-020-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent hard deletion of closed trips.	developer	B09	PLANNED
+DEVATOM-020-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent silent edits to closed trips.	developer	B09	PLANNED
+DEVATOM-020-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Correct a payroll record through a reversal or amendment linked to the original.	developer	B28	PLANNED
+DEVATOM-020-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent hard deletion of payroll records protected by the posting lifecycle.	developer	B28	PLANNED
+DEVATOM-020-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent silent edits to payroll records protected by the posting lifecycle.	developer	B28	PLANNED
+DEVATOM-020-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Record a correction to an audit record as a separate linked amendment or reversal.	developer	B38	PLANNED
+DEVATOM-020-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent hard deletion of audit records.	developer	B38	PLANNED
+DEVATOM-020-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Prevent silent edits to audit records.	developer	B38	PLANNED
+DEVATOM-020-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Require confirmation before a destructive action.	developer	B43	PLANNED
+DEVATOM-020-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Require a reason for a destructive action.	developer	B38;B43	PLANNED
+DEVATOM-020-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Enforce permission for a destructive action.	developer	B38;B43	PLANNED
+DEVATOM-020-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:20	Preserve historically referenced master data through archiving or versioning when it changes.	developer	B43	PLANNED

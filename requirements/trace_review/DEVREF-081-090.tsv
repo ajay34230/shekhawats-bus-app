@@ -1,0 +1,101 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-081-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Open a duty or shift.	conductor	B09	PLANNED
+DEVATOM-081-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Open a waybill for the duty.	conductor	B09	PLANNED
+DEVATOM-081-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Choose a bus for the duty.	conductor	B09	PLANNED
+DEVATOM-081-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Choose route and direction for the duty.	conductor	B09	PLANNED
+DEVATOM-081-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Choose the fare version for the duty.	conductor	B09	PLANNED
+DEVATOM-081-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Select conductor and driver.	owner	B09	PLANNED
+DEVATOM-081-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Record opening float.	conductor	B09	PLANNED
+DEVATOM-081-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Record opening meter reading.	conductor	B09	PLANNED
+DEVATOM-081-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Record pre-trip checks.	driver	B34	PLANNED
+DEVATOM-081-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Record planned time.	conductor	B09	PLANNED
+DEVATOM-081-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Activate the trip.	conductor	B09	PLANNED
+DEVATOM-081-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Record trip stages.	conductor	B09	PLANNED
+DEVATOM-081-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Allow trip pause and resume.	conductor	B09	PLANNED
+DEVATOM-081-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Require a reason to cancel a trip.	conductor	B09	PLANNED
+DEVATOM-081-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Complete the trip with closing kilometers.	conductor	B09	PLANNED
+DEVATOM-081-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Show passenger and financial summary on trip completion.	conductor	B09	PLANNED
+DEVATOM-081-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Restore an active session after reboot.	conductor	B09	PLANNED
+DEVATOM-081-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Prevent contradictory trip state transitions.	conductor	B09	PLANNED
+DEVATOM-081-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Prevent ticket issuance for closed trips.	conductor	B09	PLANNED
+DEVATOM-081-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Require permission and a reason to reopen a trip.	owner	B09	PLANNED
+DEVATOM-081-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Verify crash recovery before passing the phase gate.	QA	B09	PLANNED
+DEVATOM-083-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Provide a dedicated conductor ticketing screen with large high-contrast controls.	conductor	B10	PLANNED
+DEVATOM-083-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Show active bus and trip.	conductor	B10	PLANNED
+DEVATOM-083-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Show current stop, last ticket, printer status and daily count.	conductor	B10	PLANNED
+DEVATOM-083-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Default the boarding stop.	conductor	B10	PLANNED
+DEVATOM-083-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Show a quick destination grid ordered along the route.	conductor	B10	PLANNED
+DEVATOM-083-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Provide favorite and recent destinations.	conductor	B10	PLANNED
+DEVATOM-083-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Provide adult and child counters with quantity.	conductor	B10	PLANNED
+DEVATOM-083-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Allow luggage selection.	conductor	B10	PLANNED
+DEVATOM-083-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Show fare breakdown.	conductor	B10	PLANNED
+DEVATOM-083-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Calculate cash received and change.	conductor	B10	PLANNED
+DEVATOM-083-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Provide payment selection.	conductor	B10	PLANNED
+DEVATOM-083-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Provide one explicit ISSUE action.	conductor	B10	PLANNED
+DEVATOM-083-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Allow authorized back and forward stage changes.	conductor	B10	PLANNED
+DEVATOM-083-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Offer an optional stage lock against sales from prior stages.	owner	B10	PLANNED
+DEVATOM-083-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Require override and reason to bypass the stage lock.	conductor	B10	PLANNED
+DEVATOM-083-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Allow configured save without printing or issue with printing.	owner	B10	PLANNED
+DEVATOM-083-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Block duplicate taps.	conductor	B10	PLANNED
+DEVATOM-083-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Show pending, success and error states.	conductor	B10	PLANNED
+DEVATOM-083-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Target a common ticket within three taps after trip setup, measured with a real task.	QA	B10	PLANNED
+DEVATOM-083-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:83	Test 20 varied sales including group and missing-fare cases without network and without double tickets.	QA	B10	PLANNED
+DEVATOM-085-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Implement a minimal canonical journal posting interface before ticket issuance.	accountant	B15	PLANNED
+DEVATOM-085-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Implement balanced ticket journal postings.	accountant	B15	PLANNED
+DEVATOM-085-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Expand and verify prior ticket postings in phase 17 without recreating them.	accountant	B15	PLANNED
+DEVATOM-085-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Issue tickets in a transactional use case.	conductor	B11	PLANNED
+DEVATOM-085-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Assign a stable ticket UUID.	conductor	B11	PLANNED
+DEVATOM-085-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Assign human-readable organization, device, series and sequence identifiers.	conductor	B11	PLANNED
+DEVATOM-085-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Snapshot versions used when issuing a ticket.	conductor	B11	PLANNED
+DEVATOM-085-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Record passenger line quantities.	conductor	B11	PLANNED
+DEVATOM-085-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Record fare, discount and tax breakdown.	conductor	B11	PLANNED
+DEVATOM-085-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Record trip, route, bus and crew links.	conductor	B11	PLANNED
+DEVATOM-085-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Record ticket timestamp.	conductor	B11	PLANNED
+DEVATOM-085-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Record payment allocations.	conductor	B11	PLANNED
+DEVATOM-085-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Record the audit entry.	conductor	B11	PLANNED
+DEVATOM-085-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Record the ledger source entry.	accountant	B15	PLANNED
+DEVATOM-085-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Record the print job.	conductor	B12	PLANNED
+DEVATOM-085-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Use a unique request token to protect retries and double taps.	conductor	B11	PLANNED
+DEVATOM-085-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Keep drafts separate from issued tickets.	conductor	B11	PLANNED
+DEVATOM-085-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Test concurrent issue requests.	QA	B11	PLANNED
+DEVATOM-085-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Test ticket serial rollover and restart.	QA	B11	PLANNED
+DEVATOM-085-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Test database-full behavior and transaction rollback.	QA	B11	PLANNED
+DEVATOM-085-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Do not issue a ticket when its transaction fails.	conductor	B11	PLANNED
+DEVATOM-085-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:85	Verify ticket count and ledger posting occur exactly once under replay.	QA	B15	PLANNED
+DEVATOM-087-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Render a professional ticket on screen.	conductor	B11	PLANNED
+DEVATOM-087-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Render the ticket as an image and PDF suitable for 58/80 mm or A4.	conductor	B11	PLANNED
+DEVATOM-087-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Store immutable printable ticket data or a deterministic renderer version.	conductor	B11	PLANNED
+DEVATOM-087-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Use an opaque ticket ID in the QR.	conductor	B11	PLANNED
+DEVATOM-087-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Include a minimal signed QR payload only if cryptographic verification is implemented.	owner	B11	PLANNED
+DEVATOM-087-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Do not include passenger name or phone in the QR.	owner	B11	PLANNED
+DEVATOM-087-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Document public-key distribution and rotation for signed QR verification.	owner	B11	PLANNED
+DEVATOM-087-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Document signed QR revocation limitations.	owner	B11	PLANNED
+DEVATOM-087-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	If cryptographic verification is absent, label QR as local lookup rather than proof of authenticity.	conductor	B11	PLANNED
+DEVATOM-087-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Support offline QR scanning.	conductor	B11	PLANNED
+DEVATOM-087-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Support manual ticket serial lookup.	conductor	B11	PLANNED
+DEVATOM-087-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Show unknown or unverifiable for tickets unavailable locally.	conductor	B11	PLANNED
+DEVATOM-087-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Share tickets through the Android Sharesheet with explicit permission.	conductor	B11	PLANNED
+DEVATOM-087-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Do not claim WhatsApp sends while offline.	conductor	B11	PLANNED
+DEVATOM-087-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Verify multilingual fonts, PDF opening and QR readability.	QA	B11	PLANNED
+DEVATOM-087-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Verify ticket output excludes unnecessary personal data.	QA	B11	PLANNED
+DEVATOM-089-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Define printer adapter interfaces and profiles for paired Bluetooth Classic SPP.	owner	B12	PLANNED
+DEVATOM-089-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Support BLE or vendor SDK only when supported.	owner	B12	PLANNED
+DEVATOM-089-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Treat optional USB and network printers as separate profiles.	owner	B12	PLANNED
+DEVATOM-089-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Handle Android 12+ and older runtime permission flows as applicable.	owner	B12	PLANNED
+DEVATOM-089-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Support printer scan, selection and connection.	conductor	B12	PLANNED
+DEVATOM-089-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Provide a test page.	conductor	B12	PLANNED
+DEVATOM-089-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Configure supported paper width and dot density.	owner	B12	PLANNED
+DEVATOM-089-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Support configured fonts, logo and QR output.	owner	B12	PLANNED
+DEVATOM-089-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Provide Hindi bitmap fallback.	owner	B12	PLANNED
+DEVATOM-089-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Offer feed and cut only if the printer supports them.	owner	B12	PLANNED
+DEVATOM-089-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Handle printer reconnect and timeouts.	conductor	B12	PLANNED
+DEVATOM-089-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Maintain a durable print queue.	conductor	B12	PLANNED
+DEVATOM-089-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Track sent, confirmed, unknown and failed printer states.	conductor	B12	PLANNED
+DEVATOM-089-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Automatically retry only safe pre-send failures.	conductor	B12	PLANNED
+DEVATOM-089-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Require an explicit reprint decision when physical output is uncertain.	conductor	B12	PLANNED
+DEVATOM-089-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Mark reprints COPY and audit them.	conductor	B12	PLANNED
+DEVATOM-089-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Never create a second sale for a reprint.	conductor	B12	PLANNED
+DEVATOM-089-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Provide PDF fallback.	conductor	B12	PLANNED
+DEVATOM-089-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Do not require a printer to use the application.	owner	B12	PLANNED
+DEVATOM-089-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Run fake-transport unit tests and emulator permission tests.	QA	B12	PLANNED
+DEVATOM-089-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Test a physical printer matrix for actual models and never claim an unrun hardware pass.	QA	B12	PLANNED

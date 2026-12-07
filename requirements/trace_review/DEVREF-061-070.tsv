@@ -1,0 +1,65 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-061-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Inspect the execution environment and repository before editing.	owner;architect	B00	PLANNED
+DEVATOM-061-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Inspect the owner workflows before choosing defaults.	owner;architect	B00	PLANNED
+DEVATOM-061-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record explicit assumptions and decisions for local stage-carriage versus intercity service.	owner;architect	B00	PLANNED
+DEVATOM-061-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record the number of buses as an owner decision.	owner;architect	B00	PLANNED
+DEVATOM-061-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record the current printer model and connection type as an owner decision.	owner;architect	B00	PLANNED
+DEVATOM-061-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record the fare policy as an owner decision.	owner;architect	B00	PLANNED
+DEVATOM-061-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record the operator roles as an owner decision.	owner;architect	B00	PLANNED
+DEVATOM-061-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record supported languages as an owner decision.	owner;architect	B00	PLANNED
+DEVATOM-061-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record tax configuration as an owner decision; do not assume a rate.	owner;architect	B00	PLANNED
+DEVATOM-061-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record seating and reservation policy as an owner decision.	owner;architect	B00	PLANNED
+DEVATOM-061-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record cash collection and settlement policy as an owner decision.	owner;architect	B00	PLANNED
+DEVATOM-061-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Use safe configurable states for unanswered choices while independent work continues.	owner;architect	B00	PLANNED
+DEVATOM-061-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Create a phase manifest and stable requirement IDs.	owner;architect	B00	PLANNED
+DEVATOM-061-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Record an initial build baseline with actual exit status or an explicit blocker.	owner;architect	B00	PLANNED
+DEVATOM-061-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:61	Do not introduce an unauthorized external service.	owner;architect	B00	PLANNED
+DEVATOM-063-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Create a native Android application project.	developer	B00;B44	PLANNED
+DEVATOM-063-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Choose minimum and target SDK only after checking supported versions and device needs.	developer	B00;B44	PLANNED
+DEVATOM-063-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Choose JDK and Android Gradle Plugin after checking compatibility.	developer	B00;B44	PLANNED
+DEVATOM-063-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Pin dependency and toolchain versions for reproducible builds.	developer	B00;B44	PLANNED
+DEVATOM-063-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Provide debug and release build configurations.	developer	B00;B44	PLANNED
+DEVATOM-063-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Provide offline and optional integration variants when the approved integrations warrant them.	developer	B00;B44	PLANNED
+DEVATOM-063-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Add CI compile, lint and unit-test jobs.	developer	B00;B44	PLANNED
+DEVATOM-063-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Document commands that build from a clean checkout.	developer	B00;B44	PLANNED
+DEVATOM-063-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Launch the built application on an emulator before passing the D01 gate.	developer	B00;B44	PLANNED
+DEVATOM-065-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define domain entities and repository interfaces.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define use cases and a transaction runner for atomic multi-record operations.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define structured validation errors.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define an integer-paise money type with overflow handling.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define quantity and business-date types with explicit scale and timezone.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Generate stable offline IDs and retain organization scoping.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Plan database migrations and exported versioned Room schemas.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define outbox and revision metadata without requiring a server.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Test DAOs and migrations against deterministic fixtures.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Expose Room-backed local data to the UI via Flow without an API dependency.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Test atomic insert and rollback behavior.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Test database foreign key and uniqueness constraints.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Test persistence after offline process restart.	architect;developer	B00;B44	PLANNED
+DEVATOM-067-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Define an accessible Material 3 theme.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Support light, dark and system theme modes.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Define consistent typography, icons and spacing.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Define adaptive cards and chart styling.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Define reusable data input, date and monetary amount controls.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Define skeleton, empty and error states.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Define keyboard handling, confirmation dialogs and accessible feedback.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Respect reduced-motion settings.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Preserve owner ticketing, operations and finance functions under the newer controller navigation decision.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Preserve conductor active-trip, sale, history, settlement and permitted settings functions under the newer controller navigation decision.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Allow scoped search and deep links into authorized records.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Hide unimplemented scaffold destinations behind flags.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Give every enabled action a real result.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-067-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:67	Test screen rotation and system back behavior on an Android runtime.	designer;developer	B01;B02;B41	PLANNED
+DEVATOM-069-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Provide an offline local setup wizard.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Capture business name, optional logo, contact and address.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Configure business timezone and currency (initial INR).	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Configure ticket header and footer.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Configure financial year and business-day cutoff without assuming owner policy.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Configure language and an initially unset tax mode.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Capture applicable operator and depot settings.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Create the first administrator account without an insecure default credential.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Keep demo transactions in a separate demo database.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Provide setup recovery after interruption.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Provide export and recovery instructions during setup.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Complete fresh installation setup in airplane mode.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-069-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Persist setup settings after process restart.	owner;designer;developer	B03;B36;B37	PLANNED

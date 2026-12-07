@@ -25,7 +25,7 @@ Logo picker supports preview and remove; stored locally, never uploaded.
 | B03-01 | Wizard scaffold + step validation | Cannot advance on invalid step; draft resumes |
 | B03-02 | Language selection | Persists choice; applies immediately |
 | B03-03 | Business details + branding (logo preview/remove) | Required fields enforced; logo removable |
-| B03-04 | Operating defaults | Business date rule (Q-04) surfaced, not assumed |
+| B03-04 | Operating defaults | Business date rule (Q-07) surfaced, not assumed |
 | B03-05 | Tax configuration as explicitly unconfigured | Cannot fake a tax rate; ticket shows untaxed |
 | B03-06 | First owner account | Password/PIN stored hashed locally; never shown back |
 | B03-07 | Backup recovery offer | Skips cleanly; points at `S-BACKUP-01` |

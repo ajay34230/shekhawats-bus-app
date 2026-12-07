@@ -7,8 +7,8 @@ operator in India. **Kotlin + Jetpack Compose**, no server, no LLM, no paid APIs
 
 | Phase | State |
 |---|---|
-| B00 Audit and scope | VERIFIED WITH TRACKED DEBT — `docs/busfleet/B00-AUDIT.md` |
-| B01–B27 Blueprint | VERIFIED_BLUEPRINT — one document per phase, B28 next |
+| B00 Audit and scope | IN_PROGRESS — original reference sweep and gate pending — `docs/busfleet/B00-AUDIT.md` |
+| B01–B27 Blueprint | Phase overview documents exist; full mandatory screen-contract coverage pending review |
 | B28–B44 Blueprint | NOT_STARTED |
 | D00–D48 Development | NOT_STARTED |
 | D49–D52 | LOCKED (future scope, needs owner approval) |
@@ -40,10 +40,10 @@ device, so runtime, device and printer behaviour are unverified and recorded as 
 
 ## Source of truth
 
-The binding specification is `BusFleet_Pro_Freebuff_Complete_Master.txt` (133 embedded blocks:
-B00–B44 blueprint, D00–D48 development, D49–D52 locked). It is **not** committed in this repository
-yet — see `requirements/README.md`. Phase cards are read in bounded slices by the line index, never
-loaded whole.
+The complete master is `requirements/spec/BusFleet_Pro_Freebuff_Complete_Master.txt` and its
+133 extracted blocks are under `requirements/spec/blocks/`. Verify sizes and hashes with
+`python3 scripts/verify-master-spec.py`. B00 is not complete until the reference requirements
+and blueprint gates are reconciled.
 
 ## Layout
 
