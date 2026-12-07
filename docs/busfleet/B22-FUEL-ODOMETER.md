@@ -5,9 +5,10 @@
 ## Dashboard
 
 Cost and mileage trends, bus filter, recent fills, budget and anomalies. Mileage is computed only from
-**full-to-full** intervals and shown with the interval it was derived from; partial fills are stored but
-produce no mileage claim. Different fuel units (litre/kg) are kept in separate series — never averaged
-together.
+**full-to-full** intervals and shown with the interval it was derived from. Partial fills
+inside an interval contribute their quantity to the next full-fill calculation but do
+not produce a standalone mileage claim. Litres, kg and kWh have separate series and
+unit labels; never aggregate or average unlike units.
 
 ## Entry
 
@@ -27,11 +28,14 @@ export. A fuel entry posts its expense to the ledger once and links to it (B17 g
 
 | Metric | Rule |
 |---|---|
-| Mileage | (odometer_end − odometer_start) ÷ litres, full-to-full only |
+| Full-to-full efficiency | (ending full odometer − previous full odometer) ÷ sum of all same-unit partial fills plus the ending full quantity; display km/L, km/kg or km/kWh explicitly |
 | Cost per km | Fuel cost ÷ km covered in the same interval |
 | Anomaly | Deviation beyond a configured threshold from the trailing average |
 
-When the data to compute a metric is missing the metric shows `N/A`, with a note why.
+Example: full at 10,000 km, partial 20 L at 10,100 km, full 30 L at 10,200 km
+gives 200 ÷ (20 + 30) = 4 km/L. A zero/negative distance, missing fill quantity,
+missing full endpoint, unlike unit, odometer replacement/reset or invalid gap shows
+`N/A` with the reason, unless a reviewed correction establishes a valid new interval.
 
 ## Task IDs
 
@@ -41,5 +45,6 @@ B22-07 odometer correction with reason · B22-08 fuel-unit separation · B22-09 
 
 ## Gate
 
-Partial-fill and missing-data formulas ✓ · financial link to expense ✓ · no fabricated mileage ✓.
-Runtime **NOT RUN**.
+The full-to-full and missing-data rules are design drafts. Fuel expense/journal links,
+unit-specific calculations and anomaly alerts require implementation tests. B22 gate
+is **NOT VERIFIED**; runtime **NOT RUN**.

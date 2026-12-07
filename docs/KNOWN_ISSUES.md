@@ -12,5 +12,7 @@
 10. The B02 token draft lacks success/warning/info/disabled/outline/focus/selection/chart roles, and its nine measured color pairs do not establish full contrast compliance. Native component states and motion feedback still need per-component contracts and rendered checks.
 11. A mapping audit corrected 972 candidate destination cells that had assumed matching B and D phase numbers. Broad phase mapping is improved, but every cross-phase candidate and its exact screen/action/test link still requires review.
 12. The action and field registries currently cover only conductor POS and cash settlement drafts. Their presence is not coverage of the remaining 51 catalogued IDs or missing screens; exact role/action/data/test links need individual review.
+13. Printer queue canonical ID `S-PRINT-01` remains proposed and has no A–H screen contract; physical confirmation requires actual supported device acknowledgement. The B12 document now separates pre-send retry from an audited COPY decision after unknown delivery, but no hardware test exists.
+14. Full-to-full fuel efficiency now includes intermediate partial fills and preserves unit type. The 200 km / 50 L fixture, zero-distance, meter reset and unlike-unit behavior need Android/DAO tests.
 
 Do not close an item by adding a document alone. Record the acceptance check and actual result in `.busfleet_ai/EVIDENCE.tsv`.

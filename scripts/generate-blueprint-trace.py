@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate a provisional blueprint trace from source fragments; never assert review."""
 import csv
+import re
 from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
@@ -11,6 +12,27 @@ columns = ['requirement_id', 'source_file', 'original_phase', 'exact_requirement
            'status', 'evidence', 'reason_if_NA']
 target = root / 'docs/blueprint/01_REQUIREMENTS_TRACE.csv'
 target.parent.mkdir(parents=True, exist_ok=True)
+phase_at = {}
+source_dir = root / 'requirements/spec/blocks/original_reference_only'
+for source in source_dir.glob('*.txt'):
+    phase = 'GLOBAL'
+    for number, line in enumerate(source.read_text(encoding='utf-8').splitlines(), 1):
+        if source.name == 'BusFleet_Pro_Master_Prompt.txt':
+            match = re.match(r'^PHASE (\d{2}) —', line)
+            if match:
+                phase = 'D' + match.group(1)
+            elif line.startswith(('SCREEN AND NAVIGATION INVENTORY', 'SAMPLE DESIGN SPECIFICATION',
+                                  'REFERENCE FINANCE TEST FIXTURE', 'FINAL ACCEPTANCE CHECKLIST',
+                                  'RESEARCH REFERENCES', 'START EXECUTION')):
+                phase = 'GLOBAL_APPENDIX'
+        else:
+            match = re.match(r'^B(\d{2}) —', line)
+            if match:
+                phase = 'B' + match.group(1)
+            elif line.startswith(('REQUIRED STATE AND ACTION CHECKLIST', 'EXAMPLE ACTION CONTRACT',
+                                  'FINAL BLUEPRINT QUALITY GATE')):
+                phase = 'GLOBAL_CHECKLIST'
+        phase_at[f'{source.relative_to(root)}:{number}'] = phase
 review_rows = []
 for file in review_files:
     with file.open(newline='', encoding='utf-8') as stream:
@@ -43,7 +65,7 @@ with target.open('w', newline='', encoding='utf-8') as out:
         candidate = row['source_line'] in reviewed_lines
         link = links.get(row['id'], {})
         writer.writerow({'requirement_id': row['id'], 'source_file': row['source_line'],
-            'original_phase': 'TO_REVIEW', 'exact_requirement_or_summary': row['requirement'],
+            'original_phase': phase_at[row['source_line']], 'exact_requirement_or_summary': row['requirement'],
             'role': row['owner_role'] if candidate else 'TO_REVIEW',
             'module': row['blueprint_destination'], 'screen_id': link.get('screen_id', 'TO_REVIEW'),
             'action_id': link.get('action_id', 'TO_REVIEW'), 'state_id': link.get('state_id', 'TO_REVIEW'),

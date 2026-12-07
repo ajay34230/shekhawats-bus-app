@@ -97,5 +97,7 @@ DEVATOM-089-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mas
 DEVATOM-089-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Never create a second sale for a reprint.	conductor	B12	PLANNED
 DEVATOM-089-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Provide PDF fallback.	conductor	B12	PLANNED
 DEVATOM-089-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Do not require a printer to use the application.	owner	B12	PLANNED
-DEVATOM-089-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Run fake-transport unit tests and emulator permission tests.	QA	B12	PLANNED
-DEVATOM-089-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Test a physical printer matrix for actual models and never claim an unrun hardware pass.	QA	B12	PLANNED
+DEVATOM-089-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Run printer adapter unit tests with a fake transport.	QA	B12	PLANNED
+DEVATOM-089-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Record physical printer test matrix for actual models.	QA	B12	PLANNED
+DEVATOM-089-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Run Android emulator permission tests for printer flows.	QA	B12	PLANNED
+DEVATOM-089-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:89	Never claim physical hardware success without actual test evidence.	QA	B12	PLANNED

@@ -14,8 +14,8 @@ DEVATOM-111-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mas
 DEVATOM-111-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Define fuel quantity units by type	fleet/fuel accountant	B22/D24	PLANNED
 DEVATOM-111-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Do not aggregate unlike fuel quantity units	fleet/fuel accountant	B22/D24	PLANNED
 DEVATOM-111-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Calculate fuel cost per kilometre	fleet/fuel accountant	B22/D24	PLANNED
-DEVATOM-111-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Calculate full-to-full mileage	fleet/fuel accountant	B22/D24	PLANNED
-DEVATOM-111-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Handle partial fills in mileage logic	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Calculate full-to-full efficiency using same-unit partial fills plus ending full fill and label km/L, km/kg or km/kWh.	fleet/fuel accountant	B22/D24	PLANNED
+DEVATOM-111-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Do not report a standalone mileage from a partial fill; invalid or missing interval data shows N/A.	fleet/fuel accountant	B22/D24	PLANNED
 DEVATOM-111-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Show fuel consumption trend	fleet/fuel accountant	B22/D24	PLANNED
 DEVATOM-111-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Warn on inconsistent odometer	fleet/fuel accountant	B22/D24	PLANNED
 DEVATOM-111-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:111	Warn on inconsistent fuel volume	fleet/fuel accountant	B22/D24	PLANNED
@@ -239,10 +239,10 @@ DEVATOM-129-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mas
 DEVATOM-129-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Apply passenger consent controls	ticketing and seating	B30/D32	PLANNED
 DEVATOM-129-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Apply passenger privacy controls	ticketing and seating	B30/D32	PLANNED
 DEVATOM-129-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Apply passenger retention controls	ticketing and seating	B30/D32	PLANNED
-DEVATOM-129-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Use single writer for offline inventory or preallocate non-overlapping inventory by device	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Keep one authoritative offline seat writer per trip unless owner explicitly enables tested non-overlapping allocation per device.	ticketing and seating	B30/D32	PLANNED
 DEVATOM-129-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Do not claim shared live inventory offline	ticketing and seating	B30/D32	PLANNED
 DEVATOM-129-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Reject overlapping seat segments	ticketing and seating	B30/D32	PLANNED
 DEVATOM-129-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Allow adjacent seat segments	ticketing and seating	B30/D32	PLANNED
-DEVATOM-129-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Expire seat holds correctly	ticketing and seating	B30/D32	PLANNED
+DEVATOM-129-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Expire seat holds under a documented offline clock-anomaly policy with monotonic or device-sequence evidence; do not silently extend or steal a valid hold.	ticketing and seating	B30/D32	PLANNED
 DEVATOM-129-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Release correct segment range on cancellation	ticketing and seating	B30/D32	PLANNED
 DEVATOM-129-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:129	Make seat move atomic	ticketing and seating	B30/D32	PLANNED

@@ -20,7 +20,7 @@ DEVATOM-063-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mas
 DEVATOM-063-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Pin dependency and toolchain versions for reproducible builds.	developer	B00;B44	PLANNED
 DEVATOM-063-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Provide debug and release build configurations.	developer	B00;B44	PLANNED
 DEVATOM-063-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Provide offline and optional integration variants when the approved integrations warrant them.	developer	B00;B44	PLANNED
-DEVATOM-063-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Add CI compile, lint and unit-test jobs.	developer	B00;B44	PLANNED
+DEVATOM-063-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Add a CI compile job for the native Android project.	developer	B00;B44	PLANNED
 DEVATOM-063-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Document commands that build from a clean checkout.	developer	B00;B44	PLANNED
 DEVATOM-063-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Launch the built application on an emulator before passing the D01 gate.	developer	B00;B44	PLANNED
 DEVATOM-065-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define domain entities and repository interfaces.	architect;developer	B00;B44	PLANNED
@@ -29,7 +29,7 @@ DEVATOM-065-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mas
 DEVATOM-065-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define an integer-paise money type with overflow handling.	architect;developer	B00;B44	PLANNED
 DEVATOM-065-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define quantity and business-date types with explicit scale and timezone.	architect;developer	B00;B44	PLANNED
 DEVATOM-065-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Generate stable offline IDs and retain organization scoping.	architect;developer	B00;B44	PLANNED
-DEVATOM-065-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Plan database migrations and exported versioned Room schemas.	architect;developer	B00;B44	PLANNED
+DEVATOM-065-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Export and version Room schemas and implement database migrations.	architect;developer	B00;B44	PLANNED
 DEVATOM-065-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Define outbox and revision metadata without requiring a server.	architect;developer	B00;B44	PLANNED
 DEVATOM-065-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Test DAOs and migrations against deterministic fixtures.	architect;developer	B00;B44	PLANNED
 DEVATOM-065-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:65	Expose Room-backed local data to the UI via Flow without an API dependency.	architect;developer	B00;B44	PLANNED
@@ -63,3 +63,5 @@ DEVATOM-069-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mas
 DEVATOM-069-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Provide export and recovery instructions during setup.	owner;designer;developer	B03;B36;B37	PLANNED
 DEVATOM-069-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Complete fresh installation setup in airplane mode.	owner;designer;developer	B03;B36;B37	PLANNED
 DEVATOM-069-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:69	Persist setup settings after process restart.	owner;designer;developer	B03;B36;B37	PLANNED
+DEVATOM-063-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Add a CI lint job for the native Android project.	developer	B00;B44	PLANNED
+DEVATOM-063-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:63	Add a CI unit-test job for the native Android project.	developer	B00;B44	PLANNED

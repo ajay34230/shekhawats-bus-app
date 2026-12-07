@@ -1,6 +1,7 @@
 # B12 — Printer settings and job queue (D14)
 
-`S-C-05` printer profiles · print queue screen.
+`S-C-05` printer profiles · print queue canonical ID `S-PRINT-01` remains proposed in
+`docs/blueprint/SCREEN_GAPS.md` and needs its A–H contract before activation.
 
 ## Printer profiles
 
@@ -15,18 +16,25 @@ delivery" capability is claimed for a device that does not report it (Q-06 names
 
 Columns: job, ticket serial, time, status, attempts. Status vocabulary is deliberately honest:
 
-`queued` → `sent` → `confirmed` (only if the adapter reports success) · `unknown` (no acknowledgement)
+`queued` → `sent` → `confirmed` (only with a supported device acknowledgement of physical
+output; byte-write or transport success alone is not proof) · `unknown` (uncertain delivery)
 · `failed` (explicit device error).
 
 Rules:
 - An `unknown` job is **never** auto-retried — that is how duplicate paper tickets are produced.
-- Retry is manual and labelled; a reprint of an already-printed ticket is stamped COPY.
+- A proven pre-send failure may be safely retried using the same job. After `unknown`,
+  require an explicit, audited COPY reprint decision because a ticket may already be on
+  paper. A known printed ticket is also reprinted as COPY with the same serial; neither
+  path creates a sale.
 - Only unsent (`queued`) jobs can be cancelled.
 
 ## Error handling
 
-Paper out, disconnected, permission denied, no printer configured: the ticket stays saved, the failure
-is shown with the exact cause, and "Share PDF instead" is offered. The sale is never rolled back because
+Paper out, disconnected, permission denied, no printer configured: present a distinct
+error sheet naming the exact cause, the saved ticket serial, safe next action and
+"Share PDF instead" when a recipient app exists. A permission sheet may route to the
+Android permission request; disconnect allows reconnect, paper out allows operator
+replacement, and no printer offers profile setup or Issue only. The sale is never rolled back because
 printing failed, and never marked printed when it was not.
 
 ## Task IDs
@@ -37,5 +45,6 @@ COPY reprint · B12-07 cancel unsent only · B12-08 error sheets + PDF fallback 
 
 ## Gate
 
-Adapter capability states recorded ✓ · physical test matrix recorded as **pending** (no printer here)
-✓ · no unsupported claims ✓. Runtime verification **NOT RUN**.
+Adapter capability and error-sheet states are draft specifications. The physical test
+matrix for the actual Q-06 hardware is **PENDING**; no printer is available here.
+No capability, delivery confirmation or runtime gate has been verified. B12 **OPEN**.

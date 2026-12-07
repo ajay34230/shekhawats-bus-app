@@ -5,14 +5,14 @@ Phase B00 — audit and scope. Active task B00-05 semantic and mapping review; B
 Source: the two original prompts in `requirements/spec/blocks/original_reference_only/`.
 Inventory: `requirements/REFERENCE_LINE_INVENTORY.tsv` (377 nonempty lines: 228 substantive
 lines with candidate decomposition, 131 tentative headings, 18 research citations).
-`docs/blueprint/01_REQUIREMENTS_TRACE.csv` contains 4,943 candidate rows and no remaining
+`docs/blueprint/01_REQUIREMENTS_TRACE.csv` contains 4,952 candidate rows and no remaining
 coarse fragments. This is structural source coverage, not semantic completeness (E-045).
-`requirements/SEMANTIC_REVIEW.tsv` tracks 220 unreviewed lines, seven incomplete spot
-checks and one reviewed with open role/action/test issues; no full signoff (E-053).
+`requirements/SEMANTIC_REVIEW.tsv` tracks 212 unreviewed lines, six incomplete spot
+checks and ten reviewed with open issues; no full signoff (E-053).
 
 This session corrected three question pointers, the B18 drawer-transfer formula and further
 bank/negative-drawer/refund/print gaps found in independent review (E-041, E-046). No
-production app code changed. Only 14 of 23 blueprint paths exist, contents unfinished.
+production app code changed. Only 15 of 23 blueprint paths exist, contents unfinished.
 POS and settlement drafts have 43 action and 37 field rows; 14 candidate rows have draft
 exact links (E-060). Other screens remain uncontracted.
 53 canonical B01 IDs are inventoried; the earlier ≈78 estimate is unsupported (E-049).
