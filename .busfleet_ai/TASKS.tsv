@@ -55,3 +55,19 @@ B25	B25-13	docs/busfleet/B25-INVENTORY.md	B25-03	B25 export	Stock and ledger exp
 B25	B25-14	docs/busfleet/B25-INVENTORY.md	B25-04	B25 purchase vs consumption split	Purchase and consumption post separately; no double expense	VERIFIED_SPEC	E-023	
 B25	B25-15	docs/busfleet/B25-INVENTORY.md	B25-08	B25 ledger append-only	Posted movements corrected by reversal only, never edited	VERIFIED_SPEC	E-023	
 B25	B25-16	docs/busfleet/B25-INVENTORY.md	B25-14	B25 stock value reconciliation	Stock value from the cost policy reconciles with the movement ledger	VERIFIED_SPEC	E-023	
+B26	B26-01	docs/busfleet/B26-TYRES-BATTERIES.md		B26 component screen diagram	Wheel positions with asset status, serial, km, warranty and inspection state	VERIFIED_SPEC	E-024	
+B26	B26-02	docs/busfleet/B26-TYRES-BATTERIES.md	B26-01	B26 accessible list alternative	Every position, datum and action available without the diagram	VERIFIED_SPEC	E-024	
+B26	B26-03	docs/busfleet/B26-TYRES-BATTERIES.md		B26 catalog filters	Fitted/spare/retread/scrap filters on tyres and batteries	VERIFIED_SPEC	E-024	
+B26	B26-04	docs/busfleet/B26-TYRES-BATTERIES.md		B26 add tyre asset	Serial, size, purchase, cost, warranty and expected life captured	VERIFIED_SPEC	E-024	
+B26	B26-05	docs/busfleet/B26-TYRES-BATTERIES.md		B26 add battery asset	Battery specification, position compatibility and warranty captured	VERIFIED_SPEC	E-024	
+B26	B26-06	docs/busfleet/B26-TYRES-BATTERIES.md	B26-04	B26 asset detail timeline	Fit/remove/rotate/repair/retread/scrap and inspection history in one timeline	VERIFIED_SPEC	E-024	
+B26	B26-07	docs/busfleet/B26-TYRES-BATTERIES.md	B26-01	B26 fit with confirmation	Target position and current occupant shown before commit; duplicates prevented	VERIFIED_SPEC	E-024	
+B26	B26-08	docs/busfleet/B26-TYRES-BATTERIES.md	B26-07	B26 remove and rotate	Odometer reading required; position becomes EMPTY on removal	VERIFIED_SPEC	E-024	
+B26	B26-09	docs/busfleet/B26-TYRES-BATTERIES.md	B26-08	B26 repair and retread	Retread only for a removed asset; cost added to the life calculation	VERIFIED_SPEC	E-024	
+B26	B26-10	docs/busfleet/B26-TYRES-BATTERIES.md	B26-08	B26 scrap	Scrapped asset can never be fitted again	VERIFIED_SPEC	E-024	
+B26	B26-11	docs/busfleet/B26-TYRES-BATTERIES.md	B26-06	B26 tread and pressure record	Out-of-range values flagged for confirmation, never silently saved	VERIFIED_SPEC	E-024	
+B26	B26-12	docs/busfleet/B26-TYRES-BATTERIES.md	B26-06	B26 inspection and renewal reminder	Inspection state and renewal lead delivered to the alert inbox	VERIFIED_SPEC	E-024	
+B26	B26-13	docs/busfleet/B26-TYRES-BATTERIES.md	B26-09	B26 cost per km	Asset cost plus retreads and repairs over kilometres run in fitted periods	VERIFIED_SPEC	E-024	
+B26	B26-14	docs/busfleet/B26-TYRES-BATTERIES.md	B26-06	B26 history and export	Asset history export honours the catalog filters	VERIFIED_SPEC	E-024	
+B26	B26-15	docs/busfleet/B26-TYRES-BATTERIES.md	B26-05	B26 battery install and replacement	Install and replacement with reason and warranty state; tyre flow not reused	VERIFIED_SPEC	E-024	
+B26	B26-16	docs/busfleet/B26-TYRES-BATTERIES.md	B26-07	B26 unique fitment and life metrics	No serial in two positions; per-asset life metrics reconcile with movements	VERIFIED_SPEC	E-024	
