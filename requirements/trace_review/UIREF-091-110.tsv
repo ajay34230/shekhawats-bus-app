@@ -1,0 +1,289 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-092-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Define semantic color tokens	designer	B02	PLANNED
+REVIEW-UIREF-092-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Define typography tokens	designer	B02	PLANNED
+REVIEW-UIREF-092-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Define layout grid tokens	designer	B02	PLANNED
+REVIEW-UIREF-092-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Define spacing tokens	designer	B02	PLANNED
+REVIEW-UIREF-092-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Define icon tokens	designer	B02	PLANNED
+REVIEW-UIREF-092-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Define motion tokens	designer	B02	PLANNED
+REVIEW-UIREF-092-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify app bar component	designer	B02	PLANNED
+REVIEW-UIREF-092-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify navigation component	designer	B02	PLANNED
+REVIEW-UIREF-092-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify filter chip component	designer	B02	PLANNED
+REVIEW-UIREF-092-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify segmented tab component	designer	B02	PLANNED
+REVIEW-UIREF-092-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify summary card component	designer	B02	PLANNED
+REVIEW-UIREF-092-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify status pill component	designer	B02	PLANNED
+REVIEW-UIREF-092-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify list row component	designer	B02	PLANNED
+REVIEW-UIREF-092-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify timeline component	designer	B02	PLANNED
+REVIEW-UIREF-092-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify date-range component	designer	B02	PLANNED
+REVIEW-UIREF-092-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify bus selector	designer	B02	PLANNED
+REVIEW-UIREF-092-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify route selector	designer	B02	PLANNED
+REVIEW-UIREF-092-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify stop selector	designer	B02	PLANNED
+REVIEW-UIREF-092-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify money amount input	designer	B02	PLANNED
+REVIEW-UIREF-092-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify quantity stepper	designer	B02	PLANNED
+REVIEW-UIREF-092-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify search component	designer	B02	PLANNED
+REVIEW-UIREF-092-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify empty and error states separately	designer	B02	PLANNED
+REVIEW-UIREF-092-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify attachment gallery component	designer	B02	PLANNED
+REVIEW-UIREF-092-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify sheet component	designer	B02	PLANNED
+REVIEW-UIREF-092-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify confirmation dialog component	designer	B02	PLANNED
+REVIEW-UIREF-092-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify sticky action component	designer	B02	PLANNED
+REVIEW-UIREF-092-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify chart and tabular alternative	designer	B02	PLANNED
+REVIEW-UIREF-092-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify accessible seat tile component	designer	B02	PLANNED
+REVIEW-UIREF-092-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify printer status component	designer	B02	PLANNED
+REVIEW-UIREF-092-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify future sync state component without suggesting active sync	designer	B02	PLANNED
+REVIEW-UIREF-092-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify notification component	designer	B02	PLANNED
+REVIEW-UIREF-092-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify light and dark theme variants	designer	B02	PLANNED
+REVIEW-UIREF-092-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify touch and keyboard variants	designer	B02	PLANNED
+REVIEW-UIREF-092-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Specify large-text variant	designer	B02	PLANNED
+REVIEW-UIREF-092-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:92	Define contrast test plan and required component states	designer	B02	PLANNED
+REVIEW-UIREF-094-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify welcome screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify language selection screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify offline setup screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify business details screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify branding screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify operating defaults screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify tax configuration screen with unconfigured state	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify first owner account screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify backup recovery screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify completion screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify unlock and optional biometric opt-in screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify authorized account recovery screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify user-management screen	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Place wizard progress at top	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Place wizard content in the middle	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Place Back and Next at the bottom	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Preserve wizard entries across steps	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Validate each wizard step	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Restore secure wizard draft after exit	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Allow logo picker preview	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Allow removal of selected logo	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Label optional fields	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Show status and role in user list	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Search user list	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Add authorized user	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Edit authorized user scope	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Disable user without erasing history	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Reactivate user with authorization	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Reset credentials with audit	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Prevent removing the last owner without a replacement	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Never expose stored secrets	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Make setup and unlock work offline	designer;owner	B03	PLANNED
+REVIEW-UIREF-094-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:94	Specify recovery and permission-denial paths	designer;owner	B03	PLANNED
+REVIEW-UIREF-096-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show business name and profile in dashboard header	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Provide alert bell	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Provide date and period selectors	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Provide bus and route filter chips	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Use two-column summary grid on compact display where accessible	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Display revenue KPI from actual records	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Display expense KPI from actual records	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Display operating-profit KPI from actual records	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Display passenger-count KPI from actual records	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show payment breakdown	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Distinguish pending collections	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show active buses and trips	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show attention items for service	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show attention items for expiring documents	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show attention items for cash variance	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show revenue trend chart	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show bus and route ranking	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show recent real transactions	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Allow reordering cards	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Allow hiding optional cards only	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Open exact filtered report from each KPI	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Preserve report filters when returning to dashboard	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Offer quick ticket action where authorized	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Offer quick trip action where authorized	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Offer quick income action where authorized	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Offer quick expense action where authorized	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Offer quick fuel action where authorized	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Offer quick maintenance action where authorized	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Filter quick actions by role	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Provide accessible edit dashboard reordering instead of long press only	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Restore default dashboard layout	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Allow chart drill-down to source records	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Show N/A where data are missing	designer;owner	B04	PLANNED
+REVIEW-UIREF-096-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:96	Keep example/demo data isolated from production	designer;owner	B04	PLANNED
+REVIEW-UIREF-098-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Filter fleet by All status	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Filter fleet by Active status	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Filter fleet by Available status	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Filter fleet by On trip status	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Filter fleet by Maintenance status	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Filter fleet by Retired status	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Search by registration and code	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Sort fleet list	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Show bus name, seats, status, next service on card	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Show today revenue only to authorized roles	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Offer Add bus action	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Show registration/status/photo in detail header	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Provide Overview, Trips, Costs, Maintenance and Documents detail sections	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Link assigned crew	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Show odometer history	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Capture registration and unique code in form	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Capture bus model/type and capacity	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Capture fuel kind and depot	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Capture odometer and acquisition information	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Capture notes and optional image	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Edit permitted bus data	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Duplicate configuration without registration or transaction history	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Archive or restore bus preserving historical references	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Change bus status under rules	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Share bus details by role	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Create service reminder	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Reject archive/retirement of active bus until safe transition	designer;operator	B05	PLANNED
+REVIEW-UIREF-098-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:98	Link every related record from detail	designer;operator	B05	PLANNED
+REVIEW-UIREF-100-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Search stops by name and alias	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Capture stop names and language variants	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Capture boarding point	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Capture optional coordinates without claiming measured distance	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Capture stop notes	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	List route direction, stop count, distance, effective fare version and status	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Capture route name and code in builder	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Order stop occurrences in timeline	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Add stop through picker	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Create stop from route builder	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Reorder stops by drag	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Provide accessible move-up and move-down controls	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Insert occurrence before and after another stop	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Remove individual stop occurrence without deleting stop master	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Capture per-leg distance in km	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Show route endpoint labels	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Preview reverse direction	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Duplicate route variant without copying history	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Warn before losing unsaved builder changes	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Provide Stops, Fares, Schedules, Performance and Versions detail sections	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Archive route only after dependency checks	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Create new route version	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Show version comparison and effective date	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Export route where authorized	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Preserve repeated occurrences in circular routes	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Preserve immutable historical route snapshots	designer;operator	B06	PLANNED
+REVIEW-UIREF-100-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:100	Do not assert geographic distance without verification	designer;operator	B06	PLANNED
+REVIEW-UIREF-102-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Group fare list by route	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Group fare list by direction	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Show effective date and version status	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Show origin rows and destination columns	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Keep matrix headers visible while scrolling	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Allow horizontal scrolling for fare matrix	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Provide accessible list alternative to matrix	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Edit valid fare cell via sheet	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Explain invalid or unavailable cells	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Select Adult, Child, Concession, Free, Luggage and Return categories where configured	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Configure fixed fare policy	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Configure stage fare policy	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Configure distance fare policy	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Configure minimum charge and rounding	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Configure exceptions with effective dates	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Preview bulk changes with old and new amounts	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Show bulk change difference and count	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Copy previous fare version into draft	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Preview import before commit	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Report import errors per row	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Save a draft fare version	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Publish version with effective date and authorization	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	List missing fare segments and block unintended zero fare	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Simulate fare by origin, destination, category and quantity	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Display itemized simulation result	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Never mutate published fare version	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Implement rollback as a new version	designer;operator	B07	PLANNED
+REVIEW-UIREF-102-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:102	Preserve old ticket fare snapshots after version change	designer;operator	B07	PLANNED
+REVIEW-UIREF-104-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Provide calendar and date-strip navigation	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Toggle calendar and list views	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Show route and time on trip card	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Show assigned bus and staff on trip card	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Show trip state on card	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Filter by date, route, bus, depot and status	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Search timetables and trips	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Configure service days	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Choose direction and ordered stops/times	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Configure frequency and exceptions	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Preview generated trips	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Assign and reassign crew and bus under scope rules	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Show planned time and distance in dispatch detail	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Show waybill and pre-trip status	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Substitute assigned vehicle with conflict checks	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Delay trip with reason	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Cancel trip with consequences and authorization	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Duplicate schedule without duplicating live trips	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Edit one future occurrence when permitted	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Edit all future occurrences when permitted	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Edit full recurrence when permitted	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Show conflicting overlapping assignment and eligible alternatives	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-104-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:104	Show overnight business date using configured cutoff	designer;dispatcher	B08	PLANNED
+REVIEW-UIREF-106-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Choose crew, bus, route and effective fare version before duty	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Enter opening cash float and odometer	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Show scheduled time, pre-trip checklist and actual printer state	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Review start summary and explicitly Start shift	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Pin current stage, trip time and status during active trip	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Show boarding and alighting totals and next stop	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Offer authorized sale, stage update, trip expense and issue reporting	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Pause and resume trip under state rules	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	End trip only with explicit reason where required	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Choose stage from ordered stop occurrences	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Lock prior stages	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Require approval for stage correction	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Prevent accidental shift close on back navigation	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Enter closing odometer	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Review stage counts and ticket totals before close	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Enter physical cash count and deposits	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Compute and show cash variance	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Enter settlement notes	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Preview waybill before explicit close	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Block close when mandatory fields missing	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Record approved closing exception	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Require permission and reason to reopen	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Expose reopening history	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Restore active trip state after reboot	designer;conductor	B09	PLANNED
+REVIEW-UIREF-106-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:106	Show closed-state controls only as authorized	designer;conductor	B09	PLANNED
+REVIEW-UIREF-108-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Use full-screen high-contrast point-of-sale screen	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Pin current bus, route, direction, shift and boarding stage at top	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Show printer and battery indicators only when based on real status	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Gate stage picker by shift scope	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Search destinations locally	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Show 2–3 large destination tiles where font and width permit	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Order destination tiles by route order	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Show stop name and valid adult fare per tile	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Show favorites/recent only when current fare and route permit	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Provide list alternative for long names and large text	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Set default quantity to one adult	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Provide adult and child quantity decrement/increment	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Allow direct valid quantity edit	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Place extra fare types, luggage and discount in accessible sheet	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Offer cash and pending-UPI payment states distinctly	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Offer credit and split payment only if enabled	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Show cash received and change if relevant	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Pin total and Issue & print or Issue only action at bottom	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Provide last-ticket shortcut	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Avoid routine-sale confirmation except unusual high amount or override	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Guard issue action against double tap	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Block missing fare inline	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Block unavailable destination inline	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Commit sale before reporting ticket serial	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	After commit show serial, amount, passenger count and truthful print status	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Reset next sale according to configured policy	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Retain destination only if user opted in	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Make repeat sale an explicit new transaction	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Never turn reprint into reissue	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Provide common cash amount shortcuts if valid	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Confirm clearing a dirty selection	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Define group, child, free and split paths	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Define failed-save and retry paths	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Test rotation and large-text POS paths	designer;conductor	B10	PLANNED
+REVIEW-UIREF-108-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:108	Measure common-sale three-tap goal after setup	designer;conductor	B10	PLANNED
+REVIEW-UIREF-110-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Show immutable operator header and receipt footer	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Show ticket serial, journey, bus and issue time	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Show itemized fare and passenger counts	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Show payment status truthfully	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Render QR with explicit offline verification limitation	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Provide Receipt, Payment, Print history and Corrections sections	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Share PDF or image only if permitted	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Print or reprint existing ticket without new sale	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Provide authorized scan and manual lookup	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Expose refund/cancellation controls only to authorized roles	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Preview 58mm and 80mm receipt layout	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Preview A4 layout	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Test English and Hindi text wrapping	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Test long stop names	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Request camera permission only for scan	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Provide torch when device supports it	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Show unknown ID as not locally verifiable	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Do not label an unknown ID counterfeit	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Define private data handling and offline lookup	designer;ticketing	B11	PLANNED
+REVIEW-UIREF-110-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:110	Specify truthful printer success, failure and unknown paths	designer;ticketing	B11	PLANNED

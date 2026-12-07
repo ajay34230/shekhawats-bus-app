@@ -7,5 +7,6 @@
 - A successful build of the temporary probe is not application acceptance. Final release requires all mandatory gates and actual hardware checks.
 - Business policies Q-01–Q-14 are unknown and remain in `../requirements/OPEN_QUESTIONS.md`; no rate, tax, printer model or statutory deduction may be guessed.
 - Future cloud deployment phases D49–D52 remain locked.
+- Provisional B02 theme tokens follow the original navy/teal visual rule. The earlier blue B02 example is a design discrepancy, not a verified Compose token or an approved final theme.
 
 The above are existing master decisions and open questions, not claims of working application behavior.

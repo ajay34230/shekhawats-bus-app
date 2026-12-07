@@ -12,7 +12,7 @@ DEVATOM-081-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mas
 DEVATOM-081-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Activate the trip.	conductor	B09	PLANNED
 DEVATOM-081-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Record trip stages.	conductor	B09	PLANNED
 DEVATOM-081-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Allow trip pause and resume.	conductor	B09	PLANNED
-DEVATOM-081-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Require a reason to cancel a trip.	conductor	B09	PLANNED
+DEVATOM-081-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Require a reason and authorized state transition to cancel a trip; deny ticket sales after cancellation.	conductor	B09	PLANNED
 DEVATOM-081-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Complete the trip with closing kilometers.	conductor	B09	PLANNED
 DEVATOM-081-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Show passenger and financial summary on trip completion.	conductor	B09	PLANNED
 DEVATOM-081-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:81	Restore an active session after reboot.	conductor	B09	PLANNED
@@ -74,7 +74,7 @@ DEVATOM-087-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mas
 DEVATOM-087-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Support offline QR scanning.	conductor	B11	PLANNED
 DEVATOM-087-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Support manual ticket serial lookup.	conductor	B11	PLANNED
 DEVATOM-087-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Show unknown or unverifiable for tickets unavailable locally.	conductor	B11	PLANNED
-DEVATOM-087-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Share tickets through the Android Sharesheet with explicit permission.	conductor	B11	PLANNED
+DEVATOM-087-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Require role and record-scope authorization plus an explicit user action before sharing a ticket through the Android Sharesheet with temporary URI grant.	conductor	B11	PLANNED
 DEVATOM-087-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Do not claim WhatsApp sends while offline.	conductor	B11	PLANNED
 DEVATOM-087-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Verify multilingual fonts, PDF opening and QR readability.	QA	B11	PLANNED
 DEVATOM-087-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:87	Verify ticket output excludes unnecessary personal data.	QA	B11	PLANNED

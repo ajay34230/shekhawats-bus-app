@@ -37,7 +37,7 @@ cutoff are split and labelled.
 
 ## Task IDs
 
-B21-01 hub groups + presets · B21-02 ranges incl. financial year (Q-06) · B21-03 filters · B21-04 report
+B21-01 hub groups + presets · B21-02 ranges incl. financial year (Q-07) · B21-03 filters · B21-04 report
 definition display · B21-05 chart + accessible table · B21-06 drill-to-entries · B21-07 formulas ·
 B21-08 unallocated line · B21-09 export/print/share · B21-10 N/A and zero-baseline behaviour.
 

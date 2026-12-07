@@ -1,0 +1,46 @@
+{
+  "status": "BLUEPRINT_DRAFT_NOT_IMPLEMENTED",
+  "source": [
+    "requirements/spec/blocks/rules/B_VISUAL.txt",
+    "requirements/spec/blocks/phases/B/B02.txt",
+    "docs/busfleet/B02-DESIGN-SYSTEM.md"
+  ],
+  "light": {
+    "surface": "#FFFFFF",
+    "surfaceContainer": "#F6F8FB",
+    "onSurface": "#18283B",
+    "onSurfaceVariant": "#52667D",
+    "primary": "#132C46",
+    "onPrimary": "#FFFFFF",
+    "accent": "#087E72",
+    "onAccent": "#FFFFFF",
+    "danger": "#C0332B",
+    "onDanger": "#FFFFFF"
+  },
+  "dark": {
+    "surface": "#101923",
+    "surfaceContainer": "#182738",
+    "onSurface": "#E8EDF4",
+    "onSurfaceVariant": "#D4DFEC",
+    "primary": "#E8EDF4",
+    "onPrimary": "#132C46",
+    "accent": "#64D4C5",
+    "onAccent": "#101923",
+    "danger": "#FF7A70",
+    "onDanger": "#101923"
+  },
+  "typographySp": {
+    "display": 32,
+    "pageTitle": 24,
+    "sectionTitle": 20,
+    "body": 16,
+    "label": 14,
+    "caption": 12,
+    "conductorFare": 32
+  },
+  "spacingDp": [4, 8, 12, 16, 20, 24, 32, 48],
+  "gutterDp": {"compact": 16, "expanded": 24},
+  "minTouchDp": 48,
+  "conductorPrimaryTouchDp": 64,
+  "motionMs": {"micro": 120, "standard": 200, "page": 220, "sheet": 240, "reducedMaximum": 80}
+}

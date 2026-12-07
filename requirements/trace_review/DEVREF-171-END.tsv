@@ -1,0 +1,315 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-171-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Provide responsive web dashboard for fleets	future web architect	D51 future	PLANNED
+DEVATOM-171-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Provide web dashboard for routes	future web architect	D51 future	PLANNED
+DEVATOM-171-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Provide web dashboard for sales	future web architect	D51 future	PLANNED
+DEVATOM-171-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Display actual live sync status	future web architect	D51 future	PLANNED
+DEVATOM-171-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Provide web reports	future web architect	D51 future	PLANNED
+DEVATOM-171-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Provide web staff management	future web architect	D51 future	PLANNED
+DEVATOM-171-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Provide web maintenance view	future web architect	D51 future	PLANNED
+DEVATOM-171-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Show web document expiries	future web architect	D51 future	PLANNED
+DEVATOM-171-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Enforce web permissions	future web architect	D51 future	PLANNED
+DEVATOM-171-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Expose authorized audit view	future web architect	D51 future	PLANNED
+DEVATOM-171-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Use real data in web dashboard	future web architect	D51 future	PLANNED
+DEVATOM-171-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Integrate GPS or telematics only when authorized	future web architect	D51 future	PLANNED
+DEVATOM-171-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Require location consent	future web architect	D51 future	PLANNED
+DEVATOM-171-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Set location retention	future web architect	D51 future	PLANNED
+DEVATOM-171-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Show stale telemetry timestamps	future web architect	D51 future	PLANNED
+DEVATOM-171-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Avoid tracking claims without telemetry	future web architect	D51 future	PLANNED
+DEVATOM-171-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Export GTFS schedule when approved	future web architect	D51 future	PLANNED
+DEVATOM-171-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Integrate service alerts when approved	future web architect	D51 future	PLANNED
+DEVATOM-171-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Integrate payment gateway only through approved access	future web architect	D51 future	PLANNED
+DEVATOM-171-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Verify payment webhooks	future web architect	D51 future	PLANNED
+DEVATOM-171-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Verify payment refunds	future web architect	D51 future	PLANNED
+DEVATOM-171-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Integrate accounting only through approved access	future web architect	D51 future	PLANNED
+DEVATOM-171-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Integrate marketplace only through approved contracts and API access	future web architect	D51 future	PLANNED
+DEVATOM-171-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Document integration costs	future web architect	D51 future	PLANNED
+DEVATOM-171-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Document credential ownership	future web architect	D51 future	PLANNED
+DEVATOM-171-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Document provider availability	future web architect	D51 future	PLANNED
+DEVATOM-171-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Authenticate web users	future web architect	D51 future	PLANNED
+DEVATOM-171-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Enforce web RBAC	future web architect	D51 future	PLANNED
+DEVATOM-171-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Isolate web tenants	future web architect	D51 future	PLANNED
+DEVATOM-171-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Validate API input	future web architect	D51 future	PLANNED
+DEVATOM-171-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Test real integrations in sandbox before live use	future web architect	D51 future	PLANNED
+DEVATOM-171-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:171	Maintain offline app operation	future web architect	D51 future	PLANNED
+DEVATOM-173-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Provide public route search	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Display actual seat availability	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Enable passenger booking	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Offer passenger seat choice	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Disclose fares before purchase	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Process verified passenger payment	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Issue verified digital ticket	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Handle passenger cancellations	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Handle passenger refunds	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Offer passenger support	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Make passenger web or app accessible	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Support multilingual passenger experience	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Optionally show authorized tracking	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Optionally send passenger alerts	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Onboard multiple operators	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Offer subscription plans only if approved	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Export passenger data	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Delete passenger data according to policy	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Isolate operator tenants	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Apply passenger retention	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Provide operational support	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Monitor service	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Plan disaster recovery	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Avoid live payment claims until provider verified	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Prevent overbooking	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Collect no mandatory personal data beyond policy	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Run production pilot	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Use feature flags for rollout	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Plan rollout migration	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Plan rollout rollback	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Provide operating playbooks	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Review product security	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Run full staging end-to-end test	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Run load tests	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Run security tests	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Reconcile financial settlement	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Obtain legal and owner review	future passenger product architect	D52 future	PLANNED
+DEVATOM-173-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:173	Require explicit release authorization	future passenger product architect	D52 future	PLANNED
+DEVATOM-176-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide owner setup screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide owner login screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide owner lock screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide owner dashboard	Android product architect	B01/B43	PLANNED
+DEVATOM-176-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide fleet list	Android product architect	B01/B43	PLANNED
+DEVATOM-176-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide fleet detail	Android product architect	B01/B43	PLANNED
+DEVATOM-176-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide fleet form	Android product architect	B01/B43	PLANNED
+DEVATOM-176-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide vehicle documents screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide bus status screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide stop list	Android product architect	B01/B43	PLANNED
+DEVATOM-176-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide stop editor	Android product architect	B01/B43	PLANNED
+DEVATOM-176-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide route builder	Android product architect	B01/B43	PLANNED
+DEVATOM-176-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide route version timeline	Android product architect	B01/B43	PLANNED
+DEVATOM-176-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide fare matrix	Android product architect	B01/B43	PLANNED
+DEVATOM-176-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide fare simulator	Android product architect	B01/B43	PLANNED
+DEVATOM-176-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide fare import	Android product architect	B01/B43	PLANNED
+DEVATOM-176-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide timetable	Android product architect	B01/B43	PLANNED
+DEVATOM-176-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide calendar	Android product architect	B01/B43	PLANNED
+DEVATOM-176-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide dispatch screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide trip list	Android product architect	B01/B43	PLANNED
+DEVATOM-176-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide trip detail	Android product architect	B01/B43	PLANNED
+DEVATOM-176-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide waybill	Android product architect	B01/B43	PLANNED
+DEVATOM-176-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide crew roster	Android product architect	B01/B43	PLANNED
+DEVATOM-176-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide ticket history	Android product architect	B01/B43	PLANNED
+DEVATOM-176-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide ticket detail	Android product architect	B01/B43	PLANNED
+DEVATOM-176-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide refund screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide passenger count view	Android product architect	B01/B43	PLANNED
+DEVATOM-176-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide occupancy view	Android product architect	B01/B43	PLANNED
+DEVATOM-176-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide income list and form	Android product architect	B01/B43	PLANNED
+DEVATOM-176-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide expense list and form	Android product architect	B01/B43	PLANNED
+DEVATOM-176-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide income and expense category screens	Android product architect	B01/B43	PLANNED
+DEVATOM-176-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide cashbook	Android product architect	B01/B43	PLANNED
+DEVATOM-176-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide settlement screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide receivables	Android product architect	B01/B43	PLANNED
+DEVATOM-176-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide payables	Android product architect	B01/B43	PLANNED
+DEVATOM-176-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide payment reconciliation	Android product architect	B01/B43	PLANNED
+DEVATOM-176-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide finance dashboard	Android product architect	B01/B43	PLANNED
+DEVATOM-176-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide fuel log and form	Android product architect	B01/B43	PLANNED
+DEVATOM-176-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide fuel efficiency view	Android product architect	B01/B43	PLANNED
+DEVATOM-176-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide maintenance dashboard	Android product architect	B01/B43	PLANNED
+DEVATOM-176-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide service plan screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide work order screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide issue screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide inventory screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide vendor screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide tyre screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide battery screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-48	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide staff screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-49	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide attendance screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-50	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide payroll screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-51	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide loan and EMI screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-52	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide inspection screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-53	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide incident screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-54	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide analytics screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-55	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide report filter screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-56	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide report export	Android product architect	B01/B43	PLANNED
+DEVATOM-176-57	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide settings screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-58	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide branding settings	Android product architect	B01/B43	PLANNED
+DEVATOM-176-59	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide language settings	Android product architect	B01/B43	PLANNED
+DEVATOM-176-60	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide permission settings	Android product architect	B01/B43	PLANNED
+DEVATOM-176-61	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide printer settings	Android product architect	B01/B43	PLANNED
+DEVATOM-176-62	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide backup settings	Android product architect	B01/B43	PLANNED
+DEVATOM-176-63	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide audit screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-64	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide help screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-65	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Optionally provide reserved booking screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-66	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Optionally provide seat layout screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-67	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Optionally provide pass screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-68	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Optionally provide agent screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-69	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Optionally provide counter screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-70	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Optionally provide depot screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-71	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Optionally provide parcel screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-72	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Optionally provide charter screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-73	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor unlock	Android product architect	B01/B43	PLANNED
+DEVATOM-176-74	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor shift and trip selection	Android product architect	B01/B43	PLANNED
+DEVATOM-176-75	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor pre-trip screen	Android product architect	B01/B43	PLANNED
+DEVATOM-176-76	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor ticket POS	Android product architect	B01/B43	PLANNED
+DEVATOM-176-77	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor stage change	Android product architect	B01/B43	PLANNED
+DEVATOM-176-78	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide digital ticket and print status	Android product architect	B01/B43	PLANNED
+DEVATOM-176-79	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide last ticket and reprint	Android product architect	B01/B43	PLANNED
+DEVATOM-176-80	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide allowed conductor history	Android product architect	B01/B43	PLANNED
+DEVATOM-176-81	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor refund request	Android product architect	B01/B43	PLANNED
+DEVATOM-176-82	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor passenger count	Android product architect	B01/B43	PLANNED
+DEVATOM-176-83	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide permitted conductor expenses	Android product architect	B01/B43	PLANNED
+DEVATOM-176-84	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide permitted conductor collections	Android product architect	B01/B43	PLANNED
+DEVATOM-176-85	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor cash close	Android product architect	B01/B43	PLANNED
+DEVATOM-176-86	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide conductor printer settings	Android product architect	B01/B43	PLANNED
+DEVATOM-176-87	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Scope mechanic navigation	Android product architect	B01/B43	PLANNED
+DEVATOM-176-88	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Scope accountant navigation	Android product architect	B01/B43	PLANNED
+DEVATOM-176-89	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Hide unimplemented options	Android product architect	B01/B43	PLANNED
+DEVATOM-176-90	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide empty state on every list and detail	Android product architect	B01/B43	PLANNED
+DEVATOM-176-91	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide error state on every list and detail	Android product architect	B01/B43	PLANNED
+DEVATOM-176-92	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:176	Provide role-permitted create, read, update, and delete actions or reversal and archive	Android product architect	B01/B43	PLANNED
+DEVATOM-179-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Offer light ivory or white owner surface	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Offer charcoal owner surface	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Use deep navy primary	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Use teal accent	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Use neutral gray	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Express positive status with green and icon or text	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Express warning status with amber and icon or text	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Express critical status with red and icon or text	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Make brand configurable	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Provide business or bus filter at top	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Provide date chip	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Show compact KPIs	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Show revenue and expense line charts	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Show grouped bus comparison bars	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Show category chart with tabular alternative	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Show recent transactions	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Show attention items	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Show quick add	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Use tablet split view for master data	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Avoid overcrowded dashboard	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Avoid gratuitous gradients	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Align currency and dates	Android visual designer	B02/B41	PLANNED
+DEVATOM-179-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:179	Label chart axes clearly	Android visual designer	B02/B41	PLANNED
+DEVATOM-180-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Use large destination tiles	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Pin current stop	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Pin current trip	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Provide quantity increment and decrement	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Use one prominent ticket issue action	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Show fare and payment state at issue	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Confirm ticket serial after sale	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Confirm print state after sale	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Target common sale in under three taps after setup	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Collapse advanced details	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Avoid unnecessary conductor animation and popup	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Offer manual stop search on long route	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Design for sunlight legibility	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Design for one-handed use	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Respect reduced motion	Android visual designer	B10/B41	PLANNED
+DEVATOM-180-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:180	Respect accessible font size	Android visual designer	B10/B41	PLANNED
+DEVATOM-181-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print operator identity	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print operator helpline	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print bus registration	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print trip and route	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print ticket date and time	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print origin and destination	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print quantity and fare for each passenger class	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print subtotal	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print configured discount	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print configured tax	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print total	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print cash received and change	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print ticket serial	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print ticket QR	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print conductor code	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Print footer	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Mark reprint COPY with same serial	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Do not show refunded ticket as valid	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Avoid passenger personal data on walk-up ticket	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Adapt layout to printer width	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Optionally print bilingual names	ticket layout designer	B11/B12	PLANNED
+DEVATOM-181-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:181	Verify layout on physical printer	ticket layout designer	B11/B12	PLANNED
+DEVATOM-184-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture opening cash equals ₹200	financial test engineer	B18/D20	PLANNED
+DEVATOM-184-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture cash fares equal ₹1000	financial test engineer	B10/B13/B15/D11/D15/D17	PLANNED
+DEVATOM-184-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture pending manually recorded UPI equals ₹300	financial test engineer	B19/D21	PLANNED
+DEVATOM-184-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture other cash earned income equals ₹100	financial test engineer	B16/D18	PLANNED
+DEVATOM-184-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture cash ticket refund equals ₹50	financial test engineer	B10/B13/B15/D11/D15/D17	PLANNED
+DEVATOM-184-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture cash fuel expense equals ₹400	financial test engineer	B17/B22/D19/D24	PLANNED
+DEVATOM-184-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture credit maintenance expense equals ₹150	financial test engineer	B17/B24/D19/D26	PLANNED
+DEVATOM-184-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture bank deposit equals ₹500	financial test engineer	B18/D20	PLANNED
+DEVATOM-184-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Fixture actual closing cash equals ₹350	financial test engineer	B18/D20	PLANNED
+DEVATOM-184-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Calculate expected cash equals ₹350	financial test engineer	B18/D20	PLANNED
+DEVATOM-184-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Verify cash variance equals zero	financial test engineer	B18/D20	PLANNED
+DEVATOM-184-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Calculate net fare revenue equals ₹1250 under issue recognition policy	financial test engineer	B10/B13/B15/D11/D15/D17	PLANNED
+DEVATOM-184-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Record unpaid fare in due or clearing under issue policy	financial test engineer	B10/B13/B15/D11/D15/D17	PLANNED
+DEVATOM-184-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Calculate other earned revenue equals ₹100	financial test engineer	B16/D18	PLANNED
+DEVATOM-184-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Calculate total net earned revenue equals ₹1350	financial test engineer	B15/D17	PLANNED
+DEVATOM-184-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Calculate direct operating expenses equals ₹550	financial test engineer	B17/B24/D19/D26	PLANNED
+DEVATOM-184-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Calculate operating profit equals ₹800	financial test engineer	B15/D17	PLANNED
+DEVATOM-184-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Calculate confirmed collections net cash refund equals ₹1050	financial test engineer	B19/D21	PLANNED
+DEVATOM-184-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Track pending UPI equals ₹300	financial test engineer	B19/D21	PLANNED
+DEVATOM-184-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Track payable equals ₹150	financial test engineer	B20/D22	PLANNED
+DEVATOM-184-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Treat deposit as cash transfer rather than income or expense	financial test engineer	B18/D20	PLANNED
+DEVATOM-184-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Reconcile alternate recognition policy with same cash outcome	financial test engineer	B18/D20	PLANNED
+DEVATOM-184-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Include independent expected ledger	financial test engineer	B15/D17	PLANNED
+DEVATOM-184-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Include fixture trial balance	financial test engineer	B15/D17	PLANNED
+DEVATOM-184-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Calculate full-to-full fuel efficiency of 4 km/L over 200 km and 50 L	financial test engineer	B22/D24	PLANNED
+DEVATOM-184-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Allow adjacent C-D seat segment after A-C	financial test engineer	B30/D32	PLANNED
+DEVATOM-184-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Reject overlapping B-D seat segment after A-C	financial test engineer	B30/D32	PLANNED
+DEVATOM-184-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:184	Preserve existing ₹40 fare ticket after fare changes to ₹45	financial test engineer	B07/D08	PLANNED
+DEVATOM-187-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:187	Verify core operations from clean install without internet	release QA	B44/D46	PLANNED
+DEVATOM-187-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:187	Verify records survive process death	release QA	B44/D46	PLANNED
+DEVATOM-187-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:187	Verify records survive reboot	release QA	B44/D46	PLANNED
+DEVATOM-188-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:188	Verify owner can add buses, routes, stops, fares, crew, and categories	release QA	B44/D46	PLANNED
+DEVATOM-188-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:188	Verify owner can edit buses, routes, stops, fares, crew, and categories	release QA	B44/D46	PLANNED
+DEVATOM-188-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:188	Verify owner can archive buses, routes, stops, fares, crew, and categories	release QA	B44/D46	PLANNED
+DEVATOM-188-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:188	Verify historical references survive archiving	release QA	B44/D46	PLANNED
+DEVATOM-189-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:189	Verify conductor starts trip	release QA	B44/D46	PLANNED
+DEVATOM-189-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:189	Verify stage-based ticket fare	release QA	B44/D46	PLANNED
+DEVATOM-189-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:189	Verify ticket printing	release QA	B44/D46	PLANNED
+DEVATOM-189-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:189	Verify ticket sharing	release QA	B44/D46	PLANNED
+DEVATOM-189-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:189	Verify ticket search	release QA	B44/D46	PLANNED
+DEVATOM-189-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:189	Verify ticket reprint	release QA	B44/D46	PLANNED
+DEVATOM-189-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:189	Prevent duplicate sale on retry	release QA	B44/D46	PLANNED
+DEVATOM-190-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:190	Distinguish cash, pending UPI, credit, and refund states	release QA	B44/D46	PLANNED
+DEVATOM-190-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:190	Reconcile shift closing	release QA	B44/D46	PLANNED
+DEVATOM-190-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:190	Reconcile waybill closing	release QA	B44/D46	PLANNED
+DEVATOM-190-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:190	Reconcile reports	release QA	B44/D46	PLANNED
+DEVATOM-190-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:190	Audit financial adjustments	release QA	B44/D46	PLANNED
+DEVATOM-191-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:191	Drill from daily report to transactions	release QA	B44/D46	PLANNED
+DEVATOM-191-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:191	Drill from monthly report to transactions	release QA	B44/D46	PLANNED
+DEVATOM-191-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:191	Drill from custom report to transactions	release QA	B44/D46	PLANNED
+DEVATOM-191-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:191	Verify bus, route, and trip profit	release QA	B44/D46	PLANNED
+DEVATOM-191-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:191	Verify allocated costs	release QA	B44/D46	PLANNED
+DEVATOM-191-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:191	Verify unallocated costs	release QA	B44/D46	PLANNED
+DEVATOM-192-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:192	Verify fuel workflow	release QA	B44/D46	PLANNED
+DEVATOM-192-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:192	Verify maintenance workflow	release QA	B44/D46	PLANNED
+DEVATOM-192-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:192	Verify service reminders	release QA	B44/D46	PLANNED
+DEVATOM-192-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:192	Verify document reminders	release QA	B44/D46	PLANNED
+DEVATOM-192-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:192	Verify staff permissions	release QA	B44/D46	PLANNED
+DEVATOM-192-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:192	Verify optional modules when enabled	release QA	B44/D46	PLANNED
+DEVATOM-193-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:193	Verify backup and restore preserves data	release QA	B44/D46	PLANNED
+DEVATOM-193-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:193	Verify schema upgrade preserves data	release QA	B44/D46	PLANNED
+DEVATOM-193-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:193	Prevent duplicate receipts on restore or upgrade	release QA	B44/D46	PLANNED
+DEVATOM-194-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:194	Record real security test result	release QA	B44/D46	PLANNED
+DEVATOM-194-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:194	Record real accessibility test result	release QA	B44/D46	PLANNED
+DEVATOM-194-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:194	Record real multilingual test result	release QA	B44/D46	PLANNED
+DEVATOM-194-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:194	Record real low-end performance result	release QA	B44/D46	PLANNED
+DEVATOM-194-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:194	Record real physical printer test result	release QA	B44/D46	PLANNED
+DEVATOM-194-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:194	Record real owner pilot result	release QA	B44/D46	PLANNED
+DEVATOM-195-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:195	Deliver APK when environment permits	release engineer	B44/D46	PLANNED
+DEVATOM-195-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:195	Deliver checksum when environment permits	release engineer	B44/D46	PLANNED
+DEVATOM-195-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:195	Deliver manuals	release engineer	B44/D46	PLANNED
+DEVATOM-195-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:195	Deliver source	release engineer	B44/D46	PLANNED
+DEVATOM-195-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:195	Deliver progress records	release engineer	B44/D46	PLANNED
+DEVATOM-195-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:195	Deliver traceability documents	release engineer	B44/D46	PLANNED
+DEVATOM-196-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:196	Prepare cloud contract	offline sync architect	B44/D48	PLANNED
+DEVATOM-196-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:196	Prepare stable IDs	offline sync architect	B44/D48	PLANNED
+DEVATOM-196-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:196	Prepare sync and outbox contract	offline sync architect	B44/D48	PLANNED
+DEVATOM-196-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:196	Rehearse migration	offline sync architect	B44/D48	PLANNED
+DEVATOM-196-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:196	Avoid compulsory backend	offline sync architect	B44/D48	PLANNED
+DEVATOM-196-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:196	Separate optional future phases	offline sync architect	B44/D48	PLANNED
+DEVATOM-199-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:199	Recheck mutable platform requirements when implementing	research owner	B00/D00	PLANNED
+DEVATOM-199-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:199	Recheck mutable library requirements when implementing	research owner	B00/D00	PLANNED
+DEVATOM-199-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:199	Recheck local regulatory requirements when implementing	research owner	B00/D00	PLANNED
+DEVATOM-199-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:199	Avoid treating research references as endorsement, copied code, verified vendor performance, or legal advice	research owner	B00/D00	PLANNED
+DEVATOM-220-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:220	Proceed sequentially through mandatory Phase 48 subject to acceptance gates	project architect	B00/D00	PLANNED
+DEVATOM-220-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:220	Do not implement optional cloud phases 49–52 without explicit approval	project architect	B00/D00	PLANNED
+DEVATOM-220-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:220	Persist project state when context limited	project architect	B00/D00	PLANNED
+DEVATOM-220-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:220	Resume at first incomplete phase after rereading relevant master prompt	project architect	B00/D00	PLANNED
+DEVATOM-220-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:220	Prioritize offline operations	project architect	B00/D00	PLANNED
+DEVATOM-220-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:220	Prioritize financial accuracy	project architect	B00/D00	PLANNED
+DEVATOM-220-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:220	Summarize phases with concise evidence	project architect	B00/D00	PLANNED

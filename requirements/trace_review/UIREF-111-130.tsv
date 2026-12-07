@@ -1,0 +1,328 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-112-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show paired printer state	designer	B12	PLANNED
+REVIEW-UIREF-112-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show connected printer state	designer	B12	PLANNED
+REVIEW-UIREF-112-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show disconnected printer state	designer	B12	PLANNED
+REVIEW-UIREF-112-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Provide printer scan and add actions	designer	B12	PLANNED
+REVIEW-UIREF-112-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain Bluetooth permission rationale	designer	B12	PLANNED
+REVIEW-UIREF-112-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show supported printer adapter and profile	designer	B12	PLANNED
+REVIEW-UIREF-112-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Provide test print action	designer	B12	PLANNED
+REVIEW-UIREF-112-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Configure print width	designer	B12	PLANNED
+REVIEW-UIREF-112-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Configure print density	designer	B12	PLANNED
+REVIEW-UIREF-112-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Configure ticket logo	designer	B12	PLANNED
+REVIEW-UIREF-112-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Configure ticket font	designer	B12	PLANNED
+REVIEW-UIREF-112-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Select default printer	designer	B12	PLANNED
+REVIEW-UIREF-112-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Toggle automatic printing	designer	B12	PLANNED
+REVIEW-UIREF-112-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Remove printer profile	designer	B12	PLANNED
+REVIEW-UIREF-112-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show printer diagnostics	designer	B12	PLANNED
+REVIEW-UIREF-112-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	List print jobs with serial and time	designer	B12	PLANNED
+REVIEW-UIREF-112-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show print job status and attempts	designer	B12	PLANNED
+REVIEW-UIREF-112-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Distinguish queued print jobs	designer	B12	PLANNED
+REVIEW-UIREF-112-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Distinguish sent print jobs	designer	B12	PLANNED
+REVIEW-UIREF-112-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Show confirmed delivery only when supported	designer	B12	PLANNED
+REVIEW-UIREF-112-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Distinguish unknown delivery	designer	B12	PLANNED
+REVIEW-UIREF-112-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Distinguish failed print jobs	designer	B12	PLANNED
+REVIEW-UIREF-112-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Offer explicit safe retry	designer	B12	PLANNED
+REVIEW-UIREF-112-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Label reprints as COPY	designer	B12	PLANNED
+REVIEW-UIREF-112-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Prevent automatic duplicate prints when delivery is uncertain	designer	B12	PLANNED
+REVIEW-UIREF-112-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain paper out recovery	designer	B12	PLANNED
+REVIEW-UIREF-112-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain printer disconnect recovery	designer	B12	PLANNED
+REVIEW-UIREF-112-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain printer permission recovery	designer	B12	PLANNED
+REVIEW-UIREF-112-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Explain no printer recovery	designer	B12	PLANNED
+REVIEW-UIREF-112-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Keep ticket saved after printer error	designer	B12	PLANNED
+REVIEW-UIREF-112-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Offer PDF share fallback after printer error	designer	B12	PLANNED
+REVIEW-UIREF-112-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Allow cancellation only for unsent jobs	designer	B12	PLANNED
+REVIEW-UIREF-112-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Record adapter capability states	designer	B12	PLANNED
+REVIEW-UIREF-112-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Record physical printer test matrix	designer	B12	PLANNED
+REVIEW-UIREF-112-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Avoid unsupported cutter claims	designer	B12	PLANNED
+REVIEW-UIREF-112-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:112	Avoid unsupported battery claims	designer	B12	PLANNED
+REVIEW-UIREF-114-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Filter ticket history by date	designer	B13	PLANNED
+REVIEW-UIREF-114-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Filter ticket history by bus	designer	B13	PLANNED
+REVIEW-UIREF-114-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Filter ticket history by route	designer	B13	PLANNED
+REVIEW-UIREF-114-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Filter ticket history by conductor	designer	B13	PLANNED
+REVIEW-UIREF-114-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Filter ticket history by payment	designer	B13	PLANNED
+REVIEW-UIREF-114-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Filter ticket history by status	designer	B13	PLANNED
+REVIEW-UIREF-114-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Search ticket serial	designer	B13	PLANNED
+REVIEW-UIREF-114-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Show origin and destination per ticket row	designer	B13	PLANNED
+REVIEW-UIREF-114-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Show passenger count per ticket row	designer	B13	PLANNED
+REVIEW-UIREF-114-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Show fare per ticket row	designer	B13	PLANNED
+REVIEW-UIREF-114-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Show status and time per ticket row	designer	B13	PLANNED
+REVIEW-UIREF-114-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Group ticket history by business date	designer	B13	PLANNED
+REVIEW-UIREF-114-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Show ticket details	designer	B13	PLANNED
+REVIEW-UIREF-114-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Show original refund amount	designer	B13	PLANNED
+REVIEW-UIREF-114-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Show eligible remaining refund amount	designer	B13	PLANNED
+REVIEW-UIREF-114-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Select passenger lines for refund	designer	B13	PLANNED
+REVIEW-UIREF-114-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Require cancellation or refund reason	designer	B13	PLANNED
+REVIEW-UIREF-114-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Select refund method	designer	B13	PLANNED
+REVIEW-UIREF-114-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Identify authorized approver	designer	B13	PLANNED
+REVIEW-UIREF-114-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Preview refund financial effects	designer	B13	PLANNED
+REVIEW-UIREF-114-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Preview refund seat effects	designer	B13	PLANNED
+REVIEW-UIREF-114-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Confirm cancellation or refund	designer	B13	PLANNED
+REVIEW-UIREF-114-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Distinguish pending refunds from disbursed refunds	designer	B13	PLANNED
+REVIEW-UIREF-114-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Link correction to original ticket	designer	B13	PLANNED
+REVIEW-UIREF-114-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Print amended receipt	designer	B13	PLANNED
+REVIEW-UIREF-114-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Share amended receipt	designer	B13	PLANNED
+REVIEW-UIREF-114-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Keep original ticket immutable	designer	B13	PLANNED
+REVIEW-UIREF-114-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Prevent deletion of original ticket	designer	B13	PLANNED
+REVIEW-UIREF-114-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Allow bulk ticket history export	designer	B13	PLANNED
+REVIEW-UIREF-114-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Avoid bulk void by default	designer	B13	PLANNED
+REVIEW-UIREF-114-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Cover partial refunds	designer	B13	PLANNED
+REVIEW-UIREF-114-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Cover full refunds	designer	B13	PLANNED
+REVIEW-UIREF-114-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Cover repeated refund attempts	designer	B13	PLANNED
+REVIEW-UIREF-114-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:114	Enforce closed trip permission	designer	B13	PLANNED
+REVIEW-UIREF-116-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show passenger stage timeline	designer	B14	PLANNED
+REVIEW-UIREF-116-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Enter boarding events	designer	B14	PLANNED
+REVIEW-UIREF-116-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Enter alighting events	designer	B14	PLANNED
+REVIEW-UIREF-116-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Adjust passenger counts with steppers	designer	B14	PLANNED
+REVIEW-UIREF-116-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Distinguish actual counts from estimates	designer	B14	PLANNED
+REVIEW-UIREF-116-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Warn on capacity according to configured policy	designer	B14	PLANNED
+REVIEW-UIREF-116-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Warn on standing according to configured policy	designer	B14	PLANNED
+REVIEW-UIREF-116-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Audit corrections to passenger events	designer	B14	PLANNED
+REVIEW-UIREF-116-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show occupancy chart	designer	B14	PLANNED
+REVIEW-UIREF-116-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show occupancy table	designer	B14	PLANNED
+REVIEW-UIREF-116-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show reserved manifest only when enabled	designer	B14	PLANNED
+REVIEW-UIREF-116-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill shift summary	designer	B14	PLANNED
+REVIEW-UIREF-116-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill bus and crew	designer	B14	PLANNED
+REVIEW-UIREF-116-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill ticket serial range	designer	B14	PLANNED
+REVIEW-UIREF-116-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill voids	designer	B14	PLANNED
+REVIEW-UIREF-116-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill sales by category	designer	B14	PLANNED
+REVIEW-UIREF-116-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill sales by payment method	designer	B14	PLANNED
+REVIEW-UIREF-116-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill passenger count	designer	B14	PLANNED
+REVIEW-UIREF-116-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill kilometers	designer	B14	PLANNED
+REVIEW-UIREF-116-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Show waybill cash variance	designer	B14	PLANNED
+REVIEW-UIREF-116-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Print waybill	designer	B14	PLANNED
+REVIEW-UIREF-116-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Export waybill	designer	B14	PLANNED
+REVIEW-UIREF-116-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Share waybill	designer	B14	PLANNED
+REVIEW-UIREF-116-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Open subset of linked tickets	designer	B14	PLANNED
+REVIEW-UIREF-116-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Require authorization for waybill amendments	designer	B14	PLANNED
+REVIEW-UIREF-116-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Distinguish boarded count from ticketed count	designer	B14	PLANNED
+REVIEW-UIREF-116-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Distinguish onboard count from boarded count	designer	B14	PLANNED
+REVIEW-UIREF-116-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:116	Avoid invented passenger counts	designer	B14	PLANNED
+REVIEW-UIREF-118-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Select finance overview period	finance	B15	PLANNED
+REVIEW-UIREF-118-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show finance overview context	finance	B15	PLANNED
+REVIEW-UIREF-118-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show gross revenue	finance	B15	PLANNED
+REVIEW-UIREF-118-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show discounts	finance	B15	PLANNED
+REVIEW-UIREF-118-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show refunds	finance	B15	PLANNED
+REVIEW-UIREF-118-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show net revenue	finance	B15	PLANNED
+REVIEW-UIREF-118-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show tax liability	finance	B15	PLANNED
+REVIEW-UIREF-118-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show confirmed collection	finance	B15	PLANNED
+REVIEW-UIREF-118-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show pending collection and credit	finance	B15	PLANNED
+REVIEW-UIREF-118-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show expenses	finance	B15	PLANNED
+REVIEW-UIREF-118-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show operating profit	finance	B15	PLANNED
+REVIEW-UIREF-118-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show overhead and interest	finance	B15	PLANNED
+REVIEW-UIREF-118-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show cash balance	finance	B15	PLANNED
+REVIEW-UIREF-118-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show unallocated amounts	finance	B15	PLANNED
+REVIEW-UIREF-118-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	List accounts	finance	B15	PLANNED
+REVIEW-UIREF-118-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	List journal entries with debit, credit, source, and status	finance	B15	PLANNED
+REVIEW-UIREF-118-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show balanced journal lines in detail	finance	B15	PLANNED
+REVIEW-UIREF-118-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Link journal to source record	finance	B15	PLANNED
+REVIEW-UIREF-118-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Show journal audit history	finance	B15	PLANNED
+REVIEW-UIREF-118-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Edit draft journal	finance	B15	PLANNED
+REVIEW-UIREF-118-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Delete draft journal	finance	B15	PLANNED
+REVIEW-UIREF-118-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Post draft journal	finance	B15	PLANNED
+REVIEW-UIREF-118-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Reverse posted journal with reason and approval	finance	B15	PLANNED
+REVIEW-UIREF-118-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Explain report assumptions and definitions	finance	B15	PLANNED
+REVIEW-UIREF-118-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Separate cash and accrual views when both implemented	finance	B15	PLANNED
+REVIEW-UIREF-118-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Drill each finance value to source records	finance	B15	PLANNED
+REVIEW-UIREF-118-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Prevent ledger entry creation when opening detail	finance	B15	PLANNED
+REVIEW-UIREF-118-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Map all money definitions	finance	B15	PLANNED
+REVIEW-UIREF-118-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Use integer paise for money	finance	B15	PLANNED
+REVIEW-UIREF-118-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Test period boundaries	finance	B15	PLANNED
+REVIEW-UIREF-118-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:118	Map reconciliation tests	finance	B15	PLANNED
+REVIEW-UIREF-120-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	List income by date	finance	B16	PLANNED
+REVIEW-UIREF-120-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	List income by category	finance	B16	PLANNED
+REVIEW-UIREF-120-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	List income by bus	finance	B16	PLANNED
+REVIEW-UIREF-120-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	List income by route	finance	B16	PLANNED
+REVIEW-UIREF-120-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	List income by trip	finance	B16	PLANNED
+REVIEW-UIREF-120-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	List income by payment and status	finance	B16	PLANNED
+REVIEW-UIREF-120-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Show running filtered income total	finance	B16	PLANNED
+REVIEW-UIREF-120-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Add income	finance	B16	PLANNED
+REVIEW-UIREF-120-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Enter income amount and date	finance	B16	PLANNED
+REVIEW-UIREF-120-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Enter income source and category	finance	B16	PLANNED
+REVIEW-UIREF-120-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Allocate income	finance	B16	PLANNED
+REVIEW-UIREF-120-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Allow optional payer	finance	B16	PLANNED
+REVIEW-UIREF-120-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Enter split payment	finance	B16	PLANNED
+REVIEW-UIREF-120-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Enter income reference and notes	finance	B16	PLANNED
+REVIEW-UIREF-120-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Attach income receipt	finance	B16	PLANNED
+REVIEW-UIREF-120-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Create recurrence template	finance	B16	PLANNED
+REVIEW-UIREF-120-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Validate income form	finance	B16	PLANNED
+REVIEW-UIREF-120-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Warn on duplicate income	finance	B16	PLANNED
+REVIEW-UIREF-120-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Link income detail to ledger and source	finance	B16	PLANNED
+REVIEW-UIREF-120-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Show income attachments and payments in detail	finance	B16	PLANNED
+REVIEW-UIREF-120-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Edit income draft	finance	B16	PLANNED
+REVIEW-UIREF-120-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Duplicate income template	finance	B16	PLANNED
+REVIEW-UIREF-120-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Post income	finance	B16	PLANNED
+REVIEW-UIREF-120-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Reverse income	finance	B16	PLANNED
+REVIEW-UIREF-120-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Share income receipt	finance	B16	PLANNED
+REVIEW-UIREF-120-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Export income	finance	B16	PLANNED
+REVIEW-UIREF-120-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Set due date for credit	finance	B16	PLANNED
+REVIEW-UIREF-120-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Set reminder for credit	finance	B16	PLANNED
+REVIEW-UIREF-120-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Keep ticket income read-only as automatic source	finance	B16	PLANNED
+REVIEW-UIREF-120-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Warn when manual reconciliation duplicates ticket income	finance	B16	PLANNED
+REVIEW-UIREF-120-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Use one canonical income event	finance	B16	PLANNED
+REVIEW-UIREF-120-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Attribute income to route	finance	B16	PLANNED
+REVIEW-UIREF-120-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:120	Support income correction flow	finance	B16	PLANNED
+REVIEW-UIREF-122-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	List expenses with category filter	finance	B17	PLANNED
+REVIEW-UIREF-122-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Filter expenses by date	finance	B17	PLANNED
+REVIEW-UIREF-122-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Show vendor, payment, and approval in expense list	finance	B17	PLANNED
+REVIEW-UIREF-122-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Summarize expenses by category	finance	B17	PLANNED
+REVIEW-UIREF-122-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Provide quick add expense	finance	B17	PLANNED
+REVIEW-UIREF-122-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Enter expense service date	finance	B17	PLANNED
+REVIEW-UIREF-122-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Enter expense payment date	finance	B17	PLANNED
+REVIEW-UIREF-122-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Associate expense with bus, route, and trip	finance	B17	PLANNED
+REVIEW-UIREF-122-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Select expense category	finance	B17	PLANNED
+REVIEW-UIREF-122-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Enter quantity and rate	finance	B17	PLANNED
+REVIEW-UIREF-122-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Apply configured tax	finance	B17	PLANNED
+REVIEW-UIREF-122-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Enter expense amount	finance	B17	PLANNED
+REVIEW-UIREF-122-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Enter vendor and payer	finance	B17	PLANNED
+REVIEW-UIREF-122-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Record reimbursement	finance	B17	PLANNED
+REVIEW-UIREF-122-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Record credit and due date	finance	B17	PLANNED
+REVIEW-UIREF-122-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Attach expense evidence	finance	B17	PLANNED
+REVIEW-UIREF-122-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Enter expense reference	finance	B17	PLANNED
+REVIEW-UIREF-122-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Validate expense allocation sum	finance	B17	PLANNED
+REVIEW-UIREF-122-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Add expense category	finance	B17	PLANNED
+REVIEW-UIREF-122-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Edit expense category	finance	B17	PLANNED
+REVIEW-UIREF-122-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Archive expense category	finance	B17	PLANNED
+REVIEW-UIREF-122-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Reorder expense categories	finance	B17	PLANNED
+REVIEW-UIREF-122-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Duplicate expense template as draft	finance	B17	PLANNED
+REVIEW-UIREF-122-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Show expense receipt detail	finance	B17	PLANNED
+REVIEW-UIREF-122-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Approve expense	finance	B17	PLANNED
+REVIEW-UIREF-122-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Reject expense	finance	B17	PLANNED
+REVIEW-UIREF-122-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Edit expense draft	finance	B17	PLANNED
+REVIEW-UIREF-122-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Delete expense draft	finance	B17	PLANNED
+REVIEW-UIREF-122-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Post expense	finance	B17	PLANNED
+REVIEW-UIREF-122-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Reverse posted expense	finance	B17	PLANNED
+REVIEW-UIREF-122-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Mark reimbursement paid with linked transaction	finance	B17	PLANNED
+REVIEW-UIREF-122-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Show expense reminders	finance	B17	PLANNED
+REVIEW-UIREF-122-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Share expense	finance	B17	PLANNED
+REVIEW-UIREF-122-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Export expense	finance	B17	PLANNED
+REVIEW-UIREF-122-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Link fuel record to expense	finance	B17	PLANNED
+REVIEW-UIREF-122-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Link work order to expense	finance	B17	PLANNED
+REVIEW-UIREF-122-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Link payroll to expense	finance	B17	PLANNED
+REVIEW-UIREF-122-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Prevent double posting across fuel and expense screens	finance	B17	PLANNED
+REVIEW-UIREF-122-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Show split allocation	finance	B17	PLANNED
+REVIEW-UIREF-122-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:122	Show outstanding expense amount	finance	B17	PLANNED
+REVIEW-UIREF-124-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	List cash drawers and balances	finance	B18	PLANNED
+REVIEW-UIREF-124-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Show cash transaction ledger with source and destination	finance	B18	PLANNED
+REVIEW-UIREF-124-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Show expected settlement cash	finance	B18	PLANNED
+REVIEW-UIREF-124-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Enter actual counted cash	finance	B18	PLANNED
+REVIEW-UIREF-124-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Optionally enter denomination breakdown	finance	B18	PLANNED
+REVIEW-UIREF-124-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Show opening float	finance	B18	PLANNED
+REVIEW-UIREF-124-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Include cash fares in settlement	finance	B18	PLANNED
+REVIEW-UIREF-124-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Include cash refunds in settlement	finance	B18	PLANNED
+REVIEW-UIREF-124-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Include cash expenses in settlement	finance	B18	PLANNED
+REVIEW-UIREF-124-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Include deposits in settlement	finance	B18	PLANNED
+REVIEW-UIREF-124-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Show settlement difference	finance	B18	PLANNED
+REVIEW-UIREF-124-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Record settlement difference reasons	finance	B18	PLANNED
+REVIEW-UIREF-124-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Approve settlement	finance	B18	PLANNED
+REVIEW-UIREF-124-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Add cash deposit with destination	finance	B18	PLANNED
+REVIEW-UIREF-124-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Add cash transfer with destination	finance	B18	PLANNED
+REVIEW-UIREF-124-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Validate deposit or transfer amount	finance	B18	PLANNED
+REVIEW-UIREF-124-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Preview unchanged revenue for transfer	finance	B18	PLANNED
+REVIEW-UIREF-124-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Print handover receipt	finance	B18	PLANNED
+REVIEW-UIREF-124-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Require authorization to close settlement	finance	B18	PLANNED
+REVIEW-UIREF-124-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Require authorization to reopen settlement	finance	B18	PLANNED
+REVIEW-UIREF-124-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Review settlement shortage	finance	B18	PLANNED
+REVIEW-UIREF-124-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Review settlement excess	finance	B18	PLANNED
+REVIEW-UIREF-124-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Show conductor outstanding balance	finance	B18	PLANNED
+REVIEW-UIREF-124-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Show settlement history	finance	B18	PLANNED
+REVIEW-UIREF-124-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Prevent treating drawer transfer as income	finance	B18	PLANNED
+REVIEW-UIREF-124-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Verify exact settlement reconciliation	finance	B18	PLANNED
+REVIEW-UIREF-124-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:124	Define settlement failure states	finance	B18	PLANNED
+REVIEW-UIREF-126-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	List payments by method, status, amount, date, and source	finance	B19	PLANNED
+REVIEW-UIREF-126-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Provide Pending payment tab	finance	B19	PLANNED
+REVIEW-UIREF-126-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Provide Confirmed payment tab	finance	B19	PLANNED
+REVIEW-UIREF-126-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Provide Refunded payment tab	finance	B19	PLANNED
+REVIEW-UIREF-126-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Show payment allocation detail	finance	B19	PLANNED
+REVIEW-UIREF-126-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Show external payment reference	finance	B19	PLANNED
+REVIEW-UIREF-126-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Show payment evidence	finance	B19	PLANNED
+REVIEW-UIREF-126-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Record manual verification identity and time	finance	B19	PLANNED
+REVIEW-UIREF-126-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Reserve provider confirmation for supported future integration	finance	B19	PLANNED
+REVIEW-UIREF-126-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Preview merchant QR settings	finance	B19	PLANNED
+REVIEW-UIREF-126-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Warn that merchant QR requires verification	finance	B19	PLANNED
+REVIEW-UIREF-126-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Record split payment	finance	B19	PLANNED
+REVIEW-UIREF-126-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Record partial payment	finance	B19	PLANNED
+REVIEW-UIREF-126-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Record credit payment	finance	B19	PLANNED
+REVIEW-UIREF-126-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Attach payment evidence	finance	B19	PLANNED
+REVIEW-UIREF-126-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Confirm payment manually only using independent evidence	finance	B19	PLANNED
+REVIEW-UIREF-126-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Reject payment	finance	B19	PLANNED
+REVIEW-UIREF-126-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Mark payment failed	finance	B19	PLANNED
+REVIEW-UIREF-126-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Reverse payment	finance	B19	PLANNED
+REVIEW-UIREF-126-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Refund payment	finance	B19	PLANNED
+REVIEW-UIREF-126-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Warn on duplicate payment reference	finance	B19	PLANNED
+REVIEW-UIREF-126-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Record refund disbursement	finance	B19	PLANNED
+REVIEW-UIREF-126-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Prevent screenshot from automatically confirming payment	finance	B19	PLANNED
+REVIEW-UIREF-126-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Prevent payment intent return from automatically confirming payment	finance	B19	PLANNED
+REVIEW-UIREF-126-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:126	Exclude pending payments from confirmed cash	finance	B19	PLANNED
+REVIEW-UIREF-128-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Provide Receivables party tab	finance	B20	PLANNED
+REVIEW-UIREF-128-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Provide Payables party tab	finance	B20	PLANNED
+REVIEW-UIREF-128-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Provide All party tab	finance	B20	PLANNED
+REVIEW-UIREF-128-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Show party balance	finance	B20	PLANNED
+REVIEW-UIREF-128-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Show party ageing	finance	B20	PLANNED
+REVIEW-UIREF-128-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Search parties	finance	B20	PLANNED
+REVIEW-UIREF-128-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Add only necessary party contact details	finance	B20	PLANNED
+REVIEW-UIREF-128-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Show party statement	finance	B20	PLANNED
+REVIEW-UIREF-128-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Show invoices and bills	finance	B20	PLANNED
+REVIEW-UIREF-128-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Show party payments	finance	B20	PLANNED
+REVIEW-UIREF-128-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Show party due dates	finance	B20	PLANNED
+REVIEW-UIREF-128-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Show party notes	finance	B20	PLANNED
+REVIEW-UIREF-128-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Show party reminders	finance	B20	PLANNED
+REVIEW-UIREF-128-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Add linked bill	finance	B20	PLANNED
+REVIEW-UIREF-128-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Add linked credit	finance	B20	PLANNED
+REVIEW-UIREF-128-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Record partial party payment	finance	B20	PLANNED
+REVIEW-UIREF-128-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Record party adjustment	finance	B20	PLANNED
+REVIEW-UIREF-128-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Edit party draft	finance	B20	PLANNED
+REVIEW-UIREF-128-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Archive party	finance	B20	PLANNED
+REVIEW-UIREF-128-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Restore party	finance	B20	PLANNED
+REVIEW-UIREF-128-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Export party statement	finance	B20	PLANNED
+REVIEW-UIREF-128-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Share party statement only on user request	finance	B20	PLANNED
+REVIEW-UIREF-128-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Avoid unsolicited party messages	finance	B20	PLANNED
+REVIEW-UIREF-128-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Prevent archive from hiding outstanding balances	finance	B20	PLANNED
+REVIEW-UIREF-128-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Verify ageing and due calculations	finance	B20	PLANNED
+REVIEW-UIREF-128-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Verify partial payment calculations	finance	B20	PLANNED
+REVIEW-UIREF-128-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:128	Keep party history visible	finance	B20	PLANNED
+REVIEW-UIREF-130-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Group report hub into Finance, Operations, Fleet, Staff, and Commercial	reporting	B21	PLANNED
+REVIEW-UIREF-130-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Save report presets	reporting	B21	PLANNED
+REVIEW-UIREF-130-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Select report day range	reporting	B21	PLANNED
+REVIEW-UIREF-130-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Select report week range	reporting	B21	PLANNED
+REVIEW-UIREF-130-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Select report month range	reporting	B21	PLANNED
+REVIEW-UIREF-130-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Select report quarter range	reporting	B21	PLANNED
+REVIEW-UIREF-130-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Select report half-year range	reporting	B21	PLANNED
+REVIEW-UIREF-130-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Select report year range	reporting	B21	PLANNED
+REVIEW-UIREF-130-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Select custom report date range	reporting	B21	PLANNED
+REVIEW-UIREF-130-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Compare report period	reporting	B21	PLANNED
+REVIEW-UIREF-130-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Filter report by bus	reporting	B21	PLANNED
+REVIEW-UIREF-130-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Filter report by route	reporting	B21	PLANNED
+REVIEW-UIREF-130-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Filter report by segment	reporting	B21	PLANNED
+REVIEW-UIREF-130-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Filter report by trip	reporting	B21	PLANNED
+REVIEW-UIREF-130-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Filter report by depot	reporting	B21	PLANNED
+REVIEW-UIREF-130-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Filter report by conductor	reporting	B21	PLANNED
+REVIEW-UIREF-130-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Filter report by category	reporting	B21	PLANNED
+REVIEW-UIREF-130-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Filter report by payment	reporting	B21	PLANNED
+REVIEW-UIREF-130-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Respect financial year	reporting	B21	PLANNED
+REVIEW-UIREF-130-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Respect business day boundary	reporting	B21	PLANNED
+REVIEW-UIREF-130-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Display report definition	reporting	B21	PLANNED
+REVIEW-UIREF-130-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show report chart	reporting	B21	PLANNED
+REVIEW-UIREF-130-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show accessible report table	reporting	B21	PLANNED
+REVIEW-UIREF-130-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show totals and unallocated costs	reporting	B21	PLANNED
+REVIEW-UIREF-130-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Drill to exact report entries	reporting	B21	PLANNED
+REVIEW-UIREF-130-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Sort report	reporting	B21	PLANNED
+REVIEW-UIREF-130-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Export report PDF	reporting	B21	PLANNED
+REVIEW-UIREF-130-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Export report CSV	reporting	B21	PLANNED
+REVIEW-UIREF-130-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Print report	reporting	B21	PLANNED
+REVIEW-UIREF-130-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Share report	reporting	B21	PLANNED
+REVIEW-UIREF-130-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Remove saved report preset	reporting	B21	PLANNED
+REVIEW-UIREF-130-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Reset report filter	reporting	B21	PLANNED
+REVIEW-UIREF-130-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show route passenger count	reporting	B21	PLANNED
+REVIEW-UIREF-130-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show route revenue	reporting	B21	PLANNED
+REVIEW-UIREF-130-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show route expense	reporting	B21	PLANNED
+REVIEW-UIREF-130-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show route kilometers	reporting	B21	PLANNED
+REVIEW-UIREF-130-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Calculate route cost per kilometer	reporting	B21	PLANNED
+REVIEW-UIREF-130-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Calculate route revenue per kilometer	reporting	B21	PLANNED
+REVIEW-UIREF-130-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Calculate route operating profit	reporting	B21	PLANNED
+REVIEW-UIREF-130-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Compare buses	reporting	B21	PLANNED
+REVIEW-UIREF-130-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show bus utilization	reporting	B21	PLANNED
+REVIEW-UIREF-130-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Show N/A for missing data	reporting	B21	PLANNED
+REVIEW-UIREF-130-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Require selected policy for cost allocation	reporting	B21	PLANNED
+REVIEW-UIREF-130-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Map every report formula and source	reporting	B21	PLANNED
+REVIEW-UIREF-130-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Test boundary dates in reports	reporting	B21	PLANNED
+REVIEW-UIREF-130-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:130	Handle zero baseline behavior	reporting	B21	PLANNED

@@ -1,0 +1,260 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-172-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Produce annotated wireframes	designer	B42	PLANNED
+REVIEW-UIREF-172-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Optionally produce clickable prototype	designer	B42	PLANNED
+REVIEW-UIREF-172-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype owner setup through bus, route, fare, and dispatch	designer	B42	PLANNED
+REVIEW-UIREF-172-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype conductor shift opening	designer	B42	PLANNED
+REVIEW-UIREF-172-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype three ticket types	designer	B42	PLANNED
+REVIEW-UIREF-172-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype printer failure and reprint	designer	B42	PLANNED
+REVIEW-UIREF-172-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype ticket refund and shift close	designer	B42	PLANNED
+REVIEW-UIREF-172-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype accountant income and expense	designer	B42	PLANNED
+REVIEW-UIREF-172-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype fuel entry, cash deposit, and report	designer	B42	PLANNED
+REVIEW-UIREF-172-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype mechanic fault through work order, inventory, and service closure	designer	B42	PLANNED
+REVIEW-UIREF-172-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype manager reminder through renewal	designer	B42	PLANNED
+REVIEW-UIREF-172-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype backup and restore	designer	B42	PLANNED
+REVIEW-UIREF-172-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype optional seat booking	designer	B42	PLANNED
+REVIEW-UIREF-172-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prototype future sync conflict	designer	B42	PLANNED
+REVIEW-UIREF-172-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Document each click and window	designer	B42	PLANNED
+REVIEW-UIREF-172-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Document expected state after each click	designer	B42	PLANNED
+REVIEW-UIREF-172-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Document back path for each workflow	designer	B42	PLANNED
+REVIEW-UIREF-172-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Label sample data	designer	B42	PLANNED
+REVIEW-UIREF-172-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Label simulated interactions	designer	B42	PLANNED
+REVIEW-UIREF-172-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Review task count	designer	B42	PLANNED
+REVIEW-UIREF-172-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Review errors	designer	B42	PLANNED
+REVIEW-UIREF-172-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Prevent unexpected workflow termination	designer	B42	PLANNED
+REVIEW-UIREF-172-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:172	Avoid reliance on nonexistent controls	designer	B42	PLANNED
+REVIEW-UIREF-174-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Compare original requirements with screen registry	qa	B43	PLANNED
+REVIEW-UIREF-174-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Compare original requirements with action registry	qa	B43	PLANNED
+REVIEW-UIREF-174-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Compare original requirements with field registry	qa	B43	PLANNED
+REVIEW-UIREF-174-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Compare original requirements with state registry	qa	B43	PLANNED
+REVIEW-UIREF-174-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Validate unique registry IDs programmatically	qa	B43	PLANNED
+REVIEW-UIREF-174-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Validate referential links programmatically	qa	B43	PLANNED
+REVIEW-UIREF-174-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Map actions to screens	qa	B43	PLANNED
+REVIEW-UIREF-174-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Map actions to use cases	qa	B43	PLANNED
+REVIEW-UIREF-174-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Map actions to tests	qa	B43	PLANNED
+REVIEW-UIREF-174-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Validate destination reachability	qa	B43	PLANNED
+REVIEW-UIREF-174-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Validate role restrictions	qa	B43	PLANNED
+REVIEW-UIREF-174-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Validate feature flags	qa	B43	PLANNED
+REVIEW-UIREF-174-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Reject blank requirement dispositions	qa	B43	PLANNED
+REVIEW-UIREF-174-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Apply action policy to every entity	qa	B43	PLANNED
+REVIEW-UIREF-174-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Record reason for every N/A action	qa	B43	PLANNED
+REVIEW-UIREF-174-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify menu actions	qa	B43	PLANNED
+REVIEW-UIREF-174-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify gestures	qa	B43	PLANNED
+REVIEW-UIREF-174-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify system back behavior	qa	B43	PLANNED
+REVIEW-UIREF-174-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify external share	qa	B43	PLANNED
+REVIEW-UIREF-174-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify permission denial	qa	B43	PLANNED
+REVIEW-UIREF-174-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify validation behavior	qa	B43	PLANNED
+REVIEW-UIREF-174-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify edit behavior	qa	B43	PLANNED
+REVIEW-UIREF-174-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify hide and show	qa	B43	PLANNED
+REVIEW-UIREF-174-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify reminder behavior	qa	B43	PLANNED
+REVIEW-UIREF-174-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify filter behavior	qa	B43	PLANNED
+REVIEW-UIREF-174-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify bulk behavior	qa	B43	PLANNED
+REVIEW-UIREF-174-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify print behavior	qa	B43	PLANNED
+REVIEW-UIREF-174-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify export behavior	qa	B43	PLANNED
+REVIEW-UIREF-174-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Verify error retry	qa	B43	PLANNED
+REVIEW-UIREF-174-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Add missing contracts without reducing scope	qa	B43	PLANNED
+REVIEW-UIREF-174-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Classify every requirement	qa	B43	PLANNED
+REVIEW-UIREF-174-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Resolve orphan IDs	qa	B43	PLANNED
+REVIEW-UIREF-174-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Resolve critical design contradictions	qa	B43	PLANNED
+REVIEW-UIREF-174-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:174	Record measured coverage counts	qa	B43	PLANNED
+REVIEW-UIREF-176-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Produce final blueprint index	architect	B44	PLANNED
+REVIEW-UIREF-176-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Produce design tokens	architect	B44	PLANNED
+REVIEW-UIREF-176-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Produce complete screen catalog	architect	B44	PLANNED
+REVIEW-UIREF-176-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Produce complete action catalog	architect	B44	PLANNED
+REVIEW-UIREF-176-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Produce wireframes	architect	B44	PLANNED
+REVIEW-UIREF-176-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Record design decisions and assumptions	architect	B44	PLANNED
+REVIEW-UIREF-176-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Record unresolved owner-specific rules	architect	B44	PLANNED
+REVIEW-UIREF-176-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Produce risk register	architect	B44	PLANNED
+REVIEW-UIREF-176-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Produce QA plan	architect	B44	PLANNED
+REVIEW-UIREF-176-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Map blueprint phases to development phases	architect	B44	PLANNED
+REVIEW-UIREF-176-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Recheck original and companion prompts	architect	B44	PLANNED
+REVIEW-UIREF-176-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Distinguish specified from prototyped work	architect	B44	PLANNED
+REVIEW-UIREF-176-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Record hardware verification needs	architect	B44	PLANNED
+REVIEW-UIREF-176-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Record owner verification needs	architect	B44	PLANNED
+REVIEW-UIREF-176-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Complete blueprint gate before production screens	architect	B44	PLANNED
+REVIEW-UIREF-176-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Start authorized original development phases D00 through D48 after blueprint gate	architect	B44	PLANNED
+REVIEW-UIREF-176-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	During each phase reread both prompts and relevant blueprint artifacts	architect	B44	PLANNED
+REVIEW-UIREF-176-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Implement one coherent development slice per phase	architect	B44	PLANNED
+REVIEW-UIREF-176-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Test each development slice	architect	B44	PLANNED
+REVIEW-UIREF-176-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Update screenshots and evidence	architect	B44	PLANNED
+REVIEW-UIREF-176-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Correct design implementation mismatches	architect	B44	PLANNED
+REVIEW-UIREF-176-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Do not activate D49 through D52 without authorization	architect	B44	PLANNED
+REVIEW-UIREF-176-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Repeat regression after D48	architect	B44	PLANNED
+REVIEW-UIREF-176-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Generate APK only if build environment supports it	architect	B44	PLANNED
+REVIEW-UIREF-176-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:176	Label unverified hardware and pilot evidence	architect	B44	PLANNED
+REVIEW-UIREF-179-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Create action matrix with Entity column	qa	B43	PLANNED
+REVIEW-UIREF-179-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Create action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover View action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Edit draft action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Amend final action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Delete draft action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Archive and Restore actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Duplicate template action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Hide/show and Pin/favorite actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Reorder action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Search, Filter, and Sort actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Bulk select action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Share, Export, Print, and Reprint actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Reminder and Snooze actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Mark complete action per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Approve and Reject actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Cancel and Refund actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Reverse and Record payment actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Retry and Refresh actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover History and Audit actions per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Offline and Cloud conflict states per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Cover Permission denied and Tests per entity	qa	B43	PLANNED
+REVIEW-UIREF-179-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	For each matrix cell record implemented, planned, blocked, or N/A	qa	B43	PLANNED
+REVIEW-UIREF-179-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	For each matrix cell record reason	qa	B43	PLANNED
+REVIEW-UIREF-179-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Attach exact action IDs	qa	B43	PLANNED
+REVIEW-UIREF-179-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Attach exact test IDs	qa	B43	PLANNED
+REVIEW-UIREF-179-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Do not enable inapplicable actions for completeness	qa	B43	PLANNED
+REVIEW-UIREF-179-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Restrict audit event view and export	qa	B43	PLANNED
+REVIEW-UIREF-179-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Prevent edit, delete, or hide of audit events	qa	B43	PLANNED
+REVIEW-UIREF-179-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Allow issued ticket view, share, reprint, cancel, and refund with audit	qa	B43	PLANNED
+REVIEW-UIREF-179-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Prevent hard deletion of issued tickets	qa	B43	PLANNED
+REVIEW-UIREF-179-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Version published fares rather than retroactively editing	qa	B43	PLANNED
+REVIEW-UIREF-179-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Limit reminder edit, snooze, complete, and delete by permission	qa	B43	PLANNED
+REVIEW-UIREF-179-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Restrict dashboard card hide/show/reorder to optional cards	qa	B43	PLANNED
+REVIEW-UIREF-179-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Confirm backup file deletion explicitly	qa	B43	PLANNED
+REVIEW-UIREF-179-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Never use backup deletion to reset database	qa	B43	PLANNED
+REVIEW-UIREF-179-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Reverse posted ledger rather than deleting it	qa	B43	PLANNED
+REVIEW-UIREF-179-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Review button order and visibility for each lifecycle state	qa	B43	PLANNED
+REVIEW-UIREF-179-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include business in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include user in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include role in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include depot in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include bus in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include document in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include stop in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include route/version in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include fare/version in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-48	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include schedule in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-49	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include trip in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-50	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include shift in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-51	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include ticket in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-52	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include passenger event in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-53	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include settlement in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-54	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include payment in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-55	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include ledger entry in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-56	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include income in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-57	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include expense in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-58	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include vendor/customer in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-59	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include due in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-60	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include fuel in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-61	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include meter in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-62	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include service plan in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-63	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include work order in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-64	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include defect in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-65	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include stock item in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-66	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include stock movement in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-67	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include tyre in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-68	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include battery in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-69	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include staff in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-70	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include attendance in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-71	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include leave in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-72	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include payroll in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-73	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include advance in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-74	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include loan in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-75	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include EMI in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-76	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include seat in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-77	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include layout in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-78	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include booking in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-79	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include pass in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-80	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include validation in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-81	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include parcel in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-82	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include charter in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-83	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include agent in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-84	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include counter in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-85	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include inspection in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-86	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include incident in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-87	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include reminder in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-88	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include report preset in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-89	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include printer in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-90	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include profile in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-91	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include job in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-92	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include backup in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-93	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include setting in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-94	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include audit event in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-179-95	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:179	Include sync event in action matrix	qa	B43	PLANNED
+REVIEW-UIREF-182-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Position Issue and print sticky action below ticket total	ticketing	B43	PLANNED
+REVIEW-UIREF-182-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Show issue action only for authorized seller on active trip	ticketing	B43	PLANNED
+REVIEW-UIREF-182-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Enable issue only with valid segment	ticketing	B43	PLANNED
+REVIEW-UIREF-182-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Enable issue only with valid category and count	ticketing	B43	PLANNED
+REVIEW-UIREF-182-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Enable issue only with valid fare and payment allocation	ticketing	B43	PLANNED
+REVIEW-UIREF-182-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Provide Issue only or queued print when printer unavailable according to policy	ticketing	B43	PLANNED
+REVIEW-UIREF-182-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Validate issue request on tap	ticketing	B43	PLANNED
+REVIEW-UIREF-182-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Generate idempotent ticket issue request	ticketing	B43	PLANNED
+REVIEW-UIREF-182-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Disable issue while saving	ticketing	B43	PLANNED
+REVIEW-UIREF-182-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Atomically commit ticket, ledger, serial, audit, and print job	ticketing	B43	PLANNED
+REVIEW-UIREF-182-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	After commit show serial and total	ticketing	B43	PLANNED
+REVIEW-UIREF-182-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Make postissue haptic optional	ticketing	B43	PLANNED
+REVIEW-UIREF-182-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Reset ticket form after successful commit	ticketing	B43	PLANNED
+REVIEW-UIREF-182-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Keep printer result separate from ticket issue	ticketing	B43	PLANNED
+REVIEW-UIREF-182-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Preserve form selections on database failure	ticketing	B43	PLANNED
+REVIEW-UIREF-182-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Prevent ticket and financial event on failed commit	ticketing	B43	PLANNED
+REVIEW-UIREF-182-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Retry same request after ambiguous result	ticketing	B43	PLANNED
+REVIEW-UIREF-182-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Reconcile existing receipt before retry	ticketing	B43	PLANNED
+REVIEW-UIREF-182-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Provide no direct undo for issued ticket	ticketing	B43	PLANNED
+REVIEW-UIREF-182-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Use authorized cancellation or refund for corrections	ticketing	B43	PLANNED
+REVIEW-UIREF-182-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Audit issue actor, bus, trip, time, and request	ticketing	B43	PLANNED
+REVIEW-UIREF-182-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Support offline issue	ticketing	B43	PLANNED
+REVIEW-UIREF-182-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Test valid issue	ticketing	B43	PLANNED
+REVIEW-UIREF-182-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Test missing fare	ticketing	B43	PLANNED
+REVIEW-UIREF-182-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Test closed trip	ticketing	B43	PLANNED
+REVIEW-UIREF-182-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Test duplicate tap	ticketing	B43	PLANNED
+REVIEW-UIREF-182-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Test process death	ticketing	B43	PLANNED
+REVIEW-UIREF-182-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Test printer failure	ticketing	B43	PLANNED
+REVIEW-UIREF-182-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Test denied role	ticketing	B43	PLANNED
+REVIEW-UIREF-182-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Test large text	ticketing	B43	PLANNED
+REVIEW-UIREF-182-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:182	Expand action contract pattern to every action	ticketing	B43	PLANNED
+REVIEW-UIREF-183-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Place bus archive in final overflow group	fleet	B43	PLANNED
+REVIEW-UIREF-183-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Show archive only to authorized manager	fleet	B43	PLANNED
+REVIEW-UIREF-183-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Show archive only for eligible bus	fleet	B43	PLANNED
+REVIEW-UIREF-183-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Preview active trip dependencies	fleet	B43	PLANNED
+REVIEW-UIREF-183-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Preview active schedule dependencies	fleet	B43	PLANNED
+REVIEW-UIREF-183-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Block unsafe archive	fleet	B43	PLANNED
+REVIEW-UIREF-183-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Confirm bus registration and reason	fleet	B43	PLANNED
+REVIEW-UIREF-183-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Prevent archived bus from new assignment	fleet	B43	PLANNED
+REVIEW-UIREF-183-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Retain archived bus history	fleet	B43	PLANNED
+REVIEW-UIREF-183-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Refresh fleet list after archive	fleet	B43	PLANNED
+REVIEW-UIREF-183-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Provide accessible archive confirmation	fleet	B43	PLANNED
+REVIEW-UIREF-183-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Restore bus from archived filter	fleet	B43	PLANNED
+REVIEW-UIREF-183-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Check uniqueness before bus restore	fleet	B43	PLANNED
+REVIEW-UIREF-183-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Check safety before bus restore	fleet	B43	PLANNED
+REVIEW-UIREF-183-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Prevent deletion of historical trips	fleet	B43	PLANNED
+REVIEW-UIREF-183-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Test active bus archive block	fleet	B43	PLANNED
+REVIEW-UIREF-183-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Test unchanged archived bus reports	fleet	B43	PLANNED
+REVIEW-UIREF-183-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:183	Test authorized restore	fleet	B43	PLANNED
+REVIEW-UIREF-184-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Provide snooze on notification row	notifications	B43	PLANNED
+REVIEW-UIREF-184-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Provide snooze on notification detail menu	notifications	B43	PLANNED
+REVIEW-UIREF-184-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Choose snooze duration or date within policy	notifications	B43	PLANNED
+REVIEW-UIREF-184-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Update reminder delivery only on snooze	notifications	B43	PLANNED
+REVIEW-UIREF-184-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Keep due and compliance status unchanged	notifications	B43	PLANNED
+REVIEW-UIREF-184-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Show new reminder time	notifications	B43	PLANNED
+REVIEW-UIREF-184-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Keep overdue alert visible	notifications	B43	PLANNED
+REVIEW-UIREF-184-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Prevent duplicate reminder scheduling	notifications	B43	PLANNED
+REVIEW-UIREF-184-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Test notification permission denial	notifications	B43	PLANNED
+REVIEW-UIREF-184-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Test snooze behavior after reboot	notifications	B43	PLANNED
+REVIEW-UIREF-184-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:184	Test expired document remains flagged	notifications	B43	PLANNED
+REVIEW-UIREF-187-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Return actual repository or workspace files and links	architect	B44	PLANNED
+REVIEW-UIREF-187-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	List B00 through B44 statuses	architect	B44	PLANNED
+REVIEW-UIREF-187-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Report actual trace counts	architect	B44	PLANNED
+REVIEW-UIREF-187-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	List decisions and blockers	architect	B44	PLANNED
+REVIEW-UIREF-187-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Provide test design evidence	architect	B44	PLANNED
+REVIEW-UIREF-187-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Describe prototype limitations	architect	B44	PLANNED
+REVIEW-UIREF-187-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Complete blueprint only after mandatory scope specified	architect	B44	PLANNED
+REVIEW-UIREF-187-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Complete blueprint only after mandatory scope reviewed	architect	B44	PLANNED
+REVIEW-UIREF-187-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Give unresolved owner settings configurable safe defaults or release blocker	architect	B44	PLANNED
+REVIEW-UIREF-187-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Do not mark dummy feature complete	architect	B44	PLANNED
+REVIEW-UIREF-187-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Do not mark omitted field complete	architect	B44	PLANNED
+REVIEW-UIREF-187-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Do not mark unlinked menu complete	architect	B44	PLANNED
+REVIEW-UIREF-187-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	If context ends save files and exact next phase in index	architect	B44	PLANNED
+REVIEW-UIREF-187-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Avoid pretending background work or inventing results	architect	B44	PLANNED
+REVIEW-UIREF-187-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Implement only after blueprint gate	architect	B44	PLANNED
+REVIEW-UIREF-187-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Reread both prompts before each implementation phase	architect	B44	PLANNED
+REVIEW-UIREF-187-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Maintain persistent progress and audit	architect	B44	PLANNED
+REVIEW-UIREF-187-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Avoid unauthorized cloud deployment	architect	B44	PLANNED
+REVIEW-UIREF-187-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Deliver tested build under master prompt	architect	B44	PLANNED
+REVIEW-UIREF-187-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Deliver user guide under master prompt	architect	B44	PLANNED
+REVIEW-UIREF-187-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Deliver release documentation under master prompt	architect	B44	PLANNED
+REVIEW-UIREF-187-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:187	Disclose tests not run	architect	B44	PLANNED

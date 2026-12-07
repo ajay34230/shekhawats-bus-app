@@ -1,0 +1,304 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+DEVATOM-153-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test money rounding	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test fare engine	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test fare effective dates	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test ticket states	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test seat states	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test cancellation states	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test cash reconciliation	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test ledger reconciliation	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test service formulas	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test fuel formulas	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test permissions	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test identifiers	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test outbox	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Unit test imports	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Instrumented Room test transaction atomicity	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Instrumented Room test uniqueness	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Instrumented Room test migrations	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Instrumented Room test restore integrity	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test onboarding	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test owner bus creation	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test owner route creation	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test owner fare creation	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test conductor trip	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test ticket sale	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test history	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test reprint	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test refund	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test expenses	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test cash close	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test reports	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	UI test backup	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Use fixed date fixtures	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Use isolated test database	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test denied permissions	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test empty route	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test invalid amount	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test overlapping assignment	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test double tap	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test printer timeout	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test no disk space	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test offline reboot	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test large input	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test malicious CSV	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test unauthorized deep link	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Test stale device assignment	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Run all required tests	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-47	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Explain skipped tests with manual plan	test engineer	B43/B44/D43	PLANNED
+DEVATOM-153-48	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:153	Do not disable failing tests to make CI pass	test engineer	B43/B44/D43	PLANNED
+DEVATOM-155-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Benchmark representative low- or mid-range Android phone where available	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Benchmark emulator separately	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Generate synthetic fixture of 50 buses	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Generate synthetic fixture of 200 routes	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Generate synthetic fixture of 200000 tickets	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Generate synthetic fixture of 50000 financial events	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure cold start	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure ticket commit latency	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure search latency	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure filter latency	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure report generation	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure battery usage	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure RAM usage	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure database size	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure export performance	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Measure backup performance	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Target P95 local sale commit below 500ms on agreed device	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Target fast ticket UI	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Target typical daily report below two seconds	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Avoid ANR	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Avoid out-of-memory failures	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Record benchmark hardware	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Record benchmark fixture	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Optimize database indexes	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Use paging where appropriate	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Move lengthy work to background workers	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test physical 58mm printer if selected	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test physical 80mm printer if selected	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Issue and reprint 100 tickets on physical printer	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test paper-out recovery	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test printer disconnect	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test printer reconnect	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test printer power loss	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test Hindi printing	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Record printer model	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Record printer connection	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Record printer firmware	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Record physical printer outcomes	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test clean setup in airplane mode	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test multi-day workflow in airplane mode	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test force-stop	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test reboot	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Test restore	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Report measured performance or release blocker	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-155-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:155	Do not represent simulated testing as real device result	performance and device QA	B41/B44/D44	PLANNED
+DEVATOM-157-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot with two buses	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot with two routes	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot with five stops	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot with two fare versions	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot with two shifts	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot adult ticket	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot child ticket	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot group ticket	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot free ticket	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot print	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot reprint	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot pending UPI	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot void	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot partial refund	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot cash expense	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot full-partial-full fuel sequence	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot repair	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot service reminder	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot cash deposit	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot shift close	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot route profit report	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot bus profit report	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot encrypted backup	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Pilot restore	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Document manually calculated fixture	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Have owner validate business settings	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Have accountant validate tax settings	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Run pilot on intended device when available	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Run pilot on intended printer when available	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Mark acceptance pending when intended hardware unavailable	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Provide owner walkthrough checklist	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Provide conductor walkthrough checklist	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Provide accountant walkthrough checklist	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Correct pilot defects	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Rerun affected suite after correction	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Verify zero reconciliation difference in fixture	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Verify no critical pilot defects	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-157-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:157	Document sign-off requirements	owner pilot and accountant	B42/B44/D45	PLANNED
+DEVATOM-159-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Build signed release APK using owner-controlled signing key	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Keep signing credentials out of repository and shared material	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Build optional AAB only when requested	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Calculate APK SHA-256 checksum	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Set versionCode	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Set versionName	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Document migration policy	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Write installation instructions	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Write English user guide	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Write Hindi user guide	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Document printer pairing	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Document printer setup	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Document backup and restore	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Document data privacy	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Document troubleshooting	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	List known issues	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Provide APK when build environment allows	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Give reproducible build instructions when APK build unavailable	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Explain APK build blocker	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Create clean repository checkpoint or tag	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Write release notes	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Do not publicly upload release without approval	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Review each requirement against traceability	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Review each button against traceability	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Count completed requirements	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Count blocked requirements	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Count deferred requirements	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Test clean installation	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Test upgrade from prior release	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Test backup and restore	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Run required release tests	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Record real pilot acceptance or label build provisional	release engineer	B39/B44/D46	PLANNED
+DEVATOM-159-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:159	Do not claim production readiness without verified physical printer and pilot	release engineer	B39/B44/D46	PLANNED
+DEVATOM-163-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define versioned OpenAPI schema	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define org DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define device DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define identity DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define masters DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define trips DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define tickets DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define financial event DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define attachment DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define backup DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Define reporting DTO mapping	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox event ID	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox organization ID	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox device ID	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox device sequence	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox entity ID	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox operation	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox base revision	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox payload version	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox occurred time	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify outbox checksum when appropriate	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify server acknowledgement	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify cursor pagination	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify batch limits	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify retry and backoff	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Specify schema compatibility	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Use local fake server only in tests	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Run API contract tests	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Keep local app functional in airplane mode	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-163-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:163	Require no active backend	sync contract architect	B40/B44/D47	PLANNED
+DEVATOM-165-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Implement sync interface	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Implement offline no-op adapter	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Persist outbound event queue	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Retry with exponential backoff	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Track local record sync state	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Track pending record sync state	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Track synced record sync state	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Track conflict record sync state	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Track error record sync state	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Transactionally apply pull	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Transactionally advance cursor	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Define attachment hashes	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Design resumable attachment transfers	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Merge master records with revision awareness	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Route ambiguous master conflicts to manual review	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Prevent server silently overwriting issued tickets	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Prevent server silently overwriting posted entries	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Process duplicate event IDs idempotently	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Represent distinct financial corrections with compensating events	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Prevent duplicate journal posting	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Define authoritative trip writer	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Define reserved-seat allocation ownership	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Require explicit writer handover	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Provide conflict queue	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Document offline revocation latency	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Import first local database into isolated test tenant	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Dry-run import record count reconciliation	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Dry-run import amount reconciliation	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Back up before migration rehearsal	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Support migration rollback	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Fake-network test duplicate events	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Fake-network test out-of-order events	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Fake-network test partial batch failure	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Fake-network test interrupted sync	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Fake-network test stale master	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Fake-network test conflicting seat	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Fake-network test replay	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Do not claim simulated sync is production backend	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Stop automatic cloud deployment after D48 pending owner authorization	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Rebuild release after D47 or D48 production code change	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Rerun release regression after D47 or D48 production code change	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Regenerate APK checksum after D47 or D48 production code change	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Deliver offline release	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-44	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Deliver API contracts	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-45	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Deliver migration plan	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-165-46	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:165	Keep D49–D52 future scope	offline sync architect	B40/B44/D48	PLANNED
+DEVATOM-167-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Design tenant-isolated PostgreSQL schema	future backend architect	D49 future	PLANNED
+DEVATOM-167-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Enforce organization and depot permissions	future backend architect	D49 future	PLANNED
+DEVATOM-167-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Implement server-side authentication	future backend architect	D49 future	PLANNED
+DEVATOM-167-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Enroll devices securely	future backend architect	D49 future	PLANNED
+DEVATOM-167-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Use secure server password hashing	future backend architect	D49 future	PLANNED
+DEVATOM-167-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Support token refresh	future backend architect	D49 future	PLANNED
+DEVATOM-167-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Support token revocation	future backend architect	D49 future	PLANNED
+DEVATOM-167-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Require TLS	future backend architect	D49 future	PLANNED
+DEVATOM-167-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Apply rate limiting	future backend architect	D49 future	PLANNED
+DEVATOM-167-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Validate server input	future backend architect	D49 future	PLANNED
+DEVATOM-167-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Enforce server RBAC	future backend architect	D49 future	PLANNED
+DEVATOM-167-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Audit backend actions	future backend architect	D49 future	PLANNED
+DEVATOM-167-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Expose idempotent API	future backend architect	D49 future	PLANNED
+DEVATOM-167-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Process outbox transactionally	future backend architect	D49 future	PLANNED
+DEVATOM-167-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Back up backend	future backend architect	D49 future	PLANNED
+DEVATOM-167-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Restore backend	future backend architect	D49 future	PLANNED
+DEVATOM-167-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Migrate backend schema	future backend architect	D49 future	PLANNED
+DEVATOM-167-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Observe backend operations	future backend architect	D49 future	PLANNED
+DEVATOM-167-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Choose hosting against approved budget	future backend architect	D49 future	PLANNED
+DEVATOM-167-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Avoid hardcoded cloud secrets	future backend architect	D49 future	PLANNED
+DEVATOM-167-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Verify client-supplied organization on server	future backend architect	D49 future	PLANNED
+DEVATOM-167-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Verify client-supplied role on server	future backend architect	D49 future	PLANNED
+DEVATOM-167-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Verify client-supplied amount on server	future backend architect	D49 future	PLANNED
+DEVATOM-167-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Prevent cross-tenant object access	future backend architect	D49 future	PLANNED
+DEVATOM-167-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Enforce access on each endpoint	future backend architect	D49 future	PLANNED
+DEVATOM-167-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Preserve local operational mode	future backend architect	D49 future	PLANNED
+DEVATOM-167-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Test cross-tenant security	future backend architect	D49 future	PLANNED
+DEVATOM-167-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Reconcile offline-to-online import	future backend architect	D49 future	PLANNED
+DEVATOM-167-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Test server backup and restore	future backend architect	D49 future	PLANNED
+DEVATOM-167-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Test backend concurrency	future backend architect	D49 future	PLANNED
+DEVATOM-167-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:167	Use staging before production	future backend architect	D49 future	PLANNED
+DEVATOM-169-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Enroll multiple conductor devices	future sync engineer	D50 future	PLANNED
+DEVATOM-169-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Enroll multiple admin devices	future sync engineer	D50 future	PLANNED
+DEVATOM-169-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Allocate ticket series per trip and device	future sync engineer	D50 future	PLANNED
+DEVATOM-169-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Allocate device permissions	future sync engineer	D50 future	PLANNED
+DEVATOM-169-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Publish authenticated versioned fares and masters	future sync engineer	D50 future	PLANNED
+DEVATOM-169-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Upload incremental changes	future sync engineer	D50 future	PLANNED
+DEVATOM-169-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Download incremental changes	future sync engineer	D50 future	PLANNED
+DEVATOM-169-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Retry failed sync	future sync engineer	D50 future	PLANNED
+DEVATOM-169-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Provide conflict center	future sync engineer	D50 future	PLANNED
+DEVATOM-169-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Display last sync	future sync engineer	D50 future	PLANNED
+DEVATOM-169-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Display pending count	future sync engineer	D50 future	PLANNED
+DEVATOM-169-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Offer manual sync	future sync engineer	D50 future	PLANNED
+DEVATOM-169-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Continue offline operations	future sync engineer	D50 future	PLANNED
+DEVATOM-169-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Hold seats atomically on authoritative server when online	future sync engineer	D50 future	PLANNED
+DEVATOM-169-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Enforce per-segment seat overlap online	future sync engineer	D50 future	PLANNED
+DEVATOM-169-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Restrict offline reserved-seat sales to non-overlapping allocation	future sync engineer	D50 future	PLANNED
+DEVATOM-169-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Disable offline reserved booking or mark pending if allocation unavailable	future sync engineer	D50 future	PLANNED
+DEVATOM-169-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Prevent concurrent close of same trip across devices	future sync engineer	D50 future	PLANNED
+DEVATOM-169-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Reconcile separate cash drawers	future sync engineer	D50 future	PLANNED
+DEVATOM-169-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Revoke device on reconnection	future sync engineer	D50 future	PLANNED
+DEVATOM-169-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Document offline limitations	future sync engineer	D50 future	PLANNED
+DEVATOM-169-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test two devices with intermittent connectivity	future sync engineer	D50 future	PLANNED
+DEVATOM-169-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test duplicate sync event	future sync engineer	D50 future	PLANNED
+DEVATOM-169-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test reordered sync event	future sync engineer	D50 future	PLANNED
+DEVATOM-169-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test replayed sync event	future sync engineer	D50 future	PLANNED
+DEVATOM-169-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test lost device	future sync engineer	D50 future	PLANNED
+DEVATOM-169-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test clock drift	future sync engineer	D50 future	PLANNED
+DEVATOM-169-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test seat collision	future sync engineer	D50 future	PLANNED
+DEVATOM-169-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test partial upload	future sync engineer	D50 future	PLANNED
+DEVATOM-169-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Test financial reconciliation	future sync engineer	D50 future	PLANNED
+DEVATOM-169-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Verify no data loss	future sync engineer	D50 future	PLANNED
+DEVATOM-169-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:169	Verify no duplicate revenue	future sync engineer	D50 future	PLANNED

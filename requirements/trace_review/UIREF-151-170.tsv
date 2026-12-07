@@ -1,0 +1,300 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-152-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	List parcel booking, dispatch, delivered, returned, and cancelled states	commercial	B32	PLANNED
+REVIEW-UIREF-152-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Collect only necessary sender details	commercial	B32	PLANNED
+REVIEW-UIREF-152-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Collect only necessary receiver details	commercial	B32	PLANNED
+REVIEW-UIREF-152-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Record parcel description and weight	commercial	B32	PLANNED
+REVIEW-UIREF-152-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Record parcel route and charges	commercial	B32	PLANNED
+REVIEW-UIREF-152-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Record parcel payment	commercial	B32	PLANNED
+REVIEW-UIREF-152-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Print parcel label	commercial	B32	PLANNED
+REVIEW-UIREF-152-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Issue parcel receipt	commercial	B32	PLANNED
+REVIEW-UIREF-152-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Record parcel loading	commercial	B32	PLANNED
+REVIEW-UIREF-152-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Record parcel unloading	commercial	B32	PLANNED
+REVIEW-UIREF-152-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Record parcel handover proof	commercial	B32	PLANNED
+REVIEW-UIREF-152-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Record parcel issue or damage report	commercial	B32	PLANNED
+REVIEW-UIREF-152-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Cancel parcel booking	commercial	B32	PLANNED
+REVIEW-UIREF-152-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Refund parcel charge	commercial	B32	PLANNED
+REVIEW-UIREF-152-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Track parcel due date and reminder	commercial	B32	PLANNED
+REVIEW-UIREF-152-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Show parcel custody history	commercial	B32	PLANNED
+REVIEW-UIREF-152-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Show charter request calendar	commercial	B32	PLANNED
+REVIEW-UIREF-152-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Specify charter vehicle, time, and kilometers	commercial	B32	PLANNED
+REVIEW-UIREF-152-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Show charter quote, advance, and balance	commercial	B32	PLANNED
+REVIEW-UIREF-152-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Check assignment conflict before confirmation	commercial	B32	PLANNED
+REVIEW-UIREF-152-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Issue charter contract	commercial	B32	PLANNED
+REVIEW-UIREF-152-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Issue charter receipt	commercial	B32	PLANNED
+REVIEW-UIREF-152-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Record charter extra charges	commercial	B32	PLANNED
+REVIEW-UIREF-152-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Cancel charter	commercial	B32	PLANNED
+REVIEW-UIREF-152-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Refund charter	commercial	B32	PLANNED
+REVIEW-UIREF-152-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Settle charter	commercial	B32	PLANNED
+REVIEW-UIREF-152-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Report charter	commercial	B32	PLANNED
+REVIEW-UIREF-152-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Verify parcel and charter financial links	commercial	B32	PLANNED
+REVIEW-UIREF-152-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Track parcel custody states	commercial	B32	PLANNED
+REVIEW-UIREF-152-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:152	Track charter assignment states	commercial	B32	PLANNED
+REVIEW-UIREF-154-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	List depots	commercial	B33	PLANNED
+REVIEW-UIREF-154-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Show depot detail buses	commercial	B33	PLANNED
+REVIEW-UIREF-154-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Show depot detail staff	commercial	B33	PLANNED
+REVIEW-UIREF-154-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Show depot detail trips	commercial	B33	PLANNED
+REVIEW-UIREF-154-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Scope depot accounts	commercial	B33	PLANNED
+REVIEW-UIREF-154-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Add depot	commercial	B33	PLANNED
+REVIEW-UIREF-154-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Edit depot	commercial	B33	PLANNED
+REVIEW-UIREF-154-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Archive depot only after dependency checks	commercial	B33	PLANNED
+REVIEW-UIREF-154-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	List agents and counters	commercial	B33	PLANNED
+REVIEW-UIREF-154-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Version agent commission rules	commercial	B33	PLANNED
+REVIEW-UIREF-154-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Authorize agent sales	commercial	B33	PLANNED
+REVIEW-UIREF-154-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Show agent balance	commercial	B33	PLANNED
+REVIEW-UIREF-154-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Settle agent balance	commercial	B33	PLANNED
+REVIEW-UIREF-154-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Issue agent receipt	commercial	B33	PLANNED
+REVIEW-UIREF-154-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Record agent deposit	commercial	B33	PLANNED
+REVIEW-UIREF-154-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Calculate agent commission	commercial	B33	PLANNED
+REVIEW-UIREF-154-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Record agent disputes	commercial	B33	PLANNED
+REVIEW-UIREF-154-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Approve agent settlement	commercial	B33	PLANNED
+REVIEW-UIREF-154-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Remind agent due balance	commercial	B33	PLANNED
+REVIEW-UIREF-154-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Export agent statement	commercial	B33	PLANNED
+REVIEW-UIREF-154-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Disable agent	commercial	B33	PLANNED
+REVIEW-UIREF-154-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Restore agent	commercial	B33	PLANNED
+REVIEW-UIREF-154-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Show device allocation	commercial	B33	PLANNED
+REVIEW-UIREF-154-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Show ticket series allocation	commercial	B33	PLANNED
+REVIEW-UIREF-154-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Show separate cash drawers	commercial	B33	PLANNED
+REVIEW-UIREF-154-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Prevent unauthorized cross-depot access	commercial	B33	PLANNED
+REVIEW-UIREF-154-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:154	Prevent duplicate income	commercial	B33	PLANNED
+REVIEW-UIREF-156-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Provide inspection checklist by vehicle type	safety	B34	PLANNED
+REVIEW-UIREF-156-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Add checklist template	safety	B34	PLANNED
+REVIEW-UIREF-156-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Edit checklist template	safety	B34	PLANNED
+REVIEW-UIREF-156-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Version checklist template	safety	B34	PLANNED
+REVIEW-UIREF-156-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Archive checklist template	safety	B34	PLANNED
+REVIEW-UIREF-156-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Complete pretrip checklist with Pass status	safety	B34	PLANNED
+REVIEW-UIREF-156-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Complete pretrip checklist with Fail status	safety	B34	PLANNED
+REVIEW-UIREF-156-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Complete pretrip checklist with Not applicable and reason	safety	B34	PLANNED
+REVIEW-UIREF-156-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Attach checklist evidence	safety	B34	PLANNED
+REVIEW-UIREF-156-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Enforce required inspection tasks	safety	B34	PLANNED
+REVIEW-UIREF-156-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Require final inspection approval	safety	B34	PLANNED
+REVIEW-UIREF-156-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Record defect severity	safety	B34	PLANNED
+REVIEW-UIREF-156-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Link defect to work order	safety	B34	PLANNED
+REVIEW-UIREF-156-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Record incident time	safety	B34	PLANNED
+REVIEW-UIREF-156-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Optionally record incident location	safety	B34	PLANNED
+REVIEW-UIREF-156-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Associate incident with bus and trip	safety	B34	PLANNED
+REVIEW-UIREF-156-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Record incident facts	safety	B34	PLANNED
+REVIEW-UIREF-156-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Collect only necessary injury or damage details	safety	B34	PLANNED
+REVIEW-UIREF-156-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Protect incident attachments	safety	B34	PLANNED
+REVIEW-UIREF-156-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Track incident status and follow-up	safety	B34	PLANNED
+REVIEW-UIREF-156-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Restrict incident export	safety	B34	PLANNED
+REVIEW-UIREF-156-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Alert on unsafe bus	safety	B34	PLANNED
+REVIEW-UIREF-156-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Prevent interaction while driving	safety	B34	PLANNED
+REVIEW-UIREF-156-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Call emergency contact only after explicit user action	safety	B34	PLANNED
+REVIEW-UIREF-156-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Block dispatch for critical failure according to policy	safety	B34	PLANNED
+REVIEW-UIREF-156-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Retain safety records	safety	B34	PLANNED
+REVIEW-UIREF-156-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:156	Restrict access to safety records	safety	B34	PLANNED
+REVIEW-UIREF-158-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Show separate unread and critical bell counts	notifications	B35	PLANNED
+REVIEW-UIREF-158-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Provide All notification tab	notifications	B35	PLANNED
+REVIEW-UIREF-158-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Provide Unread notification tab	notifications	B35	PLANNED
+REVIEW-UIREF-158-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Provide Critical notification tab	notifications	B35	PLANNED
+REVIEW-UIREF-158-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Provide Upcoming notification tab	notifications	B35	PLANNED
+REVIEW-UIREF-158-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Filter notifications by type	notifications	B35	PLANNED
+REVIEW-UIREF-158-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Filter notifications by bus	notifications	B35	PLANNED
+REVIEW-UIREF-158-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Filter notifications by date	notifications	B35	PLANNED
+REVIEW-UIREF-158-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Show notification icon, title, due, source, and priority	notifications	B35	PLANNED
+REVIEW-UIREF-158-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Open exact source record from notification	notifications	B35	PLANNED
+REVIEW-UIREF-158-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Mark notification read	notifications	B35	PLANNED
+REVIEW-UIREF-158-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Mark notification unread	notifications	B35	PLANNED
+REVIEW-UIREF-158-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Snooze notification with time or date picker	notifications	B35	PLANNED
+REVIEW-UIREF-158-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Dismiss noncritical notification	notifications	B35	PLANNED
+REVIEW-UIREF-158-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Complete reminder through source action	notifications	B35	PLANNED
+REVIEW-UIREF-158-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Confirm clearing read notifications	notifications	B35	PLANNED
+REVIEW-UIREF-158-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Restore hidden notification preferences	notifications	B35	PLANNED
+REVIEW-UIREF-158-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Add own reminder	notifications	B35	PLANNED
+REVIEW-UIREF-158-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Edit own reminder	notifications	B35	PLANNED
+REVIEW-UIREF-158-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Delete own reminder	notifications	B35	PLANNED
+REVIEW-UIREF-158-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Set reminder recurrence	notifications	B35	PLANNED
+REVIEW-UIREF-158-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Set reminder date or kilometers	notifications	B35	PLANNED
+REVIEW-UIREF-158-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Set reminder lead time	notifications	B35	PLANNED
+REVIEW-UIREF-158-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Set reminder scope and channel	notifications	B35	PLANNED
+REVIEW-UIREF-158-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for service	notifications	B35	PLANNED
+REVIEW-UIREF-158-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for documents	notifications	B35	PLANNED
+REVIEW-UIREF-158-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for loans	notifications	B35	PLANNED
+REVIEW-UIREF-158-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for dues	notifications	B35	PLANNED
+REVIEW-UIREF-158-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for settlements	notifications	B35	PLANNED
+REVIEW-UIREF-158-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for low stock	notifications	B35	PLANNED
+REVIEW-UIREF-158-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for unverified payments	notifications	B35	PLANNED
+REVIEW-UIREF-158-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for schedule	notifications	B35	PLANNED
+REVIEW-UIREF-158-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for backup	notifications	B35	PLANNED
+REVIEW-UIREF-158-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Alert for printer jobs	notifications	B35	PLANNED
+REVIEW-UIREF-158-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Prevent permanent hiding of critical safety alerts	notifications	B35	PLANNED
+REVIEW-UIREF-158-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Keep inbox functional if notification permission denied	notifications	B35	PLANNED
+REVIEW-UIREF-158-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Prevent duplicate alerts	notifications	B35	PLANNED
+REVIEW-UIREF-158-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Handle timezone and reboot reminder conditions	notifications	B35	PLANNED
+REVIEW-UIREF-158-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Document OS reminder limits	notifications	B35	PLANNED
+REVIEW-UIREF-158-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:158	Avoid sensitive lock-screen content by default	notifications	B35	PLANNED
+REVIEW-UIREF-160-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Business and branding	settings	B36	PLANNED
+REVIEW-UIREF-160-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Ticketing and fares	settings	B36	PLANNED
+REVIEW-UIREF-160-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Finance and tax	settings	B36	PLANNED
+REVIEW-UIREF-160-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Language and appearance	settings	B36	PLANNED
+REVIEW-UIREF-160-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Notifications	settings	B36	PLANNED
+REVIEW-UIREF-160-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Devices and printers	settings	B36	PLANNED
+REVIEW-UIREF-160-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Users and security	settings	B36	PLANNED
+REVIEW-UIREF-160-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Data and backups	settings	B36	PLANNED
+REVIEW-UIREF-160-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by Modules	settings	B36	PLANNED
+REVIEW-UIREF-160-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Group settings by About and support	settings	B36	PLANNED
+REVIEW-UIREF-160-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Describe each setting	settings	B36	PLANNED
+REVIEW-UIREF-160-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Show current setting value	settings	B36	PLANNED
+REVIEW-UIREF-160-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Explain effect of each setting	settings	B36	PLANNED
+REVIEW-UIREF-160-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Validate setting change	settings	B36	PLANNED
+REVIEW-UIREF-160-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Save setting change	settings	B36	PLANNED
+REVIEW-UIREF-160-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Revert setting to default	settings	B36	PLANNED
+REVIEW-UIREF-160-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Enforce setting role scope	settings	B36	PLANNED
+REVIEW-UIREF-160-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Preview destructive configuration change	settings	B36	PLANNED
+REVIEW-UIREF-160-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Audit destructive configuration change	settings	B36	PLANNED
+REVIEW-UIREF-160-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Customize dashboard favorites	settings	B36	PLANNED
+REVIEW-UIREF-160-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Customize quick destination favorites	settings	B36	PLANNED
+REVIEW-UIREF-160-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Set default date	settings	B36	PLANNED
+REVIEW-UIREF-160-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Allow currency only where safely supported	settings	B36	PLANNED
+REVIEW-UIREF-160-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Configure ticket size, logo, and footer	settings	B36	PLANNED
+REVIEW-UIREF-160-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Set default payment and printer	settings	B36	PLANNED
+REVIEW-UIREF-160-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Select light, dark, or system theme	settings	B36	PLANNED
+REVIEW-UIREF-160-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Set text scale	settings	B36	PLANNED
+REVIEW-UIREF-160-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Configure reduced motion	settings	B36	PLANNED
+REVIEW-UIREF-160-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Configure haptics and sound	settings	B36	PLANNED
+REVIEW-UIREF-160-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Select language	settings	B36	PLANNED
+REVIEW-UIREF-160-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Manage permissions	settings	B36	PLANNED
+REVIEW-UIREF-160-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Set export redaction	settings	B36	PLANNED
+REVIEW-UIREF-160-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Set session timeout	settings	B36	PLANNED
+REVIEW-UIREF-160-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Check module dependencies before toggling	settings	B36	PLANNED
+REVIEW-UIREF-160-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Check active records before disabling module	settings	B36	PLANNED
+REVIEW-UIREF-160-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Preserve data when module disabled	settings	B36	PLANNED
+REVIEW-UIREF-160-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Hide unused modules with feature flag	settings	B36	PLANNED
+REVIEW-UIREF-160-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Keep mandatory controls visible	settings	B36	PLANNED
+REVIEW-UIREF-160-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:160	Ensure every setting has real effect or documented future gate	settings	B36	PLANNED
+REVIEW-UIREF-162-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Show database size	data	B37	PLANNED
+REVIEW-UIREF-162-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Show last successful backup	data	B37	PLANNED
+REVIEW-UIREF-162-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Show backup status	data	B37	PLANNED
+REVIEW-UIREF-162-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Choose local export location through system picker	data	B37	PLANNED
+REVIEW-UIREF-162-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Explain encrypted backup passphrase	data	B37	PLANNED
+REVIEW-UIREF-162-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Start backup now	data	B37	PLANNED
+REVIEW-UIREF-162-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Schedule backup reminder	data	B37	PLANNED
+REVIEW-UIREF-162-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	List backup files	data	B37	PLANNED
+REVIEW-UIREF-162-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Verify backup file	data	B37	PLANNED
+REVIEW-UIREF-162-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Import backup file	data	B37	PLANNED
+REVIEW-UIREF-162-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Delete backup file with warning	data	B37	PLANNED
+REVIEW-UIREF-162-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Select restore file	data	B37	PLANNED
+REVIEW-UIREF-162-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Validate restore version	data	B37	PLANNED
+REVIEW-UIREF-162-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Validate restore hash	data	B37	PLANNED
+REVIEW-UIREF-162-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Validate restore key	data	B37	PLANNED
+REVIEW-UIREF-162-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Preview restore record counts and dates	data	B37	PLANNED
+REVIEW-UIREF-162-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Preview restore organization	data	B37	PLANNED
+REVIEW-UIREF-162-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Warn on overwrite or merge policy	data	B37	PLANNED
+REVIEW-UIREF-162-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Warn about active shifts during restore	data	B37	PLANNED
+REVIEW-UIREF-162-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Create safety backup before restore	data	B37	PLANNED
+REVIEW-UIREF-162-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Confirm restore	data	B37	PLANNED
+REVIEW-UIREF-162-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Show restore progress	data	B37	PLANNED
+REVIEW-UIREF-162-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Show restore success and relaunch	data	B37	PLANNED
+REVIEW-UIREF-162-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Roll back failed restore	data	B37	PLANNED
+REVIEW-UIREF-162-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Never expose backup keys	data	B37	PLANNED
+REVIEW-UIREF-162-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Choose CSV import field mapping	data	B37	PLANNED
+REVIEW-UIREF-162-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Preview invalid CSV rows	data	B37	PLANNED
+REVIEW-UIREF-162-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Preview duplicate CSV rows	data	B37	PLANNED
+REVIEW-UIREF-162-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Show CSV validation report	data	B37	PLANNED
+REVIEW-UIREF-162-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Support atomic CSV import	data	B37	PLANNED
+REVIEW-UIREF-162-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	If partial CSV import allowed, clearly summarize it	data	B37	PLANNED
+REVIEW-UIREF-162-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Export CSV template	data	B37	PLANNED
+REVIEW-UIREF-162-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Export CSV error report	data	B37	PLANNED
+REVIEW-UIREF-162-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Choose export report and format	data	B37	PLANNED
+REVIEW-UIREF-162-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Choose export date range and columns	data	B37	PLANNED
+REVIEW-UIREF-162-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Choose export redaction	data	B37	PLANNED
+REVIEW-UIREF-162-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Preview export	data	B37	PLANNED
+REVIEW-UIREF-162-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Show export progress	data	B37	PLANNED
+REVIEW-UIREF-162-39	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Share export	data	B37	PLANNED
+REVIEW-UIREF-162-40	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Open export	data	B37	PLANNED
+REVIEW-UIREF-162-41	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Clean temporary files	data	B37	PLANNED
+REVIEW-UIREF-162-42	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Never fabricate backup or restore success	data	B37	PLANNED
+REVIEW-UIREF-162-43	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:162	Preserve data during interrupted operation	data	B37	PLANNED
+REVIEW-UIREF-164-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Provide profile and session lock	security	B38	PLANNED
+REVIEW-UIREF-164-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Change password or PIN	security	B38	PLANNED
+REVIEW-UIREF-164-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Configure biometric access	security	B38	PLANNED
+REVIEW-UIREF-164-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Review local user scope	security	B38	PLANNED
+REVIEW-UIREF-164-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Review permissions	security	B38	PLANNED
+REVIEW-UIREF-164-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Restrict audit screen access	security	B38	PLANNED
+REVIEW-UIREF-164-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Search audit by actor	security	B38	PLANNED
+REVIEW-UIREF-164-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Filter audit by action, entity, and date	security	B38	PLANNED
+REVIEW-UIREF-164-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Show read-only audit detail	security	B38	PLANNED
+REVIEW-UIREF-164-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Redact audit before and after values appropriately	security	B38	PLANNED
+REVIEW-UIREF-164-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Link audit correction	security	B38	PLANNED
+REVIEW-UIREF-164-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Restrict audit export	security	B38	PLANNED
+REVIEW-UIREF-164-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Show device information and activity	security	B38	PLANNED
+REVIEW-UIREF-164-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Confirm sensitive export	security	B38	PLANNED
+REVIEW-UIREF-164-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Confirm backup actions	security	B38	PLANNED
+REVIEW-UIREF-164-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Clear demo data only from separate database	security	B38	PLANNED
+REVIEW-UIREF-164-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Prevent audit log deletion action	security	B38	PLANNED
+REVIEW-UIREF-164-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Deny role bypass	security	B38	PLANNED
+REVIEW-UIREF-164-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Deny unauthorized deep links	security	B38	PLANNED
+REVIEW-UIREF-164-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Protect sensitive fields	security	B38	PLANNED
+REVIEW-UIREF-164-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Protect sensitive notifications	security	B38	PLANNED
+REVIEW-UIREF-164-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Provide safe recovery	security	B38	PLANNED
+REVIEW-UIREF-164-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Document root limitations	security	B38	PLANNED
+REVIEW-UIREF-164-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:164	Document clock manipulation limitations	security	B38	PLANNED
+REVIEW-UIREF-166-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Search offline help topics	support	B39	PLANNED
+REVIEW-UIREF-166-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Allow optional onboarding tour	support	B39	PLANNED
+REVIEW-UIREF-166-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Replay onboarding tour	support	B39	PLANNED
+REVIEW-UIREF-166-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Skip onboarding tour	support	B39	PLANNED
+REVIEW-UIREF-166-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Explain printer troubleshooting	support	B39	PLANNED
+REVIEW-UIREF-166-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Explain fare and finance glossary	support	B39	PLANNED
+REVIEW-UIREF-166-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Explain keyboard and accessibility	support	B39	PLANNED
+REVIEW-UIREF-166-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Preview redacted diagnostic export	support	B39	PLANNED
+REVIEW-UIREF-166-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Require user choice to export diagnostics	support	B39	PLANNED
+REVIEW-UIREF-166-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Show app version	support	B39	PLANNED
+REVIEW-UIREF-166-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Show licenses and privacy	support	B39	PLANNED
+REVIEW-UIREF-166-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Show known limitations	support	B39	PLANNED
+REVIEW-UIREF-166-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Show readable global error reason	support	B39	PLANNED
+REVIEW-UIREF-166-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Provide retry action from global error	support	B39	PLANNED
+REVIEW-UIREF-166-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Provide back action from global error	support	B39	PLANNED
+REVIEW-UIREF-166-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Provide help action from global error	support	B39	PLANNED
+REVIEW-UIREF-166-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Recover safely from failed migration	support	B39	PLANNED
+REVIEW-UIREF-166-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Recover safely from low storage	support	B39	PLANNED
+REVIEW-UIREF-166-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Recover safely from database error	support	B39	PLANNED
+REVIEW-UIREF-166-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Never silently reset data for recovery	support	B39	PLANNED
+REVIEW-UIREF-166-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Update app only through authorized distribution	support	B39	PLANNED
+REVIEW-UIREF-166-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Show version and migration notes	support	B39	PLANNED
+REVIEW-UIREF-166-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:166	Provide safe recovery path for each failure scenario	support	B39	PLANNED
+REVIEW-UIREF-168-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify future device enrollment without activation	architect	B40	PLANNED
+REVIEW-UIREF-168-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify future sync settings without activation	architect	B40	PLANNED
+REVIEW-UIREF-168-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify future last synced timestamp	architect	B40	PLANNED
+REVIEW-UIREF-168-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify local, pending, synced, conflict, and error indicators	architect	B40	PLANNED
+REVIEW-UIREF-168-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify future sync queue details	architect	B40	PLANNED
+REVIEW-UIREF-168-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify future sync retry	architect	B40	PLANNED
+REVIEW-UIREF-168-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify conflict resolution preview	architect	B40	PLANNED
+REVIEW-UIREF-168-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify migration dry run	architect	B40	PLANNED
+REVIEW-UIREF-168-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify data reconciliation	architect	B40	PLANNED
+REVIEW-UIREF-168-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify responsive owner web navigation	architect	B40	PLANNED
+REVIEW-UIREF-168-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify live tracking stale timestamp	architect	B40	PLANNED
+REVIEW-UIREF-168-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify passenger booking status	architect	B40	PLANNED
+REVIEW-UIREF-168-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify passenger payment status	architect	B40	PLANNED
+REVIEW-UIREF-168-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Specify tenant management	architect	B40	PLANNED
+REVIEW-UIREF-168-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Do not show fake sync data in offline core	architect	B40	PLANNED
+REVIEW-UIREF-168-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Gate cloud menu behind feature flag	architect	B40	PLANNED
+REVIEW-UIREF-168-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Keep account server optional	architect	B40	PLANNED
+REVIEW-UIREF-168-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Prevent silent overwrite for money conflict	architect	B40	PLANNED
+REVIEW-UIREF-168-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Prevent silent overwrite for seat conflict	architect	B40	PLANNED
+REVIEW-UIREF-168-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Prevent silent overwrite for trip conflict	architect	B40	PLANNED
+REVIEW-UIREF-168-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Require permission and manual conflict review	architect	B40	PLANNED
+REVIEW-UIREF-168-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Separate future screen contracts	architect	B40	PLANNED
+REVIEW-UIREF-168-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:168	Do not deploy live cloud service	architect	B40	PLANNED
+REVIEW-UIREF-170-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen in narrow phone portrait	designer	B41	PLANNED
+REVIEW-UIREF-170-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen at large font scale	designer	B41	PLANNED
+REVIEW-UIREF-170-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen in landscape	designer	B41	PLANNED
+REVIEW-UIREF-170-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen in tablet two-pane	designer	B41	PLANNED
+REVIEW-UIREF-170-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen in dark theme	designer	B41	PLANNED
+REVIEW-UIREF-170-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen in light theme	designer	B41	PLANNED
+REVIEW-UIREF-170-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen with system theme	designer	B41	PLANNED
+REVIEW-UIREF-170-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen in English	designer	B41	PLANNED
+REVIEW-UIREF-170-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review every screen in Hindi	designer	B41	PLANNED
+REVIEW-UIREF-170-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review nested sheets	designer	B41	PLANNED
+REVIEW-UIREF-170-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review keyboard behavior	designer	B41	PLANNED
+REVIEW-UIREF-170-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review rotation	designer	B41	PLANNED
+REVIEW-UIREF-170-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Review split-screen behavior	designer	B41	PLANNED
+REVIEW-UIREF-170-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Specify long text wrapping	designer	B41	PLANNED
+REVIEW-UIREF-170-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Align numeric data	designer	B41	PLANNED
+REVIEW-UIREF-170-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Specify sticky table headers	designer	B41	PLANNED
+REVIEW-UIREF-170-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Specify responsive cards	designer	B41	PLANNED
+REVIEW-UIREF-170-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Respect safe areas	designer	B41	PLANNED
+REVIEW-UIREF-170-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Keep conductor primary action reachable	designer	B41	PLANNED
+REVIEW-UIREF-170-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Check premium visual consistency	designer	B41	PLANNED
+REVIEW-UIREF-170-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Remove decorative clutter	designer	B41	PLANNED
+REVIEW-UIREF-170-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Provide responsive variant for every screen	designer	B41	PLANNED
+REVIEW-UIREF-170-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:170	Provide accessible focus order for every screen	designer	B41	PLANNED

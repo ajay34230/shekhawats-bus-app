@@ -1,0 +1,329 @@
+id	source_line	requirement	owner_role	blueprint_destination	status
+REVIEW-UIREF-132-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Show fuel cost trend	finance	B22	PLANNED
+REVIEW-UIREF-132-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Show mileage trend	finance	B22	PLANNED
+REVIEW-UIREF-132-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Filter fuel dashboard by bus	finance	B22	PLANNED
+REVIEW-UIREF-132-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Show recent fuel fills	finance	B22	PLANNED
+REVIEW-UIREF-132-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Show fuel budget	finance	B22	PLANNED
+REVIEW-UIREF-132-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Flag fuel anomalies	finance	B22	PLANNED
+REVIEW-UIREF-132-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Enter bus for fuel fill	finance	B22	PLANNED
+REVIEW-UIREF-132-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Enter fuel type and station	finance	B22	PLANNED
+REVIEW-UIREF-132-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Enter fuel fill time	finance	B22	PLANNED
+REVIEW-UIREF-132-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Enter odometer at fuel fill	finance	B22	PLANNED
+REVIEW-UIREF-132-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Enter fuel quantity and unit	finance	B22	PLANNED
+REVIEW-UIREF-132-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Enter fuel unit price	finance	B22	PLANNED
+REVIEW-UIREF-132-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Show computed fuel total	finance	B22	PLANNED
+REVIEW-UIREF-132-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Select full or partial fill	finance	B22	PLANNED
+REVIEW-UIREF-132-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Record fuel payment	finance	B22	PLANNED
+REVIEW-UIREF-132-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Attach fuel receipt	finance	B22	PLANNED
+REVIEW-UIREF-132-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Warn on inconsistent odometer	finance	B22	PLANNED
+REVIEW-UIREF-132-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Warn on duplicate receipt	finance	B22	PLANNED
+REVIEW-UIREF-132-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Warn on implausible fill	finance	B22	PLANNED
+REVIEW-UIREF-132-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Avoid fabricated mileage	finance	B22	PLANNED
+REVIEW-UIREF-132-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Edit draft fuel entry	finance	B22	PLANNED
+REVIEW-UIREF-132-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Reverse posted fuel expense	finance	B22	PLANNED
+REVIEW-UIREF-132-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Attach receipt in fuel detail	finance	B22	PLANNED
+REVIEW-UIREF-132-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Authorize correction to full fill status	finance	B22	PLANNED
+REVIEW-UIREF-132-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Correct or reset odometer with reason	finance	B22	PLANNED
+REVIEW-UIREF-132-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Schedule fuel reminder	finance	B22	PLANNED
+REVIEW-UIREF-132-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Export fuel records	finance	B22	PLANNED
+REVIEW-UIREF-132-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Chart full-to-full intervals	finance	B22	PLANNED
+REVIEW-UIREF-132-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Table full-to-full intervals	finance	B22	PLANNED
+REVIEW-UIREF-132-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Keep different fuel units separate	finance	B22	PLANNED
+REVIEW-UIREF-132-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Define partial-fill formulas	finance	B22	PLANNED
+REVIEW-UIREF-132-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Define formulas with missing fuel data	finance	B22	PLANNED
+REVIEW-UIREF-132-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:132	Verify fuel financial links	finance	B22	PLANNED
+REVIEW-UIREF-134-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Show due-now maintenance	maintenance	B23	PLANNED
+REVIEW-UIREF-134-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Show upcoming maintenance	maintenance	B23	PLANNED
+REVIEW-UIREF-134-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Show overdue maintenance	maintenance	B23	PLANNED
+REVIEW-UIREF-134-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Show completed maintenance	maintenance	B23	PLANNED
+REVIEW-UIREF-134-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Show bus health	maintenance	B23	PLANNED
+REVIEW-UIREF-134-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Calculate due by earliest date or kilometers	maintenance	B23	PLANNED
+REVIEW-UIREF-134-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	List service plans	maintenance	B23	PLANNED
+REVIEW-UIREF-134-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Edit service interval	maintenance	B23	PLANNED
+REVIEW-UIREF-134-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Show last completed service	maintenance	B23	PLANNED
+REVIEW-UIREF-134-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Show next service due	maintenance	B23	PLANNED
+REVIEW-UIREF-134-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Set service thresholds	maintenance	B23	PLANNED
+REVIEW-UIREF-134-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Set service repeat rule	maintenance	B23	PLANNED
+REVIEW-UIREF-134-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Define service tasks	maintenance	B23	PLANNED
+REVIEW-UIREF-134-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Define service parts	maintenance	B23	PLANNED
+REVIEW-UIREF-134-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Assign service staff	maintenance	B23	PLANNED
+REVIEW-UIREF-134-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Show service history	maintenance	B23	PLANNED
+REVIEW-UIREF-134-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Edit service plan	maintenance	B23	PLANNED
+REVIEW-UIREF-134-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Archive service plan	maintenance	B23	PLANNED
+REVIEW-UIREF-134-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Restore service plan	maintenance	B23	PLANNED
+REVIEW-UIREF-134-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Duplicate service plan	maintenance	B23	PLANNED
+REVIEW-UIREF-134-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Schedule service reminder	maintenance	B23	PLANNED
+REVIEW-UIREF-134-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Snooze service notification	maintenance	B23	PLANNED
+REVIEW-UIREF-134-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Create work order from service plan	maintenance	B23	PLANNED
+REVIEW-UIREF-134-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Complete service with actual evidence and kilometers	maintenance	B23	PLANNED
+REVIEW-UIREF-134-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Recompute due only once on completion	maintenance	B23	PLANNED
+REVIEW-UIREF-134-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Do not equate snooze with compliance	maintenance	B23	PLANNED
+REVIEW-UIREF-134-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Verify exact reminder conditions	maintenance	B23	PLANNED
+REVIEW-UIREF-134-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Verify service due conditions	maintenance	B23	PLANNED
+REVIEW-UIREF-134-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:134	Map notification click target	maintenance	B23	PLANNED
+REVIEW-UIREF-136-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	List issues by severity	maintenance	B24	PLANNED
+REVIEW-UIREF-136-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	List issues by status	maintenance	B24	PLANNED
+REVIEW-UIREF-136-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	List issues by bus	maintenance	B24	PLANNED
+REVIEW-UIREF-136-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Create issue with description	maintenance	B24	PLANNED
+REVIEW-UIREF-136-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Attach issue photo	maintenance	B24	PLANNED
+REVIEW-UIREF-136-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Record issue time	maintenance	B24	PLANNED
+REVIEW-UIREF-136-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Optionally record issue location	maintenance	B24	PLANNED
+REVIEW-UIREF-136-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show safely stopped guidance	maintenance	B24	PLANNED
+REVIEW-UIREF-136-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show issue timeline	maintenance	B24	PLANNED
+REVIEW-UIREF-136-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show issue severity	maintenance	B24	PLANNED
+REVIEW-UIREF-136-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show affected bus status	maintenance	B24	PLANNED
+REVIEW-UIREF-136-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Assign mechanic	maintenance	B24	PLANNED
+REVIEW-UIREF-136-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Assign vendor	maintenance	B24	PLANNED
+REVIEW-UIREF-136-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Convert issue to work order	maintenance	B24	PLANNED
+REVIEW-UIREF-136-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Record tow	maintenance	B24	PLANNED
+REVIEW-UIREF-136-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Record replacement bus	maintenance	B24	PLANNED
+REVIEW-UIREF-136-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Mark bus out of service	maintenance	B24	PLANNED
+REVIEW-UIREF-136-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Require inspection to resolve issue	maintenance	B24	PLANNED
+REVIEW-UIREF-136-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Require approval to release bus	maintenance	B24	PLANNED
+REVIEW-UIREF-136-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show work order board	maintenance	B24	PLANNED
+REVIEW-UIREF-136-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show work order list	maintenance	B24	PLANNED
+REVIEW-UIREF-136-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show work order tasks	maintenance	B24	PLANNED
+REVIEW-UIREF-136-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show work order labor	maintenance	B24	PLANNED
+REVIEW-UIREF-136-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show work order parts	maintenance	B24	PLANNED
+REVIEW-UIREF-136-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show estimate and actual cost	maintenance	B24	PLANNED
+REVIEW-UIREF-136-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show invoice and warranty	maintenance	B24	PLANNED
+REVIEW-UIREF-136-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Show downtime and status	maintenance	B24	PLANNED
+REVIEW-UIREF-136-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Add draft work order item	maintenance	B24	PLANNED
+REVIEW-UIREF-136-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Edit draft work order item	maintenance	B24	PLANNED
+REVIEW-UIREF-136-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Issue parts to work order	maintenance	B24	PLANNED
+REVIEW-UIREF-136-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Return parts from work order	maintenance	B24	PLANNED
+REVIEW-UIREF-136-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Approve work order	maintenance	B24	PLANNED
+REVIEW-UIREF-136-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Close work order	maintenance	B24	PLANNED
+REVIEW-UIREF-136-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Require authorization to reopen work order	maintenance	B24	PLANNED
+REVIEW-UIREF-136-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Export work order	maintenance	B24	PLANNED
+REVIEW-UIREF-136-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Prevent hiding safety alert from releasing bus	maintenance	B24	PLANNED
+REVIEW-UIREF-136-37	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Trace defect through repair and release	maintenance	B24	PLANNED
+REVIEW-UIREF-136-38	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:136	Link repair financial costs	maintenance	B24	PLANNED
+REVIEW-UIREF-138-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Search stock by SKU	inventory	B25	PLANNED
+REVIEW-UIREF-138-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Filter stock by category	inventory	B25	PLANNED
+REVIEW-UIREF-138-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Filter stock by location	inventory	B25	PLANNED
+REVIEW-UIREF-138-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Show stock quantity	inventory	B25	PLANNED
+REVIEW-UIREF-138-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Show low-stock status	inventory	B25	PLANNED
+REVIEW-UIREF-138-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Set minimum stock alert	inventory	B25	PLANNED
+REVIEW-UIREF-138-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Add catalog item	inventory	B25	PLANNED
+REVIEW-UIREF-138-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Define inventory unit	inventory	B25	PLANNED
+REVIEW-UIREF-138-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Link vendor	inventory	B25	PLANNED
+REVIEW-UIREF-138-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Set stock threshold	inventory	B25	PLANNED
+REVIEW-UIREF-138-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Define inventory cost policy	inventory	B25	PLANNED
+REVIEW-UIREF-138-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Show stock by location	inventory	B25	PLANNED
+REVIEW-UIREF-138-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Show stock movement ledger	inventory	B25	PLANNED
+REVIEW-UIREF-138-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Show item warranty	inventory	B25	PLANNED
+REVIEW-UIREF-138-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Link item to work orders	inventory	B25	PLANNED
+REVIEW-UIREF-138-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Receive purchase stock	inventory	B25	PLANNED
+REVIEW-UIREF-138-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Issue stock	inventory	B25	PLANNED
+REVIEW-UIREF-138-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Return stock	inventory	B25	PLANNED
+REVIEW-UIREF-138-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Transfer stock	inventory	B25	PLANNED
+REVIEW-UIREF-138-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Adjust stock with reason	inventory	B25	PLANNED
+REVIEW-UIREF-138-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Schedule reorder reminder	inventory	B25	PLANNED
+REVIEW-UIREF-138-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Archive inventory item	inventory	B25	PLANNED
+REVIEW-UIREF-138-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Restore inventory item	inventory	B25	PLANNED
+REVIEW-UIREF-138-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Export inventory	inventory	B25	PLANNED
+REVIEW-UIREF-138-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Separate purchase accounting from consumption accounting	inventory	B25	PLANNED
+REVIEW-UIREF-138-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Enter movement quantity and unit	inventory	B25	PLANNED
+REVIEW-UIREF-138-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Enter movement location	inventory	B25	PLANNED
+REVIEW-UIREF-138-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Enter movement reference	inventory	B25	PLANNED
+REVIEW-UIREF-138-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Preview transfer source and destination	inventory	B25	PLANNED
+REVIEW-UIREF-138-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Reject invalid inventory movement	inventory	B25	PLANNED
+REVIEW-UIREF-138-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Reject negative stock according to policy	inventory	B25	PLANNED
+REVIEW-UIREF-138-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Verify stock movements reconcile	inventory	B25	PLANNED
+REVIEW-UIREF-138-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:138	Verify stock accounting consistency	inventory	B25	PLANNED
+REVIEW-UIREF-140-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show wheel positions diagram or accessible list	maintenance	B26	PLANNED
+REVIEW-UIREF-140-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show component asset status	maintenance	B26	PLANNED
+REVIEW-UIREF-140-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show tyre serial	maintenance	B26	PLANNED
+REVIEW-UIREF-140-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show battery serial	maintenance	B26	PLANNED
+REVIEW-UIREF-140-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show component kilometers	maintenance	B26	PLANNED
+REVIEW-UIREF-140-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show warranty	maintenance	B26	PLANNED
+REVIEW-UIREF-140-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show component inspection	maintenance	B26	PLANNED
+REVIEW-UIREF-140-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Filter fitted assets	maintenance	B26	PLANNED
+REVIEW-UIREF-140-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Filter spare assets	maintenance	B26	PLANNED
+REVIEW-UIREF-140-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Filter retread assets	maintenance	B26	PLANNED
+REVIEW-UIREF-140-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Filter scrap assets	maintenance	B26	PLANNED
+REVIEW-UIREF-140-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Add tyre or battery asset	maintenance	B26	PLANNED
+REVIEW-UIREF-140-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show component lifecycle timeline	maintenance	B26	PLANNED
+REVIEW-UIREF-140-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Fit tyre	maintenance	B26	PLANNED
+REVIEW-UIREF-140-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Remove tyre	maintenance	B26	PLANNED
+REVIEW-UIREF-140-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Rotate tyre	maintenance	B26	PLANNED
+REVIEW-UIREF-140-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Repair tyre	maintenance	B26	PLANNED
+REVIEW-UIREF-140-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Retread tyre	maintenance	B26	PLANNED
+REVIEW-UIREF-140-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Scrap tyre	maintenance	B26	PLANNED
+REVIEW-UIREF-140-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Record tread	maintenance	B26	PLANNED
+REVIEW-UIREF-140-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Record tyre pressure	maintenance	B26	PLANNED
+REVIEW-UIREF-140-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Schedule inspection reminder	maintenance	B26	PLANNED
+REVIEW-UIREF-140-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Schedule renewal reminder	maintenance	B26	PLANNED
+REVIEW-UIREF-140-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Calculate component cost per kilometer	maintenance	B26	PLANNED
+REVIEW-UIREF-140-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Show component history	maintenance	B26	PLANNED
+REVIEW-UIREF-140-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Export component history	maintenance	B26	PLANNED
+REVIEW-UIREF-140-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Confirm to prevent duplicate fitment	maintenance	B26	PLANNED
+REVIEW-UIREF-140-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Track battery position	maintenance	B26	PLANNED
+REVIEW-UIREF-140-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Track battery installation	maintenance	B26	PLANNED
+REVIEW-UIREF-140-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Track battery replacement	maintenance	B26	PLANNED
+REVIEW-UIREF-140-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Track battery warranty	maintenance	B26	PLANNED
+REVIEW-UIREF-140-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Verify unique component fitment	maintenance	B26	PLANNED
+REVIEW-UIREF-140-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Verify component life metrics	maintenance	B26	PLANNED
+REVIEW-UIREF-140-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Provide accessible alternative to diagram	maintenance	B26	PLANNED
+REVIEW-UIREF-142-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by role	staff	B27	PLANNED
+REVIEW-UIREF-142-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by depot	staff	B27	PLANNED
+REVIEW-UIREF-142-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by status	staff	B27	PLANNED
+REVIEW-UIREF-142-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Search staff	staff	B27	PLANNED
+REVIEW-UIREF-142-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Add authorized contact information	staff	B27	PLANNED
+REVIEW-UIREF-142-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Edit authorized contact information	staff	B27	PLANNED
+REVIEW-UIREF-142-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record license and expiry	staff	B27	PLANNED
+REVIEW-UIREF-142-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record wage basis	staff	B27	PLANNED
+REVIEW-UIREF-142-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Optionally add staff photo	staff	B27	PLANNED
+REVIEW-UIREF-142-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Archive staff	staff	B27	PLANNED
+REVIEW-UIREF-142-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Restore staff	staff	B27	PLANNED
+REVIEW-UIREF-142-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff overview	staff	B27	PLANNED
+REVIEW-UIREF-142-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff duty	staff	B27	PLANNED
+REVIEW-UIREF-142-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff attendance	staff	B27	PLANNED
+REVIEW-UIREF-142-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff documents	staff	B27	PLANNED
+REVIEW-UIREF-142-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Restrict payroll tab	staff	B27	PLANNED
+REVIEW-UIREF-142-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show roster calendar	staff	B27	PLANNED
+REVIEW-UIREF-142-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Assign roster shift	staff	B27	PLANNED
+REVIEW-UIREF-142-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Swap roster shift	staff	B27	PLANNED
+REVIEW-UIREF-142-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Warn on roster conflicts	staff	B27	PLANNED
+REVIEW-UIREF-142-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Request leave	staff	B27	PLANNED
+REVIEW-UIREF-142-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Approve leave	staff	B27	PLANNED
+REVIEW-UIREF-142-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Reject leave	staff	B27	PLANNED
+REVIEW-UIREF-142-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Check staff in	staff	B27	PLANNED
+REVIEW-UIREF-142-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Check staff out	staff	B27	PLANNED
+REVIEW-UIREF-142-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Require reason for manual attendance correction	staff	B27	PLANNED
+REVIEW-UIREF-142-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record overtime notes	staff	B27	PLANNED
+REVIEW-UIREF-142-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Schedule staff reminders	staff	B27	PLANNED
+REVIEW-UIREF-142-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Avoid intrusive tracking	staff	B27	PLANNED
+REVIEW-UIREF-142-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Do not force biometrics	staff	B27	PLANNED
+REVIEW-UIREF-142-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Verify data access scope	staff	B27	PLANNED
+REVIEW-UIREF-142-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Verify overlapping duty conditions	staff	B27	PLANNED
+REVIEW-UIREF-142-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Protect staff privacy	staff	B27	PLANNED
+REVIEW-UIREF-142-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Preserve historical crew links	staff	B27	PLANNED
+REVIEW-UIREF-144-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	List pay periods	payroll	B28	PLANNED
+REVIEW-UIREF-144-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Show payroll total	payroll	B28	PLANNED
+REVIEW-UIREF-144-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Show payroll due	payroll	B28	PLANNED
+REVIEW-UIREF-144-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Show payroll paid	payroll	B28	PLANNED
+REVIEW-UIREF-144-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Show staff payroll rows	payroll	B28	PLANNED
+REVIEW-UIREF-144-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Calculate draft salary	payroll	B28	PLANNED
+REVIEW-UIREF-144-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Calculate shift pay	payroll	B28	PLANNED
+REVIEW-UIREF-144-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Calculate trip pay	payroll	B28	PLANNED
+REVIEW-UIREF-144-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Calculate allowances	payroll	B28	PLANNED
+REVIEW-UIREF-144-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Calculate overtime	payroll	B28	PLANNED
+REVIEW-UIREF-144-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Calculate deductions	payroll	B28	PLANNED
+REVIEW-UIREF-144-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Calculate advances	payroll	B28	PLANNED
+REVIEW-UIREF-144-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Calculate reimbursements	payroll	B28	PLANNED
+REVIEW-UIREF-144-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Itemize payroll rules	payroll	B28	PLANNED
+REVIEW-UIREF-144-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Preview payroll calculation	payroll	B28	PLANNED
+REVIEW-UIREF-144-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Approve payroll	payroll	B28	PLANNED
+REVIEW-UIREF-144-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Post payroll	payroll	B28	PLANNED
+REVIEW-UIREF-144-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Record partial payroll payment	payroll	B28	PLANNED
+REVIEW-UIREF-144-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Record full payroll payment	payroll	B28	PLANNED
+REVIEW-UIREF-144-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Generate payslip PDF	payroll	B28	PLANNED
+REVIEW-UIREF-144-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Print payslip	payroll	B28	PLANNED
+REVIEW-UIREF-144-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Record staff advance	payroll	B28	PLANNED
+REVIEW-UIREF-144-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Recover staff advance	payroll	B28	PLANNED
+REVIEW-UIREF-144-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Reverse payroll with reason	payroll	B28	PLANNED
+REVIEW-UIREF-144-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Correct payroll with reason	payroll	B28	PLANNED
+REVIEW-UIREF-144-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Schedule due reminder	payroll	B28	PLANNED
+REVIEW-UIREF-144-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Restrict payroll export	payroll	B28	PLANNED
+REVIEW-UIREF-144-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Avoid hardcoded statutory deductions	payroll	B28	PLANNED
+REVIEW-UIREF-144-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Prevent duplicate pay	payroll	B28	PLANNED
+REVIEW-UIREF-144-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Prevent double counting advances	payroll	B28	PLANNED
+REVIEW-UIREF-144-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Protect payroll confidentiality	payroll	B28	PLANNED
+REVIEW-UIREF-146-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	List documents by bus or staff	maintenance	B29	PLANNED
+REVIEW-UIREF-146-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Filter documents by type and status	maintenance	B29	PLANNED
+REVIEW-UIREF-146-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show document expiry	maintenance	B29	PLANNED
+REVIEW-UIREF-146-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show issue and expiry dates	maintenance	B29	PLANNED
+REVIEW-UIREF-146-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show issuer	maintenance	B29	PLANNED
+REVIEW-UIREF-146-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show attachment	maintenance	B29	PLANNED
+REVIEW-UIREF-146-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Add document	maintenance	B29	PLANNED
+REVIEW-UIREF-146-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Edit document	maintenance	B29	PLANNED
+REVIEW-UIREF-146-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Version document	maintenance	B29	PLANNED
+REVIEW-UIREF-146-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Renew document	maintenance	B29	PLANNED
+REVIEW-UIREF-146-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Archive document	maintenance	B29	PLANNED
+REVIEW-UIREF-146-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Gate document view by permission	maintenance	B29	PLANNED
+REVIEW-UIREF-146-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Gate document download by permission	maintenance	B29	PLANNED
+REVIEW-UIREF-146-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Gate document share by permission	maintenance	B29	PLANNED
+REVIEW-UIREF-146-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Schedule expiry reminder	maintenance	B29	PLANNED
+REVIEW-UIREF-146-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Apply expired document dispatch rule	maintenance	B29	PLANNED
+REVIEW-UIREF-146-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Require authorized lawful override	maintenance	B29	PLANNED
+REVIEW-UIREF-146-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	List loans with lender and principal	maintenance	B29	PLANNED
+REVIEW-UIREF-146-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan balance and next EMI	maintenance	B29	PLANNED
+REVIEW-UIREF-146-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan schedule principal split	maintenance	B29	PLANNED
+REVIEW-UIREF-146-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan schedule interest split	maintenance	B29	PLANNED
+REVIEW-UIREF-146-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record installment	maintenance	B29	PLANNED
+REVIEW-UIREF-146-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record partial installment	maintenance	B29	PLANNED
+REVIEW-UIREF-146-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record late fee	maintenance	B29	PLANNED
+REVIEW-UIREF-146-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Edit future schedule with history	maintenance	B29	PLANNED
+REVIEW-UIREF-146-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Schedule EMI reminder	maintenance	B29	PLANNED
+REVIEW-UIREF-146-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record loan payoff	maintenance	B29	PLANNED
+REVIEW-UIREF-146-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Export loan statement	maintenance	B29	PLANNED
+REVIEW-UIREF-146-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Provide recurring fixed cost template	maintenance	B29	PLANNED
+REVIEW-UIREF-146-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Label depreciation as estimate if enabled	maintenance	B29	PLANNED
+REVIEW-UIREF-146-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Verify expiry behavior	maintenance	B29	PLANNED
+REVIEW-UIREF-146-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Prevent double counting EMI split	maintenance	B29	PLANNED
+REVIEW-UIREF-148-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Edit coach row and column layout	ticketing	B30	PLANNED
+REVIEW-UIREF-148-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Edit coach aisle	ticketing	B30	PLANNED
+REVIEW-UIREF-148-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Edit seat and berth positions	ticketing	B30	PLANNED
+REVIEW-UIREF-148-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Mark accessible seats	ticketing	B30	PLANNED
+REVIEW-UIREF-148-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Mark blocked seats	ticketing	B30	PLANNED
+REVIEW-UIREF-148-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Preview coach layout	ticketing	B30	PLANNED
+REVIEW-UIREF-148-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Validate coach layout	ticketing	B30	PLANNED
+REVIEW-UIREF-148-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Provide accessible coach list	ticketing	B30	PLANNED
+REVIEW-UIREF-148-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Select booking origin and destination	ticketing	B30	PLANNED
+REVIEW-UIREF-148-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Show available seat state	ticketing	B30	PLANNED
+REVIEW-UIREF-148-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Show held seat state	ticketing	B30	PLANNED
+REVIEW-UIREF-148-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Show booked seat state	ticketing	B30	PLANNED
+REVIEW-UIREF-148-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Show blocked seat state	ticketing	B30	PLANNED
+REVIEW-UIREF-148-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Show unknown seat state	ticketing	B30	PLANNED
+REVIEW-UIREF-148-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Calculate segment-specific seat availability	ticketing	B30	PLANNED
+REVIEW-UIREF-148-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Show selected seat count	ticketing	B30	PLANNED
+REVIEW-UIREF-148-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Summarize booking fare	ticketing	B30	PLANNED
+REVIEW-UIREF-148-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Collect minimal passenger details	ticketing	B30	PLANNED
+REVIEW-UIREF-148-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Display hold timer only for genuine expiry	ticketing	B30	PLANNED
+REVIEW-UIREF-148-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Select group seats	ticketing	B30	PLANNED
+REVIEW-UIREF-148-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Move booked seat	ticketing	B30	PLANNED
+REVIEW-UIREF-148-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Cancel booking	ticketing	B30	PLANNED
+REVIEW-UIREF-148-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Support partial booking refund	ticketing	B30	PLANNED
+REVIEW-UIREF-148-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Reschedule booking	ticketing	B30	PLANNED
+REVIEW-UIREF-148-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Mark no-show	ticketing	B30	PLANNED
+REVIEW-UIREF-148-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Show booking manifest	ticketing	B30	PLANNED
+REVIEW-UIREF-148-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Check in passenger	ticketing	B30	PLANNED
+REVIEW-UIREF-148-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Print booking	ticketing	B30	PLANNED
+REVIEW-UIREF-148-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Share booking	ticketing	B30	PLANNED
+REVIEW-UIREF-148-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Show booking history	ticketing	B30	PLANNED
+REVIEW-UIREF-148-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Explain offline allocation and single writer	ticketing	B30	PLANNED
+REVIEW-UIREF-148-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Avoid live availability claim	ticketing	B30	PLANNED
+REVIEW-UIREF-148-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Verify segment overlap and adjacency	ticketing	B30	PLANNED
+REVIEW-UIREF-148-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Verify hold expiry	ticketing	B30	PLANNED
+REVIEW-UIREF-148-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Move seats atomically	ticketing	B30	PLANNED
+REVIEW-UIREF-148-36	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Void seats atomically	ticketing	B30	PLANNED
+REVIEW-UIREF-150-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	List pass product category	ticketing	B31	PLANNED
+REVIEW-UIREF-150-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	List pass route	ticketing	B31	PLANNED
+REVIEW-UIREF-150-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	List pass validity	ticketing	B31	PLANNED
+REVIEW-UIREF-150-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	List pass quota	ticketing	B31	PLANNED
+REVIEW-UIREF-150-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	List pass price and status	ticketing	B31	PLANNED
+REVIEW-UIREF-150-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Edit draft pass product	ticketing	B31	PLANNED
+REVIEW-UIREF-150-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Version pass product	ticketing	B31	PLANNED
+REVIEW-UIREF-150-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Archive pass product	ticketing	B31	PLANNED
+REVIEW-UIREF-150-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Collect minimal pass holder details	ticketing	B31	PLANNED
+REVIEW-UIREF-150-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Preview pass	ticketing	B31	PLANNED
+REVIEW-UIREF-150-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Issue pass	ticketing	B31	PLANNED
+REVIEW-UIREF-150-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Renew pass	ticketing	B31	PLANNED
+REVIEW-UIREF-150-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Revoke pass	ticketing	B31	PLANNED
+REVIEW-UIREF-150-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Show pass QR and serial	ticketing	B31	PLANNED
+REVIEW-UIREF-150-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Validate pass validity	ticketing	B31	PLANNED
+REVIEW-UIREF-150-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Validate eligible route	ticketing	B31	PLANNED
+REVIEW-UIREF-150-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Validate remaining quota	ticketing	B31	PLANNED
+REVIEW-UIREF-150-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Show pass history	ticketing	B31	PLANNED
+REVIEW-UIREF-150-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Schedule pass reminder	ticketing	B31	PLANNED
+REVIEW-UIREF-150-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Refund pass according to policy	ticketing	B31	PLANNED
+REVIEW-UIREF-150-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Share pass	ticketing	B31	PLANNED
+REVIEW-UIREF-150-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Print pass	ticketing	B31	PLANNED
+REVIEW-UIREF-150-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Separate ride validation from revenue	ticketing	B31	PLANNED
+REVIEW-UIREF-150-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Avoid assumed cross-device quota synchronization	ticketing	B31	PLANNED
+REVIEW-UIREF-150-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Test quota limit	ticketing	B31	PLANNED
+REVIEW-UIREF-150-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Test pass expiry	ticketing	B31	PLANNED
+REVIEW-UIREF-150-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Test repeat validation	ticketing	B31	PLANNED
+REVIEW-UIREF-150-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:150	Explain offline limits	ticketing	B31	PLANNED
