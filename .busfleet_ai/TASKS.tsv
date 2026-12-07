@@ -39,3 +39,19 @@ B24	B24-12	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 estimate vs actual	Varianc
 B24	B24-13	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 downtime	Resolved minus reported time, carried to reports	VERIFIED_SPEC	E-022	
 B24	B24-14	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 approve/close/reopen	Close blocked with unresolved safety-critical task; reopen authorized	VERIFIED_SPEC	E-022	
 B24	B24-15	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 safety-critical release + export	Alert cannot be hidden to release the bus; work order export	VERIFIED_SPEC	E-022	
+B25	B25-01	docs/busfleet/B25-INVENTORY.md		B25 stock list search and filters	Search by SKU, category and location; quantity, low-stock state and minimum alert shown	VERIFIED_SPEC	E-023	
+B25	B25-02	docs/busfleet/B25-INVENTORY.md		B25 item catalog add/edit	Category, unit, vendor, minimum threshold and per-item cost policy captured	VERIFIED_SPEC	E-023	
+B25	B25-03	docs/busfleet/B25-INVENTORY.md	B25-02	B25 item detail	Stock by location, movement ledger, warranty and linked orders on one screen	VERIFIED_SPEC	E-023	
+B25	B25-04	docs/busfleet/B25-INVENTORY.md	B25-02	B25 purchase receipt	Receipt posts quantity and purchase cost as separate postings	VERIFIED_SPEC	E-023	
+B25	B25-05	docs/busfleet/B25-INVENTORY.md	B25-02	B25 issue	Issue to bus, work order or staff requires a reference	VERIFIED_SPEC	E-023	
+B25	B25-06	docs/busfleet/B25-INVENTORY.md	B25-05	B25 return	Return reverses an issue back into its original location	VERIFIED_SPEC	E-023	
+B25	B25-07	docs/busfleet/B25-INVENTORY.md	B25-02	B25 transfer	Source/destination preview before commit; same location rejected	VERIFIED_SPEC	E-023	
+B25	B25-08	docs/busfleet/B25-INVENTORY.md	B25-02	B25 adjust with reason	Adjustment requires a reason and posts as its own ledger entry	VERIFIED_SPEC	E-023	
+B25	B25-09	docs/busfleet/B25-INVENTORY.md		B25 movement form	Quantity, unit, location and reference captured on every movement	VERIFIED_SPEC	E-023	
+B25	B25-10	docs/busfleet/B25-INVENTORY.md	B25-09	B25 negative/invalid rejection	Negative or invalid balance rejected as policy, never clamped	VERIFIED_SPEC	E-023	
+B25	B25-11	docs/busfleet/B25-INVENTORY.md	B25-02	B25 archive and restore	Archive blocked with stock on hand; ledger and history preserved	VERIFIED_SPEC	E-023	
+B25	B25-12	docs/busfleet/B25-INVENTORY.md	B25-02	B25 reorder reminder	Reminder from threshold plus vendor lead time, delivered to the inbox	VERIFIED_SPEC	E-023	
+B25	B25-13	docs/busfleet/B25-INVENTORY.md	B25-03	B25 export	Stock and ledger export honours the same filters as the list	VERIFIED_SPEC	E-023	
+B25	B25-14	docs/busfleet/B25-INVENTORY.md	B25-04	B25 purchase vs consumption split	Purchase and consumption post separately; no double expense	VERIFIED_SPEC	E-023	
+B25	B25-15	docs/busfleet/B25-INVENTORY.md	B25-08	B25 ledger append-only	Posted movements corrected by reversal only, never edited	VERIFIED_SPEC	E-023	
+B25	B25-16	docs/busfleet/B25-INVENTORY.md	B25-14	B25 stock value reconciliation	Stock value from the cost policy reconciles with the movement ledger	VERIFIED_SPEC	E-023	
