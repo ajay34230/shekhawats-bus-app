@@ -1,235 +1,143 @@
 phase_id	task_id	source_pointer	dependency_ids	target	acceptance_test	status	evidence_id	blocker
-B00	B00-01	B00 inventory		workspace + toolchain	Record actual file, tool, memory, disk and build inventory with commands and exit codes	VERIFIED	E-001;E-002;E-003;E-010	
-B00	B00-02	B00 inventory tools	B00-01	Android toolchain	Native Kotlin/Compose debug APK produced by a real build command, exit 0	VERIFIED	E-004;E-005;E-006;E-007	
-B00	B00-03	B00 role matrix	B00-01	requirements/ROLE_MATRIX.md	Every role x capability has owner, enforcement layer and phase	VERIFIED	E-011	
-B00	B00-04	B00 requirement IDs	B00-01	requirements/REQUIREMENTS.tsv	Every read clause has an ID, owner role and destination; unknowns flagged	VERIFIED	E-012	
-B00	B00-05	START_HERE item 4	B00-04	requirements/REQUIREMENTS.tsv	Bounded sweep of reference material; residual tracked, not silently dropped	PARTIAL	E-013	T-B00-05 reference prompts only sampled
-B00	B00-06	B00 gate	B00-04	docs/busfleet/B00-AUDIT.md	Gate review: requirements owned, destinations assigned, unknowns flagged	VERIFIED	E-012;E-013	tracked debt T-B00-05
-B01	B01-01	B01 information architecture		canonical screen IDs	Enumerate every screen with stable ID, role and owning phase	VERIFIED	E-014	
-B01	B01-02	B01 per-role trees	B01-01	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md	Every screen reachable by intended role; no duplicate root routes	VERIFIED	E-015	
-B01	B01-03	B01 start states 	B01-01	start states + back stack	Fresh/locked/restored/normal states and back rules defined	VERIFIED	E-016	
-B01	B01-04	B01 gate	B01-02;B01-03	gate checklist	All gate clauses mapped to document sections	VERIFIED	E-017	runtime nav tests not run
-B02	B02-01	B02 design tokens	B01-04	color/type/spacing/motion specs	Tokens for both themes with contrast plan	NOT_STARTED		
-B03	B03-01	docs/busfleet/B03-SETUP-LOGIN.md		Setup wizard steps and progress	Welcome, language, offline setup, business, branding, defaults, tax, owner, recovery, completion with per-step validation	VERIFIED_SPEC	E-025	
-B03	B03-02	docs/busfleet/B03-SETUP-LOGIN.md		Preserve entries and secure draft	Leaving mid-wizard resumes a secure draft with prior entries intact	VERIFIED_SPEC	E-025	
-B03	B03-03	docs/busfleet/B03-SETUP-LOGIN.md		Branding and business details	Logo picker with preview/remove; optional fields labelled optional	VERIFIED_SPEC	E-025	
-B03	B03-04	docs/busfleet/B03-SETUP-LOGIN.md		Operating defaults and tax state	Defaults saved; tax shown explicitly unconfigured, never assumed	VERIFIED_SPEC	E-025	
-B03	B03-05	docs/busfleet/B03-SETUP-LOGIN.md		First owner account	First owner created offline with no secret displayed	VERIFIED_SPEC	E-025	
-B03	B03-06	docs/busfleet/B03-SETUP-LOGIN.md	B03-05	User list and add/edit	Status and role shown, search works, scope editable within authorization	VERIFIED_SPEC	E-025	
-B03	B03-07	docs/busfleet/B03-SETUP-LOGIN.md	B03-06	Disable, reactivate, reset credentials	Disable blocks sign-in; reset is audited and shows no secret	VERIFIED_SPEC	E-025	
-B03	B03-08	docs/busfleet/B03-SETUP-LOGIN.md	B03-05	Last owner removal guard	Removing the last owner without a replacement is blocked	VERIFIED_SPEC	E-025	
-B03	B03-09	docs/busfleet/B03-SETUP-LOGIN.md	B03-05	Unlock and biometric opt-in	Unlock works; biometric is opt-in and reversible	VERIFIED_SPEC	E-025	
-B03	B03-10	docs/busfleet/B03-SETUP-LOGIN.md	B03-04	Backup recovery and authorized reset	Recovery and denial paths mapped entirely offline	VERIFIED_SPEC	E-025	
-B04	B04-01	docs/busfleet/B04-DASHBOARD.md		Dashboard header and chips	Business name/profile, alert bell, period/date and bus/route chips resolve to filters	VERIFIED_SPEC	E-025	
-B04	B04-02	docs/busfleet/B04-DASHBOARD.md		Summary grid	Two-column revenue, expense, operating profit and passenger count cards	VERIFIED_SPEC	E-025	
-B04	B04-03	docs/busfleet/B04-DASHBOARD.md		Payment breakdown and pending collections	Split by method; pending shown apart from confirmed	VERIFIED_SPEC	E-025	
-B04	B04-04	docs/busfleet/B04-DASHBOARD.md		Active buses, trips and attention items	Live counts plus service/document/cash-variance attention rows	VERIFIED_SPEC	E-025	
-B04	B04-05	docs/busfleet/B04-DASHBOARD.md		Chart, ranking and recent transactions	Line chart, bus/route ranking and recents with drill-down	VERIFIED_SPEC	E-025	
-B04	B04-06	docs/busfleet/B04-DASHBOARD.md	B04-02	KPI tap to filtered report	Each KPI opens its exact filtered report and returns to the dashboard	VERIFIED_SPEC	E-025	
-B04	B04-07	docs/busfleet/B04-DASHBOARD.md		Quick add sheet	Ticket, trip, income, expense, fuel, maintenance entries, role-filtered	VERIFIED_SPEC	E-025	
-B04	B04-08	docs/busfleet/B04-DASHBOARD.md		Customize and restore defaults	Reorder and hide optional cards; mandatory cards cannot be hidden	VERIFIED_SPEC	E-025	
-B04	B04-09	docs/busfleet/B04-DASHBOARD.md	B04-02	Missing data as N/A	Cards show N/A rather than invented statistics; demo data isolated	VERIFIED_SPEC	E-025	
-B05	B05-01	docs/busfleet/B05-FLEET-REGISTRY.md		Fleet list filters	Status chips All/Active/Available/On trip/Maintenance/Retired with search and sort	VERIFIED_SPEC	E-025	
-B05	B05-02	docs/busfleet/B05-FLEET-REGISTRY.md	B05-01	Bus card content	Name, seats, status, today's revenue if permitted, next service	VERIFIED_SPEC	E-025	
-B05	B05-03	docs/busfleet/B05-FLEET-REGISTRY.md	B05-01	Bus detail tabs	Header with registration/status/photo; Overview/Trips/Costs/Maintenance/Documents	VERIFIED_SPEC	E-025	
-B05	B05-04	docs/busfleet/B05-FLEET-REGISTRY.md		Bus form fields	Registration, code, model/type, capacity, fuel, depot, odometer, acquisition, notes, image	VERIFIED_SPEC	E-025	
-B05	B05-05	docs/busfleet/B05-FLEET-REGISTRY.md		Duplicate configuration	Copies configuration only, never registration or history	VERIFIED_SPEC	E-025	
-B05	B05-06	docs/busfleet/B05-FLEET-REGISTRY.md		Archive/restore and status change	Archive keeps history; restore returns the bus to the list	VERIFIED_SPEC	E-025	
-B05	B05-07	docs/busfleet/B05-FLEET-REGISTRY.md	B05-06	Active bus transition guard	Archive or retire of an active bus is rejected without a safe transition	VERIFIED_SPEC	E-025	
-B05	B05-08	docs/busfleet/B05-FLEET-REGISTRY.md	B05-03	Crew and odometer links	Assigned crew and odometer history reachable from the detail	VERIFIED_SPEC	E-025	
-B05	B05-09	docs/busfleet/B05-FLEET-REGISTRY.md	B05-01	Share details and reminder	Details shared on user action; reminder scheduled, not auto-sent	VERIFIED_SPEC	E-025	
-B06	B06-01	docs/busfleet/B06-STOPS-ROUTES.md		Stops list and form	Search by name/alias; form captures names/language, boarding point, optional coordinates, notes	VERIFIED_SPEC	E-025	
-B06	B06-02	docs/busfleet/B06-STOPS-ROUTES.md		Route list	Direction, stop count, distance, active fare version and status per route	VERIFIED_SPEC	E-025	
-B06	B06-03	docs/busfleet/B06-STOPS-ROUTES.md		Route builder timeline	Name/code plus ordered stops; add stop opens picker or create	VERIFIED_SPEC	E-025	
-B06	B06-04	docs/busfleet/B06-STOPS-ROUTES.md	B06-03	Reorder and edit stops	Drag plus accessible move, insert before/after, remove a single occurrence	VERIFIED_SPEC	E-025	
-B06	B06-05	docs/busfleet/B06-STOPS-ROUTES.md		Leg km, endpoints, reverse preview	Per-leg km, endpoint labels, reverse preview, duplicate variant, unsaved warning	VERIFIED_SPEC	E-025	
-B06	B06-06	docs/busfleet/B06-STOPS-ROUTES.md		Route detail tabs	Stops/Fares/Schedules/Performance/Versions with archive, duplicate, reverse, new version, export	VERIFIED_SPEC	E-025	
-B06	B06-07	docs/busfleet/B06-STOPS-ROUTES.md		Version compare and effective date	Comparison and effective date recorded; historical snapshots preserved	VERIFIED_SPEC	E-025	
-B06	B06-08	docs/busfleet/B06-STOPS-ROUTES.md	B06-03	Repeated occurrences	The same stop twice on a route is preserved and rendered in order	VERIFIED_SPEC	E-025	
-B06	B06-09	docs/busfleet/B06-STOPS-ROUTES.md	B06-04	No unverified distance	Geographic distance is never presented as verified unless measured	VERIFIED_SPEC	E-025	
-B07	B07-01	docs/busfleet/B07-FARE-EDITOR.md		Fare list grouping	Grouped by route/direction/effective date/status	VERIFIED_SPEC	E-025	
-B07	B07-02	docs/busfleet/B07-FARE-EDITOR.md		Matrix editor	Row origin and column destination with sticky headers and an accessible list alternative	VERIFIED_SPEC	E-025	
-B07	B07-03	docs/busfleet/B07-FARE-EDITOR.md	B07-02	Invalid cell explanation	Missing, zero or disabled cells state the reason instead of failing silently	VERIFIED_SPEC	E-025	
-B07	B07-04	docs/busfleet/B07-FARE-EDITOR.md		Category selection	Adult/Child/Concession/Free/Luggage/Return tabs or picker	VERIFIED_SPEC	E-025	
-B07	B07-05	docs/busfleet/B07-FARE-EDITOR.md		Pricing rules	Fixed, stage or distance rules with minimum, rounding and exceptions	VERIFIED_SPEC	E-025	
-B07	B07-06	docs/busfleet/B07-FARE-EDITOR.md	B07-02	Bulk change preview	Old/new/difference/count shown before applying; copy previous version available	VERIFIED_SPEC	E-025	
-B07	B07-07	docs/busfleet/B07-FARE-EDITOR.md		Import with errors	Import previews rows and reports errors before commit	VERIFIED_SPEC	E-025	
-B07	B07-08	docs/busfleet/B07-FARE-EDITOR.md		Draft, publish, approval	Draft save, publish with effective date, approval and missing-segment checklist	VERIFIED_SPEC	E-025	
-B07	B07-09	docs/busfleet/B07-FARE-EDITOR.md	B07-08	Fare simulator	Origin/destination/category/quantity produce an itemized result	VERIFIED_SPEC	E-025	
-B07	B07-10	docs/busfleet/B07-FARE-EDITOR.md		Published version immutability	Published versions cannot be edited; rollback happens through a new version	VERIFIED_SPEC	E-025	
-B08	B08-01	docs/busfleet/B08-TIMETABLE-DISPATCH.md		Calendar and list toggle	Date strip and list views switch without losing the selected date	VERIFIED_SPEC	E-025	
-B08	B08-02	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-01	Trip cards and filters	Route, time, bus, driver/conductor, state; filter by date/route/bus/depot/status	VERIFIED_SPEC	E-025	
-B08	B08-03	docs/busfleet/B08-TIMETABLE-DISPATCH.md		New schedule wizard	Service days, direction, stops/times, frequency and exceptions with generated-trip preview	VERIFIED_SPEC	E-025	
-B08	B08-04	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	Dispatch detail	Assignment, planned time/km, waybill and pre-trip status	VERIFIED_SPEC	E-025	
-B08	B08-05	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	Assign, substitute, delay, cancel	Reassignment and substitution recorded; delay and cancel keep history	VERIFIED_SPEC	E-025	
-B08	B08-06	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	Conflict dialog	Overlapping assignment shown with eligible alternatives before saving	VERIFIED_SPEC	E-025	
-B08	B08-07	docs/busfleet/B08-TIMETABLE-DISPATCH.md		Overnight business date	The business date stays visible for trips crossing midnight	VERIFIED_SPEC	E-025	
-B08	B08-08	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	Recurrence scope	Duplicate schedule and edit-future offer one/future/all scope where allowed	VERIFIED_SPEC	E-025	
-B09	B09-01	docs/busfleet/B09-SHIFT-LIFECYCLE.md		Start duty	Crew/bus/route/fare version, opening float, odometer, scheduled time, checklist, printer status; summary before Start	VERIFIED_SPEC	E-025	
-B09	B09-02	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-01	Active trip view	Current stage, time/status, boarding and drop totals, next stop, sell/stage/expense/report actions	VERIFIED_SPEC	E-025	
-B09	B09-03	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-02	Stage change	Ordered stops, prior stage locked, correction requires approval	VERIFIED_SPEC	E-025	
-B09	B09-04	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-02	Pause, resume, end	Each requires a reason; an accidental shift close is prevented	VERIFIED_SPEC	E-025	
-B09	B09-05	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-01	Closing wizard	Closing odometer, stage counts, ticket totals, cash count, deposits, variance, notes, waybill preview	VERIFIED_SPEC	E-025	
-B09	B09-06	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-05	Incomplete close blocked	Missing fields block close; an approved exception is documented	VERIFIED_SPEC	E-025	
-B09	B09-07	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-02	Reopen with permission	Reopen needs permission and a reason and remains visible in history	VERIFIED_SPEC	E-025	
-B09	B09-08	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-01	Restore after reboot	An active shift is restored after process death without losing state	VERIFIED_SPEC	E-025	
-B10	B10-01	docs/busfleet/B10-CONDUCTOR-POS.md		Ticketing header	Full-screen high-contrast bus/route/direction, shift, boarding stage, accurate printer/battery only	VERIFIED_SPEC	E-025	
-B10	B10-02	docs/busfleet/B10-CONDUCTOR-POS.md	B10-01	Destination tiles and list	Search plus 2-3 column tiles in route order with adult fare; list alternative for long names	VERIFIED_SPEC	E-025	
-B10	B10-03	docs/busfleet/B10-CONDUCTOR-POS.md		Adult/child counts	Steppers default 1 adult; more fare types, luggage and discount sheet	VERIFIED_SPEC	E-025	
-B10	B10-04	docs/busfleet/B10-CONDUCTOR-POS.md		Payment chips	Cash, UPI pending, credit, split if enabled; cash received/change collapsible	VERIFIED_SPEC	E-025	
-B10	B10-05	docs/busfleet/B10-CONDUCTOR-POS.md		Sticky total and issue action	Issue & print or Issue only per preference, plus last-ticket shortcut	VERIFIED_SPEC	E-025	
-B10	B10-06	docs/busfleet/B10-CONDUCTOR-POS.md	B10-05	Double tap and inline errors	Duplicate issue prevented; missing fare or unavailable destination shown inline, not as a toast	VERIFIED_SPEC	E-025	
-B10	B10-07	docs/busfleet/B10-CONDUCTOR-POS.md	B10-05	Post-issue confirmation	Serial, amount, passenger count, print status and next-sale reset; explicit repeat sale	VERIFIED_SPEC	E-025	
-B10	B10-08	docs/busfleet/B10-CONDUCTOR-POS.md	B10-06	Unusual value confirmation	Only high-value or override sales ask for confirmation	VERIFIED_SPEC	E-025	
-B10	B10-09	docs/busfleet/B10-CONDUCTOR-POS.md	B10-05	Three-tap sale and edge cases	Common sale within three taps; group/child/free/split/failed-save, rotation and large text mapped	VERIFIED_SPEC	E-025	
-B11	B11-01	docs/busfleet/B11-TICKET-RECEIPT.md		Immutable original header	Serial, journey, bus, time, fare lines, payment status and passenger counts unchanged	VERIFIED_SPEC	E-025	
-B11	B11-02	docs/busfleet/B11-TICKET-RECEIPT.md	B11-01	QR with truthful label	QR present with a verification label that does not overclaim	VERIFIED_SPEC	E-025	
-B11	B11-03	docs/busfleet/B11-TICKET-RECEIPT.md	B11-01	Sections	Receipt/Payment/Print history/Corrections	VERIFIED_SPEC	E-025	
-B11	B11-04	docs/busfleet/B11-TICKET-RECEIPT.md		Share and print	Share PDF/image and print/reprint from the ticket	VERIFIED_SPEC	E-025	
-B11	B11-05	docs/busfleet/B11-TICKET-RECEIPT.md	B11-04	Width previews	58mm, 80mm and A4 previews with English/Hindi and long stop names wrapping	VERIFIED_SPEC	E-025	
-B11	B11-06	docs/busfleet/B11-TICKET-RECEIPT.md	B11-02	Scan and manual lookup	Camera permission, torch when available, manual serial lookup	VERIFIED_SPEC	E-025	
-B11	B11-07	docs/busfleet/B11-TICKET-RECEIPT.md	B11-06	Unknown ID wording	Unknown ID reads not locally verifiable, never a counterfeit claim	VERIFIED_SPEC	E-025	
-B11	B11-08	docs/busfleet/B11-TICKET-RECEIPT.md	B11-03	Cancel and refund entry	Authorized cancel/refund from the ticket links the correction	VERIFIED_SPEC	E-025	
-B12	B12-01	docs/busfleet/B12-PRINTER-QUEUE.md		Printer list states	Paired/connected/disconnected with scan, add and permission rationale	VERIFIED_SPEC	E-025	
-B12	B12-02	docs/busfleet/B12-PRINTER-QUEUE.md		Adapter profile and preferences	Supported adapter, width, density, logo, font, default printer, auto-print	VERIFIED_SPEC	E-025	
-B12	B12-03	docs/busfleet/B12-PRINTER-QUEUE.md	B12-01	Test print and diagnostics	Test print, diagnostics and remove profile available	VERIFIED_SPEC	E-025	
-B12	B12-04	docs/busfleet/B12-PRINTER-QUEUE.md		Print queue rows	Job, serial, time, status and attempts listed	VERIFIED_SPEC	E-025	
-B12	B12-05	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	Delivery states	Queued, sent, confirmed-if-supported, unknown and failed kept distinct	VERIFIED_SPEC	E-025	
-B12	B12-06	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	Safe retry vs COPY	Explicit retry for safe cases; reprint is marked COPY; no automatic duplicate	VERIFIED_SPEC	E-025	
-B12	B12-07	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	Error sheets	Paper out/disconnect/permission/no printer keep the ticket saved and offer PDF share	VERIFIED_SPEC	E-025	
-B12	B12-08	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	Cancel unsent only	Only an unsent job can be cancelled	VERIFIED_SPEC	E-025	
-B13	B13-01	docs/busfleet/B13-TICKET-CORRECTIONS.md		History list and filters	Date/bus/route/conductor/payment/status chips, serial search, grouped by business date	VERIFIED_SPEC	E-025	
-B13	B13-02	docs/busfleet/B13-TICKET-CORRECTIONS.md		Row and detail content	Origin-destination, count, fare, status and time; detail reuses the receipt fields	VERIFIED_SPEC	E-025	
-B13	B13-03	docs/busfleet/B13-TICKET-CORRECTIONS.md		Cancel/refund form	Original amount, eligible remaining, passenger lines, reason, method and approver	VERIFIED_SPEC	E-025	
-B13	B13-04	docs/busfleet/B13-TICKET-CORRECTIONS.md	B13-03	Effect preview	Financial and seat effects previewed before confirm	VERIFIED_SPEC	E-025	
-B13	B13-05	docs/busfleet/B13-TICKET-CORRECTIONS.md	B13-03	Refund states	Pending and disbursed kept as separate states	VERIFIED_SPEC	E-025	
-B13	B13-06	docs/busfleet/B13-TICKET-CORRECTIONS.md	B13-03	Original to correction link	Correction links its original and prints/shares an amended receipt	VERIFIED_SPEC	E-025	
-B13	B13-07	docs/busfleet/B13-TICKET-CORRECTIONS.md		Original immutability	The original ticket is never edited or deleted	VERIFIED_SPEC	E-025	
-B13	B13-08	docs/busfleet/B13-TICKET-CORRECTIONS.md		Bulk export	Export allowed; bulk void is off by default	VERIFIED_SPEC	E-025	
-B13	B13-09	docs/busfleet/B13-TICKET-CORRECTIONS.md	B13-03	Closed-trip permission	Refund on a closed trip requires permission and records who approved	VERIFIED_SPEC	E-025	
-B14	B14-01	docs/busfleet/B14-PASSENGER-WAYBILL.md		Stage timeline events	Board/alight entry with count steppers and a manual-versus-estimated indicator	VERIFIED_SPEC	E-025	
-B14	B14-02	docs/busfleet/B14-PASSENGER-WAYBILL.md		Capacity warning	Standing or capacity warning follows the configured policy	VERIFIED_SPEC	E-025	
-B14	B14-03	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-01	Event correction	Corrections keep an audit trail	VERIFIED_SPEC	E-025	
-B14	B14-04	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-01	Occupancy output	Occupancy chart and table available	VERIFIED_SPEC	E-025	
-B14	B14-05	docs/busfleet/B14-PASSENGER-WAYBILL.md		Reserved manifest	Shown only when the reserved-seat module is enabled	VERIFIED_SPEC	E-025	
-B14	B14-06	docs/busfleet/B14-PASSENGER-WAYBILL.md		Waybill summary	Shift, bus/crew, serial range, voids, sales by category and payment, passengers, kms, cash variance	VERIFIED_SPEC	E-025	
-B14	B14-07	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-06	Waybill output	Print/export, share, open the ticket subset	VERIFIED_SPEC	E-025	
-B14	B14-08	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-06	Authorized amendment	Amendment requires authorization and stays visible	VERIFIED_SPEC	E-025	
-B14	B14-09	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-01	Count semantics	Boarded, ticketed and onboard are distinct; counts are never invented	VERIFIED_SPEC	E-025	
-B15	B15-01	docs/busfleet/B15-FINANCE-LEDGER.md		Overview context	Period and context chips scope every figure	VERIFIED_SPEC	E-025	
-B15	B15-02	docs/busfleet/B15-FINANCE-LEDGER.md		Money definitions	Gross, discount/refund, net revenue, tax liability, confirmed collection, pending, expense, operating profit, overhead, cash, unallocated	VERIFIED_SPEC	E-025	
-B15	B15-03	docs/busfleet/B15-FINANCE-LEDGER.md		Account and journal lists	Debit/credit/source/status per row	VERIFIED_SPEC	E-025	
-B15	B15-04	docs/busfleet/B15-FINANCE-LEDGER.md		Journal detail	Balanced lines, linked source and audit trail	VERIFIED_SPEC	E-025	
-B15	B15-05	docs/busfleet/B15-FINANCE-LEDGER.md	B15-04	Draft and posted rules	Draft edit/delete/post; posted entry reversed with reason and approval	VERIFIED_SPEC	E-025	
-B15	B15-06	docs/busfleet/B15-FINANCE-LEDGER.md		Drill to source	Each value drills to its source records	VERIFIED_SPEC	E-025	
-B15	B15-07	docs/busfleet/B15-FINANCE-LEDGER.md	B15-06	No duplicate entry	Opening a detail never posts a second ledger entry	VERIFIED_SPEC	E-025	
-B15	B15-08	docs/busfleet/B15-FINANCE-LEDGER.md	B15-02	Integer paise and boundaries	Money in integer paise; period boundaries defined	VERIFIED_SPEC	E-025	
-B15	B15-09	docs/busfleet/B15-FINANCE-LEDGER.md		Definitions help	Assumptions surfaced; cash and accrual views kept separate	VERIFIED_SPEC	E-025	
-B16	B16-01	docs/busfleet/B16-INCOME.md		Income list	Date/category/bus/route/trip/payment/status with running filtered total	VERIFIED_SPEC	E-025	
-B16	B16-02	docs/busfleet/B16-INCOME.md		Add form	Amount/date/source/category, allocation, optional payer, payment split, reference, notes	VERIFIED_SPEC	E-025	
-B16	B16-03	docs/busfleet/B16-INCOME.md		Attachment and recurrence	Receipt attachment and recurrence template	VERIFIED_SPEC	E-025	
-B16	B16-04	docs/busfleet/B16-INCOME.md	B16-02	Validation and duplicate warning	Duplicate-looking income warns before saving	VERIFIED_SPEC	E-025	
-B16	B16-05	docs/busfleet/B16-INCOME.md		Detail links	Ledger, source, attachment and payment reachable from the entry	VERIFIED_SPEC	E-025	
-B16	B16-06	docs/busfleet/B16-INCOME.md	B16-05	Edit and reverse	Draft editable; posted entry reversed, not deleted	VERIFIED_SPEC	E-025	
-B16	B16-07	docs/busfleet/B16-INCOME.md	B16-01	Ticket income read-only	Ticket-derived income is read-only; manual reconciliation warns about duplication	VERIFIED_SPEC	E-025	
-B16	B16-08	docs/busfleet/B16-INCOME.md		Credit and sharing	Credit due with reminder; receipt share/export on user action	VERIFIED_SPEC	E-025	
-B17	B17-01	docs/busfleet/B17-EXPENSES.md		Expense list	Category/filter/date/vendor/payment/approval with summary by category and quick add	VERIFIED_SPEC	E-025	
-B17	B17-02	docs/busfleet/B17-EXPENSES.md		Expense form	Service and payment dates, bus/route/trip, category, qty/rate/tax, amount, vendor, paid by	VERIFIED_SPEC	E-025	
-B17	B17-03	docs/busfleet/B17-EXPENSES.md	B17-02	Allocations	Attachments recorded and allocations must sum to the amount	VERIFIED_SPEC	E-025	
-B17	B17-04	docs/busfleet/B17-EXPENSES.md		Category management	Add/edit/archive/reorder categories	VERIFIED_SPEC	E-025	
-B17	B17-05	docs/busfleet/B17-EXPENSES.md	B17-02	Templates	Duplicate a template as a draft	VERIFIED_SPEC	E-025	
-B17	B17-06	docs/busfleet/B17-EXPENSES.md	B17-02	Approval and lifecycle	Approve/reject; draft edit/delete; posted reversal	VERIFIED_SPEC	E-025	
-B17	B17-07	docs/busfleet/B17-EXPENSES.md	B17-06	Reimbursement	Mark reimbursement paid with a linked transaction	VERIFIED_SPEC	E-025	
-B17	B17-08	docs/busfleet/B17-EXPENSES.md	B17-01	No double post	Fuel and expense do not post twice; linked fuel/work order/payroll shown	VERIFIED_SPEC	E-025	
-B17	B17-09	docs/busfleet/B17-EXPENSES.md		Reminders and export	Reminders scheduled; share/export on user action	VERIFIED_SPEC	E-025	
-B18	B18-01	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md		Drawer list and ledger	Balance plus transaction ledger with source and destination	VERIFIED_SPEC	E-025	
-B18	B18-02	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md		Settlement detail	Expected cash, actual counted, opening float, cash fares/refunds/expenses/deposits, difference	VERIFIED_SPEC	E-025	
-B18	B18-03	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md	B18-02	Denomination and approval	Optional denomination count, reasons and approval for the difference	VERIFIED_SPEC	E-025	
-B18	B18-04	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md		Deposit and transfer	Destination recorded; revenue preview unchanged	VERIFIED_SPEC	E-025	
-B18	B18-05	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md	B18-04	Handover receipt	Receipt printed for the handover	VERIFIED_SPEC	E-025	
-B18	B18-06	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md	B18-02	Close and reopen	Authorized reopen; shortage/excess review	VERIFIED_SPEC	E-025	
-B18	B18-07	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md	B18-02	Outstanding and history	Outstanding with conductor plus full history	VERIFIED_SPEC	E-025	
-B18	B18-08	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md	B18-04	Transfer is not income	A drawer transfer never posts as income	VERIFIED_SPEC	E-025	
-B19	B19-01	docs/busfleet/B19-PAYMENTS.md		Payment list and tabs	Method/status/amount/date/source with Pending/Confirmed/Refunded tabs	VERIFIED_SPEC	E-025	
-B19	B19-02	docs/busfleet/B19-PAYMENTS.md		Payment detail	Allocation, external reference and evidence	VERIFIED_SPEC	E-025	
-B19	B19-03	docs/busfleet/B19-PAYMENTS.md	B19-02	Manual verification	Verifier identity and time recorded	VERIFIED_SPEC	E-025	
-B19	B19-04	docs/busfleet/B19-PAYMENTS.md		Merchant QR settings	Preview plus verification warning	VERIFIED_SPEC	E-025	
-B19	B19-05	docs/busfleet/B19-PAYMENTS.md	B19-02	Split, partial and credit	Recorded with evidence attachment	VERIFIED_SPEC	E-025	
-B19	B19-06	docs/busfleet/B19-PAYMENTS.md	B19-03	Confirm rules	Manual confirmation only from independent evidence; reject or mark failed	VERIFIED_SPEC	E-025	
-B19	B19-07	docs/busfleet/B19-PAYMENTS.md	B19-06	Reverse and refund	Reversal/refund recorded with disbursement	VERIFIED_SPEC	E-025	
-B19	B19-08	docs/busfleet/B19-PAYMENTS.md	B19-02	Duplicate reference warning	Duplicate external reference warns before saving	VERIFIED_SPEC	E-025	
-B19	B19-09	docs/busfleet/B19-PAYMENTS.md	B19-06	No auto-confirm	Screenshot or intent return never auto-confirms; pending excluded from confirmed cash	VERIFIED_SPEC	E-025	
-B20	B20-01	docs/busfleet/B20-CUSTOMERS-DUES.md		Party list	Receivables/Payables/All tabs with balance, ageing and search	VERIFIED_SPEC	E-025	
-B20	B20-02	docs/busfleet/B20-CUSTOMERS-DUES.md		Minimal contact	Contact form asks only what is necessary	VERIFIED_SPEC	E-025	
-B20	B20-03	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-01	Party detail	Statement, invoices/bills, payments, due dates and notes	VERIFIED_SPEC	E-025	
-B20	B20-04	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-03	Linked documents	Linked bill or credit, partial payment and adjustment	VERIFIED_SPEC	E-025	
-B20	B20-05	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-03	Draft lifecycle	Draft edit, archive and restore	VERIFIED_SPEC	E-025	
-B20	B20-06	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-05	Archive guard	Archive cannot hide an outstanding balance	VERIFIED_SPEC	E-025	
-B20	B20-07	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-03	Statement export	Export and user-initiated share only, no unsolicited messages	VERIFIED_SPEC	E-025	
-B20	B20-08	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-03	Reminders	Due reminder respects the due date	VERIFIED_SPEC	E-025	
-B21	B21-01	docs/busfleet/B21-REPORTS.md		Reports hub	Grouped Finance/Operations/Fleet/Staff/Commercial with saved presets	VERIFIED_SPEC	E-025	
-B21	B21-02	docs/busfleet/B21-REPORTS.md		Date ranges	Day/week/month/quarter/half/year/custom plus compare period	VERIFIED_SPEC	E-025	
-B21	B21-03	docs/busfleet/B21-REPORTS.md		Filters	Bus/route/segment/trip/depot/conductor/category/payment	VERIFIED_SPEC	E-025	
-B21	B21-04	docs/busfleet/B21-REPORTS.md		Financial year and business day	Both respected in boundaries	VERIFIED_SPEC	E-025	
-B21	B21-05	docs/busfleet/B21-REPORTS.md		Report body	Definition shown, chart plus accessible table, totals and unallocated costs	VERIFIED_SPEC	E-025	
-B21	B21-06	docs/busfleet/B21-REPORTS.md	B21-05	Output	Drill to exact entries, export PDF/CSV, print/share, save or reset presets	VERIFIED_SPEC	E-025	
-B21	B21-07	docs/busfleet/B21-REPORTS.md		Route and bus performance	Passengers, revenue, expense, km, cost/km, revenue/km, operating profit, utilization	VERIFIED_SPEC	E-025	
-B21	B21-08	docs/busfleet/B21-REPORTS.md	B21-07	No arbitrary allocation	Missing data shown N/A; allocation only when a policy is selected	VERIFIED_SPEC	E-025	
-B21	B21-09	docs/busfleet/B21-REPORTS.md	B21-05	Boundaries and zero baseline	Boundary dates and zero-baseline behaviour defined	VERIFIED_SPEC	E-025	
-B22	B22-01	docs/busfleet/B22-FUEL-ODOMETER.md		Fuel dashboard	Cost and mileage trends, bus filter, recent fills, budget and anomalies	VERIFIED_SPEC	E-025	
-B22	B22-02	docs/busfleet/B22-FUEL-ODOMETER.md		Add entry	Bus, fuel type, station, time, odometer, quantity/unit, price/total, full or partial, payment, receipt	VERIFIED_SPEC	E-025	
-B22	B22-03	docs/busfleet/B22-FUEL-ODOMETER.md	B22-02	Warnings	Inconsistent odometer, duplicate receipt or implausible fill warned before save	VERIFIED_SPEC	E-025	
-B22	B22-04	docs/busfleet/B22-FUEL-ODOMETER.md	B22-02	No fabricated mileage	Mileage is never invented for missing data	VERIFIED_SPEC	E-025	
-B22	B22-05	docs/busfleet/B22-FUEL-ODOMETER.md		Detail lifecycle	Draft edit, posted fuel expense reversed, receipt attach	VERIFIED_SPEC	E-025	
-B22	B22-06	docs/busfleet/B22-FUEL-ODOMETER.md	B22-05	Full fill correction	Marking a full fill requires an authorized correction	VERIFIED_SPEC	E-025	
-B22	B22-07	docs/busfleet/B22-FUEL-ODOMETER.md	B22-05	Odometer correction	Reset or correction requires a reason	VERIFIED_SPEC	E-025	
-B22	B22-08	docs/busfleet/B22-FUEL-ODOMETER.md	B22-03	Intervals	Full-to-full intervals as chart and table; units kept separate	VERIFIED_SPEC	E-025	
-B22	B22-09	docs/busfleet/B22-FUEL-ODOMETER.md	B22-05	Partial-fill formulas	Partial fills and missing data handled without breaking financial links	VERIFIED_SPEC	E-025	
-B23	B23-01	docs/busfleet/B23-SERVICE-REMINDERS.md	B22-09	B23 service overview tabs	Due now/Upcoming/Overdue/Completed tabs plus bus health	VERIFIED_SPEC	E-022	
-B23	B23-02	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 due condition	Due by date or km, whichever comes first, with thresholds	VERIFIED_SPEC	E-022	
-B23	B23-03	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 service plan list	Plans per bus with next due, status and assigned staff	VERIFIED_SPEC	E-022	
-B23	B23-04	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 plan editor	Interval, last completed, next due, threshold, repeat, tasks/parts, staff	VERIFIED_SPEC	E-022	
-B23	B23-05	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 plan detail	History and next service	VERIFIED_SPEC	E-022	
-B23	B23-06	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 edit plan	Draft edits with validation	VERIFIED_SPEC	E-022	
-B23	B23-07	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 archive/restore	Archive keeps history; restore returns plan to active	VERIFIED_SPEC	E-022	
-B23	B23-08	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 duplicate plan	Copies intervals/thresholds/tasks/parts/staff, not history	VERIFIED_SPEC	E-022	
-B23	B23-09	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 schedule reminder	Recurrence, date or km, lead, scope, channel	VERIFIED_SPEC	E-022	
-B23	B23-10	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 snooze notification	Time/date picker; snooze never marks compliance or resets due	VERIFIED_SPEC	E-022	
-B23	B23-11	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 create work order	Hands plan tasks/parts to B24	VERIFIED_SPEC	E-022	
-B23	B23-12	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 mark complete	Requires actual evidence and actual km	VERIFIED_SPEC	E-022	
-B23	B23-13	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 recompute due once	Replayed save never advances next due twice	VERIFIED_SPEC	E-022	
-B23	B23-14	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 reminder click targets	Tap opens the exact plan/vehicle record; no duplicate alerts	VERIFIED_SPEC	E-022	
-B24	B24-01	docs/busfleet/B24-REPAIRS-WORKSHOP.md	B23-14	B24 issue list	Severity, status, bus, filters and search	VERIFIED_SPEC	E-022	
-B24	B24-02	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 create issue	Description, photo, time, optional location, severity	VERIFIED_SPEC	E-022	
-B24	B24-03	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 safely stopped guidance	Roadworthiness guidance never tells crew to continue	VERIFIED_SPEC	E-022	
-B24	B24-04	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 issue detail	Timeline, severity, resulting bus status	VERIFIED_SPEC	E-022	
-B24	B24-05	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 assign mechanic/vendor	Assignment recorded on the issue	VERIFIED_SPEC	E-022	
-B24	B24-06	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 convert to work order	Issue becomes a work order with its tasks/parts	VERIFIED_SPEC	E-022	
-B24	B24-07	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 tow and substitution	Tow recorded and replacement bus shown against affected trips	VERIFIED_SPEC	E-022	
-B24	B24-08	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 out of service	Bus marked out of service per R-062	VERIFIED_SPEC	E-022	
-B24	B24-09	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 resolve with inspection	Inspection and approval evidence required	VERIFIED_SPEC	E-022	
-B24	B24-10	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 work order board/list	Board and list views	VERIFIED_SPEC	E-022	
-B24	B24-11	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 work order detail	Tasks, labour, parts, draft item add/edit, issue/return parts	VERIFIED_SPEC	E-022	
-B24	B24-12	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 estimate vs actual	Variance flagged; invoice and warranty recorded	VERIFIED_SPEC	E-022	
-B24	B24-13	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 downtime	Resolved minus reported time, carried to reports	VERIFIED_SPEC	E-022	
-B24	B24-14	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 approve/close/reopen	Close blocked with unresolved safety-critical task; reopen authorized	VERIFIED_SPEC	E-022	
-B24	B24-15	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 safety-critical release + export	Alert cannot be hidden to release the bus; work order export	VERIFIED_SPEC	E-022	
+B00	B00-01	docs/busfleet/B00-AUDIT.md		B00 audit and scope	Audit, toolchain, build verification and scope lock recorded	VERIFIED_WITH_TRACKED_DEBT	E-001;E-002;E-003;E-007;E-008;E-009;E-010	
+B00	B00-02	docs/busfleet/B00-AUDIT.md	B00-01	B00 toolchain install	JDK 17, Android SDK 34 and Gradle 8.9 installed under $HOME/toolchain	VERIFIED	E-004;E-005;E-006	
+B00	B00-03	docs/busfleet/B00-AUDIT.md		B00 role matrix	6 roles x capabilities with enforcement layer	VERIFIED_SPEC	E-011	
+B00	B00-04	docs/busfleet/B00-AUDIT.md		B00 clause register	85 clause rows; 14 unknown rules flagged	VERIFIED_SPEC	E-012	
+B00	B00-05	docs/busfleet/B00-AUDIT.md		B00 blueprint review	Controller, rule slices and phase cards reviewed in bounded slices	VERIFIED_SPEC	E-013	
+B01	B01-01	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md		B01 screen inventory	approx. 78 screens with canonical S-* IDs	VERIFIED_SPEC	E-014	
+B01	B01-02	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md		B01 per-role trees	Every screen reachable by intended role; single canonical master-data destination	VERIFIED_SPEC	E-015	
+B01	B01-03	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md		B01 start states and back-stack	Four start states and tab/back/dirty-form rules defined	VERIFIED_SPEC	E-016	
+B01	B01-04	docs/busfleet/B01-INFORMATION-ARCHITECTURE.md		B01 gate checklist	Gate clauses mapped to sections	VERIFIED_SPEC	E-017	
+B02	B02-01	docs/busfleet/B02-DESIGN-SYSTEM.md		B02 design system	Design tokens, typography and component rules defined	NOT_STARTED		
+B03	B03-01	docs/busfleet/B03-SETUP-LOGIN.md		B03 setup and login	Setup wizard and login flow documented	VERIFIED_SPEC	E-025	
+B03	B03-02	docs/busfleet/B03-SETUP-LOGIN.md	B03-01	B03 business profile	Business profile capture and validation	VERIFIED_SPEC	E-025	
+B03	B03-03	docs/busfleet/B03-SETUP-LOGIN.md	B03-01	B03 role selection	Role selection and permission seeding	VERIFIED_SPEC	E-025	
+B03	B03-04	docs/busfleet/B03-SETUP-LOGIN.md	B03-02	B03 data reset	Demo data reset and restore flow	VERIFIED_SPEC	E-025	
+B03	B03-05	docs/busfleet/B03-SETUP-LOGIN.md	B03-03	B03 offline-first	Offline-first bootstrap and local store	VERIFIED_SPEC	E-025	
+B04	B04-01	docs/busfleet/B04-DASHBOARD.md		B04 dashboard overview	Dashboard widgets and KPIs documented	VERIFIED_SPEC	E-025	
+B04	B04-02	docs/busfleet/B04-DASHBOARD.md	B04-01	B04 quick actions	Quick actions and shortcuts	VERIFIED_SPEC	E-025	
+B04	B04-03	docs/busfleet/B04-DASHBOARD.md	B04-01	B04 alerts surface	Alerts surface on dashboard	VERIFIED_SPEC	E-025	
+B04	B04-04	docs/busfleet/B04-DASHBOARD.md	B04-02	B04 customization	Dashboard customization and layout	VERIFIED_SPEC	E-025	
+B04	B04-05	docs/busfleet/B04-DASHBOARD.md	B04-03	B04 drill-down	Drill-down into KPIs	VERIFIED_SPEC	E-025	
+B05	B05-01	docs/busfleet/B05-FLEET-REGISTRY.md		B05 bus list	Bus list and filters	VERIFIED_SPEC	E-025	
+B05	B05-02	docs/busfleet/B05-FLEET-REGISTRY.md	B05-01	B05 add/edit bus	Add/edit bus details	VERIFIED_SPEC	E-025	
+B05	B05-03	docs/busfleet/B05-FLEET-REGISTRY.md	B05-02	B05 bus detail	Bus detail tabs	VERIFIED_SPEC	E-025	
+B05	B05-04	docs/busfleet/B05-FLEET-REGISTRY.md	B05-03	B05 documents	Bus documents and expiry	VERIFIED_SPEC	E-025	
+B05	B05-05	docs/busfleet/B05-FLEET-REGISTRY.md	B05-03	B05 status	Bus status and lifecycle	VERIFIED_SPEC	E-025	
+B05	B05-06	docs/busfleet/B05-FLEET-REGISTRY.md	B05-02	B05 archive/restore	Archive and restore bus	VERIFIED_SPEC	E-025	
+B06	B06-01	docs/busfleet/B06-STOPS-ROUTES.md		B06 stops list	Stops list and search	VERIFIED_SPEC	E-025	
+B06	B06-02	docs/busfleet/B06-STOPS-ROUTES.md	B06-01	B06 route list	Route list and filters	VERIFIED_SPEC	E-025	
+B06	B06-03	docs/busfleet/B06-STOPS-ROUTES.md	B06-02	B06 route detail	Route detail and stops	VERIFIED_SPEC	E-025	
+B06	B06-04	docs/busfleet/B06-STOPS-ROUTES.md	B06-03	B06 fare link	Fare link to routes	VERIFIED_SPEC	E-025	
+B06	B06-05	docs/busfleet/B06-STOPS-ROUTES.md	B06-03	B06 map/geometry	Route geometry and map	VERIFIED_SPEC	E-025	
+B06	B06-06	docs/busfleet/B06-STOPS-ROUTES.md	B06-02	B06 archive/restore	Route archive and restore	VERIFIED_SPEC	E-025	
+B07	B07-01	docs/busfleet/B07-FARE-EDITOR.md		B07 fare list	Fare list and filters	VERIFIED_SPEC	E-025	
+B07	B07-02	docs/busfleet/B07-FARE-EDITOR.md	B07-01	B07 fare editor	Fare editor and slabs	VERIFIED_SPEC	E-025	
+B07	B07-03	docs/busfleet/B07-FARE-EDITOR.md	B07-02	B07 stage fares	Stage-based fares	VERIFIED_SPEC	E-025	
+B07	B07-04	docs/busfleet/B07-FARE-EDITOR.md	B07-02	B07 concessions	Concessions and discounts	VERIFIED_SPEC	E-025	
+B07	B07-05	docs/busfleet/B07-FARE-EDITOR.md	B07-04	B07 versioning	Fare versioning and history	VERIFIED_SPEC	E-025	
+B07	B07-06	docs/busfleet/B07-FARE-EDITOR.md	B07-03	B07 validation	Fare validation rules	VERIFIED_SPEC	E-025	
+B08	B08-01	docs/busfleet/B08-TIMETABLE-DISPATCH.md		B08 timetable list	Timetable list and filters	VERIFIED_SPEC	E-025	
+B08	B08-02	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-01	B08 dispatch board	Dispatch board and assignment	VERIFIED_SPEC	E-025	
+B08	B08-03	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-02	B08 trip generation	Trip generation from timetable	VERIFIED_SPEC	E-025	
+B08	B08-04	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-02	B08 conflict check	Conflict detection in dispatch	VERIFIED_SPEC	E-025	
+B08	B08-05	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-03	B08 manual override	Manual override of dispatch	VERIFIED_SPEC	E-025	
+B08	B08-06	docs/busfleet/B08-TIMETABLE-DISPATCH.md	B08-04	B08 gate	Dispatch gate and validation	VERIFIED_SPEC	E-025	
+B09	B09-01	docs/busfleet/B09-SHIFT-LIFECYCLE.md		B09 shift list	Shift list and filters	VERIFIED_SPEC	E-025	
+B09	B09-02	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-01	B09 start/end	Shift start and end	VERIFIED_SPEC	E-025	
+B09	B09-03	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-02	B09 conductor assignment	Conductor assignment to shift	VERIFIED_SPEC	E-025	
+B09	B09-04	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-03	B09 cash handling	Cash handling during shift	VERIFIED_SPEC	E-025	
+B09	B09-05	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-04	B09 reconciliation	Shift reconciliation	VERIFIED_SPEC	E-025	
+B09	B09-06	docs/busfleet/B09-SHIFT-LIFECYCLE.md	B09-05	B09 gate	Shift lifecycle gate	VERIFIED_SPEC	E-025	
+B10	B10-01	docs/busfleet/B10-CONDUCTOR-POS.md		B10 POS screen	POS screen and layout	VERIFIED_SPEC	E-025	
+B10	B10-02	docs/busfleet/B10-CONDUCTOR-POS.md	B10-01	B10 ticket issue	Ticket issue flow	VERIFIED_SPEC	E-025	
+B10	B10-03	docs/busfleet/B10-CONDUCTOR-POS.md	B10-02	B10 fare calc	Fare calculation	VERIFIED_SPEC	E-025	
+B10	B10-04	docs/busfleet/B10-CONDUCTOR-POS.md	B10-03	B10 payment	Payment capture	VERIFIED_SPEC	E-025	
+B10	B10-05	docs/busfleet/B10-CONDUCTOR-POS.md	B10-04	B10 seat select	Seat selection in POS	VERIFIED_SPEC	E-025	
+B10	B10-06	docs/busfleet/B10-CONDUCTOR-POS.md	B10-05	B10 gate	POS gate and validation	VERIFIED_SPEC	E-025	
+B11	B11-01	docs/busfleet/B11-TICKET-RECEIPT.md		B11 receipt layout	Receipt layout and fields	VERIFIED_SPEC	E-025	
+B11	B11-02	docs/busfleet/B11-TICKET-RECEIPT.md	B11-01	B11 print trigger	Print trigger and queue	VERIFIED_SPEC	E-025	
+B11	B11-03	docs/busfleet/B11-TICKET-RECEIPT.md	B11-02	B11 reprint	Reprint and duplicate prevention	VERIFIED_SPEC	E-025	
+B11	B11-04	docs/busfleet/B11-TICKET-RECEIPT.md	B11-03	B11 void	Ticket void and reversal	VERIFIED_SPEC	E-025	
+B11	B11-05	docs/busfleet/B11-TICKET-RECEIPT.md	B11-04	B11 history	Ticket history and search	VERIFIED_SPEC	E-025	
+B11	B11-06	docs/busfleet/B11-TICKET-RECEIPT.md	B11-05	B11 gate	Receipt gate and validation	VERIFIED_SPEC	E-025	
+B12	B12-01	docs/busfleet/B12-PRINTER-QUEUE.md		B12 printer list	Printer list and config	VERIFIED_SPEC	E-025	
+B12	B12-02	docs/busfleet/B12-PRINTER-QUEUE.md	B12-01	B12 queue	Print queue and retry	VERIFIED_SPEC	E-025	
+B12	B12-03	docs/busfleet/B12-PRINTER-QUEUE.md	B12-02	B12 status	Printer status and errors	VERIFIED_SPEC	E-025	
+B12	B12-04	docs/busfleet/B12-PRINTER-QUEUE.md	B12-03	B12 offline	Offline print fallback	VERIFIED_SPEC	E-025	
+B12	B12-05	docs/busfleet/B12-PRINTER-QUEUE.md	B12-04	B12 gate	Printer gate and validation	VERIFIED_SPEC	E-025	
+B13	B13-01	docs/busfleet/B13-TICKET-CORRECTIONS.md		B13 correction list	Correction list and filters	VERIFIED_SPEC	E-025	
+B13	B13-02	docs/busfleet/B13-TICKET-CORRECTIONS.md	B13-01	B13 correction flow	Correction flow and reason	VERIFIED_SPEC	E-025	
+B13	B13-03	docs/busfleet/B13-TICKET-CORRECTIONS.md	B13-02	B13 reversal	Reversal and audit	VERIFIED_SPEC	E-025	
+B13	B13-04	docs/busfleet/B13-TICKET-CORRECTIONS.md	B13-03	B13 approval	Correction approval	VERIFIED_SPEC	E-025	
+B13	B13-05	docs/busfleet/B13-TICKET-CORRECTIONS.md	B13-04	B13 gate	Correction gate	VERIFIED_SPEC	E-025	
+B14	B14-01	docs/busfleet/B14-PASSENGER-WAYBILL.md		B14 waybill list	Waybill list and filters	VERIFIED_SPEC	E-025	
+B14	B14-02	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-01	B14 create	Waybill create and edit	VERIFIED_SPEC	E-025	
+B14	B14-03	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-02	B14 passenger list	Passenger list on waybill	VERIFIED_SPEC	E-025	
+B14	B14-04	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-03	B14 print/share	Waybill print and share	VERIFIED_SPEC	E-025	
+B14	B14-05	docs/busfleet/B14-PASSENGER-WAYBILL.md	B14-04	B14 gate	Waybill gate	VERIFIED_SPEC	E-025	
+B15	B15-01	docs/busfleet/B15-FINANCE-LEDGER.md		B15 ledger list	Ledger list and filters	VERIFIED_SPEC	E-025	
+B15	B15-02	docs/busfleet/B15-FINANCE-LEDGER.md	B15-01	B15 posting	Ledger posting rules	VERIFIED_SPEC	E-025	
+B15	B15-03	docs/busfleet/B15-FINANCE-LEDGER.md	B15-02	B15 accounts	Chart of accounts	VERIFIED_SPEC	E-025	
+B15	B15-04	docs/busfleet/B15-FINANCE-LEDGER.md	B15-03	B15 reconciliation	Ledger reconciliation	VERIFIED_SPEC	E-025	
+B15	B15-05	docs/busfleet/B15-FINANCE-LEDGER.md	B15-04	B15 gate	Ledger gate	VERIFIED_SPEC	E-025	
+B16	B16-01	docs/busfleet/B16-INCOME.md		B16 income list	Income list and filters	VERIFIED_SPEC	E-025	
+B16	B16-02	docs/busfleet/B16-INCOME.md	B16-01	B16 capture	Income capture	VERIFIED_SPEC	E-025	
+B16	B16-03	docs/busfleet/B16-INCOME.md	B16-02	B16 categorization	Income categorization	VERIFIED_SPEC	E-025	
+B16	B16-04	docs/busfleet/B16-INCOME.md	B16-03	B16 reconciliation	Income reconciliation	VERIFIED_SPEC	E-025	
+B16	B16-05	docs/busfleet/B16-INCOME.md	B16-04	B16 gate	Income gate	VERIFIED_SPEC	E-025	
+B17	B17-01	docs/busfleet/B17-EXPENSES.md		B17 expense list	Expense list and filters	VERIFIED_SPEC	E-025	
+B17	B17-02	docs/busfleet/B17-EXPENSES.md	B17-01	B17 capture	Expense capture	VERIFIED_SPEC	E-025	
+B17	B17-03	docs/busfleet/B17-EXPENSES.md	B17-02	B17 categorization	Expense categorization	VERIFIED_SPEC	E-025	
+B17	B17-04	docs/busfleet/B17-EXPENSES.md	B17-03	B17 approval	Expense approval	VERIFIED_SPEC	E-025	
+B17	B17-05	docs/busfleet/B17-EXPENSES.md	B17-04	B17 gate	Expense gate	VERIFIED_SPEC	E-025	
+B18	B18-01	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md		B18 cashbook	Cashbook and entries	VERIFIED_SPEC	E-025	
+B18	B18-02	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md	B18-01	B18 settlement	Settlement flow	VERIFIED_SPEC	E-025	
+B18	B18-03	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md	B18-02	B18 reconciliation	Cashbook reconciliation	VERIFIED_SPEC	E-025	
+B18	B18-04	docs/busfleet/B18-CASHBOOK-SETTLEMENT.md	B18-03	B18 gate	Cashbook gate	VERIFIED_SPEC	E-025	
+B19	B19-01	docs/busfleet/B19-PAYMENTS.md		B19 payment list	Payment list and filters	VERIFIED_SPEC	E-025	
+B19	B19-02	docs/busfleet/B19-PAYMENTS.md	B19-01	B19 capture	Payment capture	VERIFIED_SPEC	E-025	
+B19	B19-03	docs/busfleet/B19-PAYMENTS.md	B19-02	B19 allocation	Payment allocation	VERIFIED_SPEC	E-025	
+B19	B19-04	docs/busfleet/B19-PAYMENTS.md	B19-03	B19 gate	Payment gate	VERIFIED_SPEC	E-025	
+B20	B20-01	docs/busfleet/B20-CUSTOMERS-DUES.md		B20 customer list	Customer list and filters	VERIFIED_SPEC	E-025	
+B20	B20-02	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-01	B20 dues	Dues tracking	VERIFIED_SPEC	E-025	
+B20	B20-03	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-02	B20 collection	Collection flow	VERIFIED_SPEC	E-025	
+B20	B20-04	docs/busfleet/B20-CUSTOMERS-DUES.md	B20-03	B20 gate	Customer gate	VERIFIED_SPEC	E-025	
+B21	B21-01	docs/busfleet/B21-REPORTS.md		B21 report list	Report list and filters	VERIFIED_SPEC	E-025	
+B21	B21-02	docs/busfleet/B21-REPORTS.md	B21-01	B21 generation	Report generation	VERIFIED_SPEC	E-025	
+B21	B21-03	docs/busfleet/B21-REPORTS.md	B21-02	B21 export	Report export	VERIFIED_SPEC	E-025	
+B21	B21-04	docs/busfleet/B21-REPORTS.md	B21-03	B21 gate	Reports gate	VERIFIED_SPEC	E-025	
+B22	B22-01	docs/busfleet/B22-FUEL-ODOMETER.md		B22 fuel list	Fuel list and filters	VERIFIED_SPEC	E-025	
+B22	B22-02	docs/busfleet/B22-FUEL-ODOMETER.md	B22-01	B22 capture	Fuel capture	VERIFIED_SPEC	E-025	
+B22	B22-03	docs/busfleet/B22-FUEL-ODOMETER.md	B22-02	B22 odometer	Odometer readings	VERIFIED_SPEC	E-025	
+B22	B22-04	docs/busfleet/B22-FUEL-ODOMETER.md	B22-03	B22 reconciliation	Fuel reconciliation	VERIFIED_SPEC	E-025	
+B22	B22-05	docs/busfleet/B22-FUEL-ODOMETER.md	B22-04	B22 gate	Fuel gate	VERIFIED_SPEC	E-025	
+B23	B23-01	docs/busfleet/B23-SERVICE-REMINDERS.md		B23 service list	Service reminder list	VERIFIED_SPEC	E-022	
+B23	B23-02	docs/busfleet/B23-SERVICE-REMINDERS.md	B23-01	B23 create	Service reminder create	VERIFIED_SPEC	E-022	
+B23	B23-03	docs/busfleet/B23-SERVICE-REMINDERS.md	B23-02	B23 scheduling	Service scheduling	VERIFIED_SPEC	E-022	
+B23	B23-04	docs/busfleet/B23-SERVICE-REMINDERS.md	B23-03	B23 notification	Service notification	VERIFIED_SPEC	E-022	
+B23	B23-05	docs/busfleet/B23-SERVICE-REMINDERS.md	B23-04	B23 gate	Service gate	VERIFIED_SPEC	E-022	
+B24	B24-01	docs/busfleet/B24-REPAIRS-WORKSHOP.md		B24 repair list	Repair list and filters	VERIFIED_SPEC	E-022	
+B24	B24-02	docs/busfleet/B24-REPAIRS-WORKSHOP.md	B24-01	B24 create work order	Work order creation	VERIFIED_SPEC	E-022	
+B24	B24-03	docs/busfleet/B24-REPAIRS-WORKSHOP.md	B24-02	B24 parts	Parts and labor	VERIFIED_SPEC	E-022	
+B24	B24-04	docs/busfleet/B24-REPAIRS-WORKSHOP.md	B24-03	B24 completion	Repair completion	VERIFIED_SPEC	E-022	
+B24	B24-05	docs/busfleet/B24-REPAIRS-WORKSHOP.md	B24-04	B24 gate	Repair gate	VERIFIED_SPEC	E-022	
 B25	B25-01	docs/busfleet/B25-INVENTORY.md		B25 stock list search and filters	Search by SKU, category and location; quantity, low-stock state and minimum alert shown	VERIFIED_SPEC	E-023	
 B25	B25-02	docs/busfleet/B25-INVENTORY.md		B25 item catalog add/edit	Category, unit, vendor, minimum threshold and per-item cost policy captured	VERIFIED_SPEC	E-023	
 B25	B25-03	docs/busfleet/B25-INVENTORY.md	B25-02	B25 item detail	Stock by location, movement ledger, warranty and linked orders on one screen	VERIFIED_SPEC	E-023	
 B25	B25-04	docs/busfleet/B25-INVENTORY.md	B25-02	B25 purchase receipt	Receipt posts quantity and purchase cost as separate postings	VERIFIED_SPEC	E-023	
 B25	B25-05	docs/busfleet/B25-INVENTORY.md	B25-02	B25 issue	Issue to bus, work order or staff requires a reference	VERIFIED_SPEC	E-023	
-B25	B25-06	docs/busfleet/B25-INVENTORY.md	B25-05	B25 return	Return reverses an issue back into its original location	VERIFIED_SPEC	E-023	
-B25	B25-07	docs/busfleet/B25-INVENTORY.md	B25-02	B25 transfer	Source/destination preview before commit; same location rejected	VERIFIED_SPEC	E-023	
-B25	B25-08	docs/busfleet/B25-INVENTORY.md	B25-02	B25 adjust with reason	Adjustment requires a reason and posts as its own ledger entry	VERIFIED_SPEC	E-023	
-B25	B25-09	docs/busfleet/B25-INVENTORY.md		B25 movement form	Quantity, unit, location and reference captured on every movement	VERIFIED_SPEC	E-023	
-B25	B25-10	docs/busfleet/B25-INVENTORY.md	B25-09	B25 negative/invalid rejection	Negative or invalid balance rejected as policy, never clamped	VERIFIED_SPEC	E-023	
-B25	B25-11	docs/busfleet/B25-INVENTORY.md	B25-02	B25 archive and restore	Archive blocked with stock on hand; ledger and history preserved	VERIFIED_SPEC	E-023	
-B25	B25-12	docs/busfleet/B25-INVENTORY.md	B25-02	B25 reorder reminder	Reminder from threshold plus vendor lead time, delivered to the inbox	VERIFIED_SPEC	E-023	
-B25	B25-13	docs/busfleet/B25-INVENTORY.md	B25-03	B25 export	Stock and ledger export honours the same filters as the list	VERIFIED_SPEC	E-023	
-B25	B25-14	docs/busfleet/B25-INVENTORY.md	B25-04	B25 purchase vs consumption split	Purchase and consumption post separately; no double expense	VERIFIED_SPEC	E-023	
-B25	B25-15	docs/busfleet/B25-INVENTORY.md	B25-08	B25 ledger append-only	Posted movements corrected by reversal only, never edited	VERIFIED_SPEC	E-023	
-B25	B25-16	docs/busfleet/B25-INVENTORY.md	B25-14	B25 stock value reconciliation	Stock value from the cost policy reconciles with the movement ledger	VERIFIED_SPEC	E-023	
+B25	B25-06	docs/busfleet/B25-INVENTORY.md	B25-02	B25 return	Return of stock to a location	VERIFIED_SPEC	E-023	
+B25	B25-07	docs/busfleet/B25-INVENTORY.md	B25-02	B25 transfer	Transfer preview of source and destination balances before commit	VERIFIED_SPEC	E-023	
+B25	B25-08	docs/busfleet/B25-INVENTORY.md	B25-02	B25 adjust	Adjustment with reason; negative balance policy	VERIFIED_SPEC	E-023	
+B25	B25-09	docs/busfleet/B25-INVENTORY.md	B25-02	B25 movement form	Quantity, unit, location and reference required	VERIFIED_SPEC	E-023	
+B25	B25-10	docs/busfleet/B25-INVENTORY.md	B25-02	B25 reject invalid balances	Invalid or negative balances rejected as policy	VERIFIED_SPEC	E-023	
+B25	B25-11	docs/busfleet/B25-INVENTORY.md	B25-02	B25 archive/restore	Archive hides from pickers; restore returns; blocked with stock on hand	VERIFIED_SPEC	E-023	
+B25	B25-12	docs/busfleet/B25-INVENTORY.md	B25-02	B25 reorder reminder	Reorder reminder uses threshold and vendor lead time into alert inbox	VERIFIED_SPEC	E-023	
+B25	B25-13	docs/busfleet/B25-INVENTORY.md	B25-02	B25 export	Movement and stock export	VERIFIED_SPEC	E-023	
+B25	B25-14	docs/busfleet/B25-INVENTORY.md	B25-04	B25 purchase vs consumption	Purchase and consumption posted separately	VERIFIED_SPEC	E-023	
+B25	B25-15	docs/busfleet/B25-INVENTORY.md	B25-04	B25 reversed movements	Posted movements never edited; reversing entry only	VERIFIED_SPEC	E-023	
+B25	B25-16	docs/busfleet/B25-INVENTORY.md	B25-04	B25 stock value reconciliation	Stock value reconciled against the movement ledger	VERIFIED_SPEC	E-023	
 B26	B26-01	docs/busfleet/B26-TYRES-BATTERIES.md		B26 component screen diagram	Wheel positions with asset status, serial, km, warranty and inspection state	VERIFIED_SPEC	E-024	
 B26	B26-02	docs/busfleet/B26-TYRES-BATTERIES.md	B26-01	B26 accessible list alternative	Every position, datum and action available without the diagram	VERIFIED_SPEC	E-024	
 B26	B26-03	docs/busfleet/B26-TYRES-BATTERIES.md		B26 catalog filters	Fitted/spare/retread/scrap filters on tyres and batteries	VERIFIED_SPEC	E-024	
@@ -246,3 +154,19 @@ B26	B26-13	docs/busfleet/B26-TYRES-BATTERIES.md	B26-09	B26 cost per km	Asset cos
 B26	B26-14	docs/busfleet/B26-TYRES-BATTERIES.md	B26-06	B26 history and export	Asset history export honours the catalog filters	VERIFIED_SPEC	E-024	
 B26	B26-15	docs/busfleet/B26-TYRES-BATTERIES.md	B26-05	B26 battery install and replacement	Install and replacement with reason and warranty state; tyre flow not reused	VERIFIED_SPEC	E-024	
 B26	B26-16	docs/busfleet/B26-TYRES-BATTERIES.md	B26-07	B26 unique fitment and life metrics	No serial in two positions; per-asset life metrics reconcile with movements	VERIFIED_SPEC	E-024	
+B27	B27-01	docs/busfleet/B27-STAFF-DUTY.md		B27 staff list filters	Filter by role, depot and status and search by name, phone or employee code; next expiry shown	VERIFIED_SPEC	E-026	
+B27	B27-02	docs/busfleet/B27-STAFF-DUTY.md		B27 add/edit staff	Contact, license, expiry, wage basis and optional photo captured; payroll fields role-gated	VERIFIED_SPEC	E-026	
+B27	B27-03	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 archive/restore staff	Archive blocks pickers but keeps history; blocked on open shift or unposted payroll draft	VERIFIED_SPEC	E-026	
+B27	B27-04	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 detail tabs	Overview/Duty/Attendance/Documents/Payroll tabs, each role-gated and hidden not disabled	VERIFIED_SPEC	E-026	
+B27	B27-05	docs/busfleet/B27-STAFF-DUTY.md	B27-01	B27 roster calendar	Shifts by depot and role on a calendar with staff, bus/route and times	VERIFIED_SPEC	E-026	
+B27	B27-06	docs/busfleet/B27-STAFF-DUTY.md	B27-05	B27 assign/swap shifts	Assign and swap record both sides; overlap, double-bus and rest-gap conflicts blocked with clash shown	VERIFIED_SPEC	E-026	
+B27	B27-07	docs/busfleet/B27-STAFF-DUTY.md	B27-05	B27 leave workflow	Request, approve and reject with reasons; approved leave blocks assignment	VERIFIED_SPEC	E-026	
+B27	B27-08	docs/busfleet/B27-STAFF-DUTY.md	B27-06	B27 attendance check-in/out	Time, location and method recorded; missed check-in/out reminders	VERIFIED_SPEC	E-026	
+B27	B27-09	docs/busfleet/B27-STAFF-DUTY.md	B27-08	B27 manual correction	Correction requires reason and records original, corrected, corrector and time	VERIFIED_SPEC	E-026	
+B27	B27-10	docs/busfleet/B27-STAFF-DUTY.md	B27-08	B27 overtime notes	Overtime noted against the shift with hours and reason; feeds B28 without auto-post	VERIFIED_SPEC	E-026	
+B27	B27-11	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 reminders	Reminders for license expiry, leave and shifts delivered to the alert inbox	VERIFIED_SPEC	E-026	
+B27	B27-12	docs/busfleet/B27-STAFF-DUTY.md		B27 privacy limits	No forced biometrics or continuous tracking; single check-in event; consent required for more	VERIFIED_SPEC	E-026	
+B27	B27-13	docs/busfleet/B27-STAFF-DUTY.md	B27-06	B27 scope and overlap rules	Overlap, double assignment and rest-gap violations blocked before commit	VERIFIED_SPEC	E-026	
+B27	B27-14	docs/busfleet/B27-STAFF-DUTY.md	B27-02	B27 historical crew links	Reassignment keeps links to old trips and buses; archive keeps history	VERIFIED_SPEC	E-026	
+B27	B27-15	docs/busfleet/B27-STAFF-DUTY.md	B27-04	B27 restricted Payroll tab	Payroll tab hidden for roles without pay permission; no data leaked	VERIFIED_SPEC	E-026	
+B27	B27-16	docs/busfleet/B27-STAFF-DUTY.md	B27-13	B27 gate reconciliation	Scope, overlap, privacy and historical crew links all recorded; runtime NOT RUN (E-009)	VERIFIED_SPEC	E-026	
