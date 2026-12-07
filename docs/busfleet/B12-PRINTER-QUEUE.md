@@ -1,7 +1,8 @@
 # B12 — Printer settings and job queue (D14)
 
-`S-C-05` printer profiles · print queue canonical ID `S-PRINT-01` remains proposed in
-`docs/blueprint/SCREEN_GAPS.md` and needs its A–H contract before activation.
+`S-C-05` printer profiles · `S-PRINT-01` has an A–H draft in
+`docs/blueprint/screens/`; its distinct route remains proposed, not catalogued or
+activated. Register its navigation, actions, fields and role scope before activation.
 
 ## Printer profiles
 

@@ -8,4 +8,8 @@ The existing app still displays the temporary toolchain probe. A prior README re
 
 The semantic review queue has 212 unreviewed source lines, six incomplete spot checks and ten reviewed with open issues; none has full signoff. Fourteen POS/settlement candidates now have draft screen/action/state/test links, leaving 4,938 without exact links. The independent financial fixture supplies eight balanced expected journal entries and checks cash ₹350, pending UPI ₹300 and operating profit ₹800. It is not a Room or Android test.
 
+The proposed `S-PRINT-01` queue now has an A–H screen draft with truthful physical-output
+status and safe retry/COPY boundaries. It remains outside the 53 canonical routes and
+has no action/field registry rows or runtime verification; B12 remains open.
+
 Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.

@@ -12,7 +12,7 @@ their parent screen contract rather than automatically becoming separate screens
 |---|---|---|
 | B03 | Session lock/login; user and role administration | `S-C-06` conductor unlock; `S-AUTH-01`, `S-USER-01` proposed; `S-ONB-01` already inventoried |
 | B08–09 | Schedule editor; trip close/dispatch detail | `S-TRIP-01/02/04`; `S-TRIP-10/11` proposed if separate |
-| B11–12 | Digital ticket/QR preview; durable print queue/detail | `S-TRIP-06`, `S-C-05`; `S-TKT-01`, `S-PRINT-01` proposed |
+| B11–12 | Digital ticket/QR preview; durable print queue/detail | `S-TRIP-06`, `S-C-05`; `S-TKT-01` proposed; `S-PRINT-01` has A–H draft but route and registries remain proposed |
 | B15 | Account list, journal list/detail and draft editor | `S-FIN-01`; `S-FIN-12/13/14` proposed |
 | B16–17 | Income and expense form/detail | `S-FIN-02/03`; `S-FIN-15/16` proposed |
 | B19–21 | Payment detail; party statement; report detail/chart/table | `S-FIN-08/06/07/11`; `S-FIN-17`, `S-PARTY-01`, `S-REPORT-01` proposed |
