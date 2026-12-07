@@ -12,7 +12,9 @@ checks and one reviewed with open role/action/test issues; no full signoff (E-05
 
 This session corrected three question pointers, the B18 drawer-transfer formula and further
 bank/negative-drawer/refund/print gaps found in independent review (E-041, E-046). No
-production app code changed. Only 10 of 23 blueprint paths exist, contents unfinished.
+production app code changed. Only 13 of 23 blueprint paths exist, contents unfinished.
+One POS draft has 23 action and 16 field rows; seven candidate rows have draft exact links
+(E-056). Other screens remain uncontracted.
 53 canonical B01 IDs are inventoried; the earlier ≈78 estimate is unsupported (E-049).
 
 Blockers: complete semantic/source coverage, role/screen/action/state/data/test links and

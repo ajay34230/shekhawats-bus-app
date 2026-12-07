@@ -8,5 +8,6 @@
 - Business policies Q-01–Q-14 are unknown and remain in `../requirements/OPEN_QUESTIONS.md`; no rate, tax, printer model or statutory deduction may be guessed.
 - Future cloud deployment phases D49–D52 remain locked.
 - Provisional B02 theme tokens follow the original navy/teal visual rule. The earlier blue B02 example is a design discrepancy, not a verified Compose token or an approved final theme.
+- Provisional POS interpretation: ticket issue atomically records a print intent for every sale. Issue only uses `NOT_REQUESTED` with no printer dispatch; Issue & print queues a real job. This reconciles D11's save-without-printing option with D12's atomic print-job/source link and still requires implementation tests.
 
 The above are existing master decisions and open questions, not claims of working application behavior.

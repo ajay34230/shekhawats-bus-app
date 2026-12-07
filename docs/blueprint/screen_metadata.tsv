@@ -1,0 +1,2 @@
+screen_id	title	roles	parent	entry	type	original_phase	feature_flags	primary_action	data_dependencies	alternate_entry	offline_mode	status
+S-C-02	Conductor ticket issue	Conductor;Owner;Manager	Issue Ticket	B01 canonical navigation map;S-C-01	FULL_SCREEN	D11;D12	cash core;other payments and print gated	IssueTicket	active trip;route occurrence;published fare;local capacity;authorized role	last-ticket return from S-TRIP-06	LOCAL_REQUIRED	CONTRACT_DRAFT_UNVERIFIED
