@@ -2,9 +2,9 @@
 
 Owner-directed order: **implement the core app first, then perform comprehensive audits**.
 The owner requested the APK before the next corrections. GitHub Actions successfully built
-the current core checkpoint at commit `9a1a9bcd89a852637d491a61d68b4a2c82a2fc09`
-(run `48116705169`, artifact `16192028562`). The latest pending-ticket collection change
-is after that APK and still needs a build. Do not reuse the previous toolchain-probe APK.
+the current core checkpoint at commit `4eec2458ca30b2fbef18a031959a78b9c133b6c1`
+(run `48118135174`, artifact `16192743046`). This APK includes pending ticket collection
+and corrected posted-versus-due dashboard totals. Do not use the older toolchain-probe APK.
 
 Current verified inventory: 133/133 indexed master blocks; 228 substantive source lines,
 131 tentative headings and 18 citations across both original prompts. The candidate trace
@@ -27,11 +27,12 @@ Current code slice: offline SQLite-backed fleet, route/stops, versioned station-
 ticket sales with immutable snapshots, other income, expenses, reversible audited financial
 corrections, cashbook and settlements, daily totals, add/edit/done/remove reminders with alarm
 rescheduling, active fare table/editing, and blank-by-default business settings. Integer-paise and date utility
-test sources were added; the initial core APK now builds in CI. Local Kotlin/JUnit execution is
+test sources were added; the current core APK builds in CI. Local Kotlin/JUnit execution is
 still unavailable. Configured daily
 cutoff applies to dashboard totals; fiscal-year report ranges remain open. Active fare rows and
 reminder edit/remove controls are wired, and correction chains retain ledger/cashbook history.
-See E-085–E-093; the APK is not device-tested, and the latest collection fix is not included in it.
+See E-085–E-095; APK compilation is confirmed for the pending-collection workflow. A follow-up
+preserves sale-time payment method for reversal chains and is pending the next CI run.
 
 D00–D04 are marked IN_PROGRESS only. In particular, the current SQLiteOpenHelper is an interim
 implementation; D02 still requires Room, exported/versioned schema, data-preserving migrations,
@@ -43,8 +44,9 @@ action/field completeness and stale sign-off counts remain open. See E-087. No s
 
 Latest core code batch: distinguish collected ticket income from outstanding dues in dashboard
 totals, and add a transaction-backed cash/UPI collection action that updates ticket, ledger and
-cashbook together. Local schema and diff checks pass. Next: build this corrected source on GitHub,
-fix any compile errors, then continue owner-priority finance/dashboard gaps before full audits.
+cashbook together. Local schema and diff checks and a CI APK build pass. The sale-time payment
+method is now preserved during collection so correction chains can restore the original state;
+rebuild this final safeguard, then continue owner-priority cashbook, history, dashboard and settings gaps.
 
 Checkpoint E-073: all 10 state IDs used by the 14 draft links are explicitly defined in
 `08_STATE_MACHINES.md`; the trace checker rejects unknown state IDs. A regression test

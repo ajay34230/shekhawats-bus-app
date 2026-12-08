@@ -324,7 +324,9 @@ internal class BusFleetRepository(context: Context) : AutoCloseable {
             require(ticket.second in setOf("PENDING", "DUE")) { "This ticket is not awaiting collection." }
             val now = System.currentTimeMillis()
             val changed = db.update("tickets", ContentValues().apply {
-                put("payment_method", receivedBy); put("payment_status", "PAID")
+                // Keep the sale-time method intact: reversal chains use it to restore
+                // the original CREDIT/UPI_PENDING state after an accounting correction.
+                put("payment_status", "PAID")
             }, "id=? AND payment_status IN ('PENDING','DUE')", arrayOf(ticketId.toString()))
             require(changed == 1) { "Ticket collection was already recorded." }
             val ledgerChanged = db.update("financial_records", ContentValues().apply {
