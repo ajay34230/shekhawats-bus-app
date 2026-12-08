@@ -10,6 +10,7 @@ data class AppSettings(
     val businessName: String = "BusFleet Pro",
     val businessDayCutoff: String = "",
     val financialYearStart: String = "",
+    val languageKey: String = "en",
 )
 
 class BusFleetRepository(context: Context) {
@@ -111,6 +112,7 @@ class BusFleetRepository(context: Context) {
         businessName = prefs.getString(KEY_BUSINESS_NAME, "BusFleet Pro").orEmpty(),
         businessDayCutoff = prefs.getString(KEY_DAY_CUTOFF, "").orEmpty(),
         financialYearStart = prefs.getString(KEY_YEAR_START, "").orEmpty(),
+        languageKey = prefs.getString(KEY_LANGUAGE, "en").orEmpty(),
     )
 
     fun saveSettings(settings: AppSettings) {
@@ -118,6 +120,7 @@ class BusFleetRepository(context: Context) {
             .putString(KEY_BUSINESS_NAME, settings.businessName)
             .putString(KEY_DAY_CUTOFF, settings.businessDayCutoff)
             .putString(KEY_YEAR_START, settings.financialYearStart)
+            .putString(KEY_LANGUAGE, settings.languageKey)
             .commit()) { "Could not save settings on this device." }
     }
 
@@ -146,5 +149,6 @@ class BusFleetRepository(context: Context) {
         const val KEY_BUSINESS_NAME = "business_name"
         const val KEY_DAY_CUTOFF = "business_day_cutoff"
         const val KEY_YEAR_START = "financial_year_start"
+        const val KEY_LANGUAGE = "ui_language"
     }
 }
