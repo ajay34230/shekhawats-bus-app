@@ -173,5 +173,4 @@ controls or removed; repeated occurrences remain valid for loop routes. When no
 stops have been created, the existing comma-separated text entry remains as a
 fallback. Added a pure domain helper and JVM tests for repeated stops and reorder
 behavior. `git diff --check` and the master specification checker passed
-(133/133). CI and phone accessibility checks are pending; no phase or blueprint
-gate is complete.
+(133/133). GitHub Actions run 48141647476 passed `:app:testDebugUnitTest` and `:app:assembleDebug`; artifact 16203098991 was uploaded. No phone accessibility review is available; no phase or blueprint gate is complete.
