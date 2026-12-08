@@ -76,3 +76,9 @@ maintenance topic to owner/granted accountant, and document reminder lead times
 received a separate candidate. Total 4,958 candidates; queue 206 unreviewed,
 3 incomplete spot checks and 19 open reviews. UIREF-142 staff wage access and
 the remaining document actors still need reconciliation before implementation.
+
+Checkpoint E-082: repaired three UI source omissions with four candidates: dashboard
+KPI return reconciliation, committed route reversal as a new version, and separate
+pause/resume reason guards. Total 4,962 candidate rows; queue 203 unreviewed, three
+incomplete and 22 open. These remain unlinked and unimplemented; proceed with the
+next highest-risk source/mapping gaps.
