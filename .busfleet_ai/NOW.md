@@ -161,6 +161,6 @@ and reminder status. Choice labels have everyday Hindi translations; when editin
 an older saved value remains available even if it is outside the new choices.
 Added a JVM contract test for the common choices and the Cash default.
 `git diff --check` and the master specification checker passed (133/133).
-PR #24 is open. CI has not yet reported for this checkpoint. No Android runtime,
+GitHub Actions run 48138605937 for PR #24 passed `:app:testDebugUnitTest` and `:app:assembleDebug`; debug artifact 16202866768 was uploaded. No Android runtime,
 font-size, TalkBack, or uneducated-user observation has been performed. This is
 a usability slice, not completion of D00 or any blueprint acceptance gate.
