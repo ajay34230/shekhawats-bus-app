@@ -60,6 +60,7 @@ enum class FeatureModule(
     REMINDERS("reminders", "Reminders", "Due dates and follow-up notes", listOf(
         FieldSpec("title", "Reminder"),
         FieldSpec("date", "Due date (YYYY-MM-DD)"),
+        FieldSpec("notifyTime", "Phone alert time (HH:MM, optional)", required = false),
         FieldSpec("category", "Category", required = false),
         FieldSpec("notes", "Notes", required = false, multiline = true),
         FieldSpec("status", "Status", defaultValue = "Pending"),
