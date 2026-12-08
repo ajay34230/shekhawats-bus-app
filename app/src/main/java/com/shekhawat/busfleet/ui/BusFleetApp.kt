@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 18893)
-Total output lines: 1217
-
 package com.shekhawat.busfleet.ui
 
 import android.Manifest
@@ -569,7 +566,80 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                         refresh()
                         if (module == FeatureModule.REMINDERS) {
                             ReminderScheduler.schedule(context, entry)
-                            if (entry.fields["notifyTime"].orEmpty()…893 tokens truncated…  Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+                            if (entry.fields["notifyTime"].orEmpty().isNotBlank()) requestNotifications()
+                        }
+                        feedback = if (current != null && module.financial) "Correction saved; original record retained" else "${module.title.removeSuffix("s")} saved"
+                        editorModule = null
+                        editing = null
+                    }.onFailure { feedback = it.message ?: "Could not save record" }
+                }
+            },
+            onDelete = if (editing != null && !module.financial) ({
+                val id = editing!!.id
+                scope.launch {
+                    runCatching { repository.removeMaster(id) }.onSuccess {
+                        if (module == FeatureModule.REMINDERS) ReminderScheduler.cancel(context, id)
+                        refresh(); editorModule = null; editing = null; feedback = "Record removed"
+                    }.onFailure { feedback = it.message ?: "Could not remove record" }
+                }
+            }) else null,
+        )
+    }
+
+    reverseTarget?.let { target ->
+        ReverseDialog(
+            entry = target,
+            onDismiss = { reverseTarget = null },
+            onConfirm = { reason ->
+                scope.launch {
+                    runCatching { repository.reverseFinancial(target, reason, LocalDate.now().toString()) }
+                        .onSuccess { refresh(); feedback = "Reversal recorded; original entry retained"; reverseTarget = null }
+                        .onFailure { feedback = it.message ?: "Could not reverse entry" }
+                }
+            },
+        )
+    }
+
+    feedback?.let { message ->
+        AlertDialog(
+            onDismissRequest = { feedback = null },
+            title = { Text("BusFleet Pro") },
+            text = { Text(message) },
+            confirmButton = { TextButton(onClick = { feedback = null }) { Text("OK") } },
+        )
+    }
+    }
+}
+
+@Composable
+private fun OverviewScreen(
+    modifier: Modifier,
+    entries: List<LocalEntry>,
+    settings: AppSettings,
+    onAction: (String) -> Unit,
+    onAdd: (FeatureModule, LocalEntry?) -> Unit,
+) {
+    val today = LocalDate.now().toString()
+    val totals = ledgerTotals(entries, today)
+    val dueCount = entries.count { it.moduleKey == FeatureModule.REMINDERS.key && it.fields["status"] != "Done" && (it.fields["date"].orEmpty() <= today) }
+    Column(modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp)) {
+        Text("Your bus operations, recorded on this device.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Spacer(Modifier.height(22.dp))
+        Text("Today · device calendar", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+        Spacer(Modifier.height(10.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f))
+            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f))
+        }
+        Spacer(Modifier.height(24.dp))
+        SectionTitle("Quick actions")
+        Spacer(Modifier.height(10.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+            QuickAction("Add income", "Route earnings", Modifier.weight(1f)) { onAdd(FeatureModule.INCOME, null) }
+            QuickAction("Add expense", "Fuel, repair, and more", Modifier.weight(1f)) { onAdd(FeatureModule.EXPENSE, null) }
+        }
+        Spacer(Modifier.height(10.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
             QuickAction("Add a bus", "Update your fleet", Modifier.weight(1f)) { onAdd(FeatureModule.FLEET, null) }
             QuickAction("Add reminder", "Keep due dates handy", Modifier.weight(1f)) { onAdd(FeatureModule.REMINDERS, null) }
         }
