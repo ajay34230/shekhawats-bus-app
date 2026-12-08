@@ -29,6 +29,10 @@ has been completed. Structural check scripts and a financial design fixture are 
 The current QA matrix work used structural verification and Kotlin testing guidance to
 separate unit, Room, emulator, Compose and physical-device checks. No Kotlin test was
 written or run because the app use cases and Android toolchain are unavailable here.
+Two read-only review roles independently mapped the remaining scoped POS, settlement,
+ticketing, printer and report scenarios. Their candidate IDs and expectations were
+checked against local source tables before integration. All 65 scenarios remain
+NOT_RUN; this is not an Android test or app-wide QA result.
 For the S-C-02 static wireframes, the reviewed native Android design guidance informed
 the compact/full-screen task, expanded two-pane arrangement, minimum hit areas,
 insets and large-text fallback. Three SVG renders were inspected; these are not

@@ -24,9 +24,10 @@ action, field, state and test has a contract.
   or printing.
 - [End-to-end journeys](15_USER_JOURNEYS.md): planned paths and failure/Back behavior;
   many routes and controls still lack contracts.
-- [QA matrix](16_QA_MATRIX.csv): 26 of 65 planned scenarios in five draft areas; all
-  NOT_RUN. [Structural check](../../scripts/check-qa-matrix.py) verifies IDs and
-  sources, not test execution or semantic completeness.
+- [QA matrix](16_QA_MATRIX.csv): 65 of 65 planned scenarios in five draft areas;
+  57 lack exact trace links and all are NOT_RUN. This is not app-wide QA coverage.
+  [Structural check](../../scripts/check-qa-matrix.py) verifies IDs, sources and
+  linked tuples, not test execution or semantic completeness.
 - [Static wireframes](17_WIREFRAMES.md): three `S-C-02` variants in
   [wireframes/](wireframes/), not Android screenshots. Other screens remain open.
 - [Prototype review record](18_PROTOTYPE_REVIEW.md): static visual inspection only;
