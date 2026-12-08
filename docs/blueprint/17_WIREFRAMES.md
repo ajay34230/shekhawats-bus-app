@@ -19,15 +19,16 @@ not verified.
 | Region | Contract link | Behavior represented; behavior still to implement |
 |---|---|---|
 | System area and Back | `C02-01` | Respect status/navigation and IME insets; predictive Back returns current trip or safe role root; dirty draft prompts before discard. Back target is at least 48dp even where the icon looks smaller. |
-| Bus and route context | `C02-02…04` | Active assigned trip and route snapshot; stage picker gated by permission; printer label reflects observed state only. Example registration is not live data. |
+| Bus and route context | `C02-02…04`, `C02-24` | Active assigned trip and route snapshot; stage picker gated by permission; printer label reflects observed state only. Today's issued-ticket count is scoped to the trip's assigned conductor and business date, not a static example value. |
 | Search and destination | `C02-05…07` | Search remains local; ordered stop tiles show the published segment fare and an explicit selected state. A missing fare disables the tile with a spoken reason. At large text, collapse to list instead of shrinking labels. |
 | Quantities and extra fares | `C02-08…11` | Adult defaults to one; child and more fare categories appear only if configured. All steppers and chips need 48dp hit targets and keyboard alternatives. A saved fare snapshot determines each line. |
 | Payment and amount | `C02-12…15` | Cash is selected only when permitted. UPI remains pending until independent evidence. Exact integer-paise total remains visible above Issue; no fabricated paid status. |
 | Fixed primary action | `C02-16` | One Issue only/Issue & print action, 64dp minimum. Its enabled state requires valid trip, fare, capacity, permission and allocation; tablet keeps it in composition pane. It never hides under keyboard. |
 | History, feedback and recovery | `C02-17…23` | Last ticket shortcut is shown in tablet header and requires an accessible compact location; inline commit failure, printer error, draft/save and selected result states remain to be drawn. |
 
-The compact mock intentionally shows a clean prepared cash sale. Synthetic ₹60 is
-illustrative and must not be hardcoded. In real use, the total/Issue controls cannot
+The compact mock intentionally shows a clean prepared cash sale. The ₹60 fare and
+daily count are synthetic layout examples and must not be hardcoded. In real use,
+the total/Issue controls cannot
 show a valid ready state until the draft has been calculated from local published fare.
 The 200% diagram displays the first scroll viewport; payment and quantity stay in the
 same scroll owner below it. The sticky action remains reachable. Tablet width is

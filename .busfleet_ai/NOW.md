@@ -7,13 +7,13 @@ Inventory: `requirements/REFERENCE_LINE_INVENTORY.tsv` (377 nonempty lines: 228 
 lines with candidate decomposition, 131 tentative headings, 18 research citations).
 `docs/blueprint/01_REQUIREMENTS_TRACE.csv` contains 4,952 candidate rows and no remaining
 coarse fragments. This is structural source coverage, not semantic completeness (E-045).
-`requirements/SEMANTIC_REVIEW.tsv` tracks 212 unreviewed lines, six incomplete spot
-checks and ten reviewed with open issues; no full signoff (E-053).
+`requirements/SEMANTIC_REVIEW.tsv` tracks 210 unreviewed lines, four incomplete spot
+checks and 14 reviewed with open issues; no full signoff (E-071).
 
 This session corrected three question pointers, the B18 drawer-transfer formula and further
 bank/negative-drawer/refund/print gaps found in independent review (E-041, E-046). No
-production app code changed. Only 15 of 23 blueprint paths exist, contents unfinished.
-POS and settlement drafts have 43 action and 37 field rows; 14 candidate rows have draft
+production app code changed. All 23 blueprint paths exist, contents unfinished.
+POS and settlement drafts have 43 action and 38 field rows; 14 candidate rows have draft
 exact links (E-060). Other screens remain uncontracted.
 53 canonical B01 IDs are inventoried; the earlier ≈78 estimate is unsupported (E-049).
 The proposed print queue now has an A–H draft (E-064), without a canonical route or
@@ -27,7 +27,7 @@ The B21 reports/accounting and B10–B14 ticketing/printing UX drafts exist. Six
 primary journeys and two optional paths bring the inventory to 18/23 required
 blueprint paths (E-067); these are sketches, not tested or fully registered actions.
 
-The partial QA matrix contains 25 of 65 planned scenario IDs in the POS, settlement,
+The partial QA matrix contains 26 of 65 planned scenario IDs in the POS, settlement,
 printer, report and ticketing drafts; no row was executed (E-068). Three static POS
 wireframes bring path inventory to 21/23, but only one of 53 catalogued screens has
 visual variants; no Android prototype or user observation exists (E-069). Next:

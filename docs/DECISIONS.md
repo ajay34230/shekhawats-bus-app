@@ -9,5 +9,6 @@
 - Future cloud deployment phases D49–D52 remain locked.
 - Provisional B02 theme tokens follow the original navy/teal visual rule. The earlier blue B02 example is a design discrepancy, not a verified Compose token or an approved final theme.
 - Provisional POS interpretation: ticket issue atomically records a print intent for every sale. Issue only uses `NOT_REQUESTED` with no printer dispatch; Issue & print queues a real job. This reconciles D11's save-without-printing option with D12's atomic print-job/source link and still requires implementation tests.
+- Provisional daily POS count: distinct posted issued ticket IDs for the current trip's assigned conductor on the persisted business date; a later refund/cancellation does not erase the original issue, and replay/drafts do not count. The header labels scope/date and shows N/A on query failure. This interpretation of D11's “daily count” needs owner review before production.
 
 The above are existing master decisions and open questions, not claims of working application behavior.
