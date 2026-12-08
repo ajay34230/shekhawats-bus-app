@@ -34,5 +34,9 @@ visual variants; no Android prototype or user observation exists (E-069). Next:
 complete scenario rows and exact action/state links, then remaining screen variants
 and semantic trace review; B00-06 and B42 remain blocked.
 
+All 23 required blueprint paths now exist. `18_PROTOTYPE_REVIEW.md` records static
+inspection only and `19_BLUEPRINT_SIGNOFF.md` has `signoff_status: BLOCKED` (E-070).
+The inventory checker intentionally exits 1; no B00/B42/B44 gate or APK is complete.
+
 Next: semantically review candidate rows against exact source, resolve overlaps and map
 screen/action/state/data/test contracts before B00-06. Read `docs/PLAN.md` and source slices.

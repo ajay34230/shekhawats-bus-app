@@ -29,6 +29,10 @@ action, field, state and test has a contract.
   sources, not test execution or semantic completeness.
 - [Static wireframes](17_WIREFRAMES.md): three `S-C-02` variants in
   [wireframes/](wireframes/), not Android screenshots. Other screens remain open.
+- [Prototype review record](18_PROTOTYPE_REVIEW.md): static visual inspection only;
+  real interactive tasks and device observations NOT_RUN.
+- [Blueprint gate record](19_BLUEPRINT_SIGNOFF.md): explicit BLOCKED decision and
+  measured coverage; no approval or implementation handoff yet.
 
 Remaining mandatory outputs are listed in `requirements/spec/blocks/rules/B_DELIVERABLES_A.txt`
 and `B_DELIVERABLES_B.txt`. Do not mark the overall blueprint gate passed until trace coverage,
