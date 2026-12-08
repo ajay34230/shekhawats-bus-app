@@ -41,3 +41,10 @@ The inventory checker intentionally exits 1; no B00/B42/B44 gate or APK is compl
 
 Next: semantically review candidate rows against exact source, resolve overlaps and map
 screen/action/state/data/test contracts before B00-06. Read `docs/PLAN.md` and source slices.
+
+Checkpoint E-073: all 10 state IDs used by the 14 draft links are explicitly defined in
+`08_STATE_MACHINES.md`; the trace checker rejects unknown state IDs. A regression test
+reproduced the old false acceptance and now passes. This closes only the ID-existence
+gap; the 57 scoped QA rows without links and 4,938 candidate rows without exact links
+remain, and no Android transition was implemented or executed. Continue semantic source
+review and complete registered actions and screen contracts before requesting B44 signoff.

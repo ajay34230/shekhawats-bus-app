@@ -49,3 +49,22 @@ Every denied transition needs an explicit, accessible reason and must leave pers
 unchanged. Route, payment, cash and payroll rules with unresolved owner policies remain
 unconfigured; do not infer real rates, printer acknowledgements or paid status. Recovery after
 restart must read persisted state rather than infer success from a previous UI tap.
+
+## Draft trace-state ID registry
+
+These IDs identify the narrower state or guard exercised by the 14 draft candidate links.
+They are design contracts, not implemented transitions or evidence of test execution. A
+trace link may reference an ID here only after its source clause and target test are reviewed.
+
+| State ID | Parent transition | Guard / observable persisted outcome |
+|---|---|---|
+| `SALE_DRAFT_TO_ISSUED` | ST-TICKET-01 | Valid sale commits one ticket, immutable fare snapshot, balanced journal and queued print job together. |
+| `ACTIVE_STAGE_CHANGE` | ST-STAGE-01 | Only the assigned active trip advances in ordered route occurrence; prior stage event remains. |
+| `SUBMITTING_IDEMPOTENT` | ST-TICKET-01 | Repeated confirm with the same idempotency key returns the same ticket and one revenue posting. |
+| `MISSING_FARE_BLOCKED` | ST-TICKET-01 | No published segment fare means no issue, ticket serial or ledger posting. |
+| `COMMIT_FAILED_RETRY` | ST-TICKET-01 | Failed atomic commit leaves no partial sale; retry uses the same key and reads persisted result. |
+| `SETTLEMENT_DRAFT_COUNT` | ST-CASH-01 | Count and denomination input remain draft until authorized close; no posted cash effect. |
+| `VARIANCE_APPROVAL` | ST-CASH-01 | Variance close requires a distinct manager approval with actor, amount, reason and time. |
+| `TRANSFER_NO_NEGATIVE_GUARD` | ST-CASH-01 | Source drawer cannot fall below zero without a recorded, authorized exception. |
+| `TRANSFER_PREVIEW` | ST-CASH-01 | Preview shows source debit and destination credit without posting or creating earned revenue. |
+| `SETTLEMENT_DRAFT_TO_CLOSED` | ST-CASH-01 | Reconciled close and linked transfers post once; retry returns the original close. |
