@@ -3,7 +3,7 @@
 Source: [`B01-INFORMATION-ARCHITECTURE.md`](../busfleet/B01-INFORMATION-ARCHITECTURE.md),
 `requirements/spec/blocks/CONTROLLER.txt` navigation decision and
 `requirements/spec/blocks/rules/B_NAVIGATION.txt`. The B01 document is the current navigation
-source. Its 53 explicitly named canonical IDs are inventoried in `05_SCREEN_CATALOG.csv`;
+source. Its 54 explicitly named canonical IDs are inventoried in `05_SCREEN_CATALOG.csv`;
 the B00 count of about 78 remains an estimate. The difference must be reconciled before the
 B01 gate. Neither the IDs nor this document imply any app screen exists yet.
 
@@ -12,7 +12,9 @@ B01 gate. Neither the IDs nor this document imply any app screen exists yet.
 - Owner: Home, Fleet, Trips, Finance, More, with one canonical nested destination per entity.
   Routes, stops and fares are reachable from multiple entries but share the same screen ID.
 - Conductor: Current Trip, Issue Ticket, Ticket History, Settlement, Settings. POS is full
-  screen. Shift unlock and start are outside the tab bar.
+  screen. Shift unlock and start are outside the tab bar. The scoped durable print queue
+  is `S-PRINT-01`, reached from printer settings, POS status or saved ticket detail;
+  printer profile administration stays in `S-C-05`.
 - Manager, accountant, mechanic and driver use role-scoped subsets of these destinations.
   Inspectors have read-only, authorized ticket/inspection/trip lookups; every list, detail,
   QR lookup and deep link rechecks record scope. Inspection detail navigation needs B34 design.
@@ -33,7 +35,7 @@ and optional detail pane for the compact bottom navigation, never show both glob
 ## Design work still required
 
 Specify every deep-link pattern and argument type, including invalid or stale IDs and locked
-sessions. Reconcile the 53 named IDs with the estimated 78 distinct screens and identify
+sessions. Reconcile the 54 named IDs with the estimated 78 distinct screens and identify
 sheets/dialogs/optional variants. For each, assign exact role scope, feature flag, primary
 action and data dependencies; populate the catalog, screen A–H contract, action and field
 registries and offline/large-font test IDs. B01's narrative claims are not runtime evidence.

@@ -16,6 +16,7 @@ The domain/use-case layer enforces each capability and its record scope (D_RULES
 | Ticket lookup | full | scoped | own trips | no | read | no | read authorized tickets |
 | Issue tickets, stage change | full | full | own trip only | no | no | no | no |
 | Reprint / copy marking | full | full | own trip | no | no | no | no |
+| Print queue job lookup / cancel unsent / safe retry | full | scoped | own trip | no | no | no | no |
 | Cancel / refund a posted ticket | full | request + approve | request only | no | approve if policy | no | no |
 | Ledger corrections / reversals | full | no | no | no | full with audit | no | no |
 | Income / expense entry | full | full | permitted trip expenses only | fuel/expense own trip | full | parts/labour | no |

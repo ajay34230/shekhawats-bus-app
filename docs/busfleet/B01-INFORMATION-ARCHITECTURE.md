@@ -14,7 +14,7 @@ alerts and reports. One canonical destination per screen — no duplicate root r
 | Fleet | bus | `S-FLEET-01` list · `S-FLEET-02` detail · `S-FLEET-03` form · `S-FLEET-04` documents · `S-FLEET-05` maintenance · `S-FLEET-06` work order · `S-FLEET-07` fuel · `S-FLEET-08` inventory · `S-FLEET-09` tyres/batteries |
 | Trips | route | `S-TRIP-01` schedule calendar · `S-TRIP-02` dispatch · `S-TRIP-03` trip list · `S-TRIP-04` trip detail/waybill · `S-TRIP-05` ticket history · `S-TRIP-06` ticket detail · `S-TRIP-07` refund · `S-TRIP-08` passenger/occupancy · `S-TRIP-09` crew roster |
 | Finance | payments | `S-FIN-01` overview · `S-FIN-02` income · `S-FIN-03` expense · `S-FIN-04` cashbook · `S-FIN-05` settlement · `S-FIN-06` receivables · `S-FIN-07` payables · `S-FIN-08` reconciliation · `S-FIN-09` loans/EMI · `S-FIN-10` payroll · `S-FIN-11` reports |
-| More | more | `S-STAFF-01` · `S-DEPOT-01` · `S-SAFETY-01` inspections · `S-SAFETY-02` incidents · `S-ALERTS-01` inbox · `S-SET-01` settings · `S-AUDIT-01` audit log · `S-BACKUP-01` data · `S-SUPPORT-01` help |
+| More | more | `S-STAFF-01` · `S-DEPOT-01` · `S-SAFETY-01` inspections · `S-SAFETY-02` incidents · `S-ALERTS-01` inbox · `S-SET-01` settings · `S-PRINT-01` print queue (scoped) · `S-AUDIT-01` audit log · `S-BACKUP-01` data · `S-SUPPORT-01` help |
 
 **Canonical master data** (reachable from Trips *and* More, same ID, no second screen):
 `S-STOP-01` stops · `S-ROUTE-01` route list · `S-ROUTE-02` route builder · `S-ROUTE-03` route
@@ -28,7 +28,7 @@ detail/versions · `S-FARE-01` fare matrix · `S-FARE-02` simulator · `S-FARE-0
 | Issue Ticket | ticket | `S-C-02` POS (full-screen, tabs hidden) |
 | Ticket History | history | `S-TRIP-05` history (scoped to own trips) · `S-TRIP-06` detail · `S-TRIP-07` refund request |
 | Settlement | cash | `S-C-04` shift close wizard |
-| Settings | settings | `S-C-05` printer profiles · own preferences only |
+| Settings | settings | `S-C-05` printer profiles · `S-PRINT-01` scoped print queue · own preferences only |
 
 Pre-shift: `S-C-06` unlock → `S-C-07` shift start (crew/bus/route/fare version/float/odometer/
 checklist/printer). These sit outside the tab bar and are skipped when a shift is already active.
@@ -63,7 +63,9 @@ checklist/printer). These sit outside the tab bar and are skipped when a shift i
 
 The prose estimates owner 52, conductor 12, shared master data 8 and optional modules, but
 those overlapping role entries do **not** establish a distinct-screen count. The explicit
-navigation map currently contains **53 unique canonical IDs** (`05_SCREEN_CATALOG.csv`).
+navigation map currently contains **54 unique canonical IDs** (`05_SCREEN_CATALOG.csv`).
+`S-PRINT-01` is a distinct durable job list/detail destination, reused from owner More,
+conductor Settings, POS status and ticket detail. Printer profiles remain in `S-C-05`.
 The earlier ≈78 estimate remains unsubstantiated: optional flows, nested detail/forms and
 modal surfaces must be enumerated and deduplicated before a final count or B01 gate claim.
 
