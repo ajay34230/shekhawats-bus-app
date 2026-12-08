@@ -136,3 +136,17 @@ No local Android SDK, emulator or phone was available; device appearance and
 accessibility still need runtime review. Remaining: translation coverage review,
 SharedPreferences-to-Room migration, notification scheduling, core workflow
 completion and blueprint gates.
+
+Checkpoint E-088 (2026-12-08): D02 durable local data and reminders are in
+progress on `feature/durable-local-records`. Added a Room-backed entries table and
+Flow DAO, asynchronous repository operations, crash-safe import of the previous
+SharedPreferences JSON (stable IDs, database transaction, and migration marker only
+after commit), and transactional correction/reversal writes. Added optional
+user-entered reminder time with a WorkManager one-shot alert; no default alert time
+is assumed, OS permission is requested in context, lock-screen content is generic,
+and the in-app reminder list remains available when OS alerts are off. Added JVM
+tests for reminder-time validation and required/optional fields. `git diff --check`
+and the 133/133 master-spec check pass. Android compilation/JUnit/Room KSP generation
+are NOT_RUN for this batch; branch PR CI is required. Schema export and device/reboot/
+permission tests remain pending. D02 is not complete until CI and acceptance checks
+pass; existing blueprint gates remain open.
