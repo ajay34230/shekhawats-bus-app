@@ -89,3 +89,25 @@ record subject. UIREF-142 remains open because owner/manager field permissions
 are not fully specified. Queue: 202 unreviewed, three incomplete, 23 open;
 4,962 total candidate rows. Continue with UIREF-144 payroll and UIREF-179
 action-matrix coverage; do not treat proposed actor metadata as authorization.
+
+## User-directed core app implementation (2026-12-08)
+
+The user explicitly changed the immediate order: implement the core app functions
+before returning to the remaining blueprint audit. Priority: fleet, stops/routes,
+origin–destination fares, income, expenses, cashbook, financial records, dashboard,
+reminders and settings; other sections remain visibly marked as placeholders.
+
+Checkpoint E-084: on branch `feature/core-business-app-mvp`, replaced the Compose
+toolchain probe with the first native core workflow slice. Added local records and
+forms for buses, stops, routes, fare rows, income, expenses and due-date reminders;
+added dashboard, cashbook, financial-record and settings screens; financial
+corrections append a reversal and replacement while retaining the original. Money
+inputs are parsed as integer paise. Fare rows are excluded from collected-income
+totals. Business-day cutoff and financial-year start remain unset; dashboard
+"today" uses the device calendar. Remaining limits: the store is currently
+SharedPreferences JSON, reminders have no scheduled notifications, fare rows are
+not connected to ticket issue, and build/unit tests/runtime checks are still
+NOT_RUN in this workspace. The workflow was updated to run JVM tests and assemble
+a debug APK on feature branches. Next: CI compile/test, fix all failures, then
+continue core workflows and replace temporary storage with the planned durable
+database. B00-05/B44 and full device acceptance remain open.
