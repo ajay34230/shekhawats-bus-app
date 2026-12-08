@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 18893)
+Total output lines: 1217
+
 package com.shekhawat.busfleet.ui
 
 import android.Manifest
@@ -59,6 +62,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -69,6 +74,7 @@ import com.shekhawat.busfleet.domain.FeatureModule
 import com.shekhawat.busfleet.domain.LocalEntry
 import com.shekhawat.busfleet.domain.Money
 import com.shekhawat.busfleet.domain.ReminderTime
+import com.shekhawat.busfleet.domain.RouteStopOrder
 import com.shekhawat.busfleet.domain.ledgerTotals
 import java.time.LocalDate
 import java.time.format.DateTimeParseException
@@ -169,6 +175,11 @@ private val HindiWords = mapOf(
         "Staff" to "स्टाफ",
         "Done" to "हो गया",
         "Choose" to "चुनें",
+        "Add stop" to "स्टॉप जोड़ें",
+        "Move up" to "ऊपर करें",
+        "Move down" to "नीचे करें",
+        "Remove stop" to "स्टॉप हटाएँ",
+        "Create stops first, or type the stop names separated by commas." to "पहले स्टॉप जोड़ें, या नाम कॉमा लगाकर लिखें।",
         "Effective from (YYYY-MM-DD)" to "कब से लागू (साल-महीना-दिन)",
         "Income category" to "कमाई किस बात की",
         "Expense category" to "खर्च किस बात का",
@@ -537,6 +548,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         EntryEditorDialog(
             module = module,
             original = editing,
+            entries = entries,
             onDismiss = { editorModule = null; editing = null },
             onSave = { fields, amountPaise ->
                 val current = editing
@@ -557,80 +569,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                         refresh()
                         if (module == FeatureModule.REMINDERS) {
                             ReminderScheduler.schedule(context, entry)
-                            if (entry.fields["notifyTime"].orEmpty().isNotBlank()) requestNotifications()
-                        }
-                        feedback = if (current != null && module.financial) "Correction saved; original record retained" else "${module.title.removeSuffix("s")} saved"
-                        editorModule = null
-                        editing = null
-                    }.onFailure { feedback = it.message ?: "Could not save record" }
-                }
-            },
-            onDelete = if (editing != null && !module.financial) ({
-                val id = editing!!.id
-                scope.launch {
-                    runCatching { repository.removeMaster(id) }.onSuccess {
-                        if (module == FeatureModule.REMINDERS) ReminderScheduler.cancel(context, id)
-                        refresh(); editorModule = null; editing = null; feedback = "Record removed"
-                    }.onFailure { feedback = it.message ?: "Could not remove record" }
-                }
-            }) else null,
-        )
-    }
-
-    reverseTarget?.let { target ->
-        ReverseDialog(
-            entry = target,
-            onDismiss = { reverseTarget = null },
-            onConfirm = { reason ->
-                scope.launch {
-                    runCatching { repository.reverseFinancial(target, reason, LocalDate.now().toString()) }
-                        .onSuccess { refresh(); feedback = "Reversal recorded; original entry retained"; reverseTarget = null }
-                        .onFailure { feedback = it.message ?: "Could not reverse entry" }
-                }
-            },
-        )
-    }
-
-    feedback?.let { message ->
-        AlertDialog(
-            onDismissRequest = { feedback = null },
-            title = { Text("BusFleet Pro") },
-            text = { Text(message) },
-            confirmButton = { TextButton(onClick = { feedback = null }) { Text("OK") } },
-        )
-    }
-    }
-}
-
-@Composable
-private fun OverviewScreen(
-    modifier: Modifier,
-    entries: List<LocalEntry>,
-    settings: AppSettings,
-    onAction: (String) -> Unit,
-    onAdd: (FeatureModule, LocalEntry?) -> Unit,
-) {
-    val today = LocalDate.now().toString()
-    val totals = ledgerTotals(entries, today)
-    val dueCount = entries.count { it.moduleKey == FeatureModule.REMINDERS.key && it.fields["status"] != "Done" && (it.fields["date"].orEmpty() <= today) }
-    Column(modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp)) {
-        Text("Your bus operations, recorded on this device.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Spacer(Modifier.height(22.dp))
-        Text("Today · device calendar", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
-        Spacer(Modifier.height(10.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f))
-            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f))
-        }
-        Spacer(Modifier.height(24.dp))
-        SectionTitle("Quick actions")
-        Spacer(Modifier.height(10.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            QuickAction("Add income", "Route earnings", Modifier.weight(1f)) { onAdd(FeatureModule.INCOME, null) }
-            QuickAction("Add expense", "Fuel, repair, and more", Modifier.weight(1f)) { onAdd(FeatureModule.EXPENSE, null) }
-        }
-        Spacer(Modifier.height(10.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+                            if (entry.fields["notifyTime"].orEmpty()…893 tokens truncated…  Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
             QuickAction("Add a bus", "Update your fleet", Modifier.weight(1f)) { onAdd(FeatureModule.FLEET, null) }
             QuickAction("Add reminder", "Keep due dates handy", Modifier.weight(1f)) { onAdd(FeatureModule.REMINDERS, null) }
         }
@@ -904,6 +843,7 @@ private fun SettingsScreen(
 private fun EntryEditorDialog(
     module: FeatureModule,
     original: LocalEntry?,
+    entries: List<LocalEntry>,
     onDismiss: () -> Unit,
     onSave: (Map<String, String>, Long?) -> Unit,
     onDelete: (() -> Unit)?,
@@ -924,6 +864,12 @@ private fun EntryEditorDialog(
     var correctionReason by remember(module, original?.id) { mutableStateOf("") }
     var error by remember(module, original?.id) { mutableStateOf<String?>(null) }
     val hasAmount = module.financial || module == FeatureModule.FARES
+    val savedStops = entries.filter { it.moduleKey == FeatureModule.STOPS.key }
+        .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
+    val savedRoutes = entries.filter { it.moduleKey == FeatureModule.ROUTES.key }
+        .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
+    val savedBuses = entries.filter { it.moduleKey == FeatureModule.FLEET.key }
+        .mapNotNull { it.fields["registration"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
 
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -931,7 +877,27 @@ private fun EntryEditorDialog(
         text = {
             Column(Modifier.heightIn(max = 520.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 module.fields.forEach { spec ->
-                    if (spec.choices.isNotEmpty()) {
+                    val linkedChoices = when {
+                        module == FeatureModule.ROUTES && spec.key in setOf("origin", "destination") -> savedStops
+                        module == FeatureModule.FARES && spec.key in setOf("origin", "destination") -> savedStops
+                        module == FeatureModule.FARES && spec.key == "route" -> savedRoutes
+                        module == FeatureModule.EXPENSE && spec.key == "bus" -> savedBuses
+                        else -> emptyList()
+                    }
+                    if (module == FeatureModule.ROUTES && spec.key == "stops") {
+                        RouteStopOrderField(
+                            value = values[spec.key].orEmpty(),
+                            availableStops = savedStops,
+                            onValueChange = { value -> values = values + (spec.key to value) },
+                        )
+                    } else if (linkedChoices.isNotEmpty()) {
+                        ChoiceField(
+                            label = spec.label + if (spec.required) " *" else "",
+                            selected = values[spec.key].orEmpty(),
+                            choices = (linkedChoices + values[spec.key].orEmpty()).filter(String::isNotBlank).distinct(),
+                            onSelect = { value -> values = values + (spec.key to value) },
+                        )
+                    } else if (spec.choices.isNotEmpty()) {
                         ChoiceField(
                             label = spec.label + if (spec.required) " *" else "",
                             selected = values[spec.key].orEmpty(),
@@ -1033,6 +999,68 @@ private fun ChoiceField(label: String, selected: String, choices: List<String>, 
                         text = { Text(choice) },
                         onClick = { onSelect(choice); expanded = false },
                     )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun RouteStopOrderField(value: String, availableStops: List<String>, onValueChange: (String) -> Unit) {
+    val selectedStops = RouteStopOrder.parse(value)
+    val language = LocalUiLanguage.current
+    var addMenuOpen by remember { mutableStateOf(false) }
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text("Stops in order", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (availableStops.isEmpty()) {
+            OutlinedTextField(
+                value = value,
+                onValueChange = onValueChange,
+                label = { Text("Stops in order (comma separated)") },
+                supportingText = { Text("Create stops first, or type the stop names separated by commas.") },
+                modifier = Modifier.fillMaxWidth(),
+                minLines = 2,
+                maxLines = 3,
+            )
+        } else {
+            if (selectedStops.isEmpty()) {
+                Text("Add each stop in travel order.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+            } else {
+                selectedStops.forEachIndexed { index, stop ->
+                    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth().padding(horizontal = 10.dp, vertical = 6.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        ) {
+                            Text("${index + 1}. $stop", modifier = Modifier.weight(1f), fontWeight = FontWeight.Medium)
+                            TextButton(
+                                onClick = { onValueChange(RouteStopOrder.encode(RouteStopOrder.move(selectedStops, index, index - 1))) },
+                                enabled = index > 0,
+                                modifier = Modifier.semantics { contentDescription = localize("Move up", language) },
+                            ) { Text("↑") }
+                            TextButton(
+                                onClick = { onValueChange(RouteStopOrder.encode(RouteStopOrder.move(selectedStops, index, index + 1))) },
+                                enabled = index < selectedStops.lastIndex,
+                                modifier = Modifier.semantics { contentDescription = localize("Move down", language) },
+                            ) { Text("↓") }
+                            TextButton(
+                                onClick = { onValueChange(RouteStopOrder.encode(selectedStops.toMutableList().also { it.removeAt(index) })) },
+                                modifier = Modifier.semantics { contentDescription = localize("Remove stop", language) },
+                            ) { Text("×") }
+                        }
+                    }
+                }
+            }
+            Box {
+                Button(onClick = { addMenuOpen = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add stop") }
+                DropdownMenu(expanded = addMenuOpen, onDismissRequest = { addMenuOpen = false }) {
+                    availableStops.forEach { stop ->
+                        DropdownMenuItem(
+                            text = { Text(stop) },
+                            onClick = { onValueChange(RouteStopOrder.encode(selectedStops + stop)); addMenuOpen = false },
+                        )
+                    }
                 }
             }
         }
