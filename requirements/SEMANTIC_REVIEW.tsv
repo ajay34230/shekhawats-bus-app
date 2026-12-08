@@ -16,7 +16,7 @@ DEVREF-023	20	UNREVIEWED		Check every clause, role, phase, action, state and neg
 DEVREF-024	17	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-025	11	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-026	13	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-027	6	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-027	6	REVIEWED_WITH_OPEN_ISSUES	E-074	Six clauses covered at candidate level; resolve role/phase overlap, exact mappings and device/privacy/driver negative tests in requirements/source_reviews/DEVREF-027.md
 DEVREF-028	20	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-029	11	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-030	11	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case

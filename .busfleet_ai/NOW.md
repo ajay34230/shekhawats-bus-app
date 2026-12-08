@@ -48,3 +48,9 @@ reproduced the old false acceptance and now passes. This closes only the ID-exis
 gap; the 57 scoped QA rows without links and 4,938 candidate rows without exact links
 remain, and no Android transition was implemented or executed. Continue semantic source
 review and complete registered actions and screen contracts before requesting B44 signoff.
+
+Checkpoint E-074: source line DEVREF-027 was compared clause by clause with its six
+candidates. Its one-handed, driver-distraction, location and data-minimization tests
+remain unverified; role and phase mappings need cross-phase review. Semantic queue is
+209 unreviewed, four incomplete spot checks and 15 reviewed with open issues. Next:
+continue source comparison without promoting draft candidates to approved requirements.
