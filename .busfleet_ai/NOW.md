@@ -193,6 +193,6 @@ fare rows are archived/restored instead of hard-deleted; archived rows remain
 visible with a label but are excluded from route/stop/bus pickers. Reminders retain
 their explicit remove action, and financial history remains correction/reversal
 only. Added a JVM test for archive/restore preserving entry identity and fields.
-`git diff --check` and the master specification checker passed (133/133). CI is
-pending. Active-trip/work-order dependency guards and device observation have not
-been implemented or tested; no phase or blueprint gate is complete.
+`git diff --check` and the master specification checker passed (133/133).
+GitHub Actions run 48146887229 passed `:app:testDebugUnitTest` and
+`:app:assembleDebug`; artifact 16209210469 was uploaded.
