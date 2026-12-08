@@ -47,3 +47,11 @@ accessibility guidance were applied to draft ticket detail and print queue contr
 An independent review found and corrected a Share availability deadlock, omitted
 passenger-count/header fields and missing NOT_REQUESTED print state in ticket detail.
 These are blueprint reviews only; no Android business UI/runtime test occurred.
+
+## Code-first source slice — 2026-12-08
+
+- **ECC Android Clean Architecture** (`.agents/skills/ecc-android-clean-architecture/SKILL.md`): reviewed the repository/data boundary guidance. The implementation uses a repository boundary, but the UI still calls it directly and the schema is SQLiteOpenHelper rather than required Room. This guidance exposed CORE-02/CORE-09 follow-up work; no clean-architecture completion is claimed.
+- **ECC Kotlin Patterns** (`.agents/skills/ecc-kotlin-patterns/SKILL.md`): used integer-paise `Money`, Calendar-based dates for API 24 compatibility, non-null request snapshots before background ticket writes, and removed force unwraps found during a source reread.
+- **ECC Kotlin Testing + Superpowers TDD** (`ecc-kotlin-testing/SKILL.md`, `superpowers-test-driven-development/SKILL.md`): added Money/DateTimes unit-test sources and an executable SQLite schema regression script. The Kotlin tests were written after the initial implementation and could not be run; the RED-GREEN requirement was not met for that source slice. Do not describe it as TDD-verified. Apply test-first ordering to the next feature slice.
+- **Superpowers Verification Before Completion** (`superpowers-verification-before-completion/SKILL.md`): ran the schema script and `git diff --check`; recorded their precise scope in E-088/TEST_RESULTS.md. Android compilation, unit tests and runtime remain NOT_RUN; APK work is deferred.
+- **Impeccable native Android guidance** (`impeccable-impeccable/SKILL.md`, `reference/android.md`, `reference/audit.native.md`): checked the current Material 3 navigation/components and noted the outstanding dark theme, semantic color roles, tablet/expanded layouts, insets, accessibility and real-device render audit. No UI audit or screenshot evidence is claimed; the launcher was not executed.

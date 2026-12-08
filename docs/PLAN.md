@@ -1,5 +1,17 @@
 # BusFleet Pro plan
 
+## Owner-directed execution order (2026-12-08)
+
+The owner asked to complete the product code before the comprehensive audit and final
+blueprint sign-off. This temporarily overrides the original blueprint-before-UI sequence:
+continue implementation for the requested core modules first, preserve B00/B44 as blocked
+where evidence is missing, then finish the broader development pass and perform the full
+blueprint, code, financial, security and UI audits. Do not call draft contracts approved or
+claim runtime/device verification from source work alone. Priority modules for this code-first
+pass are fleet, stops/routes/fares, income, expenses, cashbook/settlements, financial records,
+dashboard, reminders and settings. Other modules stay unimplemented until this priority pass
+is complete. APK packaging remains deferred at the owner's request.
+
 Source: `requirements/spec/BusFleet_Pro_Freebuff_Complete_Master.txt` and its 133 hash-checked blocks. Read the indexed phase packet and relevant rules before each task. The source's older startup text does not override the controller. Follow `AGENTS.md` and `.busfleet_ai/NOW.md` for the active checkpoint.
 
 1. Finish B00: classify and reconcile both original reference prompts, split each substantive clause into atomic requirements, map the permitted role, B phase, screen, action, state, data effect and acceptance test, and resolve conflicts. Preserve open owner policies as explicit unknowns.

@@ -76,3 +76,24 @@ candidate row; lines 024, 049–050, 059–060, 062–063, 067–068, 070–071,
 This report is an independent source comparison. None of the 67 lines is signed off;
 the B00/B44 gates and production UI remain blocked by broader traceability and
 acceptance work.
+
+## 263-candidate review reconciliation — 2026-12-08
+
+The most plausible meaning of the requested “263-line review” is the 263 candidate rows mapped to
+UIREF-025–048; the original prompts total 407 lines, so this is not a 263-original-line review.
+A read-only independent cross-check found every one of these candidate rows still
+`CANDIDATE_UNVERIFIED`, with at least one screen/action/state/test mapping marked `TO_REVIEW`.
+This review does not sign off B00/B44.
+
+| Source group | Evidence observed | Remaining correction / verification |
+|---|---|---|
+| UIREF-025–028 | Index, trace schema and deliverable files exist; 4,962 candidates over 228 substantive prompt lines. | Add index version/read order/assumptions. Semantically adjudicate lines, exact links, duplicates and companion clauses. |
+| UIREF-029 | Role matrix has 189 provisional rows and generic enforcement labels. | Represent allow/restrict/approval/deny decisions, reasons and concrete enforcement locations. |
+| UIREF-030–033 | IA says 54 IDs vs ~78 earlier estimate; catalog has 54 entries but 50 have TO_REVIEW metadata; only four A–H contracts exist. | Reconcile screen inventory and typed navigation; fill catalog; include sheets, dialogs and components with contracts. |
+| UIREF-031 | Design docs/token file disagree on examples (navy/teal source vs blue token/example); “as applicable” has no coverage rule. | Set source hierarchy and explicit prose/token/component coverage; resolve color and contrast requirements. |
+| UIREF-034–036 | Action and field registries cover POS/settlement/print; state-machine drafts define only selected lifecycles. | Register every screen control/field and map error, permission, undo, audit and test paths. |
+| UIREF-037–043 | Motion, reminder, report, ticketing, accessibility, offline and journey drafts are partial. | Expand registries, accessibility strings, route journeys, screen-level tests and unresolved notification/printer contracts. |
+| UIREF-044–046 | QA has 65 cases, 57 unlinked, all NOT_RUN; three static POS SVGs only; no interactive prototype/user observation. | Link complete coverage, execute later, create remaining prototypes and observe real user tasks. |
+| UIREF-047–048 | Signoff correctly remains blocked, but snapshot counts conflict: NOW E-084 queue vs signoff and index/catalog 53/54 IDs. | Recount and synchronize snapshots only from fresh checks; leave signoff blocked until blockers pass. |
+
+The actionable conflicts are the 53/54/~78 screen counts, role matrix decision/enforcement schema, source-vs-token design system, incomplete action/field/QA coverage and stale signoff counts. UIREF-064/065 navigation reachability also remains open per the existing batch findings. No candidate was promoted to approved by this review.

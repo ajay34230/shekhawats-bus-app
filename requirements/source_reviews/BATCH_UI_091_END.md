@@ -52,3 +52,9 @@ pass; they do not exhaust the 48 lines or approve the remaining candidates.
    policy, then link a screen, action, state, data effect and planned test.
 
 No Android action was implemented or tested by this review.
+
+Follow-up E-084: all 31 UIREF-144 payroll candidate role labels have been changed
+from the module name `payroll` to proposed owner/granted-accountant actors, with
+staff-own summary/payslip reads limited to relevant rows. This narrows metadata but
+does not settle approval segregation or implement confidentiality; those tests and
+exact links remain open.

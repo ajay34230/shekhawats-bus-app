@@ -92,3 +92,60 @@ E-083: Replaced 34 ambiguous UIREF-142 `staff` actor labels with action-specific
 proposed actor/subject scopes and documented unresolved access policy. Semantic
 queue: 202 unreviewed, three incomplete and 23 reviewed with open issues. No
 staff/payroll app permission is implemented; B44 remains blocked.
+
+E-084: Replaced 31 UIREF-144 `payroll` topic labels with proposed owner/granted
+accountant actors and limited staff-own reads. Approval separation and direct-call
+tests remain open. Queue: 201 unreviewed, three incomplete, 24 open; candidate
+trace 4,962 rows. B44 remains blocked.
+
+## Owner-directed code-first pass (2026-12-08)
+
+Per the owner's latest order, core implementation is proceeding ahead of the comprehensive
+blueprint/code audit; B00/B44 remain blocked and draft trace items are not promoted. The first
+native Android source slice now includes a local SQLite schema/repository, fleet register,
+ordered route stops, station-pair fares with prior fare versions retained, ticket sale snapshots
+and idempotency, other income, expense entries, financial records, cashbook receipts/payments and
+settlements, daily dashboard totals, reminders/local notification scheduling, and configurable
+blank business-day/fiscal-year settings. Monetary values use integer paise. Focused Money and
+DateTimes unit-test sources were added, but neither compilation nor tests have run. The Gradle
+command is unavailable in this execution environment; APK packaging remains deferred.
+
+The requested “263-line” review appears to mean the 263 candidate rows mapped to UIREF-025–048,
+not 263 original source lines. The read-only review found all 263 rows still unverified and all
+retain at least one TO_REVIEW mapping. Key open conflicts: 53 vs 54 vs ~78 screen inventory,
+provisional role-matrix schema, incomplete screen/action/field registries, source-vs-token theme
+ambiguity, and stale signoff counts. No sign-off was granted.
+
+Core source increment after the first pass: fleet records now support edit/archive, reusable stops
+support add/rename/archive checks, route archive checks protect any route with ticket history, and
+loop routes retain repeated stop occurrences by route position. Fare lookup and ticket issuance use
+route-stop positions so repeated station names do not collapse. Tickets snapshot route/origin/
+destination names and fare amounts; fare revisions retain previous values. Python sqlite3 executed
+the extracted schema DDL and verified loop occurrences, fare revision retention and ticket name
+snapshot retention (E-088). This is schema evidence only, not Kotlin compilation or Android testing.
+
+The finance ledger now supports a reason-required reversal: original income/expense history is
+retained with REVERSED status, an opposite-side correction is appended transactionally, cashbook
+movement is counter-posted when the source was recorded as cash, and ticket history is marked
+VOIDED without deletion. A unique partial index prevents duplicate corrections of one record.
+The schema check was extended and passed these reversal constraints (E-088); Kotlin/JUnit execution
+remains blocked by unavailable Gradle.
+
+D00–D04 are now recorded IN_PROGRESS, not complete. The app still lacks the Room-backed, exported
+and migration-tested schema required by D02; the SQLiteOpenHelper is an interim functional slice
+and must be replaced before that phase can pass. See `BUG_TRACKER.md` for the specific remaining
+core and release gaps.
+
+Daily dashboard totals now read the configured business-day cutoff; an unset value explicitly uses
+midnight. The financial-year start is validated and stored, but financial-year report ranges are still
+pending. Device testing is required for reminder permission, reboot, notifications and Android UI.
+
+Fare management now lists each active origin/destination rate and preloads the saved value when a
+pair is selected for revision; route-position keys preserve repeated stop names on loops. Reminder
+records now support edit/reschedule, mark-done, and soft-remove with pending alarm cancellation.
+These operations still need Kotlin/unit and on-device notification tests.
+
+Financial reversal handling now follows a correction chain: the first reversal voids a ticket and a
+correction of that reversal restores its original cash/pending/due status; further reversals alternate
+with explicit ledger entries. The schema regression script checks a two-step chain shape, but does
+not execute the Android repository method. Kotlin/JUnit and UI behavior remain NOT_RUN.

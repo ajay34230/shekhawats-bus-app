@@ -205,7 +205,7 @@ UIREF-136	38	UNREVIEWED		Check every clause, role, phase, action, state and nega
 UIREF-138	33	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-140	34	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-142	34	REVIEWED_WITH_OPEN_ISSUES	E-083	Actor scopes replaced the subject/module label per action; confirm staff self-service and assigned manager permissions, then map fields/actions/states/tests and deny direct calls
-UIREF-144	31	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+UIREF-144	31	REVIEWED_WITH_OPEN_ISSUES	E-084	Owner/accountant actor and staff-own reads proposed; define approval segregation, self-service and denial tests plus exact links
 UIREF-146	33	REVIEWED_WITH_OPEN_ISSUES	E-081	Separated loan/EMI owner/accountant permission from document maintenance; added reminder lead-time candidate; resolve full document role and per-action tests before signoff
 UIREF-148	36	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-150	28	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case

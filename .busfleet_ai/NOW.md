@@ -1,46 +1,46 @@
 # Current checkpoint
 
-Phase B00 — audit and scope. Active task B00-05 semantic and mapping review; B00-06 gate BLOCKED.
+Owner-directed order: **implement core app code first, then perform comprehensive audits**.
+This supersedes the previous blueprint-before-UI sequence for the current work pass;
+B00-06 and B44 remain BLOCKED until evidence supports sign-off. APK packaging and toolchain
+probing are deferred.
 
-Source: the two original prompts in `requirements/spec/blocks/original_reference_only/`.
-Inventory: `requirements/REFERENCE_LINE_INVENTORY.tsv` (377 nonempty lines: 228 substantive
-lines with candidate decomposition, 131 tentative headings, 18 research citations).
-`docs/blueprint/01_REQUIREMENTS_TRACE.csv` contains 4,952 candidate rows and no remaining
-coarse fragments. This is structural source coverage, not semantic completeness (E-045).
-`requirements/SEMANTIC_REVIEW.tsv` tracks 210 unreviewed lines, four incomplete spot
-checks and 14 reviewed with open issues; no full signoff (E-071).
+Current verified inventory: 133/133 indexed master blocks; 228 substantive source lines,
+131 tentative headings and 18 citations across both original prompts. The candidate trace
+has 4,962 structural rows. Semantic review queue is 201 unreviewed, 3 incomplete spot
+checks, 24 reviewed with open issues; none is signed off. Fourteen draft exact links exist;
+4,948 candidates remain unlinked. The 65 scoped QA scenarios are indexed, eight draft
+trace-linked, and all NOT_RUN.
 
-This session corrected three question pointers, the B18 drawer-transfer formula and further
-bank/negative-drawer/refund/print gaps found in independent review (E-041, E-046). No
-production app code changed. All 23 blueprint paths exist, contents unfinished.
-POS and settlement drafts have 43 action and 38 field rows; 14 candidate rows have draft
-exact links (E-060). Other screens remain uncontracted.
-53 canonical B01 IDs are inventoried; the earlier ≈78 estimate is unsupported (E-049).
-The proposed print queue now has an A–H draft (E-064), without a canonical route or
-action/field registry rows.
+Blueprint coverage: 54 canonical IDs. POS, settlement and print queue have draft
+contracts/registries; ticket detail has an A–H draft without action/field registry.
+Three static POS wireframes exist; no interactive prototype or user observation. Native source
+implementation has begun for owner-priority modules; it has not been compiled or run.
 
-Blockers: complete semantic/source coverage, role/screen/action/state/data/test links and
-blueprint gates; owner policies Q-01–Q-14; no Android SDK, Gradle, emulator, device or printer
-in this workspace. Prior compile evidence is historical only.
+Owner decisions: station-to-station origin/destination fare matrix, with rates unset;
+small thermal printers intended, exact model/protocol unknown; business-day cutoff and
+financial year undecided. Preserve these as unconfigured.
 
-The B21 reports/accounting and B10–B14 ticketing/printing UX drafts exist. Six
-primary journeys and two optional paths bring the inventory to 18/23 required
-blueprint paths (E-067); these are sketches, not tested or fully registered actions.
+Current code slice: offline SQLite-backed fleet, route/stops, versioned station-pair fares,
+ticket sales with immutable snapshots, other income, expenses, reversible audited financial
+corrections, cashbook and settlements, daily totals, add/edit/done/remove reminders with alarm
+rescheduling, active fare table/editing, and blank-by-default business settings. Integer-paise and date utility
+test sources were added; compilation/tests NOT_RUN because `gradle` is unavailable. Configured daily
+cutoff applies to dashboard totals; fiscal-year report ranges remain open. Active fare rows and
+reminder edit/remove controls are wired, and correction chains retain ledger/cashbook history.
+See E-085–E-091; only schema-level checks have run, not Android/Kotlin tests.
 
-The scoped QA matrix contains all 65 planned scenario IDs in the POS, settlement,
-printer, report and ticketing drafts; 8 exact draft links and 57 unlinked rows;
-no row was executed (E-072). Three static POS
-wireframes bring path inventory to 21/23, but only one of 53 catalogued screens has
-visual variants; no Android prototype or user observation exists (E-069). Next:
-complete exact action/state links, then remaining screen variants
-and semantic trace review; B00-06 and B42 remain blocked.
+D00–D04 are marked IN_PROGRESS only. In particular, the current SQLiteOpenHelper is an interim
+implementation; D02 still requires Room, exported/versioned schema, data-preserving migrations,
+org scope and sync-ready metadata. See `BUG_TRACKER.md` CORE-02.
 
-All 23 required blueprint paths now exist. `18_PROTOTYPE_REVIEW.md` records static
-inspection only and `19_BLUEPRINT_SIGNOFF.md` has `signoff_status: BLOCKED` (E-070).
-The inventory checker intentionally exits 1; no B00/B42/B44 gate or APK is complete.
+263 review scope: most plausible match is 263 candidate rows for UIREF-025–048, not source lines.
+All are CANDIDATE_UNVERIFIED and each has a TO_REVIEW mapping; screen-count, theme, role matrix,
+action/field completeness and stale sign-off counts remain open. See E-087. No semantic sign-off.
 
-Next: semantically review candidate rows against exact source, resolve overlaps and map
-screen/action/state/data/test contracts before B00-06. Read `docs/PLAN.md` and source slices.
+Next: continue closing the owner's priority feature gaps, then implement remaining app modules; only
+after the code pass, resume full blueprint and independent audits. Record real tests when available;
+do not claim compilation/runtime success.
 
 Checkpoint E-073: all 10 state IDs used by the 14 draft links are explicitly defined in
 `08_STATE_MACHINES.md`; the trace checker rejects unknown state IDs. A regression test
@@ -89,3 +89,10 @@ record subject. UIREF-142 remains open because owner/manager field permissions
 are not fully specified. Queue: 202 unreviewed, three incomplete, 23 open;
 4,962 total candidate rows. Continue with UIREF-144 payroll and UIREF-179
 action-matrix coverage; do not treat proposed actor metadata as authorization.
+
+Checkpoint E-084: corrected 31 UIREF-144 payroll candidate role labels from the
+module name `payroll` to owner/granted accountant, with staff-own summary/payslip
+read scope only where relevant. UIREF-144 is reviewed with open issues. Queue is
+201 unreviewed, three incomplete, 24 open; 4,962 candidates. Next: audit UIREF-179
+matrix cells and exact action applicability. Requested 263-line source review is
+running separately; no phase signoff or app authorization is implied.
