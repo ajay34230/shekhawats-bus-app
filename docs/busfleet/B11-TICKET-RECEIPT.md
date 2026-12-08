@@ -47,5 +47,7 @@ state · B11-09 privacy rules.
 
 ## Gate
 
-Every receipt field specified ✓ · privacy rule ✓ · offline lookup ✓ · print path ✓.
-Runtime verification **NOT RUN**; physical printer behaviour pending real hardware.
+The receipt, privacy, lookup and print paths are draft contracts synthesized in
+`docs/blueprint/12_TICKETING_PRINTING_UX.md`. Renderer, scanner, QR, share and
+printer behavior have not been implemented or verified here. B11 **OPEN**;
+physical printer checks require real hardware.

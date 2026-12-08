@@ -17,4 +17,8 @@ contracts; 16 of 23 mandatory blueprint paths now exist. Existence is not semant
 completion: actual schema mapping, authorization, owner policies and runtime tests
 remain open.
 
+The ticketing/printing UX synthesis describes issue, immutable receipt, local QR,
+durable queue, COPY recovery and linked refunds. Seventeen of 23 required paths now
+exist; actual screens, renderer, printer and transaction tests remain open.
+
 Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.
