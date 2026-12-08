@@ -185,3 +185,14 @@ fare rows. `git diff --check` and the master specification checker passed
 `:app:assembleDebug`; artifact 16208616721 was uploaded. These totals still use the device calendar because the
 business-day cutoff and financial-year start remain unset; no phase or blueprint
 acceptance gate is complete.
+
+Checkpoint E-093 (2026-12-08): safer fleet and master-data handling on
+`feature/archive-master-records`. Expanded the bus profile with internal code,
+model, vehicle type, fuel type, depot and status choices. Buses, stops, routes and
+fare rows are archived/restored instead of hard-deleted; archived rows remain
+visible with a label but are excluded from route/stop/bus pickers. Reminders retain
+their explicit remove action, and financial history remains correction/reversal
+only. Added a JVM test for archive/restore preserving entry identity and fields.
+`git diff --check` and the master specification checker passed (133/133). CI is
+pending. Active-trip/work-order dependency guards and device observation have not
+been implemented or tested; no phase or blueprint gate is complete.

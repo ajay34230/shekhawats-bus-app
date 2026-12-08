@@ -18,9 +18,15 @@ enum class FeatureModule(
 ) {
     FLEET("fleet", "Fleet", "Buses and vehicle details", listOf(
         FieldSpec("registration", "Registration number"),
+        FieldSpec("internalCode", "Internal fleet code", required = false),
         FieldSpec("name", "Bus name", required = false),
+        FieldSpec("model", "Model", required = false),
+        FieldSpec("type", "Vehicle type", required = false, choices = listOf("Ordinary", "AC", "Sleeper", "AC Sleeper", "Mini bus")),
+        FieldSpec("fuelType", "Fuel type", required = false, choices = listOf("Diesel", "CNG", "Petrol", "Electric", "Other")),
         FieldSpec("capacity", "Passenger capacity"),
         FieldSpec("odometer", "Odometer reading", required = false),
+        FieldSpec("depot", "Depot", required = false),
+        FieldSpec("status", "Status", defaultValue = "Active", choices = listOf("Active", "Maintenance", "Retired")),
         FieldSpec("notes", "Notes", required = false, multiline = true),
     )),
     STOPS("stops", "Stops", "Stops and station names", listOf(
