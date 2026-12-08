@@ -38,4 +38,10 @@ they are not Android captures or a working prototype. The path inventory is 21/2
 with prototype review and blueprint signoff still absent; screen coverage is 1 of
 53 catalogued IDs plus unresolved proposed routes. B42 and B44 remain open.
 
+The prototype review record now documents the three actual static inspections and
+lists usability tasks as NOT_RUN. The B44 gate record explicitly refuses signoff.
+All 23 mandatory blueprint paths exist, but semantic/registry/wireframe/test content
+is incomplete. `check-blueprint-deliverables.py` exits 1 while signoff is BLOCKED;
+path count is not phase completion or Android implementation.
+
 Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.

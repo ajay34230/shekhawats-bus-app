@@ -18,5 +18,10 @@ missing = [name for name in names if not (root / name).exists()]
 print(f'{len(names) - len(missing)}/{len(names)} required blueprint paths exist')
 for name in missing:
     print(f'MISSING {name}')
-print('Existing paths require content, completeness and evidence review; this check cannot pass the blueprint gate.')
-sys.exit(1 if missing else 0)
+signoff = root / '19_BLUEPRINT_SIGNOFF.md'
+approved = signoff.exists() and 'signoff_status: VERIFIED' in signoff.read_text(encoding='utf-8')
+if not approved:
+    print('Blueprint gate BLOCKED: path existence is not content completeness or signed verification.')
+else:
+    print('Signoff marker present; independent content and evidence review remains required.')
+sys.exit(1 if missing or not approved else 0)
