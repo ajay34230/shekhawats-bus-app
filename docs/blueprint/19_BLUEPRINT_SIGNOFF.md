@@ -12,7 +12,7 @@ blueprint. D00–D48 implementation and final APK cannot be represented as compl
 | Area | Actual observed state | Gate outcome |
 |---|---|---|
 | Source inventory | 133/133 indexed master blocks verified; 377 nonempty reference lines (228 substantive, 131 tentative headings, 18 citations) | Structural source inventory only |
-| Atomic candidates | 4,952 candidate rows over 228 substantive lines; semantic queue 210 unreviewed, 4 incomplete spot checks, 14 reviewed with open issues | B00-05/B00-06 BLOCKED; no source signoff |
+| Atomic candidates | 4,952 candidate rows over 228 substantive lines; semantic queue 209 unreviewed, 4 incomplete spot checks, 15 reviewed with open issues | B00-05/B00-06 BLOCKED; no source signoff |
 | Exact links | 14 draft requirement → screen/action/state/test links now reference 10 explicit draft state IDs; 4,938 candidate rows without exact links | B43 BLOCKED; ID existence is not semantic approval |
 | Navigation and roles | 53 catalogued canonical screen IDs; proposed distinct routes not adjudicated; role matrix provisional | B01/B03 BLOCKED |
 | Screen/action/field contracts | `S-C-02` POS and `S-FIN-05` settlement have A–H drafts plus 43 action and 38 field rows; `S-PRINT-01` has an A–H draft but no canonical route/registries | Coverage incomplete |
