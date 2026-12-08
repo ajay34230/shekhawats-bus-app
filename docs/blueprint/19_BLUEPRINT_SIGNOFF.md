@@ -16,7 +16,7 @@ blueprint. D00–D48 implementation and final APK cannot be represented as compl
 | Exact links | 14 draft requirement → screen/action/state/test links; 4,938 candidate rows without exact links | B43 BLOCKED |
 | Navigation and roles | 53 catalogued canonical screen IDs; proposed distinct routes not adjudicated; role matrix provisional | B01/B03 BLOCKED |
 | Screen/action/field contracts | `S-C-02` POS and `S-FIN-05` settlement have A–H drafts plus 43 action and 38 field rows; `S-PRINT-01` has an A–H draft but no canonical route/registries | Coverage incomplete |
-| QA | 26 planned rows of 65 scenario IDs in five draft areas; structural validator zero errors; every row NOT_RUN | B42/B43 BLOCKED; validator is not app test |
+| QA | 65 planned rows of 65 scenario IDs in five draft areas; 8 exact draft trace links, 57 unlinked; structural validator zero errors; every row NOT_RUN | B42/B43 BLOCKED; no app-wide coverage or execution |
 | Wireframes | Three static `S-C-02` SVG variants rendered and visually inspected; 1 of 53 catalogued screens covered | B42 BLOCKED; no interactive prototype or user observation |
 | Blueprint files | 23/23 mandatory paths now exist, including this blocked gate record | Existence is not content completeness or signoff |
 | Financial fixture | Eight balanced design journal entries; cash ₹350, pending UPI ₹300, operating profit ₹800 | Not a Room or report runtime result |
@@ -50,7 +50,7 @@ source-line pointer, recorded there without changing the hashed master.
    require their own evidence. D49–D52 remain locked future scope.
 
 No blueprint signoff is granted. The next independent actionable slice is the
-remaining 39 planned QA scenarios and source-semantic review, followed by exact
+57 missing exact links and source-semantic review, followed by full app-wide
 screen/registry coverage. When each B gate has actual evidence, replace this review
 with a dated, independently checked decision; never turn `BLOCKED` into `VERIFIED`
 because a path exists.

@@ -25,12 +25,12 @@ The six primary end-to-end journeys and two gated optional paths are drafted wit
 visible outcomes, Back and failure behavior. Eighteen of 23 blueprint paths now exist;
 these sketches are not clickable prototypes or registered per-control action traces.
 
-The partial QA matrix now indexes 26 high-risk planned scenarios across POS,
-settlement, printer, reports and local ticket lookup. Its validator checks unique
-IDs, candidate/action/source targets and evidence labels, not test execution.
-All 23 required blueprint paths exist. Thirty-nine of the 65 planned scenario IDs
-in these five drafts are not yet matrix rows; all Android/Room/device results remain
-NOT_RUN. Printer element IDs were separated from test IDs to remove collisions.
+The scoped QA matrix now indexes all 65 planned scenario IDs in five POS, settlement,
+printer, report and ticketing drafts. Its validator checks unique IDs, candidates,
+actions, sources and the 8 exact draft trace links, not test execution or semantic
+correctness. Fifty-seven rows still lack exact links; the rest of the application
+does not have a complete QA matrix. All Android/Room/device results remain NOT_RUN.
+Printer element IDs were separated from test IDs to remove collisions.
 
 Three static conductor POS SVG wireframes cover phone portrait, tablet landscape and
 a 200% text concept. They were rendered with Inkscape and visually inspected locally;
