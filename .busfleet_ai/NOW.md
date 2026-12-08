@@ -82,3 +82,10 @@ KPI return reconciliation, committed route reversal as a new version, and separa
 pause/resume reason guards. Total 4,962 candidate rows; queue 203 unreviewed, three
 incomplete and 22 open. These remain unlinked and unimplemented; proceed with the
 next highest-risk source/mapping gaps.
+
+Checkpoint E-083: corrected UIREF-142's 34 `staff` role labels so each candidate
+distinguishes permitted managers/owner/accountant from staff self-service and
+record subject. UIREF-142 remains open because owner/manager field permissions
+are not fully specified. Queue: 202 unreviewed, three incomplete, 23 open;
+4,962 total candidate rows. Continue with UIREF-144 payroll and UIREF-179
+action-matrix coverage; do not treat proposed actor metadata as authorization.

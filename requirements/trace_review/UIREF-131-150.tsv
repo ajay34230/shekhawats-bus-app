@@ -166,40 +166,40 @@ REVIEW-UIREF-140-31	requirements/spec/blocks/original_reference_only/BusFleet_Pr
 REVIEW-UIREF-140-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Verify unique component fitment	maintenance	B26	PLANNED
 REVIEW-UIREF-140-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Verify component life metrics	maintenance	B26	PLANNED
 REVIEW-UIREF-140-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:140	Provide accessible alternative to diagram	maintenance	B26	PLANNED
-REVIEW-UIREF-142-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by role	staff	B27	PLANNED
-REVIEW-UIREF-142-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by depot	staff	B27	PLANNED
-REVIEW-UIREF-142-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by status	staff	B27	PLANNED
-REVIEW-UIREF-142-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Search staff	staff	B27	PLANNED
-REVIEW-UIREF-142-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Add authorized contact information	staff	B27	PLANNED
-REVIEW-UIREF-142-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Edit authorized contact information	staff	B27	PLANNED
-REVIEW-UIREF-142-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record license and expiry	staff	B27	PLANNED
-REVIEW-UIREF-142-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record wage basis	staff	B27	PLANNED
-REVIEW-UIREF-142-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Optionally add staff photo	staff	B27	PLANNED
-REVIEW-UIREF-142-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Archive staff	staff	B27	PLANNED
-REVIEW-UIREF-142-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Restore staff	staff	B27	PLANNED
-REVIEW-UIREF-142-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff overview	staff	B27	PLANNED
-REVIEW-UIREF-142-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff duty	staff	B27	PLANNED
-REVIEW-UIREF-142-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff attendance	staff	B27	PLANNED
-REVIEW-UIREF-142-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff documents	staff	B27	PLANNED
-REVIEW-UIREF-142-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Restrict payroll tab	staff	B27	PLANNED
-REVIEW-UIREF-142-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show roster calendar	staff	B27	PLANNED
-REVIEW-UIREF-142-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Assign roster shift	staff	B27	PLANNED
-REVIEW-UIREF-142-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Swap roster shift	staff	B27	PLANNED
-REVIEW-UIREF-142-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Warn on roster conflicts	staff	B27	PLANNED
-REVIEW-UIREF-142-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Request leave	staff	B27	PLANNED
-REVIEW-UIREF-142-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Approve leave	staff	B27	PLANNED
-REVIEW-UIREF-142-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Reject leave	staff	B27	PLANNED
-REVIEW-UIREF-142-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Check staff in	staff	B27	PLANNED
-REVIEW-UIREF-142-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Check staff out	staff	B27	PLANNED
-REVIEW-UIREF-142-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Require reason for manual attendance correction	staff	B27	PLANNED
-REVIEW-UIREF-142-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record overtime notes	staff	B27	PLANNED
-REVIEW-UIREF-142-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Schedule staff reminders	staff	B27	PLANNED
-REVIEW-UIREF-142-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Avoid intrusive tracking	staff	B27	PLANNED
-REVIEW-UIREF-142-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Do not force biometrics	staff	B27	PLANNED
-REVIEW-UIREF-142-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Verify data access scope	staff	B27	PLANNED
-REVIEW-UIREF-142-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Verify overlapping duty conditions	staff	B27	PLANNED
-REVIEW-UIREF-142-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Protect staff privacy	staff	B27	PLANNED
-REVIEW-UIREF-142-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Preserve historical crew links	staff	B27	PLANNED
+REVIEW-UIREF-142-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by role	owner;scoped manager;accountant read by scope	B27	PLANNED
+REVIEW-UIREF-142-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by depot	owner;scoped manager;accountant read by scope	B27	PLANNED
+REVIEW-UIREF-142-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	List staff by status	owner;scoped manager;accountant read by scope	B27	PLANNED
+REVIEW-UIREF-142-04	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Search staff	owner;scoped manager;accountant read by scope	B27	PLANNED
+REVIEW-UIREF-142-05	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Add authorized contact information	owner;manager by permission	B27	PLANNED
+REVIEW-UIREF-142-06	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Edit authorized contact information	owner;manager by permission	B27	PLANNED
+REVIEW-UIREF-142-07	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record license and expiry	owner;manager by permission;assigned staff read own license	B27	PLANNED
+REVIEW-UIREF-142-08	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record wage basis	owner;accountant if granted;subject staff read own wage basis	B27	PLANNED
+REVIEW-UIREF-142-09	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Optionally add staff photo	owner;manager by permission;subject staff optional self photo	B27	PLANNED
+REVIEW-UIREF-142-10	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Archive staff	owner;manager by permission	B27	PLANNED
+REVIEW-UIREF-142-11	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Restore staff	owner;manager by permission	B27	PLANNED
+REVIEW-UIREF-142-12	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff overview	owner;scoped manager;subject staff own overview	B27	PLANNED
+REVIEW-UIREF-142-13	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff duty	owner;scoped manager;subject staff own duty	B27	PLANNED
+REVIEW-UIREF-142-14	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff attendance	owner;scoped manager;subject staff own attendance	B27	PLANNED
+REVIEW-UIREF-142-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show staff documents	owner;scoped manager;subject staff own documents	B27	PLANNED
+REVIEW-UIREF-142-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Restrict payroll tab	owner;accountant if granted;staff own payslip only	B27	PLANNED
+REVIEW-UIREF-142-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Show roster calendar	owner;scoped manager;staff own roster	B27	PLANNED
+REVIEW-UIREF-142-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Assign roster shift	owner;scoped manager	B27	PLANNED
+REVIEW-UIREF-142-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Swap roster shift	owner;scoped manager;staff may request swap	B27	PLANNED
+REVIEW-UIREF-142-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Warn on roster conflicts	owner;scoped manager	B27	PLANNED
+REVIEW-UIREF-142-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Request leave	subject staff own leave request	B27	PLANNED
+REVIEW-UIREF-142-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Approve leave	owner;scoped manager	B27	PLANNED
+REVIEW-UIREF-142-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Reject leave	owner;scoped manager	B27	PLANNED
+REVIEW-UIREF-142-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Check staff in	subject staff own check-in;manager authorized correction	B27	PLANNED
+REVIEW-UIREF-142-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Check staff out	subject staff own check-out;manager authorized correction	B27	PLANNED
+REVIEW-UIREF-142-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Require reason for manual attendance correction	owner;scoped manager with reason	B27	PLANNED
+REVIEW-UIREF-142-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Record overtime notes	owner;scoped manager;staff may submit own overtime note	B27	PLANNED
+REVIEW-UIREF-142-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Schedule staff reminders	owner;scoped manager;staff own reminders	B27	PLANNED
+REVIEW-UIREF-142-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Avoid intrusive tracking	all roles;no location tracking without explicit permission	B27	PLANNED
+REVIEW-UIREF-142-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Do not force biometrics	all roles;biometric unlock remains opt-in	B27	PLANNED
+REVIEW-UIREF-142-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Verify data access scope	owner;scoped manager;each user own permitted records	B27	PLANNED
+REVIEW-UIREF-142-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Verify overlapping duty conditions	owner;scoped manager	B27	PLANNED
+REVIEW-UIREF-142-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Protect staff privacy	all roles;owner and scoped manager enforce data minimization	B27	PLANNED
+REVIEW-UIREF-142-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:142	Preserve historical crew links	owner;scoped manager;historical staff read by authorized scope	B27	PLANNED
 REVIEW-UIREF-144-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	List pay periods	payroll	B28	PLANNED
 REVIEW-UIREF-144-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Show payroll total	payroll	B28	PLANNED
 REVIEW-UIREF-144-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:144	Show payroll due	payroll	B28	PLANNED
