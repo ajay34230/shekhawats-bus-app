@@ -37,3 +37,12 @@ on commit `cb94c9c1ee4fe6db2ff11935a125b6ce9bd75577` passed the JVM unit tests a
 (ID `16200345464`, expires 2026-12-22) contains the Hindi-enabled debug app. APK
 SHA-256: `e685b469d2c635c3c3fe512ca826c2e603cbe4d7fbae9482db253a3d6b0c7058`.
 It has not been installed or checked on a phone or emulator.
+
+## Room-backed reminder build, 2026-12-08
+
+PR #23 CI run [48135593489](https://github.com/ajay34230/shekhawats-bus-app/actions/runs/48135593489)
+passed `:app:testDebugUnitTest` and `:app:assembleDebug`. Room KSP generated schema
+version 1; the debug artifact is `16202626532` (expires 2026-12-22). APK SHA-256:
+`33c52fdb87596e5b182610766eb690e5e1f667a850fad957f4d6ed75e5b72923`. CI did not
+install the app or verify legacy-data migration, reboot recovery, permission prompts,
+notification timing, or device accessibility.
