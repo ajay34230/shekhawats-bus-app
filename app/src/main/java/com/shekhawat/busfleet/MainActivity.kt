@@ -71,7 +71,7 @@ private enum class Destination(val label: String) { HOME("Home"), FLEET("Fleet")
 private data class AppSnapshot(
     val routes: List<RouteSummary>, val buses: List<FleetBus>, val totals: DashboardTotals,
     val stops: List<StopOption>, val fares: List<FareRow>, val businessDayCutoff: String?,
-    val tickets: List<TicketReceipt>, val cashbook: CashbookTotals,
+    val tickets: List<TicketReceipt>, val pendingTickets: List<TicketReceipt>, val cashbook: CashbookTotals,
     val ledger: List<FinancialRecord>, val reminders: List<Reminder>
 )
 
@@ -84,11 +84,13 @@ private fun BusFleetApp(repo: BusFleetRepository, io: ExecutorService, onRequest
     var stops by remember { mutableStateOf(emptyList<StopOption>()) }
     var fares by remember { mutableStateOf(emptyList<FareRow>()) }
     var businessDayCutoff by remember { mutableStateOf<String?>(null) }
-    var totals by remember { mutableStateOf(DashboardTotals(0, 0, 0)) }
+    var totals by remember { mutableStateOf(DashboardTotals(0, 0, 0, 0)) }
     var cashbook by remember { mutableStateOf(CashbookTotals(0, 0, 0)) }
     var ledger by remember { mutableStateOf(emptyList<FinancialRecord>()) }
     var reminders by remember { mutableStateOf(emptyList<Reminder>()) }
     var tickets by remember { mutableStateOf(emptyList<TicketReceipt>()) }
+    var pendingTickets by remember { mutableStateOf(emptyList<TicketReceipt>()) }
+    var collectingTicket by remember { mutableStateOf<TicketReceipt?>(null) }
     var notice by remember { mutableStateOf<String?>(null) }
     var busy by remember { mutableStateOf(false) }
     var createRoute by remember { mutableStateOf(false) }
@@ -114,13 +116,13 @@ private fun BusFleetApp(repo: BusFleetRepository, io: ExecutorService, onRequest
         busy = true
         io.execute {
             val r = runCatching {
-                AppSnapshot(repo.routes(), repo.buses(), repo.todayTotals(), repo.stops(), repo.activeFares(), repo.setting("business_day_cutoff"), repo.recentTickets(), repo.cashbookTotals(0L, Long.MAX_VALUE), repo.financialRecords(), repo.reminders())
+                AppSnapshot(repo.routes(), repo.buses(), repo.todayTotals(), repo.stops(), repo.activeFares(), repo.setting("business_day_cutoff"), repo.recentTickets(), repo.pendingTickets(), repo.cashbookTotals(0L, Long.MAX_VALUE), repo.financialRecords(), repo.reminders())
             }
             // Compose state is updated on the main executor supplied by Activity below.
             MainThread.post {
                 r.onSuccess {
                     routes = it.routes; buses = it.buses; totals = it.totals; stops = it.stops; fares = it.fares; businessDayCutoff = it.businessDayCutoff; tickets = it.tickets
-                    cashbook = it.cashbook; ledger = it.ledger; reminders = it.reminders
+                    pendingTickets = it.pendingTickets; cashbook = it.cashbook; ledger = it.ledger; reminders = it.reminders
                 }
                     .onFailure { notice = it.message ?: "Could not load saved data." }
                 busy = false
@@ -152,7 +154,7 @@ private fun BusFleetApp(repo: BusFleetRepository, io: ExecutorService, onRequest
                     onNewTicket = { issueTicket = true }, onAddRoute = { createRoute = true }, onAddExpense = { addExpense = true })
                 Destination.FLEET -> FleetScreen(buses, busy, { addBus = true }, { editingBus = it }, { archivingBus = it })
                 Destination.ROUTES -> RoutesScreen(routes, stops, fares, busy, { createRoute = true }, { setFare = it }, { addStop = true }, { editingStop = it }, { archivingStop = it }, { archivingRoute = it })
-                Destination.MONEY -> MoneyScreen(totals, cashbook, ledger, tickets, routes, { addIncome = true }, { addExpense = true }, { issueTicket = true }, { recordToReverse = it }, repo, io, ::reload) { notice = it }
+                Destination.MONEY -> MoneyScreen(totals, cashbook, ledger, tickets, pendingTickets, routes, { addIncome = true }, { addExpense = true }, { issueTicket = true }, { recordToReverse = it }, { collectingTicket = it }, repo, io, ::reload) { notice = it }
                 Destination.MORE -> MoreScreen(reminders, { addReminder = true }, { settings = true }, { editingReminder = it }, { deletingReminder = it }, { id ->
                     io.execute { val result = runCatching { repo.completeReminder(id) }; MainThread.post {
                         result.onSuccess { ReminderScheduler.cancel(appContext, id) }.onFailure { notice = it.message ?: "Reminder could not be updated." }
@@ -173,6 +175,15 @@ private fun BusFleetApp(repo: BusFleetRepository, io: ExecutorService, onRequest
         io.execute { val result = runCatching { repo.setFare(route.id, fromIndex, toIndex, fare) }; MainThread.post { busy = false; notice = result.fold({ "Fare saved for $origin to $destination." }, { it.message ?: "Fare could not be saved." }); reload() } }
     }) }
     if (issueTicket) TicketDialog(routes, repo, io, onDismiss = { issueTicket = false }, onIssued = { message -> issueTicket = false; notice = message; reload() })
+    collectingTicket?.let { ticket -> CollectTicketDialog(ticket, onDismiss = { collectingTicket = null }, onCollect = { method ->
+        collectingTicket = null
+        busy = true
+        io.execute { val result = runCatching { repo.collectTicketPayment(ticket.id, method) }; MainThread.post {
+            busy = false
+            notice = result.fold({ "${money(ticket.totalPaise)} collected for ${ticket.serial}." }, { it.message ?: "Ticket payment could not be recorded." })
+            reload()
+        } }
+    }) }
     if (addExpense) ExpenseDialog(onDismiss = { addExpense = false }, onSave = { category, note, amount ->
         addExpense = false; busy = true
         io.execute { val result = runCatching { repo.recordExpense(category, note, amount) }; MainThread.post { busy = false; notice = result.fold({ "Expense recorded." }, { it.message ?: "Expense could not be saved." }); reload() } }
@@ -255,6 +266,7 @@ private fun DashboardScreen(totals: DashboardTotals, routeCount: Int, recent: Li
         }
         item { MetricCard("Operating result · today", money(totals.incomePaise - totals.expensePaise), Modifier.fillMaxWidth()) }
         item { MetricCard("Tickets issued today", totals.ticketCount.toString(), Modifier.fillMaxWidth()) }
+        item { MetricCard("Pending ticket collection", money(totals.pendingPaise), Modifier.fillMaxWidth()) }
         item { SectionTitle("Quick actions") }
         item {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -491,14 +503,16 @@ private fun FleetScreen(buses: List<FleetBus>, busy: Boolean, onAdd: () -> Unit,
 }
 
 @Composable
-private fun MoneyScreen(totals: DashboardTotals, cashbook: CashbookTotals, ledger: List<FinancialRecord>, tickets: List<TicketReceipt>, routes: List<RouteSummary>,
+private fun MoneyScreen(totals: DashboardTotals, cashbook: CashbookTotals, ledger: List<FinancialRecord>, tickets: List<TicketReceipt>, pendingTickets: List<TicketReceipt>, routes: List<RouteSummary>,
                        onIncome: () -> Unit, onExpense: () -> Unit, onTicket: () -> Unit, onCorrect: (FinancialRecord) -> Unit,
+                       onCollect: (TicketReceipt) -> Unit,
                        repo: BusFleetRepository, io: ExecutorService, refresh: () -> Unit, onNotice: (String) -> Unit) {
     var settlement by remember { mutableStateOf(false) }
     LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item { Text("Money & records", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = Ink) }
         item { Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { MetricCard("Today's income", money(totals.incomePaise), Modifier.weight(1f)); MetricCard("Today's expenses", money(totals.expensePaise), Modifier.weight(1f)) } }
         item { MetricCard("Net recorded result today", money(totals.incomePaise - totals.expensePaise), Modifier.fillMaxWidth()) }
+        item { MetricCard("Uncollected ticket amounts · today", money(totals.pendingPaise), Modifier.fillMaxWidth()) }
         item { Card(colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(16.dp)) { Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
             Text("Cashbook to date", fontWeight = FontWeight.Bold, color = Ink)
             Text("Received ${money(cashbook.receivedPaise)}  ·  Paid ${money(cashbook.paidPaise)}  ·  Settled ${money(cashbook.settlementsPaise)}")
@@ -510,6 +524,20 @@ private fun MoneyScreen(totals: DashboardTotals, cashbook: CashbookTotals, ledge
             Button(onClick = onExpense, modifier = Modifier.weight(1f)) { Text("Expense") }
         } }
         item { OutlinedButton(onClick = onTicket, enabled = routes.isNotEmpty(), modifier = Modifier.fillMaxWidth()) { Text("Issue passenger ticket") } }
+        item { SectionTitle("Pending ticket collections") }
+        if (pendingTickets.isEmpty()) item { EmptyCard("No pending ticket payments", "Credit and pending UPI tickets appear here until marked collected.") }
+        items(pendingTickets, key = { "pending-${it.serial}" }) { ticket ->
+            Card(colors = CardDefaults.cardColors(containerColor = Color.White), shape = RoundedCornerShape(14.dp)) {
+                Row(Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text(ticket.serial, color = Ink, fontWeight = FontWeight.Bold)
+                        Text("${ticket.origin} → ${ticket.destination} · ${ticket.paymentStatus}", color = Color.Gray, style = MaterialTheme.typography.bodySmall)
+                        Text(money(ticket.totalPaise), color = Teal, fontWeight = FontWeight.Bold)
+                    }
+                    OutlinedButton(onClick = { onCollect(ticket) }) { Text("Collect") }
+                }
+            }
+        }
         item { SectionTitle("Financial record history") }
         if (ledger.isEmpty()) item { EmptyCard("No financial records", "Recorded ticket sales, other income and expenses will be listed here.") }
         items(ledger, key = { "${it.type}-${it.occurredAt}-${it.note}" }) { record ->
@@ -533,6 +561,23 @@ private fun MoneyScreen(totals: DashboardTotals, cashbook: CashbookTotals, ledge
             refresh()
         } }
     })
+}
+
+@Composable
+private fun CollectTicketDialog(ticket: TicketReceipt, onDismiss: () -> Unit, onCollect: (String) -> Unit) {
+    var method by remember(ticket.id) { mutableStateOf("CASH") }
+    AlertDialog(onDismissRequest = onDismiss, title = { Text("Record ticket collection") },
+        text = { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text("${ticket.serial} · ${money(ticket.totalPaise)}")
+            Text("Choose how the payment was received. The ticket, financial record and cashbook will update together.", color = Color.Gray)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf("CASH", "UPI").forEach { value ->
+                    FilterChip(selected = method == value, onClick = { method = value }, label = { Text(value) })
+                }
+            }
+        } },
+        confirmButton = { Button(onClick = { onCollect(method) }) { Text("Confirm collection") } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } })
 }
 
 @Composable

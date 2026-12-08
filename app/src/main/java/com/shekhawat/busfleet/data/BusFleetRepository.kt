@@ -9,10 +9,10 @@ internal data class RouteSummary(val id: Long, val name: String, val code: Strin
 internal data class StopOption(val id: Long, val name: String)
 internal data class FareRow(val routeId: Long, val fromPosition: Int, val toPosition: Int, val origin: String, val destination: String, val amountPaise: Long)
 internal data class TicketReceipt(
-    val serial: String, val route: String, val origin: String, val destination: String,
+    val id: Long, val serial: String, val route: String, val origin: String, val destination: String,
     val passengers: Int, val totalPaise: Long, val paymentStatus: String, val createdAt: Long
 )
-internal data class DashboardTotals(val ticketCount: Int, val incomePaise: Long, val expensePaise: Long)
+internal data class DashboardTotals(val ticketCount: Int, val incomePaise: Long, val expensePaise: Long, val pendingPaise: Long)
 internal data class CashbookTotals(val receivedPaise: Long, val paidPaise: Long, val settlementsPaise: Long) {
     val balancePaise: Long get() = receivedPaise - paidPaise - settlementsPaise
 }
@@ -168,7 +168,7 @@ internal class BusFleetRepository(context: Context) : AutoCloseable {
                 put("amount_paise", total); put("direction", "IN"); put("occurred_at", created); put("created_at", created)
             })
             val routeName = scalarText("SELECT name FROM routes WHERE id=?", routeId)
-            val receipt = TicketReceipt(serial, routeName, from.name, to.name, passengers, total,
+            val receipt = TicketReceipt(ticketId, serial, routeName, from.name, to.name, passengers, total,
                 if (payment == "UPI_PENDING") "PENDING" else if (payment == "CREDIT") "DUE" else "PAID", created)
             db.setTransactionSuccessful()
             return receipt
@@ -307,9 +307,43 @@ internal class BusFleetRepository(context: Context) : AutoCloseable {
     fun todayTotals(): DashboardTotals {
         val (start, end) = DateTimes.todayBounds(setting("business_day_cutoff"))
         val tickets = db.rawQuery("SELECT COUNT(*) FROM tickets WHERE created_at>=? AND created_at<? AND payment_status!='VOIDED'", arrayOf(start.toString(), end.toString())).use { c -> c.moveToFirst(); c.getInt(0) }
-        val income = db.rawQuery("SELECT COALESCE(SUM(amount_paise),0) FROM financial_records WHERE record_type='INCOME' AND status!='REVERSED' AND occurred_at>=? AND occurred_at<?", arrayOf(start.toString(), end.toString())).use { c -> c.moveToFirst(); c.getLong(0) }
-        val expenses = db.rawQuery("SELECT COALESCE(SUM(amount_paise),0) FROM financial_records WHERE record_type='EXPENSE' AND status!='REVERSED' AND occurred_at>=? AND occurred_at<?", arrayOf(start.toString(), end.toString())).use { c -> c.moveToFirst(); c.getLong(0) }
-        return DashboardTotals(tickets, income, expenses)
+        val income = db.rawQuery("SELECT COALESCE(SUM(amount_paise),0) FROM financial_records WHERE record_type='INCOME' AND status='POSTED' AND occurred_at>=? AND occurred_at<?", arrayOf(start.toString(), end.toString())).use { c -> c.moveToFirst(); c.getLong(0) }
+        val expenses = db.rawQuery("SELECT COALESCE(SUM(amount_paise),0) FROM financial_records WHERE record_type='EXPENSE' AND status='POSTED' AND occurred_at>=? AND occurred_at<?", arrayOf(start.toString(), end.toString())).use { c -> c.moveToFirst(); c.getLong(0) }
+        val pending = db.rawQuery("SELECT COALESCE(SUM(amount_paise),0) FROM financial_records WHERE record_type='INCOME' AND status='DUE' AND occurred_at>=? AND occurred_at<?", arrayOf(start.toString(), end.toString())).use { c -> c.moveToFirst(); c.getLong(0) }
+        return DashboardTotals(tickets, income, expenses, pending)
+    }
+
+    /** Collect a pending passenger ticket exactly once across the ticket, ledger and cashbook. */
+    fun collectTicketPayment(ticketId: Long, receivedBy: String) {
+        require(receivedBy in setOf("CASH", "UPI")) { "Choose cash or UPI as the collection method." }
+        db.beginTransaction()
+        try {
+            val ticket = db.rawQuery("SELECT total_paise,payment_status FROM tickets WHERE id=?", arrayOf(ticketId.toString())).use { c ->
+                if (!c.moveToFirst()) null else c.getLong(0) to c.getString(1)
+            } ?: error("Ticket was not found.")
+            require(ticket.second in setOf("PENDING", "DUE")) { "This ticket is not awaiting collection." }
+            val now = System.currentTimeMillis()
+            val changed = db.update("tickets", ContentValues().apply {
+                put("payment_method", receivedBy); put("payment_status", "PAID")
+            }, "id=? AND payment_status IN ('PENDING','DUE')", arrayOf(ticketId.toString()))
+            require(changed == 1) { "Ticket collection was already recorded." }
+            val ledgerChanged = db.update("financial_records", ContentValues().apply {
+                put("status", "POSTED"); put("occurred_at", now)
+            }, "source_type='TICKET' AND source_id=? AND record_type='INCOME' AND status='DUE'", arrayOf(ticketId.toString()))
+            require(ledgerChanged == 1) { "Pending ticket income record was not found." }
+            db.insertOrThrow("cashbook_entries", null, ContentValues().apply {
+                put("entry_type", "TICKET_RECEIPT"); put("source_type", "TICKET"); put("source_id", ticketId)
+                put("amount_paise", ticket.first); put("direction", "IN"); put("occurred_at", now); put("created_at", now)
+                put("note", "Ticket collection · $receivedBy")
+            })
+            db.setTransactionSuccessful()
+        } finally { db.endTransaction() }
+    }
+
+    fun pendingTickets(limit: Int = 100): List<TicketReceipt> = db.rawQuery("""SELECT id,serial,route_name_snapshot,from_name_snapshot,to_name_snapshot,
+        passenger_count,total_paise,payment_status,created_at FROM tickets WHERE payment_status IN ('PENDING','DUE')
+        ORDER BY created_at LIMIT ?""", arrayOf(limit.coerceIn(1, 500).toString())).use { c ->
+        buildList { while (c.moveToNext()) add(TicketReceipt(c.getLong(0), c.getString(1), c.getString(2), c.getString(3), c.getString(4), c.getInt(5), c.getLong(6), c.getString(7), c.getLong(8))) }
     }
 
     fun financialRecords(limit: Int = 50): List<FinancialRecord> = db.rawQuery(
@@ -371,17 +405,17 @@ internal class BusFleetRepository(context: Context) : AutoCloseable {
 
     fun recentTickets(limit: Int = 10): List<TicketReceipt> {
         val rows = mutableListOf<TicketReceipt>()
-        db.rawQuery("""SELECT t.serial,t.route_name_snapshot,t.from_name_snapshot,t.to_name_snapshot,t.passenger_count,t.total_paise,t.payment_status,t.created_at
+        db.rawQuery("""SELECT t.id,t.serial,t.route_name_snapshot,t.from_name_snapshot,t.to_name_snapshot,t.passenger_count,t.total_paise,t.payment_status,t.created_at
             FROM tickets t
             ORDER BY t.created_at DESC LIMIT ?""", arrayOf(limit.coerceIn(1, 50).toString())).use { c ->
-            while (c.moveToNext()) rows += TicketReceipt(c.getString(0), c.getString(1), c.getString(2), c.getString(3), c.getInt(4), c.getLong(5), c.getString(6), c.getLong(7))
+            while (c.moveToNext()) rows += TicketReceipt(c.getLong(0), c.getString(1), c.getString(2), c.getString(3), c.getString(4), c.getInt(5), c.getLong(6), c.getString(7), c.getLong(8))
         }
         return rows
     }
 
-    private fun ticketByKey(key: String): TicketReceipt? = db.rawQuery("""SELECT t.serial,t.route_name_snapshot,t.from_name_snapshot,t.to_name_snapshot,t.passenger_count,t.total_paise,t.payment_status,t.created_at
+    private fun ticketByKey(key: String): TicketReceipt? = db.rawQuery("""SELECT t.id,t.serial,t.route_name_snapshot,t.from_name_snapshot,t.to_name_snapshot,t.passenger_count,t.total_paise,t.payment_status,t.created_at
         FROM tickets t WHERE t.idempotency_key=?""", arrayOf(key)).use { c ->
-        if (!c.moveToFirst()) null else TicketReceipt(c.getString(0), c.getString(1), c.getString(2), c.getString(3), c.getInt(4), c.getLong(5), c.getString(6), c.getLong(7))
+        if (!c.moveToFirst()) null else TicketReceipt(c.getLong(0), c.getString(1), c.getString(2), c.getString(3), c.getString(4), c.getInt(5), c.getLong(6), c.getString(7), c.getLong(8))
     }
     private fun financialSource(id: Long): FinancialSource? = db.rawQuery(
         "SELECT record_type,source_type,source_id,amount_paise,status FROM financial_records WHERE id=?", arrayOf(id.toString())

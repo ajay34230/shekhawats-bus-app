@@ -1,9 +1,10 @@
 # Current checkpoint
 
-Owner-directed order: **implement core app code first, then perform comprehensive audits**.
-This supersedes the previous blueprint-before-UI sequence for the current work pass;
-B00-06 and B44 remain BLOCKED until evidence supports sign-off. APK packaging and toolchain
-probing are deferred.
+Owner-directed order: **implement the core app first, then perform comprehensive audits**.
+The owner requested the APK before the next corrections. GitHub Actions successfully built
+the current core checkpoint at commit `9a1a9bcd89a852637d491a61d68b4a2c82a2fc09`
+(run `48116705169`, artifact `16192028562`). The latest pending-ticket collection change
+is after that APK and still needs a build. Do not reuse the previous toolchain-probe APK.
 
 Current verified inventory: 133/133 indexed master blocks; 228 substantive source lines,
 131 tentative headings and 18 citations across both original prompts. The candidate trace
@@ -14,8 +15,9 @@ trace-linked, and all NOT_RUN.
 
 Blueprint coverage: 54 canonical IDs. POS, settlement and print queue have draft
 contracts/registries; ticket detail has an A–H draft without action/field registry.
-Three static POS wireframes exist; no interactive prototype or user observation. Native source
-implementation has begun for owner-priority modules; it has not been compiled or run.
+Three static POS wireframes exist; no interactive prototype or user observation. The owner has
+asked to defer non-priority modules and focus on fleet, routes/stops/fares, income/expenses,
+cashbook/financial records, dashboard, reminders and settings.
 
 Owner decisions: station-to-station origin/destination fare matrix, with rates unset;
 small thermal printers intended, exact model/protocol unknown; business-day cutoff and
@@ -25,10 +27,11 @@ Current code slice: offline SQLite-backed fleet, route/stops, versioned station-
 ticket sales with immutable snapshots, other income, expenses, reversible audited financial
 corrections, cashbook and settlements, daily totals, add/edit/done/remove reminders with alarm
 rescheduling, active fare table/editing, and blank-by-default business settings. Integer-paise and date utility
-test sources were added; compilation/tests NOT_RUN because `gradle` is unavailable. Configured daily
+test sources were added; the initial core APK now builds in CI. Local Kotlin/JUnit execution is
+still unavailable. Configured daily
 cutoff applies to dashboard totals; fiscal-year report ranges remain open. Active fare rows and
 reminder edit/remove controls are wired, and correction chains retain ledger/cashbook history.
-See E-085–E-091; only schema-level checks have run, not Android/Kotlin tests.
+See E-085–E-093; the APK is not device-tested, and the latest collection fix is not included in it.
 
 D00–D04 are marked IN_PROGRESS only. In particular, the current SQLiteOpenHelper is an interim
 implementation; D02 still requires Room, exported/versioned schema, data-preserving migrations,
@@ -38,9 +41,10 @@ org scope and sync-ready metadata. See `BUG_TRACKER.md` CORE-02.
 All are CANDIDATE_UNVERIFIED and each has a TO_REVIEW mapping; screen-count, theme, role matrix,
 action/field completeness and stale sign-off counts remain open. See E-087. No semantic sign-off.
 
-Next: continue closing the owner's priority feature gaps, then implement remaining app modules; only
-after the code pass, resume full blueprint and independent audits. Record real tests when available;
-do not claim compilation/runtime success.
+Latest core code batch: distinguish collected ticket income from outstanding dues in dashboard
+totals, and add a transaction-backed cash/UPI collection action that updates ticket, ledger and
+cashbook together. Local schema and diff checks pass. Next: build this corrected source on GitHub,
+fix any compile errors, then continue owner-priority finance/dashboard gaps before full audits.
 
 Checkpoint E-073: all 10 state IDs used by the 14 draft links are explicitly defined in
 `08_STATE_MACHINES.md`; the trace checker rejects unknown state IDs. A regression test
