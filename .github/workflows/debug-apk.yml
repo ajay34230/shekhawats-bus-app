@@ -2,7 +2,7 @@ name: BusFleet Pro Android build
 
 on:
   push:
-    branches: [main, "feature/**"]
+    branches: [main]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -50,5 +50,6 @@ jobs:
           path: |
             app/build/outputs/apk/debug/app-debug.apk
             app/build/outputs/apk/debug/app-debug.apk.sha256
+            app/schemas/**
           if-no-files-found: error
           retention-days: 14

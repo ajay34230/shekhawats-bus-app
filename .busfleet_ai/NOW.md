@@ -136,3 +136,20 @@ No local Android SDK, emulator or phone was available; device appearance and
 accessibility still need runtime review. Remaining: translation coverage review,
 SharedPreferences-to-Room migration, notification scheduling, core workflow
 completion and blueprint gates.
+
+Checkpoint E-088 (2026-12-08): D02 durable local data and reminders are in
+progress on `feature/durable-local-records`. Added a Room-backed entries table and
+Flow DAO, asynchronous repository operations, crash-safe import of the previous
+SharedPreferences JSON (stable IDs, database transaction, and migration marker only
+after commit), and transactional correction/reversal writes. Added optional
+user-entered reminder time with a WorkManager one-shot alert; no default alert time
+is assumed, OS permission is requested in context, lock-screen content is generic,
+and the in-app reminder list remains available when OS alerts are off. Added JVM
+tests for reminder-time validation and required/optional fields. `git diff --check` and the 133/133 master-spec check pass. GitHub Actions run
+48135593489 for PR #23 passed `:app:testDebugUnitTest` and `:app:assembleDebug`;
+Room KSP generated schema version 1. Artifact 16202626532 has APK SHA-256
+`33c52fdb87596e5b182610766eb690e5e1f667a850fad957f4d6ed75e5b72923`. The schema
+was copied into `app/schemas/com.shekhawat.busfleet.data.BusFleetDatabase/1.json`.
+No migration-on-device, reboot, permission, notification-timing or screen-reader
+test has been run. D02 remains in progress until acceptance checks pass; existing
+blueprint gates remain open.
