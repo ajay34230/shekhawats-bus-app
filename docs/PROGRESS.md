@@ -82,3 +82,8 @@ E-081: Corrected UIREF-146 financing candidates that had `maintenance` as a
 misleading role, added a document reminder lead-time candidate and documented
 unresolved document/staff access. Candidate total is 4,958; semantic queue is
 206 unreviewed, three incomplete and 19 reviewed with open issues. B44 blocked.
+
+E-082: Added dashboard KPI reconciliation, authorized route reversal commit and
+distinct pause/resume reason candidates after reviewing original UI lines 96/100/106.
+Total 4,962 candidates; 203 unreviewed, three incomplete and 22 open. Four new
+candidate rows have no exact links or runtime tests; B44 remains blocked.

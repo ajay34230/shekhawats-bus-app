@@ -181,12 +181,12 @@ UIREF-088	16	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, s
 UIREF-090	26	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-092	35	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-094	33	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-UIREF-096	34	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+UIREF-096	35	REVIEWED_WITH_OPEN_ISSUES	E-082	KPI return reconciliation candidate added; exact source definitions, authorization, screen/action/state/test mapping and runtime proof remain open
 UIREF-098	28	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-UIREF-100	27	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+UIREF-100	28	REVIEWED_WITH_OPEN_ISSUES	E-082	Committed reverse route version added separately from preview; occurrence/history guards and role-specific tests remain open
 UIREF-102	28	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-104	23	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-UIREF-106	25	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+UIREF-106	27	REVIEWED_WITH_OPEN_ISSUES	E-082	Separate pause and resume reason/actor candidates added; process restore and authorized exception tests remain open
 UIREF-108	35	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-110	20	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-112	37	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
