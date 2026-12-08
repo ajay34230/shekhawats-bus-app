@@ -6,7 +6,7 @@ import java.util.Locale
 enum class LedgerPeriod(val key: String, val label: String) {
     TODAY("today", "Today"),
     THIS_MONTH("month", "This month"),
-    ALL_TIME("all", "All time"),
+    ALL_TIME("all", "All time");
 
     companion object {
         fun fromKey(key: String): LedgerPeriod = entries.firstOrNull { it.key == key } ?: ALL_TIME
