@@ -89,3 +89,50 @@ record subject. UIREF-142 remains open because owner/manager field permissions
 are not fully specified. Queue: 202 unreviewed, three incomplete, 23 open;
 4,962 total candidate rows. Continue with UIREF-144 payroll and UIREF-179
 action-matrix coverage; do not treat proposed actor metadata as authorization.
+
+## User-directed core app implementation (2026-12-08)
+
+The user explicitly changed the immediate order: implement the core app functions
+before returning to the remaining blueprint audit. Priority: fleet, stops/routes,
+origin–destination fares, income, expenses, cashbook, financial records, dashboard,
+reminders and settings; other sections remain visibly marked as placeholders.
+
+Checkpoint E-084: on branch `feature/core-business-app-mvp`, replaced the Compose
+toolchain probe with the first native core workflow slice. Added local records and
+forms for buses, stops, routes, fare rows, income, expenses and due-date reminders;
+added dashboard, cashbook, financial-record and settings screens; financial
+corrections append a reversal and replacement while retaining the original. Money
+inputs are parsed as integer paise. Fare rows are excluded from collected-income
+totals. Business-day cutoff and financial-year start remain unset; dashboard
+"today" uses the device calendar. Remaining limits: the store is currently
+SharedPreferences JSON, reminders have no scheduled notifications, fare rows are
+not connected to ticket issue. At this checkpoint, build/unit tests/runtime checks
+were NOT_RUN; the follow-up CI result is recorded in E-085. The workflow was
+updated to run JVM tests and assemble a debug APK on feature branches. B00-05/B44
+and full device acceptance remain open.
+
+Checkpoint E-085: GitHub Actions run 48125696524 on commit
+`8d9c6289bad713b37e9ca12cc2a50aa18880da53` passed both
+`:app:testDebugUnitTest` and `:app:assembleDebug`; checksum generation and artifact
+upload also succeeded. Debug artifact 16197184230 contains the core app APK and
+checksum. APK SHA-256:
+`703966c3cd81cb03d9d094e3a9daf4f1c7c7cae4215f3bed66b1119d836ad1a7`.
+This verifies unit tests and compilation only; no install, emulator, device,
+backup/restore or printer acceptance was run. Next: continue the requested core
+flows, replace temporary JSON preferences with the durable database, and implement
+scheduled reminder notifications. Preserve the remaining audit and policy gates.
+
+Checkpoint E-086 (2026-12-08): user-directed accessibility and language pass on
+`feature/core-business-app-mvp`. Added a persisted English/Hindi setting with a
+one-tap header switch and a 163-string everyday-Hindi UI dictionary. Replaced
+quick action tiles and hub rows with larger full-width or two-column outlined
+buttons, and added short fade transitions between screens plus size easing on
+buttons. Added the Compose animation dependency. `git diff --check` and
+`python3 scripts/verify-master-spec.py` passed (133/133). GitHub Actions run
+48130280136 on commit `cb94c9c1ee4fe6db2ff11935a125b6ce9bd75577` passed
+`:app:testDebugUnitTest` and `:app:assembleDebug`; artifact 16200345464 uploaded.
+APK SHA-256: `e685b469d2c635c3c3fe512ca826c2e603cbe4d7fbae9482db253a3d6b0c7058`.
+No local Android SDK, emulator or phone was available; device appearance and
+accessibility still need runtime review. Remaining: translation coverage review,
+SharedPreferences-to-Room migration, notification scheduling, core workflow
+completion and blueprint gates.
