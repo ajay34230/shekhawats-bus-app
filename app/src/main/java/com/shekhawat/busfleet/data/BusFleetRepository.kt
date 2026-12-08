@@ -1,10 +1,15 @@
 package com.shekhawat.busfleet.data
 
 import android.content.Context
+import androidx.room.withTransaction
+import com.shekhawat.busfleet.domain.LocalEntry
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.UUID
-import com.shekhawat.busfleet.domain.LocalEntry
 
 data class AppSettings(
     val businessName: String = "BusFleet Pro",
@@ -14,98 +19,88 @@ data class AppSettings(
 )
 
 class BusFleetRepository(context: Context) {
-    private val prefs = context.applicationContext.getSharedPreferences("busfleet_local_v1", Context.MODE_PRIVATE)
+    private val appContext = context.applicationContext
+    private val prefs = appContext.getSharedPreferences("busfleet_local_v1", Context.MODE_PRIVATE)
+    private val database = BusFleetDatabase.get(appContext)
+    private val entriesDao = database.entryDao()
 
-    @Synchronized
-    fun entries(): List<LocalEntry> {
-        val array = runCatching { JSONArray(prefs.getString(KEY_ENTRIES, "[]").orEmpty()) }.getOrElse { JSONArray() }
-        return buildList {
-            for (index in 0 until array.length()) {
-                val item = array.optJSONObject(index) ?: continue
-                val fieldsJson = item.optJSONObject("fields") ?: JSONObject()
-                val fields = buildMap {
-                    val keys = fieldsJson.keys()
-                    while (keys.hasNext()) {
-                        val key = keys.next()
-                        put(key, fieldsJson.optString(key))
-                    }
-                }
-                add(
-                    LocalEntry(
-                        id = item.optString("id"),
-                        moduleKey = item.optString("moduleKey"),
-                        fields = fields,
-                        createdAtMillis = item.optLong("createdAtMillis"),
-                        amountPaise = if (item.isNull("amountPaise")) null else item.optLong("amountPaise"),
-                        reversalOf = item.optString("reversalOf").takeIf { it.isNotBlank() },
-                    ),
-                )
-            }
-        }.sortedByDescending(LocalEntry::createdAtMillis)
+    fun observeEntries(): Flow<List<LocalEntry>> = entriesDao.observeAll().map { rows -> rows.map(LocalEntryEntity::toDomain) }
+
+    /** Imports old JSON records once. Repeating after a crash is safe because IDs are stable. */
+    suspend fun migrateLegacyEntriesIfNeeded() = withContext(Dispatchers.IO) {
+        if (prefs.getBoolean(KEY_MIGRATED, false)) return@withContext
+        val legacyEntries = readLegacyEntries()
+        database.withTransaction {
+            entriesDao.upsertAll(legacyEntries.map(LocalEntryEntity::from))
+        }
+        check(prefs.edit().putBoolean(KEY_MIGRATED, true).commit()) {
+            "Saved information was copied, but setup could not finish. Please reopen the app."
+        }
     }
 
-    @Synchronized
-    fun upsert(entry: LocalEntry) {
-        val current = entries().filterNot { it.id == entry.id }
-        persist(current + entry)
-    }
+    suspend fun upsert(entry: LocalEntry) = entriesDao.upsert(LocalEntryEntity.from(entry))
 
-    @Synchronized
-    fun add(entry: LocalEntry) {
-        persist(entries() + entry)
-    }
+    suspend fun add(entry: LocalEntry) = entriesDao.insert(LocalEntryEntity.from(entry))
 
-    @Synchronized
-    fun removeMaster(id: String) {
-        persist(entries().filterNot { it.id == id })
-    }
+    suspend fun removeMaster(id: String) = entriesDao.deleteById(id)
 
     /** Appends a balancing correction and leaves the original financial event intact. */
-    @Synchronized
-    fun correctFinancial(original: LocalEntry, corrected: LocalEntry, reason: String) {
-        require(original.amountPaise != null && corrected.amountPaise != null)
-        require(original.amountPaise != Long.MIN_VALUE) { "This amount cannot be reversed safely." }
-        val current = entries()
-        require(current.none { it.reversalOf == original.id }) { "This record has already been reversed." }
-        val reversal = original.copy(
-            id = UUID.randomUUID().toString(),
-            moduleKey = "adjustment",
-            fields = original.fields + mapOf(
-                "category" to "Correction reversal",
-                "date" to corrected.fields["date"].orEmpty(),
-                "note" to reason,
-                "adjustmentType" to original.moduleKey,
-            ),
-            createdAtMillis = System.currentTimeMillis(),
-            amountPaise = -original.amountPaise,
-            reversalOf = original.id,
-        )
-        val replacement = corrected.copy(
-            fields = corrected.fields + ("correctsEntry" to original.id),
-            reversalOf = null,
-        )
-        persist(current + reversal + replacement)
+    suspend fun correctFinancial(original: LocalEntry, corrected: LocalEntry, reason: String) {
+        require(reason.isNotBlank()) { "Enter a reason for this correction." }
+        database.withTransaction {
+            val savedOriginal = entriesDao.findById(original.id)?.toDomain()
+                ?: error("This financial record is no longer available.")
+            require(savedOriginal.moduleKey in setOf("income", "expense")) { "Only an income or expense can be corrected." }
+            require(corrected.moduleKey == savedOriginal.moduleKey) { "A correction must keep the original record type." }
+            val originalAmount = requireNotNull(savedOriginal.amountPaise) { "This record has no saved amount." }
+            require(originalAmount != Long.MIN_VALUE) { "This amount cannot be reversed safely." }
+            require(!entriesDao.hasReversal(savedOriginal.id)) { "This record has already been reversed." }
+            require(corrected.amountPaise != null) { "The corrected amount is missing." }
+            val reversal = savedOriginal.copy(
+                id = UUID.randomUUID().toString(),
+                moduleKey = "adjustment",
+                fields = savedOriginal.fields + mapOf(
+                    "category" to "Correction reversal",
+                    "date" to corrected.fields["date"].orEmpty(),
+                    "note" to reason.trim(),
+                    "adjustmentType" to savedOriginal.moduleKey,
+                ),
+                createdAtMillis = System.currentTimeMillis(),
+                amountPaise = -originalAmount,
+                reversalOf = savedOriginal.id,
+            )
+            val replacement = corrected.copy(
+                fields = corrected.fields + ("correctsEntry" to savedOriginal.id),
+                reversalOf = null,
+            )
+            entriesDao.upsertAll(listOf(LocalEntryEntity.from(reversal), LocalEntryEntity.from(replacement)))
+        }
     }
 
-    @Synchronized
-    fun reverseFinancial(original: LocalEntry, reason: String, date: String) {
-        require(original.amountPaise != null && original.amountPaise != Long.MIN_VALUE)
-        val current = entries()
-        require(current.none { it.reversalOf == original.id }) { "This record has already been reversed." }
-        val reversal = original.copy(
-            id = UUID.randomUUID().toString(),
-            moduleKey = "adjustment",
-            fields = original.fields + mapOf(
-                "category" to "Reversal of ${original.fields["category"].orEmpty()}",
-                "date" to date,
-                "note" to reason,
-                "adjustmentType" to original.moduleKey,
-            ),
-            createdAtMillis = System.currentTimeMillis(),
-            amountPaise = -original.amountPaise,
-            reversalOf = original.id,
-        )
-        persist(current + reversal)
+    suspend fun reverseFinancial(original: LocalEntry, reason: String, date: String) {
+        require(reason.isNotBlank()) { "Enter a reason." }
+        database.withTransaction {
+            val savedOriginal = entriesDao.findById(original.id)?.toDomain()
+                ?: error("This financial record is no longer available.")
+            require(savedOriginal.moduleKey in setOf("income", "expense")) { "Only an income or expense can be reversed." }
+            val originalAmount = requireNotNull(savedOriginal.amountPaise) { "This record has no saved amount." }
+            require(originalAmount != Long.MIN_VALUE) { "This amount cannot be reversed safely." }
+            require(!entriesDao.hasReversal(savedOriginal.id)) { "This record has already been reversed." }
+            val reversal = savedOriginal.copy(
+                id = UUID.randomUUID().toString(),
+                moduleKey = "adjustment",
+                fields = savedOriginal.fields + mapOf(
+                    "category" to "Reversal of ${savedOriginal.fields["category"].orEmpty()}",
+                    "date" to date,
+                    "note" to reason.trim(),
+                    "adjustmentType" to savedOriginal.moduleKey,
+                ),
+                createdAtMillis = System.currentTimeMillis(),
+                amountPaise = -originalAmount,
+                reversalOf = savedOriginal.id,
+            )
+            entriesDao.insert(LocalEntryEntity.from(reversal))
+        }
     }
 
     fun settings(): AppSettings = AppSettings(
@@ -124,24 +119,37 @@ class BusFleetRepository(context: Context) {
             .commit()) { "Could not save settings on this device." }
     }
 
-    private fun persist(entries: List<LocalEntry>) {
-        val array = JSONArray()
-        entries.forEach { entry ->
-            val fields = JSONObject()
-            entry.fields.forEach { (key, value) -> fields.put(key, value) }
-            array.put(
-                JSONObject()
-                    .put("id", entry.id)
-                    .put("moduleKey", entry.moduleKey)
-                    .put("fields", fields)
-                    .put("createdAtMillis", entry.createdAtMillis)
-                    .put("amountPaise", entry.amountPaise ?: JSONObject.NULL)
-                    .put("reversalOf", entry.reversalOf ?: JSONObject.NULL),
-            )
+    private fun readLegacyEntries(): List<LocalEntry> {
+        val raw = prefs.getString(KEY_ENTRIES, "[]").orEmpty()
+        val array = runCatching { JSONArray(raw) }.getOrElse {
+            error("Could not read the previous saved records. The original data was kept.")
         }
-        check(prefs.edit().putString(KEY_ENTRIES, array.toString()).commit()) {
-            "Could not save this record on the device."
-        }
+        return buildList {
+            for (index in 0 until array.length()) {
+                val item = array.optJSONObject(index) ?: continue
+                val fieldsJson = item.optJSONObject("fields") ?: JSONObject()
+                val fields = buildMap {
+                    val keys = fieldsJson.keys()
+                    while (keys.hasNext()) {
+                        val key = keys.next()
+                        put(key, fieldsJson.optString(key))
+                    }
+                }
+                val id = item.optString("id")
+                val moduleKey = item.optString("moduleKey")
+                if (id.isBlank() || moduleKey.isBlank()) continue
+                add(
+                    LocalEntry(
+                        id = id,
+                        moduleKey = moduleKey,
+                        fields = fields,
+                        createdAtMillis = item.optLong("createdAtMillis"),
+                        amountPaise = if (item.isNull("amountPaise")) null else item.optLong("amountPaise"),
+                        reversalOf = item.optString("reversalOf").takeIf { value -> value.isNotBlank() && value != "null" },
+                    ),
+                )
+            }
+        }.distinctBy(LocalEntry::id)
     }
 
     private companion object {
@@ -150,5 +158,6 @@ class BusFleetRepository(context: Context) {
         const val KEY_DAY_CUTOFF = "business_day_cutoff"
         const val KEY_YEAR_START = "financial_year_start"
         const val KEY_LANGUAGE = "ui_language"
+        const val KEY_MIGRATED = "room_entries_migrated_v1"
     }
 }
