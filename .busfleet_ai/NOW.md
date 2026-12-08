@@ -128,8 +128,11 @@ one-tap header switch and a 163-string everyday-Hindi UI dictionary. Replaced
 quick action tiles and hub rows with larger full-width or two-column outlined
 buttons, and added short fade transitions between screens plus size easing on
 buttons. Added the Compose animation dependency. `git diff --check` and
-`python3 scripts/verify-master-spec.py` passed (133/133); no local Android SDK or
-Gradle executable is available, so Android compilation/JUnit/runtime are NOT_RUN
-for this pass pending the branch CI build. Remaining: visual device check,
-translation coverage review, SharedPreferences-to-Room migration, notification
-scheduling, core workflow completion and blueprint gates.
+`python3 scripts/verify-master-spec.py` passed (133/133). GitHub Actions run
+48130280136 on commit `cb94c9c1ee4fe6db2ff11935a125b6ce9bd75577` passed
+`:app:testDebugUnitTest` and `:app:assembleDebug`; artifact 16200345464 uploaded.
+APK SHA-256: `e685b469d2c635c3c3fe512ca826c2e603cbe4d7fbae9482db253a3d6b0c7058`.
+No local Android SDK, emulator or phone was available; device appearance and
+accessibility still need runtime review. Remaining: translation coverage review,
+SharedPreferences-to-Room migration, notification scheduling, core workflow
+completion and blueprint gates.
