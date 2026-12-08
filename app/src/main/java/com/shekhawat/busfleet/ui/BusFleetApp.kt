@@ -1,6 +1,10 @@
 package com.shekhawat.busfleet.ui
 
-import androidx.compose.foundation.clickable
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.animateContentSize
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -27,20 +31,23 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import androidx.compose.material3.Text as MaterialText
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -61,6 +68,202 @@ private val Ink = Color(0xFF18283B)
 private val Muted = Color(0xFF52667D)
 private val DarkSurface = Color(0xFF101923)
 private val DarkCard = Color(0xFF182738)
+private enum class UiLanguage(val key: String) { ENGLISH("en"), HINDI("hi") }
+private val LocalUiLanguage = staticCompositionLocalOf { UiLanguage.ENGLISH }
+
+@Composable
+private fun Text(
+    text: String,
+    modifier: Modifier = Modifier,
+    color: Color = Color.Unspecified,
+    style: TextStyle = MaterialTheme.typography.bodyMedium,
+    fontWeight: FontWeight? = null,
+    maxLines: Int = Int.MAX_VALUE,
+) {
+    MaterialText(
+        text = localize(text, LocalUiLanguage.current), modifier = modifier, color = color,
+        style = style, fontWeight = fontWeight, maxLines = maxLines,
+    )
+}
+
+private val HindiWords = mapOf(
+        "Overview" to "आज का हाल",
+        "Fleet" to "बसें",
+        "Routes" to "रूट",
+        "Routes and stops" to "रूट और स्टॉप",
+        "Money" to "पैसों का हिसाब",
+        "More" to "और",
+        "Cashbook" to "पैसों का हिसाब",
+        "Financial records" to "पैसों का रिकॉर्ड",
+        "Settings" to "सेटिंग",
+        "Stops" to "स्टॉप",
+        "Fare matrix" to "किराया सूची",
+        "Income" to "कमाई",
+        "Expense" to "खर्च",
+        "Expenses" to "खर्चे",
+        "Reminders" to "याद दिलाएँ",
+        "Add" to "जोड़ें",
+        "Edit" to "बदलें",
+        "Remove" to "हटाएँ",
+        "Cancel" to "रहने दें",
+        "Save" to "सेव करें",
+        "Save settings" to "सेटिंग सेव करें",
+        "Save changes" to "बदलाव सेव करें",
+        "Save correction" to "सुधार सेव करें",
+        "Correct" to "सुधारें",
+        "Reverse" to "वापस दर्ज करें",
+        "Reopen" to "फिर खोलें",
+        "Mark done" to "पूरा हुआ",
+        "Open" to "खोलें",
+        "OK" to "ठीक है",
+        "Route" to "रूट",
+        "Origin" to "कहाँ से",
+        "Destination" to "कहाँ तक",
+        "Origin stop" to "कहाँ से",
+        "Destination stop" to "कहाँ तक",
+        "Route / source" to "रूट / कहाँ से",
+        "Registration number" to "गाड़ी नंबर",
+        "Bus name" to "बस का नाम",
+        "Passenger capacity" to "कितनी सीटें",
+        "Odometer reading" to "मीटर की रीडिंग",
+        "Notes" to "लिखने की बात",
+        "Stop name" to "स्टॉप का नाम",
+        "Area / town" to "इलाका / शहर",
+        "Short code" to "छोटा कोड",
+        "Route name" to "रूट का नाम",
+        "Stops in order (comma separated)" to "स्टॉप इसी क्रम में (कॉमा लगाकर)",
+        "Status" to "हाल",
+        "Active" to "चालू",
+        "Fare category" to "किराये का प्रकार",
+        "Adult" to "बड़ा",
+        "Effective from (YYYY-MM-DD)" to "कब से लागू (साल-महीना-दिन)",
+        "Income category" to "कमाई किस बात की",
+        "Expense category" to "खर्च किस बात का",
+        "Date (YYYY-MM-DD)" to "तारीख (साल-महीना-दिन)",
+        "Due date (YYYY-MM-DD)" to "किस तारीख तक",
+        "Bus / vehicle" to "बस / गाड़ी",
+        "Vendor" to "दुकान / देने वाला",
+        "Method (Cash / UPI / Other)" to "कैसे दिया (कैश / UPI / और)",
+        "Note" to "लिखें",
+        "Category" to "किस बात का",
+        "Reminder" to "याद दिलाना",
+        "Pending" to "बाकी है",
+        "Business name" to "दुकान / कंपनी का नाम",
+        "Business-day cut-off (HH:MM)" to "दिन का हिसाब कब बंद करें (HH:MM)",
+        "Financial-year start (MM-DD)" to "साल का हिसाब कब शुरू हो (MM-DD)",
+        "Amount (₹) *" to "रकम (₹) *",
+        "Fare amount (₹) *" to "किराया (₹) *",
+        "Reason *" to "कारण *",
+        "Correction reason *" to "सुधार का कारण *",
+        "Today · device calendar" to "आज · फोन की तारीख",
+        "Quick actions" to "जल्दी करें",
+        "Fleet at a glance" to "बसों की जानकारी",
+        "Buses" to "बसें",
+        "Due reminders" to "बाकी याद दिलाना",
+        "Income recorded" to "आज की कमाई",
+        "Expense recorded" to "आज का खर्च",
+        "Add income" to "कमाई जोड़ें",
+        "Add expense" to "खर्च जोड़ें",
+        "Add a bus" to "बस जोड़ें",
+        "Add reminder" to "याद दिलाना जोड़ें",
+        "Add fleet" to "बस जोड़ें",
+        "Add stop" to "स्टॉप जोड़ें",
+        "Add route" to "रूट जोड़ें",
+        "Route earnings" to "रूट से कमाई",
+        "Fuel, repair, and more" to "डीज़ल, मरम्मत और खर्च",
+        "Update your fleet" to "बसों की जानकारी रखें",
+        "Keep due dates handy" to "जरूरी तारीख याद रखें",
+        "Open cashbook" to "पैसों का हिसाब खोलें",
+        "Add first record" to "पहली जानकारी जोड़ें",
+        "Core tools" to "जरूरी काम",
+        "Other sections" to "बाकी काम",
+        "Local settings" to "फोन की सेटिंग",
+        "Transactions" to "लेन-देन",
+        "Money in" to "आए पैसे",
+        "Money out" to "गए पैसे",
+        "Leave blank until you choose a cut-off. Reports use the device calendar for now." to "अभी खाली छोड़ें। रिपोर्ट फोन की तारीख से बनेगी।",
+        "Leave blank until configured; no financial-year report boundary is assumed." to "जब तक तय न हो, खाली छोड़ें। साल का हिसाब अभी तय नहीं है।",
+        "Income and expenses you add will appear here." to "आपकी जोड़ी कमाई और खर्च यहाँ दिखेंगे।",
+        "Recorded transactions · all time" to "अब तक का लेन-देन",
+        "UPI and other entries reflect what was recorded; they are not independently verified." to "UPI और बाकी रकम वही है जो आपने लिखी है। फोन से जाँच नहीं हुई है।",
+        "Money is shown from records saved on this device. UPI entries are not provider-verified." to "पैसों का हिसाब इसी फोन में सेव जानकारी से है। UPI की जाँच नहीं हुई है।",
+        "Financial entries are retained. Correct or reverse a record to preserve its history." to "पुरानी एंट्री मिटती नहीं है। हिसाब ठीक करने के लिए सुधार या उलटी एंट्री जोड़ें।",
+        "Correction linked to an earlier record" to "पहले वाले हिसाब से जुड़ा सुधार",
+        "Reverse financial record?" to "इस हिसाब की उलटी एंट्री जोड़ें?",
+        "Add reversal" to "उलटी एंट्री जोड़ें",
+        "Enter a reason." to "कारण लिखें।",
+        "Enter a reason for this correction." to "सुधार का कारण लिखें।",
+        "Correction saved; original record retained" to "सुधार सेव हुआ। पुराना हिसाब भी रखा है।",
+        "Reversal recorded; original entry retained" to "उलटी एंट्री सेव हुई। पुरानी एंट्री भी रखी है।",
+        "Settings saved on this device" to "सेटिंग इसी फोन में सेव हुई",
+        "Record removed" to "जानकारी हटा दी",
+        "record removed" to "जानकारी हटा दी",
+        "This section is a placeholder in the current core build." to "यह हिस्सा अभी तैयार नहीं है।",
+        "Placeholder · not active in this build" to "अभी चालू नहीं है",
+        "Enter the amount you collected or paid." to "जितने पैसे मिले या दिए, उतने लिखें।",
+        "Enter the route or source." to "रूट या कहाँ से आया, लिखें।",
+        "No financial records have been added." to "अभी पैसों का रिकॉर्ड नहीं जोड़ा है।",
+        "Net recorded: " to "बची रकम: ",
+        "The original entry will remain; a reversal and corrected entry will be added." to "पुराना हिसाब रहेगा। नया सुधार अलग से जुड़ेगा।",
+        "Name" to "नाम",
+        "Payment method" to "पैसे कैसे मिले / दिए",
+        "Financial year" to "साल का हिसाब",
+        "Business day" to "दिन का हिसाब",
+        "Reminder saved" to "याद दिलाना सेव हुआ",
+        "Date" to "तारीख",
+        "Due date" to "किस तारीख तक",
+        "Ticketing and printing" to "टिकट और प्रिंट",
+        "Payroll" to "तनख्वाह",
+        "Loans and EMI" to "कर्ज़ और किस्त",
+        "Advanced reports" to "और रिपोर्ट",
+        "Online sync" to "ऑनलाइन जोड़",
+        "Create and maintain stops" to "स्टॉप जोड़ें और बदलें",
+        "Enter origin–destination fare rows" to "कहाँ से कहाँ तक का किराया लिखें",
+        "Set route and stop fares" to "रूट और स्टॉप का किराया तय करें",
+        "Due dates and follow-up notes" to "जरूरी तारीख और याद रखने की बात",
+        "Buses and vehicle details" to "बस और गाड़ी की जानकारी",
+        "Stops and station names" to "स्टॉप और स्टेशन के नाम",
+        "Routes and their stop sequence" to "रूट और उसके स्टॉप का क्रम",
+        "Origin–destination fare rows" to "कहाँ से कहाँ तक का किराया",
+        "Record route or other income" to "रूट या दूसरी कमाई लिखें",
+        "Record fuel and other expenses" to "डीज़ल और बाकी खर्च लिखें",
+        "Amounts are entered by you; no fare is prefilled." to "किराया आप खुद भरें। कोई रकम पहले से नहीं डाली है।",
+        "Manage routes, their stops, and route-wise fares." to "रूट, स्टॉप और हर रूट का किराया यहाँ रखें।",
+        "Manage route, stop, and fare details." to "रूट, स्टॉप और किराये की जानकारी यहाँ रखें।",
+        "Your bus operations, recorded on this device." to "बस का रोज़ का काम यहाँ लिखें। जानकारी इसी फोन में रहेगी।",
+        "Today's totals follow the device calendar. Reporting cut-off is not configured." to "आज का हिसाब फोन की तारीख से है। दिन बंद करने का समय अभी तय नहीं है।",
+        "All entries stay on this device. Online sync is not active in this build." to "सारी जानकारी इसी फोन में रहेगी। ऑनलाइन जोड़ अभी चालू नहीं है।",
+        "Use up to two decimal places. Example: 125.50" to "रकम दो दशमलव तक लिखें। जैसे: 125.50",
+        "Enter dates as YYYY-MM-DD." to "तारीख साल-महीना-दिन में लिखें।",
+        "Enter a valid amount in rupees with no more than two decimals." to "रुपयों में सही रकम लिखें। दशमलव के बाद दो अंक तक।",
+        "Amount must be greater than zero." to "रकम शून्य से ज़्यादा होनी चाहिए।",
+        "This build stores due dates locally; scheduled notifications are not enabled yet." to "तारीख फोन में सेव होगी। अभी फोन पर अलार्म नहीं बजेगा।",
+        "The original will be kept and an opposite entry added." to "पुराना हिसाब रहेगा और उलटी रकम की नई एंट्री जुड़ेगी।",
+        "No income or expense records have been added." to "अभी कमाई या खर्च नहीं जोड़ा है।",
+        "No Fleet records yet" to "अभी कोई बस नहीं जोड़ी",
+        "No Stops records yet" to "अभी कोई स्टॉप नहीं जोड़ा",
+        "No Routes records yet" to "अभी कोई रूट नहीं जोड़ा",
+        "No Income records yet" to "अभी कमाई नहीं जोड़ी",
+        "No Expense records yet" to "अभी खर्च नहीं जोड़ा",
+        "No Reminders records yet" to "अभी कोई याद दिलाना नहीं जोड़ा",
+        "No Financial records records yet" to "अभी पैसों का रिकॉर्ड नहीं है",
+        "No Cashbook records yet" to "अभी हिसाब में कुछ नहीं है",
+        "Hindi" to "हिंदी",
+        "English" to "English",
+)
+
+private fun localize(text: String, language: UiLanguage): String {
+    if (language == UiLanguage.ENGLISH) return text
+    HindiWords[text]?.let { return it }
+    if (text.endsWith(" *")) return localize(text.removeSuffix(" *"), language) + " *"
+    if (text.startsWith("Net recorded: ")) return "बची रकम: " + text.removePrefix("Net recorded: ")
+    if (text.startsWith("No ") && text.endsWith(" records yet")) return "अभी जानकारी नहीं जोड़ी"
+    if (text.endsWith(" is required.")) return "यह जानकारी भरें।"
+    if (text.endsWith(" must be a whole number.")) return "पूरी संख्या लिखें।"
+    if (text.startsWith("Add ")) return "जोड़ें: " + localize(text.removePrefix("Add "), language)
+    if (text.startsWith("Edit ")) return "बदलें: " + localize(text.removePrefix("Edit "), language)
+    return text
+}
 
 private enum class MainTab(val label: String) {
     OVERVIEW("Overview"), FLEET("Fleet"), ROUTES("Routes"), MONEY("Money"), MORE("More")
@@ -145,6 +348,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         else -> null
     }
 
+    CompositionLocalProvider(LocalUiLanguage provides if (settings.languageKey == "hi") UiLanguage.HINDI else UiLanguage.ENGLISH) {
     Scaffold(
         topBar = {
             TopAppBar(
@@ -160,6 +364,11 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     } else if (screen == "overview") {
                         TextButton(onClick = { screen = "more" }) { Text("Settings") }
                     }
+                    TextButton(onClick = {
+                        val next = settings.copy(languageKey = if (settings.languageKey == "hi") "en" else "hi")
+                        runCatching { repository.saveSettings(next); refresh() }
+                            .onFailure { feedback = it.message ?: "Could not save settings" }
+                    }) { Text(if (settings.languageKey == "hi") "English" else "हिंदी") }
                 },
             )
         },
@@ -185,7 +394,8 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         },
     ) { padding ->
         val bodyModifier = Modifier.fillMaxSize().padding(padding)
-        when (screen) {
+        AnimatedContent(targetState = screen, transitionSpec = { fadeIn() togetherWith fadeOut() }, label = "screen") { activeScreen ->
+        when (activeScreen) {
             "overview" -> OverviewScreen(
                 modifier = bodyModifier,
                 entries = entries,
@@ -205,7 +415,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                 runCatching { repository.saveSettings(updated); refresh(); feedback = "Settings saved on this device" }
                     .onFailure { feedback = it.message ?: "Could not save settings" }
             })
-            else -> FeatureModule.fromKey(screen)?.let { module ->
+            else -> FeatureModule.fromKey(activeScreen)?.let { module ->
                 FeatureListScreen(module, entries, bodyModifier, ::openEditor, onDelete = { entry ->
                     if (module.financial) reverseTarget = entry else {
                         repository.removeMaster(entry.id); refresh(); feedback = "Record removed"
@@ -215,6 +425,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     refresh()
                 })
             } ?: PlaceholderScreen(title, bodyModifier)
+        }
         }
     }
 
@@ -270,6 +481,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
             text = { Text(message) },
             confirmButton = { TextButton(onClick = { feedback = null }) { Text("OK") } },
         )
+    }
     }
 }
 
@@ -327,7 +539,7 @@ private fun OverviewScreen(
 private fun MetricCard(label: String, amount: String, modifier: Modifier = Modifier) {
     Card(modifier = modifier.heightIn(min = 94.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text(label.uppercase(), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(if (LocalUiLanguage.current == UiLanguage.ENGLISH) label.uppercase() else label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Text(amount, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
         }
     }
@@ -335,8 +547,8 @@ private fun MetricCard(label: String, amount: String, modifier: Modifier = Modif
 
 @Composable
 private fun QuickAction(title: String, description: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
-    Card(modifier = modifier.clickable(onClick = onClick), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
-        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+    OutlinedButton(onClick = onClick, modifier = modifier.heightIn(min = 76.dp).animateContentSize()) {
+        Column(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalArrangement = Arrangement.spacedBy(5.dp), horizontalAlignment = Alignment.Start) {
             Text(title, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.primary)
             Text(description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
@@ -546,13 +758,21 @@ private fun SettingsScreen(settings: AppSettings, modifier: Modifier, onSave: (A
     var business by remember(settings) { mutableStateOf(settings.businessName) }
     var cutoff by remember(settings) { mutableStateOf(settings.businessDayCutoff) }
     var yearStart by remember(settings) { mutableStateOf(settings.financialYearStart) }
+    var languageKey by remember(settings) { mutableStateOf(settings.languageKey) }
     Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         Text("Local settings", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+        Text("Language / भाषा", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+            if (languageKey == "en") Button(onClick = { languageKey = "en" }, modifier = Modifier.weight(1f)) { Text("English") }
+            else OutlinedButton(onClick = { languageKey = "en" }, modifier = Modifier.weight(1f)) { Text("English") }
+            if (languageKey == "hi") Button(onClick = { languageKey = "hi" }, modifier = Modifier.weight(1f)) { Text("हिंदी") }
+            else OutlinedButton(onClick = { languageKey = "hi" }, modifier = Modifier.weight(1f)) { Text("हिंदी") }
+        }
         OutlinedTextField(business, { business = it }, label = { Text("Business name") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
         OutlinedTextField(cutoff, { cutoff = it }, label = { Text("Business-day cut-off (HH:MM)") }, supportingText = { Text("Leave blank until you choose a cut-off. Reports use the device calendar for now.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
         OutlinedTextField(yearStart, { yearStart = it }, label = { Text("Financial-year start (MM-DD)") }, supportingText = { Text("Leave blank until configured; no financial-year report boundary is assumed.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
         Text("All entries stay on this device. Online sync is not active in this build.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Button(onClick = { onSave(AppSettings(business.trim().ifBlank { "BusFleet Pro" }, cutoff.trim(), yearStart.trim())) }, modifier = Modifier.fillMaxWidth()) { Text("Save settings") }
+        Button(onClick = { onSave(AppSettings(business.trim().ifBlank { "BusFleet Pro" }, cutoff.trim(), yearStart.trim(), languageKey)) }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Save settings") }
     }
 }
 
@@ -688,8 +908,8 @@ private fun EmptyState(title: String, description: String, onAdd: () -> Unit) {
 
 @Composable
 private fun ActionRow(title: String, detail: String, onClick: () -> Unit) {
-    Card(modifier = Modifier.fillMaxWidth().clickable(onClick = onClick), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
-        Row(Modifier.padding(horizontal = 16.dp, vertical = 15.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
+    OutlinedButton(onClick = onClick, modifier = Modifier.fillMaxWidth().heightIn(min = 72.dp).animateContentSize()) {
+        Row(Modifier.fillMaxWidth().padding(vertical = 5.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Text(title, fontWeight = FontWeight.SemiBold)
                 Text(detail, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
