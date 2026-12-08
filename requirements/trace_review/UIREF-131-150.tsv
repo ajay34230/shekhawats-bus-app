@@ -248,21 +248,22 @@ REVIEW-UIREF-146-14	requirements/spec/blocks/original_reference_only/BusFleet_Pr
 REVIEW-UIREF-146-15	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Schedule expiry reminder	maintenance	B29	PLANNED
 REVIEW-UIREF-146-16	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Apply expired document dispatch rule	maintenance	B29	PLANNED
 REVIEW-UIREF-146-17	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Require authorized lawful override	maintenance	B29	PLANNED
-REVIEW-UIREF-146-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	List loans with lender and principal	maintenance	B29	PLANNED
-REVIEW-UIREF-146-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan balance and next EMI	maintenance	B29	PLANNED
-REVIEW-UIREF-146-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan schedule principal split	maintenance	B29	PLANNED
-REVIEW-UIREF-146-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan schedule interest split	maintenance	B29	PLANNED
-REVIEW-UIREF-146-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record installment	maintenance	B29	PLANNED
-REVIEW-UIREF-146-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record partial installment	maintenance	B29	PLANNED
-REVIEW-UIREF-146-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record late fee	maintenance	B29	PLANNED
-REVIEW-UIREF-146-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Edit future schedule with history	maintenance	B29	PLANNED
-REVIEW-UIREF-146-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Schedule EMI reminder	maintenance	B29	PLANNED
-REVIEW-UIREF-146-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record loan payoff	maintenance	B29	PLANNED
-REVIEW-UIREF-146-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Export loan statement	maintenance	B29	PLANNED
-REVIEW-UIREF-146-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Provide recurring fixed cost template	maintenance	B29	PLANNED
-REVIEW-UIREF-146-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Label depreciation as estimate if enabled	maintenance	B29	PLANNED
-REVIEW-UIREF-146-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Verify expiry behavior	maintenance	B29	PLANNED
-REVIEW-UIREF-146-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Prevent double counting EMI split	maintenance	B29	PLANNED
+REVIEW-UIREF-146-18	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	List loans with lender and principal	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-19	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan balance and next EMI	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-20	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan schedule principal split	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-21	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Show loan schedule interest split	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-22	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record installment	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-23	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record partial installment	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-24	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record late fee	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-25	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Edit future schedule with history	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-26	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Schedule EMI reminder	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-27	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Record loan payoff	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-28	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Export loan statement	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Provide recurring fixed cost template	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Label depreciation as estimate if enabled	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Verify expiry behavior	owner;scoped manager;assigned mechanic read-only	B29	PLANNED
+REVIEW-UIREF-146-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Prevent double counting EMI split	owner;accountant if granted	B29	PLANNED
+REVIEW-UIREF-146-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:146	Configure document expiry reminder lead times per document or type before scheduling reminders	owner;scoped manager	B29	PLANNED
 REVIEW-UIREF-148-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Edit coach row and column layout	ticketing	B30	PLANNED
 REVIEW-UIREF-148-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Edit coach aisle	ticketing	B30	PLANNED
 REVIEW-UIREF-148-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_UI_UX_Blueprint_Prompt.txt:148	Edit seat and berth positions	ticketing	B30	PLANNED

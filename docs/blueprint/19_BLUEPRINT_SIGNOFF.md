@@ -12,8 +12,8 @@ blueprint. D00–D48 implementation and final APK cannot be represented as compl
 | Area | Actual observed state | Gate outcome |
 |---|---|---|
 | Source inventory | 133/133 indexed master blocks verified; 377 nonempty reference lines (228 substantive, 131 tentative headings, 18 citations) | Structural source inventory only |
-| Atomic candidates | 4,957 candidate rows over 228 substantive lines; semantic queue 207 unreviewed, 3 incomplete spot checks, 18 reviewed with open issues; five independent batch reports flag further gaps without changing those statuses | B00-05/B00-06 BLOCKED; no source signoff |
-| Exact links | 14 draft requirement → screen/action/state/test links reference 10 explicit draft state IDs; 4,943 candidate rows without exact links | B43 BLOCKED; ID existence is not semantic approval |
+| Atomic candidates | 4,958 candidate rows over 228 substantive lines; semantic queue 206 unreviewed, 3 incomplete spot checks, 19 reviewed with open issues; five independent batch reports flag further gaps without changing those statuses | B00-05/B00-06 BLOCKED; no source signoff |
+| Exact links | 14 draft requirement → screen/action/state/test links reference 10 explicit draft state IDs; 4,944 candidate rows without exact links | B43 BLOCKED; ID existence is not semantic approval |
 | Navigation and roles | 54 catalogued canonical screen IDs after distinct print queue registration; role matrix provisional | B01/B03 BLOCKED |
 | Screen/action/field contracts | POS, settlement, print queue and saved ticket detail have A–H drafts; 56 registered action and 52 field rows cover POS/settlement/queue, not ticket detail | Coverage incomplete |
 | QA | 65 planned rows of 65 scenario IDs in five draft areas; 8 exact draft trace links, 57 unlinked; structural validator zero errors; every row NOT_RUN | B42/B43 BLOCKED; no app-wide coverage or execution |

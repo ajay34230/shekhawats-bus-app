@@ -77,3 +77,8 @@ detail has an independently corrected A–H draft without registry/wireframe.
 Owner answers established station-to-station fare structure and small ticket
 printer intent; actual prices/model and Q-07 reporting boundaries remain unset.
 All production Android/business workflow phases and the B44 gate remain open.
+
+E-081: Corrected UIREF-146 financing candidates that had `maintenance` as a
+misleading role, added a document reminder lead-time candidate and documented
+unresolved document/staff access. Candidate total is 4,958; semantic queue is
+206 unreviewed, three incomplete and 19 reviewed with open issues. B44 blocked.

@@ -206,7 +206,7 @@ UIREF-138	33	UNREVIEWED		Check every clause, role, phase, action, state and nega
 UIREF-140	34	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-142	34	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-144	31	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-UIREF-146	32	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+UIREF-146	33	REVIEWED_WITH_OPEN_ISSUES	E-081	Separated loan/EMI owner/accountant permission from document maintenance; added reminder lead-time candidate; resolve full document role and per-action tests before signoff
 UIREF-148	36	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-150	28	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 UIREF-152	30	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case

@@ -70,3 +70,9 @@ A–H draft but no registered controls yet. Owner chose origin–destination far
 matrix, intends small ticket printers without a selected model, and has not
 chosen business-day cutoff or financial-year start. Next: adjudicate batch
 findings, exact links and remaining A–H screen contracts; B44 still BLOCKED.
+
+Checkpoint E-081: UIREF-146's loan/EMI candidate roles were narrowed from a
+maintenance topic to owner/granted accountant, and document reminder lead times
+received a separate candidate. Total 4,958 candidates; queue 206 unreviewed,
+3 incomplete spot checks and 19 open reviews. UIREF-142 staff wage access and
+the remaining document actors still need reconciliation before implementation.
