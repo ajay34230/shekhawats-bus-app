@@ -4,9 +4,9 @@ Active phase: **B00-05 reference-prompt sweep, in progress**. B00-06 is blocked 
 
 The uploaded master contains 133 indexed blocks, all checked by size and SHA-256 via `python3 scripts/verify-master-spec.py`. Both original reference prompts have 377 nonempty source lines in `requirements/REFERENCE_LINE_INVENTORY.tsv`: 228 substantive lines now have candidate decomposition, 131 are tentatively classified as headings, and 18 are research citations. The initial coarse source fragments cited 227 lines. `docs/blueprint/01_REQUIREMENTS_TRACE.csv` now has 4,952 candidate rows and no coarse remainder; semantic completeness has not passed review, and screen/action/state/test columns remain unresolved. It must not be counted as finished traceability.
 
-The existing app still displays the temporary toolchain probe. A prior README reports a successful debug build in another environment; the current environment has Java but no Gradle, Android SDK, emulator or device. This session has not built or run an APK. B01 names 53 canonical screen IDs; its earlier approximate 78-screen count was an unsupported overlapping estimate. A missing-screen review queue is recorded for adjudication. Only 15 of 23 mandatory blueprint paths currently exist, with content still pending review. POS and settlement A–H drafts have 43 action and 37 field registry rows; all other screens remain uncontracted. Design token, motion, state-machine and offline/cloud boundary drafts were added; no screen or transition has a runtime test.
+The existing app still displays the temporary toolchain probe. A prior README reports a successful debug build in another environment; the current environment has Java but no Gradle, Android SDK, emulator or device. This session has not built or run an APK. B01 names 53 canonical screen IDs; its earlier approximate 78-screen count was an unsupported overlapping estimate. A missing-screen review queue is recorded for adjudication. All 23 mandatory blueprint paths now exist, but their content and signoff are incomplete. POS and settlement A–H drafts have 43 action and 38 field registry rows; proposed printer queue has an A–H draft without action/field registry. Most screens remain uncontracted. Design token, motion, state-machine and offline/cloud boundary drafts were added; no screen or transition has a runtime test.
 
-The semantic review queue has 212 unreviewed source lines, six incomplete spot checks and ten reviewed with open issues; none has full signoff. Fourteen POS/settlement candidates now have draft screen/action/state/test links, leaving 4,938 without exact links. The independent financial fixture supplies eight balanced expected journal entries and checks cash ₹350, pending UPI ₹300 and operating profit ₹800. It is not a Room or Android test.
+The semantic review queue has 210 unreviewed source lines, four incomplete spot checks and 14 reviewed with open issues; none has full signoff. Fourteen POS/settlement candidates now have draft screen/action/state/test links, leaving 4,938 without exact links. The independent financial fixture supplies eight balanced expected journal entries and checks cash ₹350, pending UPI ₹300 and operating profit ₹800. It is not a Room or Android test.
 
 The proposed `S-PRINT-01` queue now has an A–H screen draft with truthful physical-output
 status and safe retry/COPY boundaries. It remains outside the 53 canonical routes and
@@ -25,10 +25,10 @@ The six primary end-to-end journeys and two gated optional paths are drafted wit
 visible outcomes, Back and failure behavior. Eighteen of 23 blueprint paths now exist;
 these sketches are not clickable prototypes or registered per-control action traces.
 
-The partial QA matrix now indexes 25 high-risk planned scenarios across POS,
+The partial QA matrix now indexes 26 high-risk planned scenarios across POS,
 settlement, printer, reports and local ticket lookup. Its validator checks unique
 IDs, candidate/action/source targets and evidence labels, not test execution.
-Nineteen of 23 required blueprint paths exist. Forty of the 65 planned scenario IDs
+All 23 required blueprint paths exist. Thirty-nine of the 65 planned scenario IDs
 in these five drafts are not yet matrix rows; all Android/Room/device results remain
 NOT_RUN. Printer element IDs were separated from test IDs to remove collisions.
 
@@ -43,5 +43,10 @@ lists usability tasks as NOT_RUN. The B44 gate record explicitly refuses signoff
 All 23 mandatory blueprint paths exist, but semantic/registry/wireframe/test content
 is incomplete. `check-blueprint-deliverables.py` exits 1 while signoff is BLOCKED;
 path count is not phase completion or Android implementation.
+
+A focused D11–D15 source comparison found that the POS contract omitted the required
+daily ticket count. It now defines a scoped, distinct issued-tickets-today value and
+N/A query failure state, adds a field and planned QA scenario, and updates all three
+static wireframes. Four source lines moved to reviewed-with-open-issues; none passed.
 
 Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.

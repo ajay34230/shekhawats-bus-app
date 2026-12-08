@@ -9,7 +9,8 @@ must work offline without a configured printer.
 ## Conductor journey and transaction boundary
 
 1. Unlock an assigned shift and active trip. `S-C-02` displays persisted bus, route
-   direction, current boarding occurrence and honest printer state. A stage change
+   direction, current boarding occurrence, scoped issued-tickets-today count and
+   honest printer state. A stage change
    checks permission and stage-lock policy; an override requires actor and reason.
 2. Select a valid destination in route order. Default one adult; adjust children,
    group, luggage, concession and split payment only when policy and fare versions
