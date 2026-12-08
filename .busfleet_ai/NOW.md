@@ -153,3 +153,14 @@ was copied into `app/schemas/com.shekhawat.busfleet.data.BusFleetDatabase/1.json
 No migration-on-device, reboot, permission, notification-timing or screen-reader
 test has been run. D02 remains in progress until acceptance checks pass; existing
 blueprint gates remain open.
+
+Checkpoint E-090 (2026-12-08): core-entry usability batch on
+`feature/simple-choice-forms`. Replaced free typing with large tap choices for
+common income and expense categories, payment methods, fare types, route status,
+and reminder status. Choice labels have everyday Hindi translations; when editing,
+an older saved value remains available even if it is outside the new choices.
+Added a JVM contract test for the common choices and the Cash default.
+`git diff --check` and the master specification checker passed (133/133).
+PR #24 is open. CI has not yet reported for this checkpoint. No Android runtime,
+font-size, TalkBack, or uneducated-user observation has been performed. This is
+a usability slice, not completion of D00 or any blueprint acceptance gate.
