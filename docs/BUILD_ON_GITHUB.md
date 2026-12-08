@@ -13,6 +13,13 @@ is not a release package. A successful CI compilation does not establish Android
 runtime, offline, data-integrity or printer behavior. Do not distribute this as a
 finished BusFleet Pro application.
 
+First observed GitHub run: [run 47989936819](https://github.com/ajay34230/shekhawats-bus-app/actions/runs/47989936819)
+on main commit `eea81b724c041ee3ebfa9fa40d089fa8fd80a160` completed successfully.
+The uploaded artifact `busfleet-toolchain-probe-debug-eea81b724c041ee3ebfa9fa40d089fa8fd80a160`
+has GitHub artifact ID `16135644085` and was listed at 9,025,793 ZIP bytes.
+GitHub reports expiry at 2026-12-22 04:54 UTC. This confirms the debug build and
+artifact upload, not installation or operation on a phone.
+
 Build inputs: JDK 17, Android SDK API 34 / build-tools 34.0.0, Gradle 8.9 and the
 versions in `build.gradle.kts` and `app/build.gradle.kts`. The workflow has read-only
 repository permission, creates no release and uses no repository secrets.
