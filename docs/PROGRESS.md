@@ -87,3 +87,8 @@ E-082: Added dashboard KPI reconciliation, authorized route reversal commit and
 distinct pause/resume reason candidates after reviewing original UI lines 96/100/106.
 Total 4,962 candidates; 203 unreviewed, three incomplete and 22 open. Four new
 candidate rows have no exact links or runtime tests; B44 remains blocked.
+
+E-083: Replaced 34 ambiguous UIREF-142 `staff` actor labels with action-specific
+proposed actor/subject scopes and documented unresolved access policy. Semantic
+queue: 202 unreviewed, three incomplete and 23 reviewed with open issues. No
+staff/payroll app permission is implemented; B44 remains blocked.
