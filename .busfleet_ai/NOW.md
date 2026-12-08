@@ -121,3 +121,15 @@ This verifies unit tests and compilation only; no install, emulator, device,
 backup/restore or printer acceptance was run. Next: continue the requested core
 flows, replace temporary JSON preferences with the durable database, and implement
 scheduled reminder notifications. Preserve the remaining audit and policy gates.
+
+Checkpoint E-086 (2026-12-08): user-directed accessibility and language pass on
+`feature/core-business-app-mvp`. Added a persisted English/Hindi setting with a
+one-tap header switch and a 163-string everyday-Hindi UI dictionary. Replaced
+quick action tiles and hub rows with larger full-width or two-column outlined
+buttons, and added short fade transitions between screens plus size easing on
+buttons. Added the Compose animation dependency. `git diff --check` and
+`python3 scripts/verify-master-spec.py` passed (133/133); no local Android SDK or
+Gradle executable is available, so Android compilation/JUnit/runtime are NOT_RUN
+for this pass pending the branch CI build. Remaining: visual device check,
+translation coverage review, SharedPreferences-to-Room migration, notification
+scheduling, core workflow completion and blueprint gates.
