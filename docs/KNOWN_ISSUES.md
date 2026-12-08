@@ -15,5 +15,7 @@
 13. Printer queue canonical ID `S-PRINT-01` remains proposed; an A–H draft exists but its navigation/action/field registries and runtime implementation do not. Physical confirmation requires actual supported device acknowledgement. The B12 document separates pre-send retry from an audited COPY decision after unknown delivery; no hardware test exists.
 14. Full-to-full fuel efficiency now includes intermediate partial fills and preserves unit type. The 200 km / 50 L fixture, zero-distance, meter reset and unlike-unit behavior need Android/DAO tests.
 15. The immutable indexed B21 phase card incorrectly cites original development lines 129–130 (optional seats and passes). Actual finance/report sources are 108–109 and 140–143 plus UI/UX line 128. Preserve the hashed master file; use corrected pointers in `docs/blueprint/11_REPORTS_AND_ACCOUNTING_UX.md` until the source index is formally revised.
+16. The QA matrix currently indexes 25 of 65 planned scenarios in five draft areas. Forty scenarios and most exact action/state bindings remain unreviewed. The structural checker does not execute tests or prove semantic coverage; no Android runtime QA result exists.
+17. Only `S-C-02` has static phone, expanded and large-text wireframes. The other 52 catalogued screens and proposed routes lack visual variants; these SVGs are not Compose screenshots, a clickable prototype, or accessibility verification.
 
 Do not close an item by adding a document alone. Record the acceptance check and actual result in `.busfleet_ai/EVIDENCE.tsv`.

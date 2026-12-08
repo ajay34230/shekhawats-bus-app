@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="393" height="852" viewBox="0 0 393 852" role="img" aria-labelledby="title desc">
+  <title id="title">Conductor ticket issue phone portrait wireframe</title>
+  <desc id="desc">Annotated static blueprint: trip context and stage, destination search and tiles, quantities and payment, fixed total and Issue only action. No actual ticket is issued.</desc>
+  <rect width="393" height="852" fill="#F6F8FB"/>
+  <rect width="393" height="24" fill="#132C46"/><text x="16" y="17" fill="#FFFFFF" font-family="sans-serif" font-size="12">System status inset · 24 dp</text>
+  <rect y="24" width="393" height="68" fill="#FFFFFF"/>
+  <text x="16" y="66" fill="#18283B" font-family="sans-serif" font-size="25" font-weight="700">‹</text>
+  <text x="54" y="63" fill="#18283B" font-family="sans-serif" font-size="22" font-weight="700">Issue ticket</text>
+  <text x="318" y="63" fill="#52667D" font-family="sans-serif" font-size="13">Help</text>
+  <rect x="16" y="104" width="361" height="90" rx="12" fill="#FFFFFF" stroke="#C6D0DB"/>
+  <text x="32" y="130" fill="#18283B" font-family="sans-serif" font-size="16" font-weight="700">RJ 23 PA 4102 · Sikar → Jaipur</text>
+  <text x="32" y="151" fill="#52667D" font-family="sans-serif" font-size="13">Trip 06 · Shift open</text>
+  <rect x="27" y="160" width="216" height="27" rx="6" fill="#E8F2F0"/>
+  <text x="34" y="178" fill="#132C46" font-family="sans-serif" font-size="13">Boarding: Sikar Bus Stand  ⌄</text>
+  <text x="258" y="178" fill="#52667D" font-family="sans-serif" font-size="12">Printer: off</text>
+  <text x="16" y="224" fill="#18283B" font-family="sans-serif" font-size="18" font-weight="700">Destination</text>
+  <rect x="16" y="237" width="361" height="52" rx="8" fill="#FFFFFF" stroke="#7A8EA2"/>
+  <text x="32" y="269" fill="#52667D" font-family="sans-serif" font-size="16">Search route stops</text>
+  <text x="16" y="314" fill="#52667D" font-family="sans-serif" font-size="13">Next stops · ordered by route</text>
+  <rect x="16" y="326" width="175" height="74" rx="12" fill="#FFFFFF" stroke="#899BAE"/>
+  <text x="30" y="355" fill="#18283B" font-family="sans-serif" font-size="16" font-weight="600">Palsana</text>
+  <text x="30" y="383" fill="#132C46" font-family="sans-serif" font-size="18" font-weight="700">₹ 35</text>
+  <rect x="201" y="326" width="176" height="74" rx="12" fill="#E8F2F0" stroke="#087E72" stroke-width="2"/>
+  <text x="215" y="355" fill="#18283B" font-family="sans-serif" font-size="16" font-weight="600">Ringas</text>
+  <text x="215" y="383" fill="#132C46" font-family="sans-serif" font-size="18" font-weight="700">₹ 60 · Selected</text>
+  <rect x="16" y="408" width="175" height="74" rx="12" fill="#FFFFFF" stroke="#899BAE"/>
+  <text x="30" y="437" fill="#18283B" font-family="sans-serif" font-size="16" font-weight="600">Chomu</text>
+  <text x="30" y="465" fill="#132C46" font-family="sans-serif" font-size="18" font-weight="700">₹ 95</text>
+  <rect x="201" y="408" width="176" height="74" rx="12" fill="#FFFFFF" stroke="#899BAE"/>
+  <text x="215" y="437" fill="#18283B" font-family="sans-serif" font-size="16" font-weight="600">Jaipur</text>
+  <text x="215" y="465" fill="#132C46" font-family="sans-serif" font-size="18" font-weight="700">₹ 120</text>
+  <text x="16" y="518" fill="#18283B" font-family="sans-serif" font-size="18" font-weight="700">Passengers &amp; payment</text>
+  <rect x="16" y="530" width="361" height="69" rx="12" fill="#FFFFFF" stroke="#C6D0DB"/>
+  <text x="32" y="558" fill="#18283B" font-family="sans-serif" font-size="16">Adults</text>
+  <text x="222" y="558" fill="#132C46" font-family="sans-serif" font-size="19">−    1    +</text>
+  <text x="32" y="585" fill="#52667D" font-family="sans-serif" font-size="13">Children 0  ·  More fares</text>
+  <rect x="16" y="607" width="115" height="48" rx="8" fill="#132C46"/>
+  <text x="50" y="637" fill="#FFFFFF" font-family="sans-serif" font-size="16">Cash</text>
+  <rect x="139" y="607" width="113" height="48" rx="8" fill="#FFFFFF" stroke="#899BAE"/>
+  <text x="174" y="637" fill="#18283B" font-family="sans-serif" font-size="16">UPI</text>
+  <rect x="260" y="607" width="117" height="48" rx="8" fill="#FFFFFF" stroke="#899BAE"/>
+  <text x="294" y="637" fill="#18283B" font-family="sans-serif" font-size="16">Split</text>
+  <text x="16" y="685" fill="#52667D" font-family="sans-serif" font-size="14">Fare: adult 1 × ₹60 · Cash due ₹60</text>
+  <rect x="0" y="704" width="393" height="124" fill="#FFFFFF" stroke="#C6D0DB"/>
+  <text x="16" y="740" fill="#52667D" font-family="sans-serif" font-size="14">Total due</text>
+  <text x="279" y="742" fill="#132C46" font-family="sans-serif" font-size="29" font-weight="700">₹ 60</text>
+  <rect x="16" y="755" width="361" height="64" rx="12" fill="#132C46"/>
+  <text x="145" y="795" fill="#FFFFFF" font-family="sans-serif" font-size="19" font-weight="700">Issue only</text>
+  <rect y="828" width="393" height="24" fill="#F6F8FB"/><text x="122" y="845" fill="#52667D" font-family="sans-serif" font-size="12">System navigation inset</text>
+</svg>

@@ -19,6 +19,16 @@ action, field, state and test has a contract.
   inventoried in the [screen catalog](05_SCREEN_CATALOG.csv); estimated distinct count pending.
 - [Role matrix](02_ROLE_ACCESS_MATRIX.csv): 189 provisional role/capability mappings transcribed
   from the [source matrix](../../requirements/ROLE_MATRIX.md); authorization remains unverified.
+- [Reports and accounting UX](11_REPORTS_AND_ACCOUNTING_UX.md) and
+  [ticketing/printing UX](12_TICKETING_PRINTING_UX.md): scoped draft contracts, not live reports
+  or printing.
+- [End-to-end journeys](15_USER_JOURNEYS.md): planned paths and failure/Back behavior;
+  many routes and controls still lack contracts.
+- [QA matrix](16_QA_MATRIX.csv): 25 of 65 planned scenarios in five draft areas; all
+  NOT_RUN. [Structural check](../../scripts/check-qa-matrix.py) verifies IDs and
+  sources, not test execution or semantic completeness.
+- [Static wireframes](17_WIREFRAMES.md): three `S-C-02` variants in
+  [wireframes/](wireframes/), not Android screenshots. Other screens remain open.
 
 Remaining mandatory outputs are listed in `requirements/spec/blocks/rules/B_DELIVERABLES_A.txt`
 and `B_DELIVERABLES_B.txt`. Do not mark the overall blueprint gate passed until trace coverage,
