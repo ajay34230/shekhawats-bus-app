@@ -27,5 +27,12 @@ The B21 reports/accounting and B10–B14 ticketing/printing UX drafts exist. Six
 primary journeys and two optional paths bring the inventory to 18/23 required
 blueprint paths (E-067); these are sketches, not tested or fully registered actions.
 
+The partial QA matrix contains 25 of 65 planned scenario IDs in the POS, settlement,
+printer, report and ticketing drafts; no row was executed (E-068). Three static POS
+wireframes bring path inventory to 21/23, but only one of 53 catalogued screens has
+visual variants; no Android prototype or user observation exists (E-069). Next:
+complete scenario rows and exact action/state links, then remaining screen variants
+and semantic trace review; B00-06 and B42 remain blocked.
+
 Next: semantically review candidate rows against exact source, resolve overlaps and map
 screen/action/state/data/test contracts before B00-06. Read `docs/PLAN.md` and source slices.

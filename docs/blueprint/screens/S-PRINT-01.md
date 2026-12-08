@@ -43,18 +43,18 @@ Long serials wrap or copy accessibly. Keep manual recovery adjacent to its job.
 
 | ID | Label / source | State and accessibility |
 |---|---|---|
-| PQ-01 | Back / navigation origin | Always available, including disconnected/permission-denied states. |
-| PQ-02 | Printer status / observed adapter and chosen profile | Distinguish paired, connected, disconnected and unknown; no invented paper/battery status. |
-| PQ-03 | Filter / local job history | Status/date/profile options, clear and result count; announce active filters. |
-| PQ-04 | Job row / persisted job, ticket and attempt records | Serial, requested time, state, last error and attempt count; no passenger name in list. |
-| PQ-05 | Job detail / immutable ticket and append-only print events | Target profile, document version, status chronology and capability, with accessible timestamps. |
-| PQ-06 | Cancel queued / job state | Only unsent `queued`; confirm serial and consequence, audit actor and reason. |
-| PQ-07 | Retry safe pre-send failure / transport event | Only adapter-proven no-output pre-send failure; reuse job identity and guard concurrent dispatch. A byte count alone is insufficient proof. |
-| PQ-08 | Print COPY / explicit decision | For `unknown` or previously printed output, warn of possible duplicate paper, require reason, create audited COPY job with same serial and no sale. |
-| PQ-09 | Open saved ticket / scoped ticket ID | Authorized detail `S-TRIP-06`; no new issue. |
-| PQ-10 | Share PDF / saved document and Android share target | Only when actual PDF generation and recipient are available; label as fallback, never as printer success. |
-| PQ-11 | Printer setup / `S-C-05` | Open authorized profile settings for absent/disconnected printer. |
-| PQ-12 | Error guidance / recorded cause | Separate paper out, disconnect, permission denial, no profile, timeout and unknown delivery wording. |
+| PQ-E01 | Back / navigation origin | Always available, including disconnected/permission-denied states. |
+| PQ-E02 | Printer status / observed adapter and chosen profile | Distinguish paired, connected, disconnected and unknown; no invented paper/battery status. |
+| PQ-E03 | Filter / local job history | Status/date/profile options, clear and result count; announce active filters. |
+| PQ-E04 | Job row / persisted job, ticket and attempt records | Serial, requested time, state, last error and attempt count; no passenger name in list. |
+| PQ-E05 | Job detail / immutable ticket and append-only print events | Target profile, document version, status chronology and capability, with accessible timestamps. |
+| PQ-E06 | Cancel queued / job state | Only unsent `queued`; confirm serial and consequence, audit actor and reason. |
+| PQ-E07 | Retry safe pre-send failure / transport event | Only adapter-proven no-output pre-send failure; reuse job identity and guard concurrent dispatch. A byte count alone is insufficient proof. |
+| PQ-E08 | Print COPY / explicit decision | For `unknown` or previously printed output, warn of possible duplicate paper, require reason, create audited COPY job with same serial and no sale. |
+| PQ-E09 | Open saved ticket / scoped ticket ID | Authorized detail `S-TRIP-06`; no new issue. |
+| PQ-E10 | Share PDF / saved document and Android share target | Only when actual PDF generation and recipient are available; label as fallback, never as printer success. |
+| PQ-E11 | Printer setup / `S-C-05` | Open authorized profile settings for absent/disconnected printer. |
+| PQ-E12 | Error guidance / recorded cause | Separate paper out, disconnect, permission denial, no profile, timeout and unknown delivery wording. |
 
 Proposed localized keys `print_queue_title`, `print_job_status`, `print_cancel_queued`,
 `print_retry_before_send`, `print_copy_with_reason`, `print_open_ticket`,
