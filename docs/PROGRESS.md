@@ -50,3 +50,8 @@ N/A query failure state, adds a field and planned QA scenario, and updates all t
 static wireframes. Four source lines moved to reviewed-with-open-issues; none passed.
 
 Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.
+
+E-073: registered the 10 design-state IDs referenced by 14 draft exact links and made
+`check-trace-links.py` reject a nonexistent ID. The regression test was observed failing
+before the change and passing afterward. This is structural trace validation only;
+semantic signoff, 57 remaining scoped QA links and Android runtime testing remain open.

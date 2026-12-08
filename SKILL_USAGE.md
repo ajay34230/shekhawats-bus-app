@@ -37,3 +37,6 @@ For the S-C-02 static wireframes, the reviewed native Android design guidance in
 the compact/full-screen task, expanded two-pane arrangement, minimum hit areas,
 insets and large-text fallback. Three SVG renders were inspected; these are not
 Android runtime screenshots. The optional downloaded binary launcher was not run.
+The state-link checker change followed a failing regression test for an unknown state
+ID, then fresh local test and trace checks. The state contracts are draft documentation,
+not production state-machine behavior.
