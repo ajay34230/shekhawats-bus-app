@@ -20,6 +20,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
@@ -31,6 +32,7 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.MaterialTheme
@@ -68,10 +70,12 @@ import androidx.compose.ui.unit.dp
 import com.shekhawat.busfleet.data.AppSettings
 import com.shekhawat.busfleet.data.BusFleetRepository
 import com.shekhawat.busfleet.domain.FeatureModule
+import com.shekhawat.busfleet.domain.LedgerPeriod
 import com.shekhawat.busfleet.domain.LocalEntry
 import com.shekhawat.busfleet.domain.Money
 import com.shekhawat.busfleet.domain.ReminderTime
 import com.shekhawat.busfleet.domain.RouteStopOrder
+import com.shekhawat.busfleet.domain.filterFinancialEntries
 import com.shekhawat.busfleet.domain.ledgerTotals
 import java.time.LocalDate
 import java.time.format.DateTimeParseException
@@ -172,6 +176,16 @@ private val HindiWords = mapOf(
         "Staff" to "स्टाफ",
         "Done" to "हो गया",
         "Choose" to "चुनें",
+        "Today" to "आज",
+        "This month" to "इस महीने",
+        "All time" to "अब तक",
+        "Search by category, bus or note" to "खर्च, बस या लिखी बात खोजें",
+        "No records match this search." to "इस खोज में कोई जानकारी नहीं मिली।",
+        "No transactions in this period." to "इस समय में कोई लेन-देन नहीं है।",
+        "Show all time" to "अब तक का पूरा हिसाब",
+        "No records" to "जानकारी नहीं मिली",
+        "Recorded transactions" to "लेन-देन",
+        "Clear search" to "खोज हटाएँ",
         "Add stop" to "स्टॉप जोड़ें",
         "Move up" to "ऊपर करें",
         "Move down" to "नीचे करें",
@@ -830,11 +844,16 @@ private fun FeatureEntryCard(
 @Composable
 private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, onAdd: (FeatureModule, LocalEntry?) -> Unit, onReverse: (LocalEntry) -> Unit) {
     val financial = entries.filter { it.moduleKey in setOf("income", "expense", "adjustment") }
-    val totals = ledgerTotals(financial)
+    var selectedPeriodKey by rememberSaveable { mutableStateOf(LedgerPeriod.ALL_TIME.key) }
+    var search by rememberSaveable { mutableStateOf("") }
+    val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
+    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, LocalDate.now())
+    val totals = ledgerTotals(visibleEntries)
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Recorded transactions · all time", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("Recorded transactions", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it })
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                     MetricCard("Money in", formatRupees(totals.incomePaise), Modifier.weight(1f))
                     MetricCard("Money out", formatRupees(totals.expensePaise), Modifier.weight(1f))
@@ -848,8 +867,14 @@ private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, onAdd:
                 SectionTitle("Transactions")
             }
         }
-        if (financial.isEmpty()) item { EmptyState("Cashbook", "Income and expenses you add will appear here.") { onAdd(FeatureModule.INCOME, null) } }
-        items(financial, key = LocalEntry::id) { entry ->
+        if (visibleEntries.isEmpty()) {
+            item {
+                if (financial.isEmpty()) EmptyState("Cashbook", "Income and expenses you add will appear here.") { onAdd(FeatureModule.INCOME, null) }
+                else if (search.isNotBlank()) EmptyState("No records", "No records match this search.", onAdd = { search = "" }, actionLabel = "Clear search")
+                else EmptyState("No records", "No transactions in this period.", onAdd = { selectedPeriodKey = LedgerPeriod.ALL_TIME.key }, actionLabel = "Show all time")
+            }
+        }
+        items(visibleEntries, key = LocalEntry::id) { entry ->
             FeatureEntryCard(
                 module = FeatureModule.fromKey(entry.moduleKey) ?: FeatureModule.INCOME,
                 entry = entry,
@@ -863,12 +888,25 @@ private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, onAdd:
 @Composable
 private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier, onCorrect: (LocalEntry) -> Unit, onReverse: (LocalEntry) -> Unit) {
     val financial = entries.filter { it.moduleKey in setOf("income", "expense", "adjustment") }
+    var selectedPeriodKey by rememberSaveable { mutableStateOf(LedgerPeriod.ALL_TIME.key) }
+    var search by rememberSaveable { mutableStateOf("") }
+    val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
+    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, LocalDate.now())
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
-            Text("Financial entries are retained. Correct or reverse a record to preserve its history.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("Financial entries are retained. Correct or reverse a record to preserve its history.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it })
+            }
         }
-        if (financial.isEmpty()) item { EmptyState("Financial records", "No income or expense records have been added.") {} }
-        items(financial, key = LocalEntry::id) { entry ->
+        if (visibleEntries.isEmpty()) {
+            item {
+                if (financial.isEmpty()) EmptyState("Financial records", "No income or expense records have been added.", onAdd = {}, showAction = false)
+                else if (search.isNotBlank()) EmptyState("No records", "No records match this search.", onAdd = { search = "" }, actionLabel = "Clear search")
+                else EmptyState("No records", "No transactions in this period.", onAdd = { selectedPeriodKey = LedgerPeriod.ALL_TIME.key }, actionLabel = "Show all time")
+            }
+        }
+        items(visibleEntries, key = LocalEntry::id) { entry ->
             FeatureEntryCard(
                 module = FeatureModule.fromKey(entry.moduleKey) ?: FeatureModule.INCOME,
                 entry = entry,
@@ -877,6 +915,29 @@ private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier
             )
         }
     }
+}
+
+@Composable
+@OptIn(ExperimentalMaterial3Api::class)
+private fun LedgerFilterControls(
+    period: LedgerPeriod,
+    onPeriodChange: (LedgerPeriod) -> Unit,
+    search: String,
+    onSearchChange: (String) -> Unit,
+) {
+    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        LedgerPeriod.entries.forEach { option ->
+            FilterChip(selected = period == option, onClick = { onPeriodChange(option) }, label = { Text(option.label) })
+        }
+    }
+    OutlinedTextField(
+        value = search,
+        onValueChange = onSearchChange,
+        label = { Text("Search by category, bus or note") },
+        modifier = Modifier.fillMaxWidth(),
+        singleLine = true,
+        trailingIcon = if (search.isNotBlank()) ({ TextButton(onClick = { onSearchChange("") }) { Text("Clear search") } }) else null,
+    )
 }
 
 @Composable
@@ -1157,12 +1218,22 @@ private fun ReverseDialog(entry: LocalEntry, onDismiss: () -> Unit, onConfirm: (
 }
 
 @Composable
-private fun EmptyState(title: String, description: String, onAdd: () -> Unit) {
+private fun EmptyState(
+    title: String,
+    description: String,
+    actionLabel: String = "Add first record",
+    showAction: Boolean = true,
+    onAdd: () -> Unit,
+) {
     Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
         Column(Modifier.fillMaxWidth().padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp), horizontalAlignment = Alignment.Start) {
-            Text("No $title records yet", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+            val heading = when (title) {
+                "No records", "Cashbook", "Financial records" -> title
+                else -> "No $title records yet"
+            }
+            Text(heading, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
             Text(description, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Button(onClick = onAdd) { Text("Add first record") }
+            if (showAction) Button(onClick = onAdd) { Text(actionLabel) }
         }
     }
 }
