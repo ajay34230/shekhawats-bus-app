@@ -16,6 +16,15 @@ installation, Android runtime behavior, backup/restore, or physical printer beha
 
 The earlier toolchain-probe build is historical and is not a product build.
 
+## Core app APK, 2026-12-08
+
+The core feature branch build [run 48125696524](https://github.com/ajay34230/shekhawats-bus-app/actions/runs/48125696524)
+passed `:app:testDebugUnitTest` and `:app:assembleDebug` and uploaded artifact
+`busfleet-core-debug-8d9c6289bad713b37e9ca12cc2a50aa18880da53` (artifact ID
+`16197184230`, expires 2026-12-22). The APK SHA-256 is
+`703966c3cd81cb03d9d094e3a9daf4f1c7c7cae4215f3bed66b1119d836ad1a7`.
+The build was not installed or launched on a phone or emulator.
+
 Build inputs: JDK 17, Android SDK API 34 / build-tools 34.0.0, Gradle 8.9 and the
 versions in `build.gradle.kts` and `app/build.gradle.kts`. The workflow has read-only
 repository permission, creates no release and uses no repository secrets.

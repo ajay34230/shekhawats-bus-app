@@ -106,8 +106,18 @@ inputs are parsed as integer paise. Fare rows are excluded from collected-income
 totals. Business-day cutoff and financial-year start remain unset; dashboard
 "today" uses the device calendar. Remaining limits: the store is currently
 SharedPreferences JSON, reminders have no scheduled notifications, fare rows are
-not connected to ticket issue, and build/unit tests/runtime checks are still
-NOT_RUN in this workspace. The workflow was updated to run JVM tests and assemble
-a debug APK on feature branches. Next: CI compile/test, fix all failures, then
-continue core workflows and replace temporary storage with the planned durable
-database. B00-05/B44 and full device acceptance remain open.
+not connected to ticket issue. At this checkpoint, build/unit tests/runtime checks
+were NOT_RUN; the follow-up CI result is recorded in E-085. The workflow was
+updated to run JVM tests and assemble a debug APK on feature branches. B00-05/B44
+and full device acceptance remain open.
+
+Checkpoint E-085: GitHub Actions run 48125696524 on commit
+`8d9c6289bad713b37e9ca12cc2a50aa18880da53` passed both
+`:app:testDebugUnitTest` and `:app:assembleDebug`; checksum generation and artifact
+upload also succeeded. Debug artifact 16197184230 contains the core app APK and
+checksum. APK SHA-256:
+`703966c3cd81cb03d9d094e3a9daf4f1c7c7cae4215f3bed66b1119d836ad1a7`.
+This verifies unit tests and compilation only; no install, emulator, device,
+backup/restore or printer acceptance was run. Next: continue the requested core
+flows, replace temporary JSON preferences with the durable database, and implement
+scheduled reminder notifications. Preserve the remaining audit and policy gates.
