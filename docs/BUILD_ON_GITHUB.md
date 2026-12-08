@@ -28,3 +28,12 @@ The build was not installed or launched on a phone or emulator.
 Build inputs: JDK 17, Android SDK API 34 / build-tools 34.0.0, Gradle 8.9 and the
 versions in `build.gradle.kts` and `app/build.gradle.kts`. The workflow has read-only
 repository permission, creates no release and uses no repository secrets.
+
+## Hindi-enabled core build, 2026-12-08
+
+GitHub Actions [run 48130280136](https://github.com/ajay34230/shekhawats-bus-app/actions/runs/48130280136)
+on commit `cb94c9c1ee4fe6db2ff11935a125b6ce9bd75577` passed the JVM unit tests and
+`:app:assembleDebug`. Artifact `busfleet-core-debug-cb94c9c1ee4fe6db2ff11935a125b6ce9bd75577`
+(ID `16200345464`, expires 2026-12-22) contains the Hindi-enabled debug app. APK
+SHA-256: `e685b469d2c635c3c3fe512ca826c2e603cbe4d7fbae9482db253a3d6b0c7058`.
+It has not been installed or checked on a phone or emulator.
