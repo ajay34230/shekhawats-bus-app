@@ -1,5 +1,10 @@
 package com.shekhawat.busfleet.ui
 
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.fadeIn
@@ -23,6 +28,7 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -38,15 +44,18 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -56,10 +65,15 @@ import com.shekhawat.busfleet.data.BusFleetRepository
 import com.shekhawat.busfleet.domain.FeatureModule
 import com.shekhawat.busfleet.domain.LocalEntry
 import com.shekhawat.busfleet.domain.Money
+import com.shekhawat.busfleet.domain.ReminderTime
 import com.shekhawat.busfleet.domain.ledgerTotals
 import java.time.LocalDate
 import java.time.format.DateTimeParseException
 import java.util.UUID
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.collect
+import androidx.core.content.ContextCompat
+import com.shekhawat.busfleet.notifications.ReminderScheduler
 
 private val Navy = Color(0xFF132C46)
 private val Teal = Color(0xFF087E72)
@@ -221,6 +235,16 @@ private val HindiWords = mapOf(
         "Enter origin–destination fare rows" to "कहाँ से कहाँ तक का किराया लिखें",
         "Set route and stop fares" to "रूट और स्टॉप का किराया तय करें",
         "Due dates and follow-up notes" to "जरूरी तारीख और याद रखने की बात",
+        "Phone alert time (HH:MM, optional)" to "फोन पर कब याद दिलाएँ (HH:MM, खाली छोड़ सकते हैं)",
+        "Phone alert time is optional. Without it, the reminder only shows in the app." to "फोन अलर्ट का समय देना जरूरी नहीं। समय खाली हो तो रिमाइंडर सिर्फ ऐप में दिखेगा।",
+        "Enter phone alert time as HH:MM, from 00:00 to 23:59." to "फोन अलर्ट का समय HH:MM में लिखें, जैसे 09:30।",
+        "Phone alerts are optional. Reminders still show in the app if alerts are off." to "फोन का अलर्ट लेना जरूरी नहीं। बंद हो तो भी रिमाइंडर ऐप में दिखेगा।",
+        "Turn on phone alerts" to "फोन पर अलर्ट चालू करें", "Phone alerts are on." to "फोन के अलर्ट चालू हैं।",
+        "Reminder saved. Phone alerts are off, but it will show in the app." to "रिमाइंडर सेव हुआ। फोन अलर्ट बंद हैं, पर ऐप में दिखेगा।",
+        "Opening saved records…" to "सेव की हुई जानकारी खोल रहे हैं…", "Try again" to "फिर कोशिश करें",
+        "Could not read the previous saved records. The original data was kept." to "पहले की सेव जानकारी नहीं खुली। पुराना डेटा सुरक्षित रखा है।",
+        "Saved information was copied, but setup could not finish. Please reopen the app." to "जानकारी कॉपी हो गई, पर सेटअप पूरा नहीं हुआ। ऐप फिर खोलें।",
+        "Saved records could not be opened." to "सेव की हुई जानकारी नहीं खुली।",
         "Buses and vehicle details" to "बस और गाड़ी की जानकारी",
         "Stops and station names" to "स्टॉप और स्टेशन के नाम",
         "Routes and their stop sequence" to "रूट और उसके स्टॉप का क्रम",
@@ -301,16 +325,49 @@ fun BusFleetApp(repository: BusFleetRepository) {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun BusFleetHome(repository: BusFleetRepository) {
-    var entries by remember { mutableStateOf(repository.entries()) }
+    var entries by remember { mutableStateOf(emptyList<LocalEntry>()) }
+    var entriesReady by remember { mutableStateOf(false) }
     var settings by remember { mutableStateOf(repository.settings()) }
     var screen by rememberSaveable { mutableStateOf("overview") }
     var editing by remember { mutableStateOf<LocalEntry?>(null) }
     var editorModule by remember { mutableStateOf<FeatureModule?>(null) }
     var reverseTarget by remember { mutableStateOf<LocalEntry?>(null) }
     var feedback by remember { mutableStateOf<String?>(null) }
+    var storageError by remember { mutableStateOf<String?>(null) }
+    var retryStorageOpen by remember { mutableStateOf(0) }
+    val scope = rememberCoroutineScope()
+    val context = LocalContext.current
+    val notificationPermissionLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        if (granted) {
+            entries.filter { it.moduleKey == FeatureModule.REMINDERS.key && it.fields["status"] != "Done" && it.fields["notifyTime"].orEmpty().isNotBlank() }
+                .forEach { ReminderScheduler.schedule(context, it) }
+            feedback = "Phone alerts are on."
+        } else {
+            feedback = "Reminder saved. Phone alerts are off, but it will show in the app."
+        }
+    }
+
+    fun requestNotifications() {
+        if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+            notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+        } else {
+            feedback = "Phone alerts are on."
+        }
+    }
+
+    LaunchedEffect(repository, retryStorageOpen) {
+        runCatching { repository.migrateLegacyEntriesIfNeeded() }
+            .onSuccess {
+                storageError = null
+                repository.observeEntries().collect { savedEntries ->
+                    entries = savedEntries
+                    entriesReady = true
+                }
+            }
+            .onFailure { storageError = it.message ?: "Saved records could not be opened." }
+    }
 
     fun refresh() {
-        entries = repository.entries()
         settings = repository.settings()
     }
     fun openEditor(module: FeatureModule, entry: LocalEntry? = null) {
@@ -366,8 +423,11 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     }
                     TextButton(onClick = {
                         val next = settings.copy(languageKey = if (settings.languageKey == "hi") "en" else "hi")
-                        runCatching { repository.saveSettings(next); refresh() }
-                            .onFailure { feedback = it.message ?: "Could not save settings" }
+                        scope.launch {
+                            runCatching { repository.saveSettings(next) }
+                                .onSuccess { refresh() }
+                                .onFailure { feedback = it.message ?: "Could not save settings" }
+                        }
                     }) { Text(if (settings.languageKey == "hi") "English" else "हिंदी") }
                 },
             )
@@ -394,7 +454,18 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         },
     ) { padding ->
         val bodyModifier = Modifier.fillMaxSize().padding(padding)
-        AnimatedContent(targetState = screen, transitionSpec = { fadeIn() togetherWith fadeOut() }, label = "screen") { activeScreen ->
+        if (!entriesReady) {
+            Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.spacedBy(14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Spacer(Modifier.height(40.dp))
+                if (storageError == null) {
+                    CircularProgressIndicator()
+                    Text("Opening saved records…", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                } else {
+                    Text(storageError.orEmpty(), color = MaterialTheme.colorScheme.error)
+                    OutlinedButton(onClick = { storageError = null; retryStorageOpen += 1 }) { Text("Try again") }
+                }
+            }
+        } else AnimatedContent(targetState = screen, transitionSpec = { fadeIn() togetherWith fadeOut() }, label = "screen") { activeScreen ->
         when (activeScreen) {
             "overview" -> OverviewScreen(
                 modifier = bodyModifier,
@@ -404,7 +475,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                 onAdd = ::openEditor,
             )
             "fleet" -> FeatureListScreen(FeatureModule.FLEET, entries, bodyModifier, ::openEditor, onDelete = { entry ->
-                repository.removeMaster(entry.id); refresh(); feedback = "${FeatureModule.FLEET.title} record removed"
+                scope.launch { runCatching { repository.removeMaster(entry.id) }.onSuccess { feedback = "${FeatureModule.FLEET.title} record removed" }.onFailure { feedback = it.message } }
             }, onReverse = { })
             "routes" -> RoutesHub(entries, bodyModifier, onOpen = { screen = it }, onAddRoute = { openEditor(FeatureModule.ROUTES) })
             "money" -> MoneyHub(bodyModifier, entries, onOpen = { screen = it }, onAdd = ::openEditor)
@@ -412,17 +483,31 @@ private fun BusFleetHome(repository: BusFleetRepository) {
             "cashbook" -> CashbookScreen(entries, bodyModifier, onAdd = ::openEditor, onReverse = { reverseTarget = it })
             "records" -> FinancialRecordsScreen(entries, bodyModifier, onCorrect = { openEditor(FeatureModule.fromKey(it.moduleKey) ?: FeatureModule.INCOME, it) }, onReverse = { reverseTarget = it })
             "settings" -> SettingsScreen(settings, bodyModifier, onSave = { updated ->
-                runCatching { repository.saveSettings(updated); refresh(); feedback = "Settings saved on this device" }
-                    .onFailure { feedback = it.message ?: "Could not save settings" }
-            })
+                scope.launch {
+                    runCatching { repository.saveSettings(updated) }
+                        .onSuccess { refresh(); feedback = "Settings saved on this device" }
+                        .onFailure { feedback = it.message ?: "Could not save settings" }
+                }
+            }, onRequestNotifications = ::requestNotifications)
             else -> FeatureModule.fromKey(activeScreen)?.let { module ->
                 FeatureListScreen(module, entries, bodyModifier, ::openEditor, onDelete = { entry ->
                     if (module.financial) reverseTarget = entry else {
-                        repository.removeMaster(entry.id); refresh(); feedback = "Record removed"
+                        scope.launch {
+                            runCatching { repository.removeMaster(entry.id) }
+                                .onSuccess {
+                                    if (module == FeatureModule.REMINDERS) ReminderScheduler.cancel(context, entry.id)
+                                    feedback = "Record removed"
+                                }
+                                .onFailure { feedback = it.message }
+                        }
                     }
                 }, onReverse = { reverseTarget = it }, onCompleteReminder = { entry, complete ->
-                    repository.upsert(entry.copy(fields = entry.fields + ("status" to if (complete) "Done" else "Pending")))
-                    refresh()
+                    val updated = entry.copy(fields = entry.fields + ("status" to if (complete) "Done" else "Pending"))
+                    scope.launch {
+                        runCatching { repository.upsert(updated) }
+                            .onSuccess { if (complete) ReminderScheduler.cancel(context, entry.id) else ReminderScheduler.schedule(context, updated) }
+                            .onFailure { feedback = it.message }
+                    }
                 })
             } ?: PlaceholderScreen(title, bodyModifier)
         }
@@ -444,18 +529,31 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     amountPaise = amountPaise?.let { if (module.key == FeatureModule.EXPENSE.key) -it else it },
                     reversalOf = current?.reversalOf,
                 )
-                runCatching {
-                    if (current != null && module.financial) {
-                        repository.correctFinancial(current, entry.copy(id = UUID.randomUUID().toString(), createdAtMillis = System.currentTimeMillis()), fields["correctionReason"].orEmpty())
-                    } else repository.upsert(entry)
-                    refresh()
-                    feedback = if (current != null && module.financial) "Correction saved; original record retained" else "${module.title.removeSuffix("s")} saved"
-                    editorModule = null
-                    editing = null
-                }.onFailure { feedback = it.message ?: "Could not save record" }
+                scope.launch {
+                    runCatching {
+                        if (current != null && module.financial) {
+                            repository.correctFinancial(current, entry.copy(id = UUID.randomUUID().toString(), createdAtMillis = System.currentTimeMillis()), fields["correctionReason"].orEmpty())
+                        } else repository.upsert(entry)
+                    }.onSuccess {
+                        refresh()
+                        if (module == FeatureModule.REMINDERS) {
+                            ReminderScheduler.schedule(context, entry)
+                            if (entry.fields["notifyTime"].orEmpty().isNotBlank()) requestNotifications()
+                        }
+                        feedback = if (current != null && module.financial) "Correction saved; original record retained" else "${module.title.removeSuffix("s")} saved"
+                        editorModule = null
+                        editing = null
+                    }.onFailure { feedback = it.message ?: "Could not save record" }
+                }
             },
             onDelete = if (editing != null && !module.financial) ({
-                repository.removeMaster(editing!!.id); refresh(); editorModule = null; editing = null; feedback = "Record removed"
+                val id = editing!!.id
+                scope.launch {
+                    runCatching { repository.removeMaster(id) }.onSuccess {
+                        if (module == FeatureModule.REMINDERS) ReminderScheduler.cancel(context, id)
+                        refresh(); editorModule = null; editing = null; feedback = "Record removed"
+                    }.onFailure { feedback = it.message ?: "Could not remove record" }
+                }
             }) else null,
         )
     }
@@ -465,11 +563,11 @@ private fun BusFleetHome(repository: BusFleetRepository) {
             entry = target,
             onDismiss = { reverseTarget = null },
             onConfirm = { reason ->
-                runCatching {
-                    repository.reverseFinancial(target, reason, LocalDate.now().toString())
-                    refresh(); feedback = "Reversal recorded; original entry retained"
-                    reverseTarget = null
-                }.onFailure { feedback = it.message ?: "Could not reverse entry" }
+                scope.launch {
+                    runCatching { repository.reverseFinancial(target, reason, LocalDate.now().toString()) }
+                        .onSuccess { refresh(); feedback = "Reversal recorded; original entry retained"; reverseTarget = null }
+                        .onFailure { feedback = it.message ?: "Could not reverse entry" }
+                }
             },
         )
     }
@@ -754,7 +852,12 @@ private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier
 }
 
 @Composable
-private fun SettingsScreen(settings: AppSettings, modifier: Modifier, onSave: (AppSettings) -> Unit) {
+private fun SettingsScreen(
+    settings: AppSettings,
+    modifier: Modifier,
+    onSave: (AppSettings) -> Unit,
+    onRequestNotifications: () -> Unit,
+) {
     var business by remember(settings) { mutableStateOf(settings.businessName) }
     var cutoff by remember(settings) { mutableStateOf(settings.businessDayCutoff) }
     var yearStart by remember(settings) { mutableStateOf(settings.financialYearStart) }
@@ -772,6 +875,8 @@ private fun SettingsScreen(settings: AppSettings, modifier: Modifier, onSave: (A
         OutlinedTextField(cutoff, { cutoff = it }, label = { Text("Business-day cut-off (HH:MM)") }, supportingText = { Text("Leave blank until you choose a cut-off. Reports use the device calendar for now.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
         OutlinedTextField(yearStart, { yearStart = it }, label = { Text("Financial-year start (MM-DD)") }, supportingText = { Text("Leave blank until configured; no financial-year report boundary is assumed.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
         Text("All entries stay on this device. Online sync is not active in this build.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("Phone alerts are optional. Reminders still show in the app if alerts are off.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        OutlinedButton(onClick = onRequestNotifications, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Turn on phone alerts") }
         Button(onClick = { onSave(AppSettings(business.trim().ifBlank { "BusFleet Pro" }, cutoff.trim(), yearStart.trim(), languageKey)) }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Save settings") }
     }
 }
@@ -843,7 +948,7 @@ private fun EntryEditorDialog(
                     Text("The original entry will remain; a reversal and corrected entry will be added.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 error?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
-                if (module == FeatureModule.REMINDERS) Text("This build stores due dates locally; scheduled notifications are not enabled yet.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (module == FeatureModule.REMINDERS) Text("Phone alert time is optional. Without it, the reminder only shows in the app.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         },
         confirmButton = {
@@ -851,12 +956,15 @@ private fun EntryEditorDialog(
                 val missing = module.fields.firstOrNull { it.required && values[it.key].orEmpty().isBlank() }
                 val parsedAmount = if (hasAmount) Money.parseRupeesToPaise(amount) else null
                 val invalidDate = module.fields.any { it.key in setOf("date", "effectiveDate") && values[it.key].orEmpty().isNotBlank() && !isIsoDate(values[it.key].orEmpty()) }
+                val reminderTime = values["notifyTime"].orEmpty()
+                val invalidReminderTime = module == FeatureModule.REMINDERS && reminderTime.isNotBlank() && !isValidNotifyTime(reminderTime)
                 val badInteger = module.fields.firstOrNull { it.key in setOf("capacity", "odometer") && values[it.key].orEmpty().isNotBlank() && values[it.key].orEmpty().toLongOrNull() == null }
                 error = when {
                     missing != null -> "${missing.label} is required."
                     hasAmount && parsedAmount == null -> "Enter a valid amount in rupees with no more than two decimals."
                     hasAmount && parsedAmount == 0L -> "Amount must be greater than zero."
                     invalidDate -> "Enter dates as YYYY-MM-DD."
+                    invalidReminderTime -> "Enter phone alert time as HH:MM, from 00:00 to 23:59."
                     badInteger != null -> "${badInteger.label} must be a whole number."
                     original != null && module.financial && correctionReason.isBlank() -> "Enter a reason for this correction."
                     else -> null
@@ -952,3 +1060,5 @@ private fun isIsoDate(value: String): Boolean = try {
 } catch (_: DateTimeParseException) {
     false
 }
+
+private fun isValidNotifyTime(value: String): Boolean = ReminderTime.isValidTime(value)
