@@ -174,3 +174,13 @@ stops have been created, the existing comma-separated text entry remains as a
 fallback. Added a pure domain helper and JVM tests for repeated stops and reorder
 behavior. `git diff --check` and the master specification checker passed
 (133/133). GitHub Actions run 48141647476 passed `:app:testDebugUnitTest` and `:app:assembleDebug`; artifact 16203098991 was uploaded. No phone accessibility review is available; no phase or blueprint gate is complete.
+
+Checkpoint E-092 (2026-12-08): cashbook and financial-record filters on
+`feature/simple-ledger-filters`. Added one-tap Today / This month / All time
+filters and search across saved transaction fields. Cashbook totals now recalculate
+from the visible period, and empty states offer a useful action to clear search or
+return to all time. Added JVM coverage for date periods, search, and exclusion of
+fare rows. `git diff --check` and the master specification checker passed
+(133/133). CI is pending. These totals still use the device calendar because the
+business-day cutoff and financial-year start remain unset; no phase or blueprint
+acceptance gate is complete.
