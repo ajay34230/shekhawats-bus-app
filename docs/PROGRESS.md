@@ -60,3 +60,8 @@ E-074: reviewed source line DEVREF-027 against six candidate clauses and documen
 missing device, driver-safety, location and sensitive-data acceptance evidence. The
 queue now has 209 unreviewed lines, four incomplete spot checks and 15 reviews with
 open issues. No candidate or blueprint gate was signed off.
+
+E-075: GitHub Actions run 47989936819 on main built `:app:assembleDebug`, generated
+an APK checksum and uploaded artifact 16135644085. This is the temporary Compose
+toolchain probe, not a completed app. No emulator, device, printer or workflow test
+was run, and the B44 blueprint gate remains blocked.
