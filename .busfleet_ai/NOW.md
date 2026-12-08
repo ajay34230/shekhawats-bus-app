@@ -59,3 +59,14 @@ Checkpoint E-075: GitHub Actions main run 47989936819 successfully assembled and
 uploaded the debug toolchain-probe APK (artifact 16135644085). This resolves access
 to a build artifact only; it does not establish product behavior or B44/D phase
 completion. Continue semantic review, screen contracts and the blueprint gate.
+
+Checkpoint E-076–E-080: five independent batch reports now identify candidate/role
+defects over the original prompt slices; they are an initial targeted audit, not
+semantic signoff. Five missing fare/manual-income/profit candidates were added
+(4,957 total). Three affected source lines are now reviewed with open issues:
+207 unreviewed, 3 incomplete spot checks, 18 open. Print queue is a distinct
+canonical draft route (54 IDs) with 13 actions/14 fields; ticket detail has an
+A–H draft but no registered controls yet. Owner chose origin–destination fare
+matrix, intends small ticket printers without a selected model, and has not
+chosen business-day cutoff or financial-year start. Next: adjudicate batch
+findings, exact links and remaining A–H screen contracts; B44 still BLOCKED.

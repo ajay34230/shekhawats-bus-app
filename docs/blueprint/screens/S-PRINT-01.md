@@ -1,6 +1,6 @@
 # S-PRINT-01 — durable print queue (A–H draft)
 
-Status: proposed distinct screen, not yet a canonical route. Source: original development
+Status: canonical ID and registered control/field draft; screen and route unimplemented. Source: original development
 prompt D14 (line 89), UI/UX prompt printer queue (line 112), B12 contract and the
 `DEVATOM-089-*` / `REVIEW-UIREF-112-*` candidate rows. Q-06 must identify actual
 printer hardware and supported acknowledgement before any adapter capability is final.
@@ -52,9 +52,19 @@ Long serials wrap or copy accessibly. Keep manual recovery adjacent to its job.
 | PQ-E07 | Retry safe pre-send failure / transport event | Only adapter-proven no-output pre-send failure; reuse job identity and guard concurrent dispatch. A byte count alone is insufficient proof. |
 | PQ-E08 | Print COPY / explicit decision | For `unknown` or previously printed output, warn of possible duplicate paper, require reason, create audited COPY job with same serial and no sale. |
 | PQ-E09 | Open saved ticket / scoped ticket ID | Authorized detail `S-TRIP-06`; no new issue. |
-| PQ-E10 | Share PDF / saved document and Android share target | Only when actual PDF generation and recipient are available; label as fallback, never as printer success. |
+| PQ-E10 | Share PDF / saved ticket and renderer | Enabled when renderer and record scope are available; tap generates a real file, then opens Android recipient choice only after success. Label as fallback, never as printer success. |
 | PQ-E11 | Printer setup / `S-C-05` | Open authorized profile settings for absent/disconnected printer. |
 | PQ-E12 | Error guidance / recorded cause | Separate paper out, disconnect, permission denial, no profile, timeout and unknown delivery wording. |
+
+`PQ-E01…12` are visual element identifiers, not acceptance tests. The draft action
+registry defines `PQ-A01` Back, `PQ-A02…04` filter open/apply/reset,
+`PQ-A05` job detail, `PQ-A06` cancel unsent, `PQ-A07` proven no-output retry,
+`PQ-A08` audited COPY, `PQ-A09` saved ticket, `PQ-A10` real PDF share,
+`PQ-A11` printer setup, `PQ-A12` sort, and `PQ-A13` clear temporary ticket context.
+`PQ-F01…14` register profile and observed state, filters/context, linked job identity,
+status, time, attempts, recorded error, verified acknowledgement capability, cancel
+and COPY reasons, idempotency key and actual PDF availability. Error guidance itself
+is read-only; no fake dismiss/retry or confirm-printed action is registered.
 
 Proposed localized keys `print_queue_title`, `print_job_status`, `print_cancel_queued`,
 `print_retry_before_send`, `print_copy_with_reason`, `print_open_ticket`,
@@ -120,6 +130,6 @@ leaves the saved ticket and queue history accessible.
 | PQ-13 | Ticket deep link while stored filter excludes its jobs | Temporary scoped jobs remain visible; clearing context restores the previous filter. |
 
 The fake transport can validate state machine behavior, not physical output. No test
-above has run; this draft does not close B12 or B01. Before activation, reconcile
-this distinct route with `05_SCREEN_CATALOG.csv`, navigation and role matrix, register
-each action/field with precise IDs, and establish a real printer test matrix.
+above has run; this draft does not close B12 or B01. Route registration and draft
+controls do not settle record-scope policy, action correctness, real printer capability,
+the remaining semantic trace links or the physical test matrix.

@@ -65,3 +65,15 @@ E-075: GitHub Actions run 47989936819 on main built `:app:assembleDebug`, genera
 an APK checksum and uploaded artifact 16135644085. This is the temporary Compose
 toolchain probe, not a completed app. No emulator, device, printer or workflow test
 was run, and the B44 blueprint gate remains blocked.
+
+E-076–E-080: first-pass independent candidate audits documented five prompt ranges;
+no semantic signoff was granted. Repaired five missing candidate effects (CSV
+import/export, bulk fare application, manual ticket-income reconciliation and
+operating profit) for 4,957 candidates total. The queue is 207 unreviewed, three
+incomplete spot checks and 18 reviews with open issues. The 54th draft canonical
+screen is the print queue, with 13 actions and 14 fields added; seven PQ QA rows
+now reference registered actions but remain unlinked and NOT_RUN. Saved ticket
+detail has an independently corrected A–H draft without registry/wireframe.
+Owner answers established station-to-station fare structure and small ticket
+printer intent; actual prices/model and Q-07 reporting boundaries remain unset.
+All production Android/business workflow phases and the B44 gate remain open.

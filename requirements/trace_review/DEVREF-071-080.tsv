@@ -115,6 +115,9 @@ DEVREF-077-29	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Mast
 DEVREF-077-30	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Test child fare exceptions	owner/manager	B07/D08	PLANNED
 DEVREF-077-31	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Verify fare changes do not alter historical tickets	owner/manager	B07/D08	PLANNED
 DEVREF-077-32	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Distinguish authorized zero-priced free fare from missing price	owner/manager	B07/D08	PLANNED
+DEVREF-077-33	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Import a validated CSV fare matrix into a new draft version only after an explicit preview and confirmation; reject errors without partial publication	owner/manager	B07/D08	PLANNED
+DEVREF-077-34	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Export the selected versioned fare matrix as a real CSV file after previewing its scope and destination	owner/manager	B07/D08	PLANNED
+DEVREF-077-35	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:77	Apply a validated bulk fare change to a new draft version only after preview and confirmation; retain the prior published version	owner/manager	B07/D08	PLANNED
 DEVREF-079-01	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Maintain schedule templates	owner/manager	B08/D09	PLANNED
 DEVREF-079-02	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Provide schedule calendar	owner/manager	B08/D09	PLANNED
 DEVREF-079-03	requirements/spec/blocks/original_reference_only/BusFleet_Pro_Master_Prompt.txt:79	Configure weekday service	owner/manager	B08/D09	PLANNED

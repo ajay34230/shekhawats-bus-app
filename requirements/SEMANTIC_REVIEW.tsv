@@ -49,7 +49,7 @@ DEVREF-069	13	UNREVIEWED		Check every clause, role, phase, action, state and neg
 DEVREF-071	27	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-073	28	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-075	29	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-077	32	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-077	35	REVIEWED_WITH_OPEN_ISSUES	E-076	CSV import/export commit and bulk apply candidates added; resolve tariff policy, failure tests and exact links in requirements/source_reviews/DEVREF-077_099_109.md
 DEVREF-079	23	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-081	21	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-083	20	REVIEWED_WITH_OPEN_ISSUES	E-071	Candidate clauses compared with source; resolve exact role/action/state/test links, policy choices and runtime acceptance before signoff
@@ -59,12 +59,12 @@ DEVREF-089	23	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, 
 DEVREF-091	22	REVIEWED_WITH_OPEN_ISSUES	E-071	Candidate clauses compared with source; resolve exact role/action/state/test links, policy choices and runtime acceptance before signoff
 DEVREF-093	21	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-097	14	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-099	15	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-099	16	REVIEWED_WITH_OPEN_ISSUES	E-076	Manual ticket-income reconciliation candidate added; source uniqueness, role, screen and tests remain open in requirements/source_reviews/DEVREF-077_099_109.md
 DEVREF-101	16	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-103	16	REVIEWED_WITH_OPEN_ISSUES	E-053	Resolve action-specific role scope and map cashbook/settlement UI states and tests before signoff
 DEVREF-105	19	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 DEVREF-107	11	SPOT_CHECKED_INCOMPLETE	E-047	Check every clause, role, phase, action, state and negative acceptance case
-DEVREF-109	14	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
+DEVREF-109	15	REVIEWED_WITH_OPEN_ISSUES	E-076	Explicit operating-profit candidate added; allocation, business date, source drill and runtime tests open in requirements/source_reviews/DEVREF-077_099_109.md
 DEVREF-111	29	REVIEWED_WITH_OPEN_ISSUES	E-061	Resolve reported atomicity, role, screen/action/test and phase mapping gaps before signoff
 DEVREF-113	28	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
 DEVREF-115	30	UNREVIEWED		Check every clause, role, phase, action, state and negative acceptance case
