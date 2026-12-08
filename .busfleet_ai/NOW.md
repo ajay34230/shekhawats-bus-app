@@ -181,6 +181,7 @@ filters and search across saved transaction fields. Cashbook totals now recalcul
 from the visible period, and empty states offer a useful action to clear search or
 return to all time. Added JVM coverage for date periods, search, and exclusion of
 fare rows. `git diff --check` and the master specification checker passed
-(133/133). CI is pending. These totals still use the device calendar because the
+(133/133). GitHub Actions run 48144368840 passed `:app:testDebugUnitTest` and
+`:app:assembleDebug`; artifact 16208616721 was uploaded. These totals still use the device calendar because the
 business-day cutoff and financial-year start remain unset; no phase or blueprint
 acceptance gate is complete.
