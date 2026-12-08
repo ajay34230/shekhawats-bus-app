@@ -164,3 +164,13 @@ Added a JVM contract test for the common choices and the Cash default.
 GitHub Actions run 48138605937 for PR #24 passed `:app:testDebugUnitTest` and `:app:assembleDebug`; debug artifact 16202866768 was uploaded. No Android runtime,
 font-size, TalkBack, or uneducated-user observation has been performed. This is
 a usability slice, not completion of D00 or any blueprint acceptance gate.
+
+Checkpoint E-091 (2026-12-08): route and stop entry usability batch on
+`feature/route-stop-pickers`. Route endpoints and fare route/origin/destination,
+plus an expense's bus, now use saved fleet/route/stop choices when available.
+Route stop order can be built by tapping saved stops, then moved with up/down
+controls or removed; repeated occurrences remain valid for loop routes. When no
+stops have been created, the existing comma-separated text entry remains as a
+fallback. Added a pure domain helper and JVM tests for repeated stops and reorder
+behavior. `git diff --check` and the master specification checker passed
+(133/133). GitHub Actions run 48141647476 passed `:app:testDebugUnitTest` and `:app:assembleDebug`; artifact 16203098991 was uploaded. No phone accessibility review is available; no phase or blueprint gate is complete.
