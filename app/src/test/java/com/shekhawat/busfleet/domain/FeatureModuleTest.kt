@@ -24,4 +24,11 @@ class FeatureModuleTest {
         assertTrue(requireNotNull(reminder["status"]).choices.containsAll(listOf("Pending", "Done")))
         assertTrue(requireNotNull(income["paymentMethod"]).defaultValue == "Cash")
     }
+
+    @Test fun fleetEntryCapturesVehicleProfileAndStatusChoices() {
+        val fields = FeatureModule.FLEET.fields.associateBy(FieldSpec::key)
+
+        assertTrue(fields.keys.containsAll(listOf("registration", "internalCode", "model", "type", "fuelType", "capacity", "odometer", "depot", "status")))
+        assertTrue(requireNotNull(fields["status"]).choices.containsAll(listOf("Active", "Maintenance", "Retired")))
+    }
 }

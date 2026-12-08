@@ -76,7 +76,9 @@ import com.shekhawat.busfleet.domain.Money
 import com.shekhawat.busfleet.domain.ReminderTime
 import com.shekhawat.busfleet.domain.RouteStopOrder
 import com.shekhawat.busfleet.domain.filterFinancialEntries
+import com.shekhawat.busfleet.domain.isArchived
 import com.shekhawat.busfleet.domain.ledgerTotals
+import com.shekhawat.busfleet.domain.withArchived
 import java.time.LocalDate
 import java.time.format.DateTimeParseException
 import java.util.UUID
@@ -174,6 +176,26 @@ private val HindiWords = mapOf(
         "Toll" to "टोल",
         "Permit" to "परमिट",
         "Staff" to "स्टाफ",
+        "Internal fleet code" to "बस का अपना कोड",
+        "Model" to "मॉडल",
+        "Vehicle type" to "बस का प्रकार",
+        "Ordinary" to "साधारण",
+        "AC" to "एसी",
+        "Sleeper" to "स्लीपर",
+        "AC Sleeper" to "एसी स्लीपर",
+        "Mini bus" to "छोटी बस",
+        "Fuel type" to "ईंधन",
+        "Diesel" to "डीज़ल",
+        "CNG" to "सीएनजी",
+        "Petrol" to "पेट्रोल",
+        "Electric" to "बिजली",
+        "Depot" to "डिपो",
+        "Retired" to "बंद",
+        "Archive" to "पुरानी में रखें",
+        "Archived" to "पुरानी जानकारी",
+        "Restore" to "वापस चालू करें",
+        "Record archived" to "जानकारी पुरानी में रखी",
+        "Record restored" to "जानकारी फिर चालू की",
         "Done" to "हो गया",
         "Choose" to "चुनें",
         "Today" to "आज",
@@ -411,6 +433,14 @@ private fun BusFleetHome(repository: BusFleetRepository) {
     fun refresh() {
         settings = repository.settings()
     }
+    fun archiveOrRestore(entry: LocalEntry) {
+        val updated = entry.withArchived(!entry.isArchived())
+        scope.launch {
+            runCatching { repository.upsert(updated) }
+                .onSuccess { feedback = if (updated.isArchived()) "Record archived" else "Record restored" }
+                .onFailure { feedback = it.message ?: "Could not save record" }
+        }
+    }
     fun openEditor(module: FeatureModule, entry: LocalEntry? = null) {
         editorModule = module
         editing = entry
@@ -516,7 +546,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                 onAdd = ::openEditor,
             )
             "fleet" -> FeatureListScreen(FeatureModule.FLEET, entries, bodyModifier, ::openEditor, onDelete = { entry ->
-                scope.launch { runCatching { repository.removeMaster(entry.id) }.onSuccess { feedback = "${FeatureModule.FLEET.title} record removed" }.onFailure { feedback = it.message } }
+                archiveOrRestore(entry)
             }, onReverse = { })
             "routes" -> RoutesHub(entries, bodyModifier, onOpen = { screen = it }, onAddRoute = { openEditor(FeatureModule.ROUTES) })
             "money" -> MoneyHub(bodyModifier, entries, onOpen = { screen = it }, onAdd = ::openEditor)
@@ -533,13 +563,14 @@ private fun BusFleetHome(repository: BusFleetRepository) {
             else -> FeatureModule.fromKey(activeScreen)?.let { module ->
                 FeatureListScreen(module, entries, bodyModifier, ::openEditor, onDelete = { entry ->
                     if (module.financial) reverseTarget = entry else {
-                        scope.launch {
-                            runCatching { repository.removeMaster(entry.id) }
-                                .onSuccess {
-                                    if (module == FeatureModule.REMINDERS) ReminderScheduler.cancel(context, entry.id)
-                                    feedback = "Record removed"
-                                }
-                                .onFailure { feedback = it.message }
+                        if (module == FeatureModule.REMINDERS) {
+                            scope.launch {
+                                runCatching { repository.removeMaster(entry.id) }
+                                    .onSuccess { ReminderScheduler.cancel(context, entry.id); feedback = "Record removed" }
+                                    .onFailure { feedback = it.message }
+                            }
+                        } else {
+                            archiveOrRestore(entry)
                         }
                     }
                 }, onReverse = { reverseTarget = it }, onCompleteReminder = { entry, complete ->
@@ -588,7 +619,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     }.onFailure { feedback = it.message ?: "Could not save record" }
                 }
             },
-            onDelete = if (editing != null && !module.financial) ({
+            onDelete = if (editing != null && module == FeatureModule.REMINDERS) ({
                 val id = editing!!.id
                 scope.launch {
                     runCatching { repository.removeMaster(id) }.onSuccess {
@@ -807,12 +838,13 @@ private fun FeatureEntryCard(
     onComplete: (Boolean) -> Unit,
 ) {
     val title = entryTitle(entry)
-    val subtitle = entry.fields.entries.filter { (key, value) -> value.isNotBlank() && key !in setOf("name", "registration", "category", "title") }
+    val subtitle = entry.fields.entries.filter { (key, value) -> value.isNotBlank() && key !in setOf("name", "registration", "category", "title", "archived") }
         .take(3).joinToString(" · ") { it.value }
     Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
         Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
                 Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                if (entry.isArchived()) Text("Archived", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.error)
                 entry.amountPaise?.takeIf { module.financial || entry.moduleKey == "adjustment" || module == FeatureModule.FARES }?.let { amount ->
                     Text(formatRupeesSigned(amount), color = if (amount < 0) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                 }
@@ -830,6 +862,10 @@ private fun FeatureEntryCard(
                     module == FeatureModule.REMINDERS -> {
                         TextButton(onClick = { onComplete(entry.fields["status"] != "Done") }) { Text(if (entry.fields["status"] == "Done") "Reopen" else "Mark done") }
                         TextButton(onClick = onEdit) { Text("Edit") }
+                    }
+                    module in setOf(FeatureModule.FLEET, FeatureModule.STOPS, FeatureModule.ROUTES, FeatureModule.FARES) -> {
+                        TextButton(onClick = onEdit) { Text("Edit") }
+                        TextButton(onClick = onDelete) { Text(if (entry.isArchived()) "Restore" else "Archive") }
                     }
                     else -> {
                         TextButton(onClick = onEdit) { Text("Edit") }
@@ -995,11 +1031,11 @@ private fun EntryEditorDialog(
     var correctionReason by remember(module, original?.id) { mutableStateOf("") }
     var error by remember(module, original?.id) { mutableStateOf<String?>(null) }
     val hasAmount = module.financial || module == FeatureModule.FARES
-    val savedStops = entries.filter { it.moduleKey == FeatureModule.STOPS.key }
+    val savedStops = entries.filter { it.moduleKey == FeatureModule.STOPS.key && !it.isArchived() }
         .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
-    val savedRoutes = entries.filter { it.moduleKey == FeatureModule.ROUTES.key }
+    val savedRoutes = entries.filter { it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() }
         .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
-    val savedBuses = entries.filter { it.moduleKey == FeatureModule.FLEET.key }
+    val savedBuses = entries.filter { it.moduleKey == FeatureModule.FLEET.key && !it.isArchived() }
         .mapNotNull { it.fields["registration"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
 
     AlertDialog(
