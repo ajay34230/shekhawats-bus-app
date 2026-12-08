@@ -21,4 +21,8 @@ The ticketing/printing UX synthesis describes issue, immutable receipt, local QR
 durable queue, COPY recovery and linked refunds. Seventeen of 23 required paths now
 exist; actual screens, renderer, printer and transaction tests remain open.
 
+The six primary end-to-end journeys and two gated optional paths are drafted with
+visible outcomes, Back and failure behavior. Eighteen of 23 blueprint paths now exist;
+these sketches are not clickable prototypes or registered per-control action traces.
+
 Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.

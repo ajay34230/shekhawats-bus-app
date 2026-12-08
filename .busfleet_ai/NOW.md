@@ -23,9 +23,9 @@ Blockers: complete semantic/source coverage, role/screen/action/state/data/test 
 blueprint gates; owner policies Q-01–Q-14; no Android SDK, Gradle, emulator, device or printer
 in this workspace. Prior compile evidence is historical only.
 
-The B21 reports/accounting UX draft now exists. The B10–B14 ticketing/printing UX
-synthesis brings the inventory to 17/23 required blueprint paths (E-066),
-with schema/formula/runtime review still open (E-065).
+The B21 reports/accounting and B10–B14 ticketing/printing UX drafts exist. Six
+primary journeys and two optional paths bring the inventory to 18/23 required
+blueprint paths (E-067); these are sketches, not tested or fully registered actions.
 
 Next: semantically review candidate rows against exact source, resolve overlaps and map
 screen/action/state/data/test contracts before B00-06. Read `docs/PLAN.md` and source slices.
