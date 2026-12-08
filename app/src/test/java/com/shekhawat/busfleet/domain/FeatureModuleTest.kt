@@ -13,4 +13,15 @@ class FeatureModuleTest {
         assertFalse(requireNotNull(reminderFields["notifyTime"]).required)
         assertTrue(requireNotNull(reminderFields["date"]).required)
     }
+
+    @Test fun commonEntryFieldsOfferSimpleChoicesAndKeepSafeDefaults() {
+        val income = FeatureModule.INCOME.fields.associateBy(FieldSpec::key)
+        val expense = FeatureModule.EXPENSE.fields.associateBy(FieldSpec::key)
+        val reminder = FeatureModule.REMINDERS.fields.associateBy(FieldSpec::key)
+
+        assertTrue(requireNotNull(income["paymentMethod"]).choices.containsAll(listOf("Cash", "UPI", "Bank", "Other")))
+        assertTrue(requireNotNull(expense["category"]).choices.containsAll(listOf("Fuel", "Maintenance", "Toll", "Permit", "Staff", "Other")))
+        assertTrue(requireNotNull(reminder["status"]).choices.containsAll(listOf("Pending", "Done")))
+        assertTrue(requireNotNull(income["paymentMethod"]).defaultValue == "Cash")
+    }
 }

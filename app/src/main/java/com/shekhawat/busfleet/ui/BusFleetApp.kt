@@ -11,6 +11,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -30,6 +31,8 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -148,8 +151,24 @@ private val HindiWords = mapOf(
         "Stops in order (comma separated)" to "स्टॉप इसी क्रम में (कॉमा लगाकर)",
         "Status" to "हाल",
         "Active" to "चालू",
+        "Draft" to "तैयार हो रहा है",
+        "Paused" to "रुका हुआ",
         "Fare category" to "किराये का प्रकार",
         "Adult" to "बड़ा",
+        "Child" to "बच्चा",
+        "Luggage" to "सामान",
+        "Cash" to "कैश",
+        "Bank" to "बैंक",
+        "Route collection" to "रूट की कमाई",
+        "Parcel" to "पार्सल",
+        "Hire" to "गाड़ी का किराया",
+        "Fuel" to "डीज़ल",
+        "Maintenance" to "मरम्मत",
+        "Toll" to "टोल",
+        "Permit" to "परमिट",
+        "Staff" to "स्टाफ",
+        "Done" to "हो गया",
+        "Choose" to "चुनें",
         "Effective from (YYYY-MM-DD)" to "कब से लागू (साल-महीना-दिन)",
         "Income category" to "कमाई किस बात की",
         "Expense category" to "खर्च किस बात का",
@@ -912,19 +931,28 @@ private fun EntryEditorDialog(
         text = {
             Column(Modifier.heightIn(max = 520.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 module.fields.forEach { spec ->
-                    OutlinedTextField(
-                        value = values[spec.key].orEmpty(),
-                        onValueChange = { value -> values = values + (spec.key to value) },
-                        label = { Text(spec.label + if (spec.required) " *" else "") },
-                        modifier = Modifier.fillMaxWidth(),
-                        minLines = if (spec.multiline) 2 else 1,
-                        maxLines = if (spec.multiline) 4 else 1,
-                        keyboardOptions = KeyboardOptions(keyboardType = when (spec.key) {
-                            "capacity", "odometer" -> KeyboardType.Number
-                            "date", "effectiveDate" -> KeyboardType.Text
-                            else -> KeyboardType.Text
-                        }),
-                    )
+                    if (spec.choices.isNotEmpty()) {
+                        ChoiceField(
+                            label = spec.label + if (spec.required) " *" else "",
+                            selected = values[spec.key].orEmpty(),
+                            choices = (spec.choices + values[spec.key].orEmpty()).filter(String::isNotBlank).distinct(),
+                            onSelect = { value -> values = values + (spec.key to value) },
+                        )
+                    } else {
+                        OutlinedTextField(
+                            value = values[spec.key].orEmpty(),
+                            onValueChange = { value -> values = values + (spec.key to value) },
+                            label = { Text(spec.label + if (spec.required) " *" else "") },
+                            modifier = Modifier.fillMaxWidth(),
+                            minLines = if (spec.multiline) 2 else 1,
+                            maxLines = if (spec.multiline) 4 else 1,
+                            keyboardOptions = KeyboardOptions(keyboardType = when (spec.key) {
+                                "capacity", "odometer" -> KeyboardType.Number
+                                "date", "effectiveDate" -> KeyboardType.Text
+                                else -> KeyboardType.Text
+                            }),
+                        )
+                    }
                 }
                 if (hasAmount) {
                     OutlinedTextField(
@@ -982,6 +1010,33 @@ private fun EntryEditorDialog(
             }
         },
     )
+}
+
+@Composable
+private fun ChoiceField(label: String, selected: String, choices: List<String>, onSelect: (String) -> Unit) {
+    var expanded by remember(label, selected) { mutableStateOf(false) }
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Text(label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Box {
+            OutlinedButton(
+                onClick = { expanded = true },
+                modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp),
+            ) {
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                    Text(selected.ifBlank { "Choose" })
+                    Text("⌄", color = MaterialTheme.colorScheme.primary)
+                }
+            }
+            DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
+                choices.forEach { choice ->
+                    DropdownMenuItem(
+                        text = { Text(choice) },
+                        onClick = { onSelect(choice); expanded = false },
+                    )
+                }
+            }
+        }
+    }
 }
 
 @Composable
