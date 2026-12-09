@@ -82,3 +82,11 @@ role scope or a phase transition. Every line remains open for exact trace mappin
    owner-reviewed trace update. Keep unknown owner policies Q-01–Q-14 open.
 3. Map per-screen/action/state/data/test contracts and write negative acceptance
    scenarios. Do not mark B00-05/B00-06 complete from this review file.
+
+
+## Follow-up to exact-fixture findings
+
+E-314 corrected DEVREF-184-09…11 and DEVATOM-184-25…28 with the exact route,
+seat, fare, odometer, partial-fill and ending-fill inputs. The design fixture now
+records these cases and explicitly labels them NOT_RUN; this closes the wording/input
+omission only, not the Room/domain acceptance gate.

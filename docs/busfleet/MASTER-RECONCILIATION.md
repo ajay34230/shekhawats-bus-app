@@ -42,3 +42,16 @@ explicit action-applicability matrix, motion/accessibility fallback and concrete
 scripts with test IDs. Equivalent per-screen checks remain necessary for the other B27 flows.
 Thus E-026 supports that the card and document were read, not a complete template-coverage gate
 or runtime behavior. Do not promote B27 to a completed blueprint on that evidence alone.
+
+
+## Follow-up: B00 source and scope gate (E-317/E-318)
+
+All 228 substantive lines across both original prompts are now semantically compared;
+all findings remain REVIEWED_WITH_OPEN_ISSUES, not approved requirements. Structural
+validation found 4,962 candidates across 228 source lines with no missing owner or
+blueprint destination, an 85-row consolidated register with no missing core fields,
+and 14 explicit open policy questions. B00-05 and the B00-06 scope gate are
+VERIFIED_SPEC; exact screen/action/state/test mapping remains incomplete. B00's overall
+scope phase is verified at this limited gate. B01 has reopened as IN_PROGRESS because
+its own document states distinct-screen, reachability and deep-link contracts remain
+unverified. B44 remains BLOCKED.

@@ -45,6 +45,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text as MaterialText
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
@@ -70,19 +71,28 @@ import androidx.compose.ui.unit.dp
 import com.shekhawat.busfleet.data.AppSettings
 import com.shekhawat.busfleet.data.BusFleetRepository
 import com.shekhawat.busfleet.domain.FeatureModule
+import com.shekhawat.busfleet.domain.currentBusinessDate
 import com.shekhawat.busfleet.domain.LedgerPeriod
 import com.shekhawat.busfleet.domain.LocalEntry
 import com.shekhawat.busfleet.domain.Money
 import com.shekhawat.busfleet.domain.ReminderTime
 import com.shekhawat.busfleet.domain.RouteStopOrder
+import com.shekhawat.busfleet.domain.expectedCashOnHandPaise
 import com.shekhawat.busfleet.domain.filterFinancialEntries
+import com.shekhawat.busfleet.domain.financialPeriodRange
+import com.shekhawat.busfleet.domain.financialEntriesCsv
 import com.shekhawat.busfleet.domain.isArchived
 import com.shekhawat.busfleet.domain.ledgerTotals
 import com.shekhawat.busfleet.domain.withArchived
 import java.time.LocalDate
+import java.time.MonthDay
 import java.time.format.DateTimeParseException
 import java.util.UUID
+import java.io.ByteArrayOutputStream
+import java.nio.charset.StandardCharsets
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.flow.collect
 import androidx.core.content.ContextCompat
 import com.shekhawat.busfleet.notifications.ReminderScheduler
@@ -94,6 +104,7 @@ private val Ink = Color(0xFF18283B)
 private val Muted = Color(0xFF52667D)
 private val DarkSurface = Color(0xFF101923)
 private val DarkCard = Color(0xFF182738)
+private const val CASH_SETTLEMENT_KEY = "cash_settlement"
 private enum class UiLanguage(val key: String) { ENGLISH("en"), HINDI("hi") }
 private val LocalUiLanguage = staticCompositionLocalOf { UiLanguage.ENGLISH }
 
@@ -115,6 +126,15 @@ private fun Text(
 private val HindiWords = mapOf(
         "Overview" to "आज का हाल",
         "Fleet" to "बसें",
+        "Your buses at a glance" to "आपकी बसों का हाल",
+        "Search buses" to "बस खोजें",
+        "All" to "सभी",
+        "Add bus" to "बस जोड़ें",
+        "No buses yet" to "अभी कोई बस नहीं",
+        "No matching buses" to "कोई मिलती बस नहीं",
+        "Add your first bus to start keeping fleet details." to "बसों का हिसाब रखने के लिए पहली बस जोड़ें।",
+        "Try another search or status filter." to "दूसरा नाम या स्थिति चुनकर देखें।",
+        "Clear filters" to "खोज हटाएँ",
         "Routes" to "रूट",
         "Routes and stops" to "रूट और स्टॉप",
         "Money" to "पैसों का हिसाब",
@@ -123,7 +143,168 @@ private val HindiWords = mapOf(
         "Financial records" to "पैसों का रिकॉर्ड",
         "Settings" to "सेटिंग",
         "Stops" to "स्टॉप",
+        "Your stops" to "आपके स्टॉप",
+        "Your routes" to "आपके रूट",
+        "Add each stop in travel order." to "बस जिस क्रम में जाती है, उसी क्रम में हर स्टॉप जोड़ें।",
+        "Add each stop once, then reuse it while building routes." to "हर स्टॉप एक बार जोड़ें, फिर रूट बनाते समय उसे चुनें।",
+        "Fare rows stay unpriced until you enter the amount. No tax or child-fare rule is assumed." to "जब तक आप रकम नहीं भरेंगे, किराया खाली रहेगा। टैक्स या बच्चों का किराया अपने आप नहीं जोड़ा जाएगा।",
+        "Keep stops in the order the bus travels." to "स्टॉप बस के चलने वाले क्रम में रखें।",
+        "Language / भाषा" to "भाषा / Language",
+        "Net recorded today" to "आज का दर्ज हिसाब",
+        "No open reminders due in the next 7 days." to "अगले 7 दिनों में कोई बाकी रिमाइंडर नहीं है।",
+        "Opening balance date" to "शुरुआती रकम की तारीख",
+        "See all reminders" to "सभी रिमाइंडर देखें",
+        "Stops in order" to "स्टॉप का क्रम",
+        "Try again" to "फिर कोशिश करें",
+        "Search routes" to "रूट खोजें",
+        "No routes yet" to "अभी कोई रूट नहीं",
+        "No matching routes" to "कोई मिलता रूट नहीं",
+        "Add your first route and put its stops in travel order." to "पहला रूट जोड़ें और स्टॉप सफर के क्रम में रखें।",
+        "Try another route name." to "दूसरा रूट नाम खोजें।",
+        "This bus number is already saved." to "इस नंबर की बस पहले से सेव है।",
+        "This stop name is already saved." to "इस नाम का स्टॉप पहले से सेव है।",
+        "Stop names cannot include commas." to "स्टॉप के नाम में कॉमा नहीं लगा सकते।",
+        "This route name is already saved." to "इस नाम का रूट पहले से सेव है।",
+        "This route name is used by saved fares. Keep it unchanged." to "इस रूट का नाम सेव किरायों में है। इसे न बदलें।",
+        "Saved fares use stops outside this route. Update those fares before changing its stops." to "सेव किरायों में इस रूट से बाहर के स्टॉप हैं। रूट बदलने से पहले किराये ठीक करें।",
+        "This route name is used by saved fares or route income. Keep it unchanged." to "यह रूट नाम सेव किराये या रूट की कमाई में है। इसे न बदलें।",
+        "Saved fares or route income use stops outside this route. Update those records before changing its stops." to "सेव किराये या रूट की कमाई में इस रूट से बाहर के स्टॉप हैं। स्टॉप बदलने से पहले वह हिसाब ठीक करें।",
+        "Archive fares for this route before archiving the route." to "रूट को पुराना रखने से पहले उसके किराये पुराने करें।",
+        "stops" to "स्टॉप",
+        "Search stops" to "स्टॉप खोजें",
+        "No stops yet" to "अभी कोई स्टॉप नहीं",
+        "No matching stops" to "कोई मिलता स्टॉप नहीं",
+        "Add your first stop to use it in routes." to "रूट में इस्तेमाल करने के लिए पहला स्टॉप जोड़ें।",
+        "Try another search." to "दूसरा नाम खोजकर देखें।",
+        "Used by" to "इन रूट में",
+        "route(s)" to "रूट",
+        "Edit stops" to "स्टॉप बदलें",
+        "Income in this period" to "इस समय की कमाई",
+        "Expenses in this period" to "इस समय का खर्च",
+        "Income records" to "कमाई का हिसाब",
+        "Expense records" to "खर्च का हिसाब",
+        "Net by payment method" to "तरीके के हिसाब से बाकी रकम",
+        "Payment totals show movement only; no opening drawer balance is included." to "भुगतान के तरीके का यह केवल आवक-जावक है; शुरुआती नकद शामिल नहीं है।",
+        "Estimated cash on hand" to "हाथ में अंदाज़े का नकद",
+        "Balance starts" to "शुरुआत की तारीख",
+        "unknown date" to "तारीख नहीं दी",
+        "opening" to "शुरुआती",
+        "cash entries through" to "तक के नकद हिसाब",
+        "Cashbook opening balance" to "कैशबुक की शुरुआती रकम",
+        "Enter cash on hand at the start of a business date. BusFleet adds recorded cash movements until the first count; each closeout then becomes the next checkpoint." to "कारोबारी दिन की शुरुआत का नकद लिखें। पहली गिनती तक दर्ज नकद आवक-जावक जुड़ती है; फिर हर बंद हिसाब अगली शुरुआत बनता है।",
+        "Opening cash (₹)" to "शुरुआती नकद (₹)",
+        "Leave blank if you do not know the starting amount." to "शुरुआती रकम मालूम न हो तो खाली छोड़ें।",
+        "Opening balance date (YYYY-MM-DD)" to "शुरुआती रकम की तारीख (YYYY-MM-DD)",
+        "Cash entries from this date onward are included." to "इस तारीख से आगे के नकद हिसाब जोड़े जाएँगे।",
+        "Enter the opening cash amount using up to two decimal places." to "शुरुआती नकद की रकम दो दशमलव तक लिखें।",
+        "Enter the opening balance date as YYYY-MM-DD." to "शुरुआती रकम की तारीख YYYY-MM-DD में लिखें।",
+        "Record actual cash count" to "असली नकद गिनती लिखें",
+        "Close cash for this business day" to "आज के कारोबारी दिन का नकद बंद करें",
+        "Close cash again" to "नकद फिर से बंद करें",
+        "Calculated from the opening balance or latest cash count." to "शुरुआती रकम या पिछली नकद गिनती से हिसाब किया गया है।",
+        "Cash entries through" to "इस तारीख तक के नकद हिसाब",
+        "Cash entries were added after the last close. Close again to reconcile the latest amount." to "पिछली बार बंद करने के बाद नकद हिसाब जुड़ा है। नए कुल का मिलान करने के लिए फिर बंद करें।",
+        "This business day is closed. You can close again after adding more cash entries." to "आज का कारोबारी दिन बंद है। आगे नकद हिसाब जुड़ने पर फिर से बंद कर सकते हैं।",
+        "Expected cash today" to "आज का अनुमानित नकद",
+        "Expected cash" to "अनुमानित नकद",
+        "Cash counted" to "गिना हुआ नकद",
+        "Shift closed" to "शिफ्ट बंद हुई",
+        "Shift close history" to "शिफ्ट बंद करने का हिसाब",
+        "No cash counts saved yet." to "अभी नकद गिनती सेव नहीं हुई।",
+        "Difference from expected" to "अनुमान से अंतर",
+        "No expected balance is available. This count will be saved without a variance." to "अनुमानित रकम नहीं मिली। गिनती बिना अंतर के सेव होगी।",
+        "Cash counted (₹) *" to "गिना हुआ नकद (₹) *",
+        "Note (optional)" to "नोट (जरूरी नहीं)",
+        "This records a count only. It does not change income or expenses." to "यह केवल नकद गिनती लिखता है। कमाई या खर्च नहीं बदलता।",
+        "This saves the expected amount, actual count and difference. It does not change income or expenses; the saved count becomes the next cash checkpoint." to "इसमें अनुमानित रकम, गिना हुआ नकद और अंतर सेव होगा। कमाई-खर्च नहीं बदलेंगे; यह गिनती अगली नकद शुरुआत बनेगी।",
+        "Set an opening cash balance and date in Settings to compare the count with expected cash." to "गिनती की तुलना करने के लिए सेटिंग में शुरुआती नकद और तारीख भरें।",
+        "Enter a valid cash amount with up to two decimal places." to "नकद रकम दो दशमलव तक सही लिखें।",
+        "Save cash count" to "नकद गिनती सेव करें",
+        "Save closeout" to "दिन का हिसाब बंद करें",
+        "Boarding stop" to "चढ़ने का स्टॉप",
+        "Drop stop" to "उतरने का स्टॉप",
+        "Passengers" to "यात्री",
+        "Enter a passenger count greater than zero." to "यात्रियों की संख्या शून्य से ज़्यादा लिखें।",
+        "Adult fare estimate" to "बड़ों के किराये का हिसाब",
+        "Use fare total" to "किराये की रकम भरें",
+        "No active adult fare matches this route and stop pair on the selected date. Add a fare or enter the amount manually." to "इस रूट और स्टॉप के लिए चुनी तारीख का बड़ों का किराया नहीं मिला। किराया जोड़ें या रकम खुद लिखें।",
+        "Cash" to "नकद",
+        "Bank" to "बैंक",
+        "Other" to "अन्य",
+        "net movement" to "आवक-जावक",
+        "By category" to "काम के हिसाब से",
+        "Tap a category to filter the records." to "उस काम के रिकॉर्ड देखने के लिए श्रेणी चुनें।",
+        "A similar record already exists. Check its date and amount before saving this one." to "ऐसा मिलता-जुलता हिसाब पहले से है। सेव करने से पहले तारीख और रकम जाँचें।",
+        "Save anyway" to "फिर भी सेव करें",
+        "Record money received from routes and other work." to "रूट और दूसरे काम से मिली रकम लिखें।",
+        "Record fuel, repairs, and everyday running costs." to "डीज़ल, मरम्मत और रोज़ के खर्च लिखें।",
+        "No records in this period yet." to "इस समय का कोई हिसाब नहीं है।",
+        "Choose date" to "तारीख चुनें",
+        "Clear date" to "तारीख हटाएँ",
+        "Choose a date or leave it blank." to "तारीख चुनें या खाली छोड़ें।",
+        "Enter the cut-off as HH:MM, or leave it blank." to "दिन बंद करने का समय HH:MM में लिखें, या खाली छोड़ें।",
+        "Enter the year start as MM-DD, or leave it blank." to "साल शुरू होने की तारीख MM-DD में लिखें, या खाली छोड़ें।",
+        "Reversed" to "पलटा गया",
+        "Income total" to "कुल कमाई",
+        "Expense total" to "कुल खर्च",
+        "Net total" to "कुल बचत / घाटा",
+        "This quarter" to "इस तिमाही",
+        "This half-year" to "इस छमाही",
+        "This year" to "इस साल",
+        "Export filtered CSV" to "फिल्टर किया हिसाब CSV में सेव करें",
+        "Report range" to "रिपोर्ट की तारीखें",
+        "Saving…" to "सेव हो रहा है…",
+        "Cash closeout saved" to "दिन का नकद हिसाब सेव हो गया",
+        "Could not save cash closeout. Please try again." to "नकद हिसाब सेव नहीं हुआ। कृपया फिर कोशिश करें।",
+        "Export cancelled" to "CSV सेव करना रद्द हुआ",
+        "Financial CSV saved" to "हिसाब की CSV सेव हो गई",
+        "Could not save the CSV file" to "CSV फाइल सेव नहीं हो पाई",
+        "Data backup" to "डेटा बैकअप",
+        "Restore from backup" to "बैकअप से डेटा जोड़ें",
+        "Save data backup" to "डेटा बैकअप सेव करें",
+        "Restore only adds records not already on this phone." to "बैकअप से केवल नए रिकॉर्ड जुड़ेंगे; फोन के पुराने रिकॉर्ड नहीं बदलेंगे।",
+        "Backup contains records only. Settings on this phone stay unchanged." to "बैकअप में रिकॉर्ड शामिल हैं। इस फोन की सेटिंग नहीं बदलेंगी।",
+        "Before this time, new financial records use the previous business date. Blank uses the calendar date." to "इस समय से पहले जोड़े गए कमाई-खर्च पिछले कारोबारी दिन में जुड़ेंगे। खाली छोड़ें तो फोन की तारीख लगेगी।",
+        "Year, quarter and half-year reports follow this start date. Blank uses January to December." to "साल, तिमाही और छमाही की रिपोर्ट इसी तारीख से शुरू होगी। खाली छोड़ें तो जनवरी से दिसंबर का साल रहेगा।",
+        "Backup cancelled" to "बैकअप रद्द हुआ",
+        "Backup saved" to "बैकअप सेव हो गया",
+        "Backup restored: " to "बैकअप से नए रिकॉर्ड जुड़े: ",
+        " new records; existing records were kept." to " नए रिकॉर्ड; फोन के पुराने रिकॉर्ड सुरक्षित रहे।",
+        "Could not save the backup file" to "बैकअप फाइल सेव नहीं हो पाई",
+        "Could not read this backup file" to "यह बैकअप फाइल पढ़ी नहीं जा सकी",
+        "Choose a backup file" to "बैकअप फाइल चुनें",
+        "All reminders" to "सभी याद दिलाने वाली बातें",
+        "Due" to "बाकी",
+        "Upcoming" to "आने वाले",
+        "In-app only" to "ऐप में ही",
+        "No reminders yet" to "अभी कोई याद दिलाने वाली बात नहीं",
+        "No reminders in this view." to "इस सूची में कोई याद दिलाने वाली बात नहीं।",
+        "Reminders stay in the app. Phone alerts are optional." to "रिमाइंडर ऐप में रहेंगे। फोन का अलर्ट लेना जरूरी नहीं।",
+        "Add a due date to keep follow-ups in one place." to "फॉलो-अप एक जगह रखने के लिए तारीख जोड़ें।",
+        "Show all reminders" to "सभी रिमाइंडर दिखाएँ",
         "Fare matrix" to "किराया सूची",
+        "Check a fare" to "किराया देखें",
+        "Saved fare" to "सेव किया किराया",
+        "Saved fares" to "सेव किराये",
+        "Add fare" to "किराया जोड़ें",
+        "From" to "कहाँ से",
+        "To" to "कहाँ तक",
+        "Fare type" to "किराये का प्रकार",
+        "Choose a route and two stops to check the saved fare." to "रूट और दो स्टॉप चुनकर सेव किया किराया देखें।",
+        "Set up your route first" to "पहले रूट तैयार करें",
+        "Set up routes and stops" to "रूट और स्टॉप तैयार करें",
+        "Add a route and at least two stops before checking a fare." to "किराया देखने से पहले रूट और कम से कम दो स्टॉप जोड़ें।",
+        "Choose two different stops." to "दो अलग-अलग स्टॉप चुनें।",
+        "Origin and destination must be different stops." to "शुरुआत और मंज़िल अलग-अलग स्टॉप होने चाहिए।",
+        "Choose both stops from this route." to "दोनों स्टॉप इसी रूट से चुनें।",
+        "Choose a route with at least two stops first." to "पहले ऐसा रूट चुनें जिसमें कम से कम दो स्टॉप हों।",
+        "Remove this stop from its routes before archiving it." to "इसे रखने से पहले जुड़े रूटों से हटाएँ।",
+        "The first and last route stops must match the origin and destination." to "रूट का पहला और आखिरी स्टॉप शुरुआत और मंज़िल से मेल खाना चाहिए।",
+        "No saved fare for this journey yet." to "इस सफर का किराया अभी सेव नहीं है।",
+        "Amounts and start dates are the ones you entered. Older fare records stay saved." to "रकम और लागू तारीख वही हैं जो आपने भरी हैं। पुराना किराया भी सेव रहता है।",
+        "Add a fare for an origin and destination." to "कहाँ से कहाँ तक का किराया जोड़ें।",
+        "No start date set" to "लागू तारीख नहीं दी",
+        "A fare for this route, journey, category, and start date already exists. Edit that record or choose a different start date." to "इस रूट, सफर, किराया प्रकार और तारीख का किराया पहले से है। उसी को बदलें या दूसरी तारीख चुनें।",
         "Income" to "कमाई",
         "Expense" to "खर्च",
         "Expenses" to "खर्चे",
@@ -166,8 +347,6 @@ private val HindiWords = mapOf(
         "Adult" to "बड़ा",
         "Child" to "बच्चा",
         "Luggage" to "सामान",
-        "Cash" to "कैश",
-        "Bank" to "बैंक",
         "Route collection" to "रूट की कमाई",
         "Parcel" to "पार्सल",
         "Hire" to "गाड़ी का किराया",
@@ -244,7 +423,6 @@ private val HindiWords = mapOf(
         "Add a bus" to "बस जोड़ें",
         "Add reminder" to "याद दिलाना जोड़ें",
         "Add fleet" to "बस जोड़ें",
-        "Add stop" to "स्टॉप जोड़ें",
         "Add route" to "रूट जोड़ें",
         "Route earnings" to "रूट से कमाई",
         "Fuel, repair, and more" to "डीज़ल, मरम्मत और खर्च",
@@ -342,6 +520,10 @@ private val HindiWords = mapOf(
 private fun localize(text: String, language: UiLanguage): String {
     if (language == UiLanguage.ENGLISH) return text
     HindiWords[text]?.let { return it }
+    if (text.startsWith("Effective from ")) return "लागू होने की तारीख: " + text.removePrefix("Effective from ")
+    if (text.startsWith("Fares · ")) return "किराये · " + text.removePrefix("Fares · ")
+    if (text.startsWith("Backup restored: ")) return "बैकअप से नए रिकॉर्ड जुड़े: " + text.removePrefix("Backup restored: ").removeSuffix(" new records; existing records were kept.") + " नए रिकॉर्ड; फोन के पुराने रिकॉर्ड सुरक्षित रहे।"
+    if (text.startsWith("Business day · cut-off ")) return "कारोबारी दिन · समय सीमा " + text.removePrefix("Business day · cut-off ")
     if (text.endsWith(" *")) return localize(text.removeSuffix(" *"), language) + " *"
     if (text.startsWith("Net recorded: ")) return "बची रकम: " + text.removePrefix("Net recorded: ")
     if (text.startsWith("No ") && text.endsWith(" records yet")) return "अभी जानकारी नहीं जोड़ी"
@@ -352,8 +534,8 @@ private fun localize(text: String, language: UiLanguage): String {
     return text
 }
 
-private enum class MainTab(val label: String) {
-    OVERVIEW("Overview"), FLEET("Fleet"), ROUTES("Routes"), MONEY("Money"), MORE("More")
+private enum class MainTab(val label: String, val icon: String) {
+    OVERVIEW("Overview", "⌂"), FLEET("Fleet", "▤"), ROUTES("Routes", "↗"), MONEY("Money", "₹"), MORE("More", "•••")
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -367,6 +549,10 @@ fun BusFleetApp(repository: BusFleetRepository) {
             background = DarkSurface, surface = DarkSurface,
             surfaceVariant = DarkCard, onSurface = Color(0xFFE8EDF4),
             onSurfaceVariant = Color(0xFFD4DFEC), error = Color(0xFFFF7A70),
+            primaryContainer = Color(0xFF29445E), onPrimaryContainer = Color(0xFFDCEBFA),
+            secondaryContainer = Color(0xFF174C43), onSecondaryContainer = Color(0xFFCFF7EE),
+            tertiaryContainer = Color(0xFF5A471A), onTertiaryContainer = Color(0xFFFFE7A0),
+            errorContainer = Color(0xFF5C2521), onErrorContainer = Color(0xFFFFDAD6),
         )
     } else {
         lightColorScheme(
@@ -375,6 +561,10 @@ fun BusFleetApp(repository: BusFleetRepository) {
             background = Canvas, surface = Color.White,
             surfaceVariant = Canvas, onSurface = Ink,
             onSurfaceVariant = Muted, error = Color(0xFFC0332B),
+            primaryContainer = Color(0xFFDCEBFA), onPrimaryContainer = Navy,
+            secondaryContainer = Color(0xFFD7F1EA), onSecondaryContainer = Color(0xFF103B34),
+            tertiaryContainer = Color(0xFFFFF1C7), onTertiaryContainer = Color(0xFF493800),
+            errorContainer = Color(0xFFFCE8E6), onErrorContainer = Color(0xFF541A14),
         )
     }
 
@@ -396,10 +586,71 @@ private fun BusFleetHome(repository: BusFleetRepository) {
     var editorModule by remember { mutableStateOf<FeatureModule?>(null) }
     var reverseTarget by remember { mutableStateOf<LocalEntry?>(null) }
     var feedback by remember { mutableStateOf<String?>(null) }
+    var pendingFinancialCsv by remember { mutableStateOf("") }
+    var pendingBackupJson by remember { mutableStateOf("") }
     var storageError by remember { mutableStateOf<String?>(null) }
     var retryStorageOpen by remember { mutableStateOf(0) }
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
+    val financialCsvLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/csv")) { uri ->
+        if (uri == null) {
+            feedback = "Export cancelled"
+        } else {
+            val csvContent = pendingFinancialCsv
+            scope.launch {
+                val result = withContext(Dispatchers.IO) {
+                    runCatching {
+                        requireNotNull(context.contentResolver.openOutputStream(uri)).bufferedWriter(Charsets.UTF_8).use { writer ->
+                            writer.write("\uFEFF")
+                            writer.write(csvContent)
+                        }
+                    }
+                }
+                result.onSuccess { feedback = "Financial CSV saved" }
+                    .onFailure { feedback = it.message ?: "Could not save the CSV file" }
+            }
+        }
+    }
+    val backupSaveLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
+        if (uri == null) feedback = "Backup cancelled" else {
+            val backupContent = pendingBackupJson
+            scope.launch {
+                val result = withContext(Dispatchers.IO) {
+                    runCatching {
+                        requireNotNull(context.contentResolver.openOutputStream(uri)).bufferedWriter(StandardCharsets.UTF_8).use { it.write(backupContent) }
+                    }
+                }
+                result.onSuccess { feedback = "Backup saved" }.onFailure { feedback = it.message ?: "Could not save the backup file" }
+            }
+        }
+    }
+    val backupRestoreLauncher = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri == null) feedback = "Backup cancelled" else {
+            scope.launch {
+                val result = withContext(Dispatchers.IO) {
+                    runCatching {
+                        val raw = context.contentResolver.openInputStream(uri)?.use { input ->
+                            ByteArrayOutputStream().use { output ->
+                                val buffer = ByteArray(8 * 1024)
+                                var total = 0
+                                while (true) {
+                                    val count = input.read(buffer)
+                                    if (count < 0) break
+                                    total += count
+                                    require(total <= 25 * 1024 * 1024) { "The backup file is larger than 25 MB." }
+                                    output.write(buffer, 0, count)
+                                }
+                                String(output.toByteArray(), StandardCharsets.UTF_8)
+                            }
+                        } ?: error("Could not read this backup file")
+                        repository.restoreBackupJson(raw)
+                    }
+                }
+                result.onSuccess { count -> feedback = "Backup restored: $count new records; existing records were kept." }
+                    .onFailure { feedback = it.message ?: "Could not read this backup file" }
+            }
+        }
+    }
     val notificationPermissionLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (granted) {
             entries.filter { it.moduleKey == FeatureModule.REMINDERS.key && it.fields["status"] != "Done" && it.fields["notifyTime"].orEmpty().isNotBlank() }
@@ -445,12 +696,23 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         editorModule = module
         editing = entry
     }
+    fun exportFinancialRows(rows: List<LocalEntry>) {
+        pendingFinancialCsv = financialEntriesCsv(rows)
+        financialCsvLauncher.launch("BusFleet-financial-records-${currentBusinessDate(settings.businessDayCutoff)}.csv")
+    }
+    fun createLocalBackup() {
+        val currentEntries = entries
+        scope.launch {
+            pendingBackupJson = withContext(Dispatchers.IO) { repository.createBackupJson(currentEntries) }
+            backupSaveLauncher.launch("BusFleet-Backup-${LocalDate.now()}.json")
+        }
+    }
 
     val selectedTab = when (screen) {
         "fleet" -> MainTab.FLEET
-        "routes", FeatureModule.STOPS.key, FeatureModule.ROUTES.key -> MainTab.ROUTES
+        "routes", "route-list", FeatureModule.STOPS.key, FeatureModule.ROUTES.key, FeatureModule.FARES.key -> MainTab.ROUTES
         "money", FeatureModule.INCOME.key, FeatureModule.EXPENSE.key,
-        FeatureModule.FARES.key, "cashbook", "records" -> MainTab.MONEY
+        "cashbook", "records" -> MainTab.MONEY
         "more", FeatureModule.REMINDERS.key, "settings" -> MainTab.MORE
         else -> MainTab.OVERVIEW
     }
@@ -458,6 +720,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         "overview" -> "Overview"
         "fleet" -> "Fleet"
         "routes" -> "Routes and stops"
+        "route-list" -> "Routes"
         "money" -> "Money"
         "more" -> "More"
         "cashbook" -> "Cashbook"
@@ -468,7 +731,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
     val addModule = when (screen) {
         "fleet" -> FeatureModule.FLEET
         FeatureModule.STOPS.key -> FeatureModule.STOPS
-        FeatureModule.ROUTES.key -> FeatureModule.ROUTES
+        "route-list" -> FeatureModule.ROUTES
         FeatureModule.FARES.key -> FeatureModule.FARES
         FeatureModule.INCOME.key -> FeatureModule.INCOME
         FeatureModule.EXPENSE.key -> FeatureModule.EXPENSE
@@ -487,7 +750,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     }
                 },
                 actions = {
-                    if (addModule != null) {
+                    if (addModule != null && addModule != FeatureModule.FARES) {
                         TextButton(onClick = { openEditor(addModule) }) { Text("Add") }
                     } else if (screen == "overview") {
                         TextButton(onClick = { screen = "more" }) { Text("Settings") }
@@ -501,6 +764,11 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                         }
                     }) { Text(if (settings.languageKey == "hi") "English" else "हिंदी") }
                 },
+                colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = MaterialTheme.colorScheme.primaryContainer,
+                    titleContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                    actionIconContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                ),
             )
         },
         bottomBar = {
@@ -517,7 +785,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                                 MainTab.MORE -> "more"
                             }
                         },
-                        icon = {},
+                        icon = { Text(tab.icon, color = if (selectedTab == tab) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) },
                         label = { Text(tab.label, maxLines = 1) },
                     )
                 }
@@ -545,23 +813,59 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                 onAction = { target -> screen = target },
                 onAdd = ::openEditor,
             )
-            "fleet" -> FeatureListScreen(FeatureModule.FLEET, entries, bodyModifier, ::openEditor, onDelete = { entry ->
-                archiveOrRestore(entry)
-            }, onReverse = { })
-            "routes" -> RoutesHub(entries, bodyModifier, onOpen = { screen = it }, onAddRoute = { openEditor(FeatureModule.ROUTES) })
+            "fleet" -> FleetScreen(entries, bodyModifier, onAdd = { openEditor(FeatureModule.FLEET) }, onEdit = { openEditor(FeatureModule.FLEET, it) }, onArchive = ::archiveOrRestore)
+            FeatureModule.STOPS.key -> StopsScreen(entries, bodyModifier, onAdd = { openEditor(FeatureModule.STOPS) }, onEdit = { openEditor(FeatureModule.STOPS, it) }, onArchive = ::archiveOrRestore)
+            "route-list" -> RoutesScreen(entries, bodyModifier, onAdd = { openEditor(FeatureModule.ROUTES) }, onEdit = { openEditor(FeatureModule.ROUTES, it) }, onArchive = ::archiveOrRestore)
+            "routes" -> RoutesHub(entries, bodyModifier, onOpen = { screen = if (it == FeatureModule.ROUTES.key) "route-list" else it }, onAddRoute = { openEditor(FeatureModule.ROUTES) })
             "money" -> MoneyHub(bodyModifier, entries, onOpen = { screen = it }, onAdd = ::openEditor)
             "more" -> MoreHub(bodyModifier, onOpen = { screen = it }, settings = settings)
-            "cashbook" -> CashbookScreen(entries, bodyModifier, onAdd = ::openEditor, onReverse = { reverseTarget = it })
-            "records" -> FinancialRecordsScreen(entries, bodyModifier, onCorrect = { openEditor(FeatureModule.fromKey(it.moduleKey) ?: FeatureModule.INCOME, it) }, onReverse = { reverseTarget = it })
+            "cashbook" -> CashbookScreen(entries, bodyModifier, today = currentBusinessDate(settings.businessDayCutoff), financialYearStart = settings.financialYearStart, openingCashBalancePaise = settings.openingCashBalancePaise, openingCashDate = settings.openingCashDate, onAdd = ::openEditor, onReverse = { reverseTarget = it }, onExport = ::exportFinancialRows, onSaveCashCount = { count ->
+                repository.add(count)
+                feedback = "Cash closeout saved"
+            })
+            "records" -> FinancialRecordsScreen(entries, bodyModifier, today = currentBusinessDate(settings.businessDayCutoff), financialYearStart = settings.financialYearStart, onCorrect = { openEditor(FeatureModule.fromKey(it.moduleKey) ?: FeatureModule.INCOME, it) }, onReverse = { reverseTarget = it }, onExport = ::exportFinancialRows)
             "settings" -> SettingsScreen(settings, bodyModifier, onSave = { updated ->
                 scope.launch {
                     runCatching { repository.saveSettings(updated) }
                         .onSuccess { refresh(); feedback = "Settings saved on this device" }
                         .onFailure { feedback = it.message ?: "Could not save settings" }
                 }
-            }, onRequestNotifications = ::requestNotifications)
+            }, onRequestNotifications = ::requestNotifications, onBackup = ::createLocalBackup, onRestore = { backupRestoreLauncher.launch(arrayOf("application/json")) })
             else -> FeatureModule.fromKey(activeScreen)?.let { module ->
-                FeatureListScreen(module, entries, bodyModifier, ::openEditor, onDelete = { entry ->
+                if (module == FeatureModule.FARES) {
+                    FareMatrixScreen(
+                        entries = entries,
+                        modifier = bodyModifier,
+                        onAdd = { openEditor(FeatureModule.FARES, null) },
+                        onOpenRoutes = { screen = "routes" },
+                        onEdit = { entry -> openEditor(FeatureModule.FARES, entry) },
+                        onArchiveOrRestore = ::archiveOrRestore,
+                    )
+                } else if (module == FeatureModule.INCOME || module == FeatureModule.EXPENSE) {
+                    FinancialModuleScreen(module, entries, bodyModifier, today = currentBusinessDate(settings.businessDayCutoff), financialYearStart = settings.financialYearStart, onAdd = { openEditor(module) }, onCorrect = { openEditor(module, it) }, onReverse = { reverseTarget = it }, onExport = ::exportFinancialRows)
+                } else if (module == FeatureModule.REMINDERS) {
+                    RemindersScreen(
+                        entries = entries,
+                        modifier = bodyModifier,
+                        onAdd = { openEditor(module) },
+                        onEdit = { openEditor(module, it) },
+                        onDelete = { entry ->
+                            scope.launch {
+                                runCatching { repository.removeMaster(entry.id) }
+                                    .onSuccess { ReminderScheduler.cancel(context, entry.id); feedback = "Record removed" }
+                                    .onFailure { feedback = it.message }
+                            }
+                        },
+                        onComplete = { entry, complete ->
+                            val updated = entry.copy(fields = entry.fields + ("status" to if (complete) "Done" else "Pending"))
+                            scope.launch {
+                                runCatching { repository.upsert(updated) }
+                                    .onSuccess { if (complete) ReminderScheduler.cancel(context, entry.id) else ReminderScheduler.schedule(context, updated) }
+                                    .onFailure { feedback = it.message }
+                            }
+                        },
+                    )
+                } else FeatureListScreen(module, entries, bodyModifier, ::openEditor, onDelete = { entry ->
                     if (module.financial) reverseTarget = entry else {
                         if (module == FeatureModule.REMINDERS) {
                             scope.launch {
@@ -591,6 +895,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
             module = module,
             original = editing,
             entries = entries,
+            businessDayCutoff = settings.businessDayCutoff,
             onDismiss = { editorModule = null; editing = null },
             onSave = { fields, amountPaise ->
                 val current = editing
@@ -604,7 +909,9 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                 )
                 scope.launch {
                     runCatching {
-                        if (current != null && module.financial) {
+                        if (current != null && module == FeatureModule.STOPS && current.fields["name"].orEmpty().trim() != entry.fields["name"].orEmpty().trim()) {
+                            repository.renameStop(current, entry)
+                        } else if (current != null && module.financial) {
                             repository.correctFinancial(current, entry.copy(id = UUID.randomUUID().toString(), createdAtMillis = System.currentTimeMillis()), fields["correctionReason"].orEmpty())
                         } else repository.upsert(entry)
                     }.onSuccess {
@@ -637,7 +944,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
             onDismiss = { reverseTarget = null },
             onConfirm = { reason ->
                 scope.launch {
-                    runCatching { repository.reverseFinancial(target, reason, LocalDate.now().toString()) }
+                    runCatching { repository.reverseFinancial(target, reason, currentBusinessDate(settings.businessDayCutoff).toString()) }
                         .onSuccess { refresh(); feedback = "Reversal recorded; original entry retained"; reverseTarget = null }
                         .onFailure { feedback = it.message ?: "Could not reverse entry" }
                 }
@@ -665,16 +972,31 @@ private fun OverviewScreen(
     onAdd: (FeatureModule, LocalEntry?) -> Unit,
 ) {
     val today = LocalDate.now().toString()
-    val totals = ledgerTotals(entries, today)
-    val dueCount = entries.count { it.moduleKey == FeatureModule.REMINDERS.key && it.fields["status"] != "Done" && (it.fields["date"].orEmpty() <= today) }
+    val businessToday = currentBusinessDate(settings.businessDayCutoff)
+    val nextWeek = LocalDate.now().plusDays(7).toString()
+    val totals = ledgerTotals(entries, businessToday.toString())
+    val openReminders = entries.filter { reminder ->
+        reminder.moduleKey == FeatureModule.REMINDERS.key && !reminder.isArchived() &&
+            reminder.fields["status"] != "Done" && reminder.fields["date"].orEmpty().let { isIsoDate(it) && it <= nextWeek }
+    }.sortedBy { it.fields["date"].orEmpty() }
+    val dueCount = openReminders.count { it.fields["date"].orEmpty() <= today }
+    val activeBuses = entries.count { it.moduleKey == FeatureModule.FLEET.key && !it.isArchived() && it.fields["status"].orEmpty().ifBlank { "Active" } == "Active" }
+    val activeRoutes = entries.count { it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() && it.fields["status"] == "Active" }
     Column(modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp)) {
         Text("Your bus operations, recorded on this device.", color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(22.dp))
-        Text("Today · device calendar", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+        Text(if (settings.businessDayCutoff.isBlank()) "Today · device calendar" else "Business day · cut-off ${settings.businessDayCutoff}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
         Spacer(Modifier.height(10.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f))
-            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f))
+            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f), MaterialTheme.colorScheme.secondaryContainer)
+            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f), MaterialTheme.colorScheme.errorContainer)
+        }
+        Spacer(Modifier.height(8.dp))
+        Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
+            Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                Text("Net recorded today", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+                Text(formatRupeesSigned(totals.netPaise), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+            }
         }
         Spacer(Modifier.height(24.dp))
         SectionTitle("Quick actions")
@@ -693,22 +1015,33 @@ private fun OverviewScreen(
         Spacer(Modifier.height(10.dp))
         Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
             Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween) {
-                CountMetric("Buses", entries.count { it.moduleKey == FeatureModule.FLEET.key }.toString())
-                CountMetric("Routes", entries.count { it.moduleKey == FeatureModule.ROUTES.key }.toString())
+                CountMetric("Active buses", activeBuses.toString())
+                CountMetric("Active routes", activeRoutes.toString())
                 CountMetric("Due reminders", dueCount.toString())
             }
         }
+        Spacer(Modifier.height(14.dp))
+        SectionTitle("Due soon")
+        Spacer(Modifier.height(8.dp))
+        if (openReminders.isEmpty()) {
+            Text("No open reminders due in the next 7 days.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        } else {
+            openReminders.take(3).forEach { reminder ->
+                ActionRow(reminder.fields["title"].orEmpty(), "${reminder.fields["date"].orEmpty()} · ${reminder.fields["category"].orEmpty()}", onClick = { onAction(FeatureModule.REMINDERS.key) })
+            }
+            TextButton(onClick = { onAction(FeatureModule.REMINDERS.key) }) { Text("See all reminders") }
+        }
         Spacer(Modifier.height(16.dp))
         Text("${settings.businessName} · data saved locally", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Text("Today's totals follow the device calendar. Reporting cut-off is not configured.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text(if (settings.businessDayCutoff.isBlank()) "Today's totals follow the device calendar. Reporting cut-off is not configured." else "Income and expense totals follow your configured business-day cut-off.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(12.dp))
         OutlinedButton(onClick = { onAction("cashbook") }, modifier = Modifier.fillMaxWidth()) { Text("Open cashbook") }
     }
 }
 
 @Composable
-private fun MetricCard(label: String, amount: String, modifier: Modifier = Modifier) {
-    Card(modifier = modifier.heightIn(min = 94.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+private fun MetricCard(label: String, amount: String, modifier: Modifier = Modifier, containerColor: Color = MaterialTheme.colorScheme.surface) {
+    Card(modifier = modifier.heightIn(min = 94.dp).animateContentSize(), colors = CardDefaults.cardColors(containerColor = containerColor)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(if (LocalUiLanguage.current == UiLanguage.ENGLISH) label.uppercase() else label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Text(amount, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
@@ -743,6 +1076,142 @@ private fun RoutesHub(entries: List<LocalEntry>, modifier: Modifier, onOpen: (St
         ActionRow("Fare matrix", "Origin and destination fares", onClick = { onOpen(FeatureModule.FARES.key) })
         Button(onClick = onAddRoute, modifier = Modifier.fillMaxWidth()) { Text("Add route") }
         Text("Fare rows stay unpriced until you enter the amount. No tax or child-fare rule is assumed.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
+}
+
+@Composable
+private fun FareMatrixScreen(
+    entries: List<LocalEntry>,
+    modifier: Modifier,
+    onAdd: () -> Unit,
+    onOpenRoutes: () -> Unit,
+    onEdit: (LocalEntry) -> Unit,
+    onArchiveOrRestore: (LocalEntry) -> Unit,
+) {
+    val routeNames = remember(entries) {
+        entries.filter { it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() }
+            .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct().sorted()
+    }
+    val allStopNames = remember(entries) {
+        entries.filter { it.moduleKey == FeatureModule.STOPS.key && !it.isArchived() }
+            .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct().sorted()
+    }
+    var selectedRoute by rememberSaveable { mutableStateOf("") }
+    var origin by rememberSaveable { mutableStateOf("") }
+    var destination by rememberSaveable { mutableStateOf("") }
+    var category by rememberSaveable { mutableStateOf("Adult") }
+    val routeStops = remember(entries, selectedRoute, allStopNames) {
+        val route = entries.firstOrNull {
+            it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() && it.fields["name"] == selectedRoute
+        }
+        val ordered = RouteStopOrder.parse(route?.fields?.get("stops").orEmpty()).distinct()
+        when {
+            ordered.isNotEmpty() -> ordered
+            route != null -> listOf(route.fields["origin"].orEmpty(), route.fields["destination"].orEmpty())
+                .map(String::trim).filter(String::isNotEmpty).distinct().ifEmpty { allStopNames }
+            else -> allStopNames
+        }
+    }
+    LaunchedEffect(routeNames) {
+        if (selectedRoute !in routeNames) selectedRoute = routeNames.firstOrNull().orEmpty()
+    }
+    LaunchedEffect(routeStops) {
+        if (origin !in routeStops) origin = routeStops.firstOrNull().orEmpty()
+        if (destination !in routeStops || destination == origin) destination = routeStops.getOrNull(1).orEmpty()
+    }
+
+    val today = LocalDate.now().toString()
+    val fare = remember(entries, selectedRoute, origin, destination, category, today) {
+        entries.asSequence()
+            .filter { entry ->
+                entry.moduleKey == FeatureModule.FARES.key && !entry.isArchived() &&
+                    entry.fields["route"] == selectedRoute &&
+                    entry.fields["origin"] == origin &&
+                    entry.fields["destination"] == destination &&
+                    entry.fields["category"] == category &&
+                    entry.fields["effectiveDate"].orEmpty().let { it.isBlank() || (isIsoDate(it) && it <= today) }
+            }
+            .maxWithOrNull(
+                compareBy<LocalEntry> { it.fields["effectiveDate"].orEmpty().ifBlank { "0000-00-00" } }
+                    .thenBy { it.createdAtMillis },
+            )
+    }
+    val fareRows = remember(entries, selectedRoute) {
+        entries.filter { it.moduleKey == FeatureModule.FARES.key && it.fields["route"] == selectedRoute }
+            .sortedWith(compareBy<LocalEntry> { it.fields["origin"].orEmpty() }
+                .thenBy { it.fields["destination"].orEmpty() }
+                .thenByDescending { it.fields["effectiveDate"].orEmpty() })
+    }
+
+    LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        item {
+            Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text("Choose a route and two stops to check the saved fare.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (routeNames.isEmpty() || routeStops.size < 2) {
+                    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
+                        Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Text("Set up your route first", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+                            Text("Add a route and at least two stops before checking a fare.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            OutlinedButton(onClick = onOpenRoutes, modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp)) { Text("Set up routes and stops") }
+                        }
+                    }
+                } else {
+                    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
+                        Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            Text("Check a fare", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                            ChoiceField("Route", selectedRoute, routeNames) { selectedRoute = it }
+                            ChoiceField("From", origin, routeStops) { origin = it }
+                            ChoiceField("To", destination, routeStops.filterNot { it == origin }) { destination = it }
+                            ChoiceField("Fare type", category, listOf("Adult", "Child", "Luggage", "Other")) { category = it }
+                            when {
+                                origin == destination -> Text("Choose two different stops.", color = MaterialTheme.colorScheme.error)
+                                fare != null -> Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                                    Column {
+                                        Text("Saved fare", style = MaterialTheme.typography.labelLarge)
+                                        Text("${fare.fields["origin"]} → ${fare.fields["destination"]}", style = MaterialTheme.typography.bodyMedium)
+                                        fare.fields["effectiveDate"].orEmpty().takeIf(String::isNotBlank)?.let { Text("Effective from $it", style = MaterialTheme.typography.bodySmall) }
+                                    }
+                                    Text(formatRupees(fare.amountPaise ?: 0L), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                                }
+                                else -> Text("No saved fare for this journey yet.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+                }
+                Button(onClick = onAdd, enabled = routeNames.isNotEmpty() && routeStops.size >= 2, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add fare") }
+                SectionTitle(if (selectedRoute.isBlank()) "Saved fares" else "Fares · $selectedRoute")
+                Text("Amounts and start dates are the ones you entered. Older fare records stay saved.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
+        if (fareRows.isEmpty()) {
+            item {
+                EmptyState(
+                    "Fare matrix",
+                    "Add a fare for an origin and destination.",
+                    actionLabel = "Add fare",
+                    showAction = routeNames.isNotEmpty() && routeStops.size >= 2,
+                    onAdd = onAdd,
+                )
+            }
+        } else {
+            items(fareRows, key = LocalEntry::id) { entry ->
+                Card(colors = CardDefaults.cardColors(containerColor = if (entry.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+                    Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                            Text("${entry.fields["origin"].orEmpty()} → ${entry.fields["destination"].orEmpty()}", modifier = Modifier.weight(1f), fontWeight = FontWeight.SemiBold)
+                            Text(formatRupees(entry.amountPaise ?: 0L), color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+                        }
+                        Text("${entry.fields["category"].orEmpty()} · ${entry.fields["effectiveDate"].orEmpty().ifBlank { "No start date set" }}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        if (entry.isArchived()) Text("Archived", color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.labelSmall)
+                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            TextButton(onClick = { onEdit(entry) }) { Text("Edit") }
+                            TextButton(onClick = { onArchiveOrRestore(entry) }) { Text(if (entry.isArchived()) "Restore" else "Archive") }
+                        }
+                    }
+                }
+            }
+        }
+        item { Spacer(Modifier.height(18.dp)) }
     }
 }
 
@@ -817,6 +1286,7 @@ private fun FeatureListScreen(
                 FeatureEntryCard(
                     module = module,
                     entry = entry,
+                    hasReversal = entries.any { it.reversalOf == entry.id },
                     onEdit = { onEdit(module, entry) },
                     onDelete = { onDelete(entry) },
                     onReverse = { onReverse(entry) },
@@ -829,9 +1299,205 @@ private fun FeatureListScreen(
 }
 
 @Composable
+private fun FleetScreen(
+    entries: List<LocalEntry>,
+    modifier: Modifier,
+    onAdd: () -> Unit,
+    onEdit: (LocalEntry) -> Unit,
+    onArchive: (LocalEntry) -> Unit,
+) {
+    var search by rememberSaveable { mutableStateOf("") }
+    var selectedStatus by rememberSaveable { mutableStateOf("All") }
+    val allBuses = entries.filter { it.moduleKey == FeatureModule.FLEET.key }
+    val activeCount = allBuses.count { !it.isArchived() && it.fields["status"] == "Active" }
+    val shownBuses = allBuses.filter { bus ->
+        val archived = bus.isArchived()
+        val status = bus.fields["status"].orEmpty().ifBlank { "Active" }
+        val statusMatch = when (selectedStatus) {
+            "All" -> true
+            "Archived" -> archived
+            else -> !archived && status.equals(selectedStatus, ignoreCase = true)
+        }
+        val searchable = listOf("registration", "internalCode", "name", "model", "type", "depot", "status")
+            .joinToString(" ") { bus.fields[it].orEmpty() }
+        statusMatch && searchable.contains(search.trim(), ignoreCase = true)
+    }.sortedWith(compareBy<LocalEntry> { it.isArchived() }.thenBy { it.fields["registration"].orEmpty() })
+
+    LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        item {
+            Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("Your buses at a glance", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                Text("$activeCount active · ${allBuses.size} total", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add bus") }
+                OutlinedTextField(
+                    value = search,
+                    onValueChange = { search = it },
+                    label = { Text("Search buses") },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    listOf("All", "Active", "Maintenance", "Retired", "Archived").forEach { status ->
+                        FilterChip(selected = selectedStatus == status, onClick = { selectedStatus = status }, label = { Text(status) })
+                    }
+                }
+            }
+        }
+        if (shownBuses.isEmpty()) {
+            item {
+                EmptyState(
+                    title = if (search.isBlank() && allBuses.isEmpty()) "No buses yet" else "No matching buses",
+                    description = if (search.isBlank() && allBuses.isEmpty()) "Add your first bus to start keeping fleet details." else "Try another search or status filter.",
+                    actionLabel = if (search.isBlank() && allBuses.isEmpty()) "Add bus" else "Clear filters",
+                    onAdd = { if (search.isBlank() && allBuses.isEmpty()) onAdd() else { search = ""; selectedStatus = "All" } },
+                )
+            }
+        }
+        items(shownBuses, key = LocalEntry::id) { bus ->
+            val status = bus.fields["status"].orEmpty().ifBlank { "Active" }
+            Card(Modifier.animateContentSize(), colors = CardDefaults.cardColors(containerColor = if (bus.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+                Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                        Text(bus.fields["registration"].orEmpty(), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                        Text(if (bus.isArchived()) "Archived" else status, color = if (status == "Maintenance") MaterialTheme.colorScheme.tertiary else MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLarge)
+                    }
+                    Text(listOf(bus.fields["name"], bus.fields["model"], bus.fields["type"]).filterNot { it.isNullOrBlank() }.joinToString(" · ").ifBlank { "Bus details" }, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                        bus.fields["capacity"].orEmpty().takeIf(String::isNotBlank)?.let { Text("$it seats") }
+                        bus.fields["depot"].orEmpty().takeIf(String::isNotBlank)?.let { Text(it, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        TextButton(onClick = { onEdit(bus) }) { Text("Edit") }
+                        TextButton(onClick = { onArchive(bus) }) { Text(if (bus.isArchived()) "Restore" else "Archive") }
+                    }
+                }
+            }
+        }
+        item { Spacer(Modifier.height(18.dp)) }
+    }
+}
+
+@Composable
+private fun StopsScreen(
+    entries: List<LocalEntry>,
+    modifier: Modifier,
+    onAdd: () -> Unit,
+    onEdit: (LocalEntry) -> Unit,
+    onArchive: (LocalEntry) -> Unit,
+) {
+    var search by rememberSaveable { mutableStateOf("") }
+    val stops = entries.filter { it.moduleKey == FeatureModule.STOPS.key }
+    val routes = entries.filter { it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() }
+    val shown = stops.filter { stop ->
+        listOf("name", "area", "code").any { stop.fields[it].orEmpty().contains(search.trim(), ignoreCase = true) }
+    }.sortedWith(compareBy<LocalEntry> { it.isArchived() }.thenBy { it.fields["name"].orEmpty() })
+    LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        item {
+            Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("Your stops", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                Text("Add each stop once, then reuse it while building routes.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add stop") }
+                OutlinedTextField(search, { search = it }, label = { Text("Search stops") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+            }
+        }
+        if (shown.isEmpty()) item {
+            EmptyState(
+                title = if (stops.isEmpty()) "No stops yet" else "No matching stops",
+                description = if (stops.isEmpty()) "Add your first stop to use it in routes." else "Try another search.",
+                actionLabel = if (stops.isEmpty()) "Add stop" else "Clear search",
+                onAdd = { if (stops.isEmpty()) onAdd() else search = "" },
+            )
+        }
+        items(shown, key = LocalEntry::id) { stop ->
+            val name = stop.fields["name"].orEmpty()
+            val routeCount = routes.count { route ->
+                name in RouteStopOrder.parse(route.fields["stops"].orEmpty()) ||
+                    name == route.fields["origin"] || name == route.fields["destination"]
+            }
+            Card(Modifier.animateContentSize(), colors = CardDefaults.cardColors(containerColor = if (stop.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+                Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                        Text(name, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                        if (stop.isArchived()) Text("Archived", color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.labelSmall)
+                    }
+                    listOf(stop.fields["area"], stop.fields["code"]).filterNot { it.isNullOrBlank() }.takeIf { it.isNotEmpty() }?.let {
+                        Text(it.joinToString(" · "), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Text("${localize("Used by", LocalUiLanguage.current)} $routeCount ${localize("route(s)", LocalUiLanguage.current)}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary)
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        TextButton(onClick = { onEdit(stop) }) { Text("Edit") }
+                        TextButton(onClick = { onArchive(stop) }, enabled = stop.isArchived() || routeCount == 0) { Text(if (stop.isArchived()) "Restore" else "Archive") }
+                    }
+                    if (!stop.isArchived() && routeCount > 0) Text("Remove this stop from its routes before archiving it.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        }
+        item { Spacer(Modifier.height(18.dp)) }
+    }
+}
+
+@Composable
+private fun RoutesScreen(
+    entries: List<LocalEntry>,
+    modifier: Modifier,
+    onAdd: () -> Unit,
+    onEdit: (LocalEntry) -> Unit,
+    onArchive: (LocalEntry) -> Unit,
+) {
+    var search by rememberSaveable { mutableStateOf("") }
+    val routes = entries.filter { it.moduleKey == FeatureModule.ROUTES.key }
+    val shown = routes.filter { route ->
+        listOf("name", "origin", "destination", "status").any { route.fields[it].orEmpty().contains(search.trim(), ignoreCase = true) }
+    }.sortedWith(compareBy<LocalEntry> { it.isArchived() }.thenBy { it.fields["name"].orEmpty() })
+    LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        item {
+            Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("Your routes", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                Text("Keep stops in the order the bus travels.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add route") }
+                OutlinedTextField(search, { search = it }, label = { Text("Search routes") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+            }
+        }
+        if (shown.isEmpty()) item {
+            EmptyState(
+                title = if (routes.isEmpty()) "No routes yet" else "No matching routes",
+                description = if (routes.isEmpty()) "Add your first route and put its stops in travel order." else "Try another route name.",
+                actionLabel = if (routes.isEmpty()) "Add route" else "Clear search",
+                onAdd = { if (routes.isEmpty()) onAdd() else search = "" },
+            )
+        }
+        items(shown, key = LocalEntry::id) { route ->
+            val orderedStops = RouteStopOrder.parse(route.fields["stops"].orEmpty()).ifEmpty {
+                listOf(route.fields["origin"].orEmpty(), route.fields["destination"].orEmpty()).filter(String::isNotBlank)
+            }
+            val status = route.fields["status"].orEmpty().ifBlank { "Draft" }
+            val activeFareCount = entries.count { it.moduleKey == FeatureModule.FARES.key && !it.isArchived() && it.fields["route"] == route.fields["name"] }
+            Card(Modifier.animateContentSize(), colors = CardDefaults.cardColors(containerColor = if (route.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+                Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                        Text(route.fields["name"].orEmpty(), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                        Text(if (route.isArchived()) "Archived" else status, color = if (status == "Paused") MaterialTheme.colorScheme.tertiary else MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLarge)
+                    }
+                    Text("${route.fields["origin"].orEmpty()} → ${route.fields["destination"].orEmpty()}", fontWeight = FontWeight.Medium)
+                    if (orderedStops.isNotEmpty()) Text(orderedStops.joinToString("  →  "), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("${orderedStops.size} stops", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary)
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        TextButton(onClick = { onEdit(route) }) { Text("Edit stops") }
+                        TextButton(onClick = { onArchive(route) }, enabled = route.isArchived() || activeFareCount == 0) { Text(if (route.isArchived()) "Restore" else "Archive") }
+                    }
+                    if (!route.isArchived() && activeFareCount > 0) Text("Archive fares for this route before archiving the route.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        }
+        item { Spacer(Modifier.height(18.dp)) }
+    }
+}
+
+@Composable
 private fun FeatureEntryCard(
     module: FeatureModule,
     entry: LocalEntry,
+    hasReversal: Boolean = false,
     onEdit: () -> Unit,
     onDelete: () -> Unit,
     onReverse: () -> Unit,
@@ -856,8 +1522,9 @@ private fun FeatureEntryCard(
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 when {
                     entry.moduleKey in setOf("income", "expense", "adjustment") -> {
-                        if (entry.moduleKey != "adjustment") TextButton(onClick = onEdit) { Text("Correct") }
-                        TextButton(onClick = onReverse, enabled = entry.moduleKey != "adjustment" && entry.reversalOf == null) { Text("Reverse") }
+                        if (entry.moduleKey != "adjustment" && !hasReversal) TextButton(onClick = onEdit) { Text("Correct") }
+                        if (hasReversal) Text("Reversed", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.error)
+                        if (entry.moduleKey != "adjustment") TextButton(onClick = onReverse, enabled = !hasReversal && entry.reversalOf == null) { Text("Reverse") }
                     }
                     module == FeatureModule.REMINDERS -> {
                         TextButton(onClick = { onComplete(entry.fields["status"] != "Done") }) { Text(if (entry.fields["status"] == "Done") "Reopen" else "Mark done") }
@@ -878,23 +1545,71 @@ private fun FeatureEntryCard(
 }
 
 @Composable
-private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, onAdd: (FeatureModule, LocalEntry?) -> Unit, onReverse: (LocalEntry) -> Unit) {
+private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, today: LocalDate, financialYearStart: String, openingCashBalancePaise: Long?, openingCashDate: String, onAdd: (FeatureModule, LocalEntry?) -> Unit, onReverse: (LocalEntry) -> Unit, onExport: (List<LocalEntry>) -> Unit, onSaveCashCount: suspend (LocalEntry) -> Unit) {
     val financial = entries.filter { it.moduleKey in setOf("income", "expense", "adjustment") }
     var selectedPeriodKey by rememberSaveable { mutableStateOf(LedgerPeriod.ALL_TIME.key) }
     var search by rememberSaveable { mutableStateOf("") }
     val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
-    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, LocalDate.now())
+    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, today, financialYearStart)
     val totals = ledgerTotals(visibleEntries)
+    var showCashCountDialog by rememberSaveable { mutableStateOf(false) }
+    var countedCash by rememberSaveable { mutableStateOf("") }
+    var cashCountNote by rememberSaveable { mutableStateOf("") }
+    var cashCountError by rememberSaveable { mutableStateOf<String?>(null) }
+    var savingCashCount by remember { mutableStateOf(false) }
+    val cashbookScope = rememberCoroutineScope()
+    val cashCounts = entries.filter { it.moduleKey == CASH_SETTLEMENT_KEY }.sortedByDescending(LocalEntry::createdAtMillis)
+    val expectedCashPaise = expectedCashOnHandPaise(entries, openingCashBalancePaise, openingCashDate, today)
+    val latestCloseToday = cashCounts.firstOrNull { it.fields["date"] == today.toString() && it.fields["settlementStatus"] == "CLOSED" }
+    val movementsAfterClose = latestCloseToday?.let { close ->
+        entries.filter { entry ->
+            entry.moduleKey in setOf("income", "expense", "adjustment") && entry.fields["paymentMethod"] == "Cash" &&
+                entry.createdAtMillis > close.createdAtMillis &&
+                runCatching { LocalDate.parse(entry.fields["date"].orEmpty()) }.getOrNull()?.let { !it.isAfter(today) } == true
+        }
+    }.orEmpty()
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text("Recorded transactions", color = MaterialTheme.colorScheme.onSurfaceVariant)
-                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it })
+                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart)
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                     MetricCard("Money in", formatRupees(totals.incomePaise), Modifier.weight(1f))
                     MetricCard("Money out", formatRupees(totals.expensePaise), Modifier.weight(1f))
                 }
                 Text("Net recorded: ${formatRupeesSigned(totals.netPaise)}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+                SectionTitle("Net by payment method")
+                listOf(listOf("Cash", "UPI"), listOf("Bank", "Other")).forEach { methodRow ->
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+                        methodRow.forEach { method ->
+                            val methodLedger = ledgerTotals(visibleEntries.filter { it.fields["paymentMethod"] == method })
+                            val label = if (LocalUiLanguage.current == UiLanguage.HINDI) "${localize(method, UiLanguage.HINDI)} ${localize("net movement", UiLanguage.HINDI)}" else "$method net movement"
+                            MetricCard(label, formatRupeesSigned(methodLedger.netPaise), Modifier.weight(1f))
+                        }
+                    }
+                }
+                Text("Payment totals show movement only; no opening drawer balance is included.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                expectedCashPaise?.let { currentCash ->
+                    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer), modifier = Modifier.fillMaxWidth()) {
+                        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Text("Estimated cash on hand", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+                            Text(formatRupeesSigned(currentCash), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+                            Text("Calculated from the opening balance or latest cash count.", style = MaterialTheme.typography.bodySmall)
+                            Text("${localize("Cash entries through", LocalUiLanguage.current)} $today", style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+                }
+                Button(onClick = { cashCountError = null; showCashCountDialog = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+                    Text(if (latestCloseToday == null) "Close cash for this business day" else "Close cash again")
+                }
+                if (movementsAfterClose.isNotEmpty()) {
+                    Text("Cash entries were added after the last close. Close again to reconcile the latest amount.", color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
+                } else if (latestCloseToday != null) {
+                    Text("This business day is closed. You can close again after adding more cash entries.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                SectionTitle("Shift close history")
+                if (cashCounts.isEmpty()) Text("No cash counts saved yet.", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
+                OutlinedButton(onClick = { onExport(visibleEntries) }, enabled = visibleEntries.isNotEmpty(), modifier = Modifier.fillMaxWidth()) { Text("Export filtered CSV") }
                 Text("UPI and other entries reflect what was recorded; they are not independently verified.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                     OutlinedButton(onClick = { onAdd(FeatureModule.INCOME, null) }, modifier = Modifier.weight(1f)) { Text("Add income") }
@@ -910,29 +1625,122 @@ private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, onAdd:
                 else EmptyState("No records", "No transactions in this period.", onAdd = { selectedPeriodKey = LedgerPeriod.ALL_TIME.key }, actionLabel = "Show all time")
             }
         }
+        items(cashCounts, key = LocalEntry::id) { cashCount ->
+            val variance = cashCount.fields["variancePaise"]?.toLongOrNull()
+            val expected = cashCount.fields["expectedCashPaise"]?.toLongOrNull()
+            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant), modifier = Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                    val isClose = cashCount.fields["settlementStatus"] == "CLOSED"
+                    Text("${localize(if (isClose) "Shift closed" else "Cash counted", LocalUiLanguage.current)} · ${cashCount.fields["date"].orEmpty()}", fontWeight = FontWeight.SemiBold)
+                    if (expected != null) Text("${localize("Expected cash", LocalUiLanguage.current)}: ${formatRupeesSigned(expected)}")
+                    Text(formatRupees(cashCount.amountPaise ?: 0L))
+                    if (variance != null) Text("${localize("Difference from expected", LocalUiLanguage.current)}: ${formatRupeesSigned(variance)}")
+                    cashCount.fields["note"].orEmpty().takeIf(String::isNotBlank)?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+                }
+            }
+        }
         items(visibleEntries, key = LocalEntry::id) { entry ->
             FeatureEntryCard(
                 module = FeatureModule.fromKey(entry.moduleKey) ?: FeatureModule.INCOME,
                 entry = entry,
+                hasReversal = entries.any { it.reversalOf == entry.id },
                 onEdit = { onAdd(FeatureModule.fromKey(entry.moduleKey) ?: FeatureModule.INCOME, entry) },
                 onDelete = {}, onReverse = { onReverse(entry) }, onComplete = {},
             )
         }
     }
+    if (showCashCountDialog) {
+        AlertDialog(
+            onDismissRequest = { showCashCountDialog = false },
+            title = { Text("Close cash for this business day") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    expectedCashPaise?.let {
+                        Text("Expected cash today", fontWeight = FontWeight.SemiBold)
+                        Text(formatRupeesSigned(it))
+                    }
+                        ?: Text("No expected balance is available. This count will be saved without a variance.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    OutlinedTextField(
+                        value = countedCash,
+                        onValueChange = { countedCash = it; cashCountError = null },
+                        label = { Text("Cash counted (₹) *") },
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                        singleLine = true,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    OutlinedTextField(
+                        value = cashCountNote,
+                        onValueChange = { cashCountNote = it.take(1000) },
+                        label = { Text("Note (optional)") },
+                        modifier = Modifier.fillMaxWidth(),
+                        minLines = 2,
+                    )
+                    cashCountError?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
+                    Text("This saves the expected amount, actual count and difference. It does not change income or expenses; the saved count becomes the next cash checkpoint.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            },
+            confirmButton = {
+                TextButton(enabled = !savingCashCount, onClick = {
+                    val countedPaise = Money.parseRupeesToPaise(countedCash)
+                    if (countedPaise == null) {
+                        cashCountError = "Enter a valid cash amount with up to two decimal places."
+                    } else {
+                        val now = System.currentTimeMillis()
+                        val variance = expectedCashPaise?.let { safeSubtractPaise(countedPaise, it) }
+                        val closeout = LocalEntry(
+                            id = UUID.randomUUID().toString(),
+                            moduleKey = CASH_SETTLEMENT_KEY,
+                            fields = mapOf(
+                                "date" to today.toString(),
+                                "expectedCashPaise" to expectedCashPaise?.toString().orEmpty(),
+                                "variancePaise" to variance?.toString().orEmpty(),
+                                "settlementType" to "BUSINESS_DAY_CLOSE",
+                                "settlementStatus" to "CLOSED",
+                                "closedAtMillis" to now.toString(),
+                                "note" to cashCountNote.trim(),
+                            ),
+                            createdAtMillis = now,
+                            amountPaise = countedPaise,
+                        )
+                        savingCashCount = true
+                        cashbookScope.launch {
+                            runCatching { onSaveCashCount(closeout) }
+                                .onSuccess {
+                                    countedCash = ""
+                                    cashCountNote = ""
+                                    cashCountError = null
+                                    showCashCountDialog = false
+                                }
+                                .onFailure { cashCountError = it.message ?: "Could not save cash closeout. Please try again." }
+                            savingCashCount = false
+                        }
+                    }
+                }) { Text(if (savingCashCount) "Saving…" else "Save closeout") }
+            },
+            dismissButton = { TextButton(onClick = { showCashCountDialog = false }) { Text("Cancel") } },
+        )
+    }
 }
 
 @Composable
-private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier, onCorrect: (LocalEntry) -> Unit, onReverse: (LocalEntry) -> Unit) {
+private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier, today: LocalDate, financialYearStart: String, onCorrect: (LocalEntry) -> Unit, onReverse: (LocalEntry) -> Unit, onExport: (List<LocalEntry>) -> Unit) {
     val financial = entries.filter { it.moduleKey in setOf("income", "expense", "adjustment") }
     var selectedPeriodKey by rememberSaveable { mutableStateOf(LedgerPeriod.ALL_TIME.key) }
     var search by rememberSaveable { mutableStateOf("") }
     val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
-    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, LocalDate.now())
+    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, today, financialYearStart)
+    val totals = ledgerTotals(visibleEntries)
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text("Financial entries are retained. Correct or reverse a record to preserve its history.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it })
+                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart)
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+                    MetricCard("Income total", formatRupees(totals.incomePaise), Modifier.weight(1f))
+                    MetricCard("Expense total", formatRupees(totals.expensePaise), Modifier.weight(1f))
+                }
+                Text("Net total: ${formatRupeesSigned(totals.netPaise)}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+                OutlinedButton(onClick = { onExport(visibleEntries) }, enabled = visibleEntries.isNotEmpty(), modifier = Modifier.fillMaxWidth()) { Text("Export filtered CSV") }
             }
         }
         if (visibleEntries.isEmpty()) {
@@ -946,10 +1754,149 @@ private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier
             FeatureEntryCard(
                 module = FeatureModule.fromKey(entry.moduleKey) ?: FeatureModule.INCOME,
                 entry = entry,
+                hasReversal = entries.any { it.reversalOf == entry.id },
                 onEdit = { if (entry.moduleKey != "adjustment") onCorrect(entry) },
                 onDelete = {}, onReverse = { onReverse(entry) }, onComplete = {},
             )
         }
+    }
+}
+
+@Composable
+private fun FinancialModuleScreen(
+    module: FeatureModule,
+    entries: List<LocalEntry>,
+    modifier: Modifier,
+    today: LocalDate,
+    financialYearStart: String,
+    onAdd: () -> Unit,
+    onCorrect: (LocalEntry) -> Unit,
+    onReverse: (LocalEntry) -> Unit,
+    onExport: (List<LocalEntry>) -> Unit,
+) {
+    var selectedPeriodKey by rememberSaveable(module.key) { mutableStateOf(LedgerPeriod.ALL_TIME.key) }
+    var search by rememberSaveable(module.key) { mutableStateOf("") }
+    val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
+    val moduleEntries = entries.filter {
+        it.moduleKey == module.key ||
+            (it.moduleKey == "adjustment" && it.fields["adjustmentType"] == module.key)
+    }
+    val visible = filterFinancialEntries(moduleEntries, selectedPeriod, search, today, financialYearStart)
+    val totals = ledgerTotals(visible)
+    val amountPaise = if (module == FeatureModule.INCOME) totals.incomePaise else totals.expensePaise
+    fun categoryFor(entry: LocalEntry): String = if (entry.moduleKey == "adjustment") {
+        entries.firstOrNull { it.id == entry.reversalOf }?.fields?.get("category").orEmpty()
+    } else entry.fields["category"].orEmpty()
+    val categoryTotals = visible.map(::categoryFor).filter(String::isNotBlank).distinct().map { category ->
+        val rows = visible.filter { categoryFor(it) == category }
+        val categoryLedger = ledgerTotals(rows)
+        category to if (module == FeatureModule.INCOME) categoryLedger.incomePaise else categoryLedger.expensePaise
+    }.sortedByDescending { it.second }
+    LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        item {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text(if (module == FeatureModule.INCOME) "Record money received from routes and other work." else "Record fuel, repairs, and everyday running costs.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                MetricCard(if (module == FeatureModule.INCOME) "Income in this period" else "Expenses in this period", formatRupees(amountPaise), Modifier.fillMaxWidth())
+                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart)
+                if (categoryTotals.isNotEmpty()) {
+                    SectionTitle("By category")
+                    Text("Tap a category to filter the records.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    categoryTotals.take(8).forEach { (category, categoryAmount) ->
+                        ActionRow(category, formatRupees(categoryAmount), onClick = { search = category })
+                    }
+                }
+                Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text(if (module == FeatureModule.INCOME) "Add income" else "Add expense") }
+                OutlinedButton(onClick = { onExport(visible) }, enabled = visible.isNotEmpty(), modifier = Modifier.fillMaxWidth()) { Text("Export filtered CSV") }
+                SectionTitle(if (module == FeatureModule.INCOME) "Income records" else "Expense records")
+            }
+        }
+        if (visible.isEmpty()) item {
+            EmptyState(
+                title = if (search.isBlank() && moduleEntries.isEmpty()) module.title else "No records",
+                description = if (search.isNotBlank()) "No records match this search." else "No records in this period yet.",
+                actionLabel = if (search.isNotBlank()) "Clear search" else "Show all time",
+                onAdd = { if (search.isNotBlank()) search = "" else selectedPeriodKey = LedgerPeriod.ALL_TIME.key },
+            )
+        }
+        items(visible, key = LocalEntry::id) { entry ->
+            FeatureEntryCard(
+                module = module,
+                entry = entry,
+                hasReversal = entries.any { it.reversalOf == entry.id },
+                onEdit = { onCorrect(entry) },
+                onDelete = {},
+                onReverse = { onReverse(entry) },
+                onComplete = {},
+            )
+        }
+        item { Spacer(Modifier.height(18.dp)) }
+    }
+}
+
+@Composable
+private fun RemindersScreen(
+    entries: List<LocalEntry>,
+    modifier: Modifier,
+    onAdd: () -> Unit,
+    onEdit: (LocalEntry) -> Unit,
+    onDelete: (LocalEntry) -> Unit,
+    onComplete: (LocalEntry, Boolean) -> Unit,
+) {
+    var selected by rememberSaveable { mutableStateOf("All reminders") }
+    val today = LocalDate.now().toString()
+    val reminders = entries.filter { it.moduleKey == FeatureModule.REMINDERS.key }
+    val visible = reminders.filter { reminder ->
+        val date = reminder.fields["date"].orEmpty()
+        val done = reminder.fields["status"] == "Done"
+        when (selected) {
+            "Due" -> !done && isIsoDate(date) && date <= today
+            "Upcoming" -> !done && isIsoDate(date) && date > today
+            "Done" -> done
+            else -> true
+        }
+    }.sortedWith(compareBy<LocalEntry> { it.fields["status"] == "Done" }.thenBy { it.fields["date"].orEmpty() })
+
+    LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        item {
+            Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("Reminders stay in the app. Phone alerts are optional.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add reminder") }
+                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    listOf("All reminders", "Due", "Upcoming", "Done").forEach { filter ->
+                        FilterChip(selected = selected == filter, onClick = { selected = filter }, label = { Text(filter) })
+                    }
+                }
+                SectionTitle(selected)
+            }
+        }
+        if (visible.isEmpty()) item {
+            EmptyState(
+                title = if (reminders.isEmpty()) "No reminders yet" else "No records",
+                description = if (reminders.isEmpty()) "Add a due date to keep follow-ups in one place." else "No reminders in this view.",
+                actionLabel = if (reminders.isEmpty()) "Add reminder" else "Show all reminders",
+                onAdd = { if (reminders.isEmpty()) onAdd() else selected = "All reminders" },
+            )
+        }
+        items(visible, key = LocalEntry::id) { reminder ->
+            val done = reminder.fields["status"] == "Done"
+            Card(Modifier.animateContentSize(), colors = CardDefaults.cardColors(containerColor = if (done) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+                Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                        Text(reminder.fields["title"].orEmpty(), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                        if (done) Text("Done", color = MaterialTheme.colorScheme.secondary, style = MaterialTheme.typography.labelLarge)
+                    }
+                    Text("${reminder.fields["date"].orEmpty()} · ${reminder.fields["category"].orEmpty()}", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(reminder.fields["notifyTime"].orEmpty().ifBlank { "In-app only" }, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary)
+                    reminder.fields["notes"].orEmpty().takeIf(String::isNotBlank)?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        TextButton(onClick = { onComplete(reminder, !done) }) { Text(if (done) "Reopen" else "Mark done") }
+                        TextButton(onClick = { onEdit(reminder) }) { Text("Edit") }
+                        TextButton(onClick = { onDelete(reminder) }) { Text("Remove") }
+                    }
+                }
+            }
+        }
+        item { Spacer(Modifier.height(18.dp)) }
     }
 }
 
@@ -960,11 +1907,16 @@ private fun LedgerFilterControls(
     onPeriodChange: (LedgerPeriod) -> Unit,
     search: String,
     onSearchChange: (String) -> Unit,
+    today: LocalDate,
+    financialYearStart: String,
 ) {
     Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         LedgerPeriod.entries.forEach { option ->
             FilterChip(selected = period == option, onClick = { onPeriodChange(option) }, label = { Text(option.label) })
         }
+    }
+    financialPeriodRange(period, today, financialYearStart)?.let { range ->
+        Text("${localize("Report range", LocalUiLanguage.current)}: ${range.first} – ${range.second}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
     OutlinedTextField(
         value = search,
@@ -982,11 +1934,17 @@ private fun SettingsScreen(
     modifier: Modifier,
     onSave: (AppSettings) -> Unit,
     onRequestNotifications: () -> Unit,
+    onBackup: () -> Unit,
+    onRestore: () -> Unit,
 ) {
+    val context = LocalContext.current
     var business by remember(settings) { mutableStateOf(settings.businessName) }
     var cutoff by remember(settings) { mutableStateOf(settings.businessDayCutoff) }
     var yearStart by remember(settings) { mutableStateOf(settings.financialYearStart) }
     var languageKey by remember(settings) { mutableStateOf(settings.languageKey) }
+    var openingCash by remember(settings) { mutableStateOf(settings.openingCashBalancePaise?.let(Money::formatPaise).orEmpty()) }
+    var openingCashDate by remember(settings) { mutableStateOf(settings.openingCashDate) }
+    var validationError by remember(settings) { mutableStateOf<String?>(null) }
     Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         Text("Local settings", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
         Text("Language / भाषा", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
@@ -997,12 +1955,60 @@ private fun SettingsScreen(
             else OutlinedButton(onClick = { languageKey = "hi" }, modifier = Modifier.weight(1f)) { Text("हिंदी") }
         }
         OutlinedTextField(business, { business = it }, label = { Text("Business name") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
-        OutlinedTextField(cutoff, { cutoff = it }, label = { Text("Business-day cut-off (HH:MM)") }, supportingText = { Text("Leave blank until you choose a cut-off. Reports use the device calendar for now.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
-        OutlinedTextField(yearStart, { yearStart = it }, label = { Text("Financial-year start (MM-DD)") }, supportingText = { Text("Leave blank until configured; no financial-year report boundary is assumed.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+        OutlinedTextField(cutoff, { cutoff = it; validationError = null }, label = { Text("Business-day cut-off (HH:MM)") }, supportingText = { Text("Before this time, new financial records use the previous business date. Blank uses the calendar date.") }, modifier = Modifier.fillMaxWidth(), singleLine = true, isError = validationError == "Enter the cut-off as HH:MM, or leave it blank.")
+        OutlinedTextField(yearStart, { yearStart = it; validationError = null }, label = { Text("Financial-year start (MM-DD)") }, supportingText = { Text("Year, quarter and half-year reports follow this start date. Blank uses January to December.") }, modifier = Modifier.fillMaxWidth(), singleLine = true, isError = validationError == "Enter the year start as MM-DD, or leave it blank.")
+        SectionTitle("Cashbook opening balance")
+        Text("Enter cash on hand at the start of a business date. BusFleet adds recorded cash movements until the first count; each closeout then becomes the next checkpoint.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        OutlinedTextField(openingCash, { openingCash = it; validationError = null }, label = { Text("Opening cash (₹)") }, supportingText = { Text("Leave blank if you do not know the starting amount.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+        if (openingCash.isNotBlank()) {
+            OutlinedTextField(
+                value = openingCashDate,
+                onValueChange = {},
+                readOnly = true,
+                label = { Text("Opening balance date") },
+                supportingText = { Text("Cash entries from this date onward are included.") },
+                trailingIcon = {
+                    TextButton(onClick = {
+                        val initial = runCatching { LocalDate.parse(openingCashDate) }.getOrNull() ?: currentBusinessDate(settings.businessDayCutoff)
+                        android.app.DatePickerDialog(
+                            context,
+                            { _, year, month, day -> openingCashDate = LocalDate.of(year, month + 1, day).toString(); validationError = null },
+                            initial.year,
+                            initial.monthValue - 1,
+                            initial.dayOfMonth,
+                        ).show()
+                    }) { Text("Choose date") }
+                },
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = true,
+                isError = validationError == "Enter the opening balance date as YYYY-MM-DD.",
+            )
+        }
+        validationError?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
         Text("All entries stay on this device. Online sync is not active in this build.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        SectionTitle("Data backup")
+        Text("Restore only adds records not already on this phone.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Button(onClick = onBackup, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Save data backup") }
+        OutlinedButton(onClick = onRestore, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Restore from backup") }
         Text("Phone alerts are optional. Reminders still show in the app if alerts are off.", color = MaterialTheme.colorScheme.onSurfaceVariant)
         OutlinedButton(onClick = onRequestNotifications, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Turn on phone alerts") }
-        Button(onClick = { onSave(AppSettings(business.trim().ifBlank { "BusFleet Pro" }, cutoff.trim(), yearStart.trim(), languageKey)) }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Save settings") }
+        Button(onClick = {
+            validationError = when {
+                cutoff.isNotBlank() && !isValidNotifyTime(cutoff.trim()) -> "Enter the cut-off as HH:MM, or leave it blank."
+                yearStart.isNotBlank() && !isValidMonthDay(yearStart.trim()) -> "Enter the year start as MM-DD, or leave it blank."
+                openingCash.isNotBlank() && Money.parseRupeesToPaise(openingCash) == null -> "Enter the opening cash amount using up to two decimal places."
+                openingCash.isNotBlank() && (runCatching { LocalDate.parse(openingCashDate.trim()) }.getOrNull() == null) -> "Enter the opening balance date as YYYY-MM-DD."
+                else -> null
+            }
+            if (validationError == null) onSave(AppSettings(
+                businessName = business.trim().ifBlank { "BusFleet Pro" },
+                businessDayCutoff = cutoff.trim(),
+                financialYearStart = yearStart.trim(),
+                languageKey = languageKey,
+                openingCashBalancePaise = openingCash.takeIf(String::isNotBlank)?.let(Money::parseRupeesToPaise),
+                openingCashDate = openingCashDate.trim().takeIf { openingCash.isNotBlank() }.orEmpty(),
+            ))
+        }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Save settings") }
     }
 }
 
@@ -1011,6 +2017,7 @@ private fun EntryEditorDialog(
     module: FeatureModule,
     original: LocalEntry?,
     entries: List<LocalEntry>,
+    businessDayCutoff: String,
     onDismiss: () -> Unit,
     onSave: (Map<String, String>, Long?) -> Unit,
     onDelete: (() -> Unit)?,
@@ -1018,7 +2025,7 @@ private fun EntryEditorDialog(
     val initial = remember(module, original?.id) {
         module.fields.associate { spec ->
             val value = original?.fields?.get(spec.key)
-                ?: if (spec.key == "date") LocalDate.now().toString()
+                ?: if (spec.key == "date") currentBusinessDate(businessDayCutoff).toString()
                 else if (original == null) spec.defaultValue else ""
             spec.key to value
         }
@@ -1030,13 +2037,66 @@ private fun EntryEditorDialog(
     }
     var correctionReason by remember(module, original?.id) { mutableStateOf("") }
     var error by remember(module, original?.id) { mutableStateOf<String?>(null) }
+    val context = LocalContext.current
     val hasAmount = module.financial || module == FeatureModule.FARES
+    val possibleDuplicateFinancial = if (original == null && module in setOf(FeatureModule.INCOME, FeatureModule.EXPENSE)) {
+        val parsed = Money.parseRupeesToPaise(amount)
+        val signedAmount = parsed?.let { if (module == FeatureModule.EXPENSE) -it else it }
+        val comparisonKeys = if (module == FeatureModule.INCOME) listOf("category", "date", "route", "origin", "destination", "passengerCount", "paymentMethod") else listOf("category", "date", "bus", "vendor", "paymentMethod")
+        signedAmount != null && entries.any { saved ->
+            saved.moduleKey == module.key && saved.amountPaise == signedAmount &&
+                comparisonKeys.all { key -> saved.fields[key].orEmpty().trim().equals(values[key].orEmpty().trim(), ignoreCase = true) }
+        }
+    } else false
     val savedStops = entries.filter { it.moduleKey == FeatureModule.STOPS.key && !it.isArchived() }
         .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
     val savedRoutes = entries.filter { it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() }
         .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
+    val activeRouteNames = entries.filter { it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() && it.fields["status"].orEmpty().ifBlank { "Active" } == "Active" }
+        .mapNotNull { it.fields["name"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
     val savedBuses = entries.filter { it.moduleKey == FeatureModule.FLEET.key && !it.isArchived() }
         .mapNotNull { it.fields["registration"]?.trim()?.takeIf(String::isNotEmpty) }.distinct()
+    val selectedFareRoute = entries.firstOrNull {
+        module == FeatureModule.FARES && it.moduleKey == FeatureModule.ROUTES.key &&
+            !it.isArchived() && it.fields["name"] == values["route"]
+    }
+    val fareRouteStops = selectedFareRoute?.let { route ->
+        RouteStopOrder.parse(route.fields["stops"].orEmpty()).distinct().ifEmpty {
+            listOf(route.fields["origin"].orEmpty(), route.fields["destination"].orEmpty())
+                .map(String::trim).filter(String::isNotEmpty).distinct()
+        }
+    }.orEmpty()
+    val fareStopChoices = fareRouteStops.ifEmpty { savedStops }
+    val selectedIncomeRoute = entries.firstOrNull {
+        module == FeatureModule.INCOME && values["category"] == "Route collection" &&
+            it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() &&
+            it.fields["name"] == values["route"] && it.fields["status"].orEmpty().ifBlank { "Active" } == "Active"
+    }
+    val incomeRouteStops = selectedIncomeRoute?.let { route ->
+        RouteStopOrder.parse(route.fields["stops"].orEmpty()).distinct().ifEmpty {
+            listOf(route.fields["origin"].orEmpty(), route.fields["destination"].orEmpty())
+                .map(String::trim).filter(String::isNotEmpty).distinct()
+        }
+    }.orEmpty()
+    val incomeFareDate = runCatching { LocalDate.parse(values["date"].orEmpty()) }.getOrNull()
+    val applicableIncomeFare = if (module == FeatureModule.INCOME && values["category"] == "Route collection" && incomeFareDate != null) {
+        entries.asSequence().filter { fare ->
+            fare.moduleKey == FeatureModule.FARES.key && !fare.isArchived() && fare.amountPaise != null && fare.amountPaise > 0 &&
+                fare.fields["route"] == values["route"] && fare.fields["origin"] == values["origin"] &&
+                values["origin"].orEmpty() != values["destination"].orEmpty() &&
+                fare.fields["destination"] == values["destination"] && fare.fields["category"].orEmpty().ifBlank { "Adult" } == "Adult"
+        }.mapNotNull { fare ->
+            val effective = fare.fields["effectiveDate"].orEmpty().let { raw ->
+                if (raw.isBlank()) LocalDate.MIN else runCatching { LocalDate.parse(raw) }.getOrNull()
+            } ?: return@mapNotNull null
+            if (effective.isAfter(incomeFareDate)) null else effective to fare
+        }.maxByOrNull { it.first }?.second
+    } else null
+    val estimatedIncomePaise = runCatching {
+        val count = values["passengerCount"].orEmpty().toLongOrNull() ?: return@runCatching null
+        if (count <= 0L) return@runCatching null
+        Math.multiplyExact(requireNotNull(applicableIncomeFare?.amountPaise), count)
+    }.getOrNull()
 
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -1044,10 +2104,14 @@ private fun EntryEditorDialog(
         text = {
             Column(Modifier.heightIn(max = 520.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 module.fields.forEach { spec ->
+                    val isRouteIncome = module == FeatureModule.INCOME && values["category"] == "Route collection"
+                    if (module == FeatureModule.INCOME && spec.key in setOf("origin", "destination", "passengerCount") && !isRouteIncome) return@forEach
                     val linkedChoices = when {
                         module == FeatureModule.ROUTES && spec.key in setOf("origin", "destination") -> savedStops
-                        module == FeatureModule.FARES && spec.key in setOf("origin", "destination") -> savedStops
+                        module == FeatureModule.FARES && spec.key in setOf("origin", "destination") -> fareStopChoices
                         module == FeatureModule.FARES && spec.key == "route" -> savedRoutes
+                        module == FeatureModule.INCOME && spec.key == "route" && values["category"] == "Route collection" -> activeRouteNames
+                        module == FeatureModule.INCOME && spec.key in setOf("origin", "destination") && isRouteIncome -> incomeRouteStops
                         module == FeatureModule.EXPENSE && spec.key == "bus" -> savedBuses
                         else -> emptyList()
                     }
@@ -1062,15 +2126,52 @@ private fun EntryEditorDialog(
                             label = spec.label + if (spec.required) " *" else "",
                             selected = values[spec.key].orEmpty(),
                             choices = (linkedChoices + values[spec.key].orEmpty()).filter(String::isNotBlank).distinct(),
-                            onSelect = { value -> values = values + (spec.key to value) },
+                            onSelect = { value ->
+                                values = when {
+                                    module == FeatureModule.FARES && spec.key == "route" -> values + mapOf("route" to value, "origin" to "", "destination" to "")
+                                    module == FeatureModule.INCOME && spec.key == "route" -> values + mapOf("route" to value, "origin" to "", "destination" to "")
+                                    else -> values + (spec.key to value)
+                                }
+                            },
                         )
                     } else if (spec.choices.isNotEmpty()) {
                         ChoiceField(
                             label = spec.label + if (spec.required) " *" else "",
                             selected = values[spec.key].orEmpty(),
                             choices = (spec.choices + values[spec.key].orEmpty()).filter(String::isNotBlank).distinct(),
-                            onSelect = { value -> values = values + (spec.key to value) },
+                            onSelect = { value ->
+                                values = if (module == FeatureModule.INCOME && spec.key == "category") {
+                                    values + mapOf("category" to value, "route" to "", "origin" to "", "destination" to "", "passengerCount" to "1")
+                                } else values + (spec.key to value)
+                            },
                         )
+                    } else if (spec.key in setOf("date", "effectiveDate")) {
+                        val savedDate = values[spec.key].orEmpty()
+                        OutlinedTextField(
+                            value = savedDate,
+                            onValueChange = {},
+                            readOnly = true,
+                            label = { Text(spec.label + if (spec.required) " *" else "") },
+                            supportingText = if (spec.key == "effectiveDate") ({ Text("Choose a date or leave it blank.") }) else null,
+                            trailingIcon = {
+                                TextButton(onClick = {
+                                    val initialDate = runCatching { LocalDate.parse(savedDate) }.getOrNull() ?: currentBusinessDate(businessDayCutoff)
+                                    android.app.DatePickerDialog(
+                                        context,
+                                        { _, year, month, day ->
+                                            values = values + (spec.key to LocalDate.of(year, month + 1, day).toString())
+                                        },
+                                        initialDate.year,
+                                        initialDate.monthValue - 1,
+                                        initialDate.dayOfMonth,
+                                    ).show()
+                                }) { Text("Choose date") }
+                            },
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                        if (spec.key == "effectiveDate" && savedDate.isNotBlank()) {
+                            TextButton(onClick = { values = values + (spec.key to "") }) { Text("Clear date") }
+                        }
                     } else {
                         OutlinedTextField(
                             value = values[spec.key].orEmpty(),
@@ -1080,11 +2181,24 @@ private fun EntryEditorDialog(
                             minLines = if (spec.multiline) 2 else 1,
                             maxLines = if (spec.multiline) 4 else 1,
                             keyboardOptions = KeyboardOptions(keyboardType = when (spec.key) {
-                                "capacity", "odometer" -> KeyboardType.Number
+                                "capacity", "odometer", "passengerCount" -> KeyboardType.Number
                                 "date", "effectiveDate" -> KeyboardType.Text
                                 else -> KeyboardType.Text
                             }),
                         )
+                    }
+                }
+                if (module == FeatureModule.INCOME && values["category"] == "Route collection") {
+                    when {
+                        estimatedIncomePaise != null -> Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
+                            Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                Text("Adult fare estimate", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
+                                Text(formatRupees(estimatedIncomePaise), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                                TextButton(onClick = { amount = Money.formatPaise(estimatedIncomePaise) }) { Text("Use fare total") }
+                            }
+                        }
+                        values["route"].orEmpty().isNotBlank() && values["origin"].orEmpty().isNotBlank() && values["destination"].orEmpty().isNotBlank() ->
+                            Text("No active adult fare matches this route and stop pair on the selected date. Add a fare or enter the amount manually.", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall)
                     }
                 }
                 if (hasAmount) {
@@ -1097,6 +2211,9 @@ private fun EntryEditorDialog(
                         singleLine = true,
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
                     )
+                }
+                if (possibleDuplicateFinancial) {
+                    Text("A similar record already exists. Check its date and amount before saving this one.", color = MaterialTheme.colorScheme.tertiary, style = MaterialTheme.typography.bodySmall)
                 }
                 if (original != null && module.financial) {
                     OutlinedTextField(
@@ -1120,12 +2237,71 @@ private fun EntryEditorDialog(
                 val reminderTime = values["notifyTime"].orEmpty()
                 val invalidReminderTime = module == FeatureModule.REMINDERS && reminderTime.isNotBlank() && !isValidNotifyTime(reminderTime)
                 val badInteger = module.fields.firstOrNull { it.key in setOf("capacity", "odometer") && values[it.key].orEmpty().isNotBlank() && values[it.key].orEmpty().toLongOrNull() == null }
+                val invalidPassengerCount = module == FeatureModule.INCOME && values["category"] == "Route collection" &&
+                    values["passengerCount"].orEmpty().isNotBlank() && (values["passengerCount"].orEmpty().toLongOrNull()?.let { it > 0L } != true)
+                val duplicateFare = module == FeatureModule.FARES && entries.any { saved ->
+                    saved.moduleKey == FeatureModule.FARES.key && !saved.isArchived() && saved.id != original?.id &&
+                        listOf("route", "origin", "destination", "category", "effectiveDate").all { key ->
+                            saved.fields[key].orEmpty().trim() == values[key].orEmpty().trim()
+                        }
+                }
+                val sameFareStop = module == FeatureModule.FARES && values["origin"].orEmpty().isNotBlank() &&
+                    values["origin"].orEmpty().trim() == values["destination"].orEmpty().trim()
+                val fareStopsOutsideRoute = module == FeatureModule.FARES && fareRouteStops.isNotEmpty() &&
+                    (values["origin"].orEmpty() !in fareRouteStops || values["destination"].orEmpty() !in fareRouteStops)
+                val fareRouteUnavailable = module == FeatureModule.FARES &&
+                    (selectedFareRoute == null || fareRouteStops.size < 2)
+                val routeStopsInOrder = if (module == FeatureModule.ROUTES) RouteStopOrder.parse(values["stops"].orEmpty()) else emptyList()
+                val routeEndsMismatch = module == FeatureModule.ROUTES && routeStopsInOrder.isNotEmpty() &&
+                    (routeStopsInOrder.firstOrNull() != values["origin"].orEmpty().trim() ||
+                        routeStopsInOrder.lastOrNull() != values["destination"].orEmpty().trim())
+                val duplicateBus = module == FeatureModule.FLEET && entries.any { saved ->
+                    saved.moduleKey == FeatureModule.FLEET.key && !saved.isArchived() && saved.id != original?.id &&
+                        saved.fields["registration"].orEmpty().trim().equals(values["registration"].orEmpty().trim(), ignoreCase = true)
+                }
+                val duplicateStop = module == FeatureModule.STOPS && entries.any { saved ->
+                    saved.moduleKey == FeatureModule.STOPS.key && !saved.isArchived() && saved.id != original?.id &&
+                        saved.fields["name"].orEmpty().trim().equals(values["name"].orEmpty().trim(), ignoreCase = true)
+                }
+                val invalidStopName = module == FeatureModule.STOPS && values["name"].orEmpty().contains(',')
+                val duplicateRoute = module == FeatureModule.ROUTES && entries.any { saved ->
+                    saved.moduleKey == FeatureModule.ROUTES.key && !saved.isArchived() && saved.id != original?.id &&
+                        saved.fields["name"].orEmpty().trim().equals(values["name"].orEmpty().trim(), ignoreCase = true)
+                }
+                val originalRouteName = original?.takeIf { module == FeatureModule.ROUTES }?.fields?.get("name").orEmpty()
+                val routeHasSavedHistory = module == FeatureModule.ROUTES && originalRouteName.isNotBlank() && entries.any { saved ->
+                    (saved.moduleKey == FeatureModule.FARES.key || (saved.moduleKey == FeatureModule.INCOME.key && saved.fields["category"] == "Route collection")) &&
+                        saved.fields["route"] == originalRouteName
+                }
+                val routeRenameBreaksHistory = routeHasSavedHistory &&
+                    originalRouteName != values["name"].orEmpty().trim()
+                val updatedRouteStops = routeStopsInOrder.ifEmpty {
+                    listOf(values["origin"].orEmpty().trim(), values["destination"].orEmpty().trim()).filter(String::isNotBlank).distinct()
+                }
+                val routeStopChangeBreaksFares = module == FeatureModule.ROUTES && entries.any { fareRow ->
+                    val referencesRoute = fareRow.fields["route"] == originalRouteName &&
+                        (fareRow.moduleKey == FeatureModule.FARES.key || (fareRow.moduleKey == FeatureModule.INCOME.key && fareRow.fields["category"] == "Route collection"))
+                    referencesRoute && !fareRow.isArchived() &&
+                        (fareRow.fields["origin"].orEmpty() !in updatedRouteStops || fareRow.fields["destination"].orEmpty() !in updatedRouteStops)
+                }
                 error = when {
                     missing != null -> "${missing.label} is required."
                     hasAmount && parsedAmount == null -> "Enter a valid amount in rupees with no more than two decimals."
                     hasAmount && parsedAmount == 0L -> "Amount must be greater than zero."
                     invalidDate -> "Enter dates as YYYY-MM-DD."
+                    invalidPassengerCount -> "Enter a passenger count greater than zero."
                     invalidReminderTime -> "Enter phone alert time as HH:MM, from 00:00 to 23:59."
+                    duplicateFare -> "A fare for this route, journey, category, and start date already exists. Edit that record or choose a different start date."
+                    sameFareStop -> "Origin and destination must be different stops."
+                    fareRouteUnavailable -> "Choose a route with at least two stops first."
+                    fareStopsOutsideRoute -> "Choose both stops from this route."
+                    routeEndsMismatch -> "The first and last route stops must match the origin and destination."
+                    duplicateBus -> "This bus number is already saved."
+                    duplicateStop -> "This stop name is already saved."
+                    invalidStopName -> "Stop names cannot include commas."
+                    duplicateRoute -> "This route name is already saved."
+                    routeRenameBreaksHistory -> "This route name is used by saved fares or route income. Keep it unchanged."
+                    routeStopChangeBreaksFares -> "Saved fares or route income use stops outside this route. Update those records before changing its stops."
                     badInteger != null -> "${badInteger.label} must be a whole number."
                     original != null && module.financial && correctionReason.isBlank() -> "Enter a reason for this correction."
                     else -> null
@@ -1134,7 +2310,7 @@ private fun EntryEditorDialog(
                     if (original != null && module.financial) values + ("correctionReason" to correctionReason.trim()) else values,
                     parsedAmount,
                 )
-            }) { Text(if (original == null) "Save" else if (module.financial) "Save correction" else "Save changes") }
+            }) { Text(if (possibleDuplicateFinancial) "Save anyway" else if (original == null) "Save" else if (module.financial) "Save correction" else "Save changes") }
         },
         dismissButton = {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -1222,7 +2398,7 @@ private fun RouteStopOrderField(value: String, availableStops: List<String>, onV
             Box {
                 Button(onClick = { addMenuOpen = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add stop") }
                 DropdownMenu(expanded = addMenuOpen, onDismissRequest = { addMenuOpen = false }) {
-                    availableStops.forEach { stop ->
+                    availableStops.filterNot { it in selectedStops }.forEach { stop ->
                         DropdownMenuItem(
                             text = { Text(stop) },
                             onClick = { onValueChange(RouteStopOrder.encode(selectedStops + stop)); addMenuOpen = false },
@@ -1263,8 +2439,8 @@ private fun EmptyState(
 ) {
     Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
         Column(Modifier.fillMaxWidth().padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp), horizontalAlignment = Alignment.Start) {
-            val heading = when (title) {
-                "No records", "Cashbook", "Financial records" -> title
+            val heading = when {
+                title.startsWith("No ") || title in setOf("Cashbook", "Financial records") -> title
                 else -> "No $title records yet"
             }
             Text(heading, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
@@ -1314,6 +2490,11 @@ private fun entryTitle(entry: LocalEntry): String = when (entry.moduleKey) {
 
 private fun formatRupees(paise: Long): String = "₹${Money.formatPaise(paise)}"
 private fun formatRupeesSigned(paise: Long): String = if (paise < 0) "−₹${Money.formatPaise(if (paise == Long.MIN_VALUE) Long.MAX_VALUE else -paise)}" else formatRupees(paise)
+private fun safeSubtractPaise(left: Long, right: Long): Long = try {
+    Math.subtractExact(left, right)
+} catch (_: ArithmeticException) {
+    if (left >= 0 && right < 0) Long.MAX_VALUE else Long.MIN_VALUE
+}
 private fun isIsoDate(value: String): Boolean = try {
     LocalDate.parse(value)
     true
@@ -1322,3 +2503,5 @@ private fun isIsoDate(value: String): Boolean = try {
 }
 
 private fun isValidNotifyTime(value: String): Boolean = ReminderTime.isValidTime(value)
+
+private fun isValidMonthDay(value: String): Boolean = runCatching { MonthDay.parse("--$value") }.isSuccess

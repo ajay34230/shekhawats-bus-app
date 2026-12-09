@@ -34,3 +34,18 @@ Later D17–D23 tests must also prove a repeated sale/refund/deposit idempotency
 not duplicate a journal, a pending refund creates an obligation without moving cash,
 and a void cannot reverse an amount already refunded. The fixture checker does not
 exercise Room transactions, permissions, printer status or real payment evidence.
+
+## Exact boundary fixtures from the same source clause
+
+These inputs make the companion cases reproducible. They are design/test fixtures,
+not claims that Room or the production app has passed them.
+
+- **Fuel:** full at 10,000 km, partial fill 20 L at 10,100 km, ending full fill 30 L
+  at 10,200 km. Distance is 200 km; total fuel is 50 L; expected efficiency is
+  4 km/L. The 20 L partial fill is counted once.
+- **Seat segments:** route A-B-C-D, seat 1 reserved on A-C. Adjacent C-D is allowed;
+  overlapping B-D is rejected.
+- **Fare snapshot:** issue A-C ticket at ₹40, then publish a new A-C fare of ₹45.
+  The old ticket and its receipt remain ₹40.
+
+Room/domain acceptance for these cases remains **NOT_RUN**.

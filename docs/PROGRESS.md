@@ -1,94 +1,95 @@
 # Progress checkpoint
 
-Active phase: **B00-05 reference-prompt sweep, in progress**. B00-06 is blocked until B00-05 and the required mapping pass. B01–B27 phase overviews exist, but their reported completion labels do not establish mandatory per-screen contract coverage. B28–B44 and D00–D48 have not been completed in this branch. D49–D52 are locked future scope.
+Last updated: 2026-12-09 (Asia/Kolkata). Read `.busfleet_ai/NOW.md` and
+`.busfleet_ai/EVIDENCE.tsv` for the detailed chronological log.
 
-The uploaded master contains 133 indexed blocks, all checked by size and SHA-256 via `python3 scripts/verify-master-spec.py`. Both original reference prompts have 377 nonempty source lines in `requirements/REFERENCE_LINE_INVENTORY.tsv`: 228 substantive lines now have candidate decomposition, 131 are tentatively classified as headings, and 18 are research citations. The initial coarse source fragments cited 227 lines. `docs/blueprint/01_REQUIREMENTS_TRACE.csv` now has 4,952 candidate rows and no coarse remainder; semantic completeness has not passed review, and screen/action/state/test columns remain unresolved. It must not be counted as finished traceability.
+## Current phase state
 
-The existing app still displays the temporary toolchain probe. A prior README reports a successful debug build in another environment; the current environment has Java but no Gradle, Android SDK, emulator or device. This session has not built or run an APK. B01 names 53 canonical screen IDs; its earlier approximate 78-screen count was an unsupported overlapping estimate. A missing-screen review queue is recorded for adjudication. All 23 mandatory blueprint paths now exist, but their content and signoff are incomplete. POS and settlement A–H drafts have 43 action and 38 field registry rows; proposed printer queue has an A–H draft without action/field registry. Most screens remain uncontracted. Design token, motion, state-machine and offline/cloud boundary drafts were added; no screen or transition has a runtime test.
+- **B00:** VERIFIED_SPEC at scope gate; B00-05 source sweep and B00-06 owner/destination/unknown checks are complete (E-317/E-318).
+- **B01:** IN_PROGRESS; the 66-ID catalog has names, provisional roles and phase provenance (E-319–E-327); distinct-flow adjudication, specialist assignment filters, Driver form arguments, per-screen deep-link payloads, runtime route enforcement and A–H contracts remain open. Catalog type/action/dependency metadata is filled for all 66 screens from existing phase documents; entry and alternate-entry paths are filled for all 66 IDs (44 generic entry placeholders replaced). Component assets, payroll and depot/agent are optional modules; the tax step stays visible with GST as an optional section. All entries remain unverified, with feature-flag, scope and full A-H contract work open.
+- **B44:** BLOCKED. Blueprint signoff is not approved.
+- **D00 / D02:** IN_PROGRESS. A partial core app exists; neither phase is complete.
+- D49–D52 remain locked future scope. User requests that coding/linking/integration finish before testing; APK packaging stays deferred.
+- No login or role-selection flow is to be added in this pass; keep direct open access as requested. Multi-role permissions are not implemented.
 
-The semantic review queue has 210 unreviewed source lines, four incomplete spot checks and 14 reviewed with open issues; none has full signoff. Fourteen POS/settlement candidates now have draft screen/action/state/test links, leaving 4,938 without exact links. The independent financial fixture supplies eight balanced expected journal entries and checks cash ₹350, pending UPI ₹300 and operating profit ₹800. It is not a Room or Android test.
+## Blueprint and source review
 
-The proposed `S-PRINT-01` queue now has an A–H screen draft with truthful physical-output
-status and safe retry/COPY boundaries. It remains outside the 53 canonical routes and
-has no action/field registry rows or runtime verification; B12 remains open.
+The indexed master has 133 verified blocks. The two original prompts contain 377
+nonempty lines: 228 substantive, 131 tentative headings and 18 citations. The
+candidate trace has 4,962 rows. All 228 substantive lines have now been compared
+against the source and relevant phase/artifact evidence; all remain
+REVIEWED_WITH_OPEN_ISSUES (0 unreviewed, 0 incomplete spot checks). This is not
+requirement approval or B44 signoff. Fourteen draft exact trace links exist; 4,948
+candidates still need exact screen/action/state/test links. B00 scope gate is verified; next is B01 screen/role/deep-link reconciliation.
 
-The reports/accounting UX draft adds KPI source/period/reconciliation and scoped export
-contracts; 16 of 23 mandatory blueprint paths now exist. Existence is not semantic
-completion: actual schema mapping, authorization, owner policies and runtime tests
-remain open.
+All 23 required blueprint paths exist, but content and signoff are incomplete. The
+catalog contains 66 screen IDs, including the 12 setup/login screens from B03. B01 defines separate general (`S-LOCK-01`) and conductor shift (`S-C-06`) unlock intents; credential reuse and transitions remain open. `S-C-03` remains unassigned because no source defines it. The action registry has 56 rows and the field
+registry has 52, covering only S-C-02, S-FIN-05 and S-PRINT-01. The QA matrix has
+65 unique cases: 8 PLANNED and 57 DRAFT_UNLINKED; all 65 evidence cells are NOT_RUN.
+Three static wireframes cover S-C-02 in phone, tablet and large-text variants. No
+interactive prototype or app-wide screen acceptance exists. B44 retains `BLOCKED`
+status in its signoff record.
 
-The ticketing/printing UX synthesis describes issue, immutable receipt, local QR,
-durable queue, COPY recovery and linked refunds. Seventeen of 23 required paths now
-exist; actual screens, renderer, printer and transaction tests remain open.
+The 12 setup/login catalog entries are blueprint-only. The owner has directed that
+no login or role-selection system be added in this coding pass; the app remains open
+for direct use.
 
-The six primary end-to-end journeys and two gated optional paths are drafted with
-visible outcomes, Back and failure behavior. Eighteen of 23 blueprint paths now exist;
-these sketches are not clickable prototypes or registered per-control action traces.
+## App implementation and evidence
 
-The scoped QA matrix now indexes all 65 planned scenario IDs in five POS, settlement,
-printer, report and ticketing drafts. Its validator checks unique IDs, candidates,
-actions, sources and the 8 exact draft trace links, not test execution or semantic
-correctness. Fifty-seven rows still lack exact links; the rest of the application
-does not have a complete QA matrix. All Android/Room/device results remain NOT_RUN.
-Printer element IDs were separated from test IDs to remove collisions.
+The native Compose app has partial local workflows for fleet, stops/routes,
+origin–destination fares, income, expenses, cashbook, financial records, dashboard,
+reminders and settings. Recent usability work added everyday Hindi, large tap
+controls, saved route/stop choices, financial filters, archive/restore, record backup
+and filtered CSV export. Cashbook now supports an owner-entered opening cash balance
+and date, shows a cash-on-hand estimate from recorded cash movements, and stores
+append-only actual cash counts with variance when expected cash can be calculated.
+Business-day closeout records preserve the expected/actual amounts and use the latest
+count as the next cash checkpoint; later cash transactions prompt another closeout.
+Per-person shift assignment and variance approval are not included. D02 adds Room storage and optional
+WorkManager reminders; migration, notification, accessibility and runtime checks
+remain incomplete.
 
-Three static conductor POS SVG wireframes cover phone portrait, tablet landscape and
-a 200% text concept. They were rendered with Inkscape and visually inspected locally;
-they are not Android captures or a working prototype. The path inventory is 21/23,
-with prototype review and blueprint signoff still absent; screen coverage is 1 of
-53 catalogued IDs plus unresolved proposed routes. B42 and B44 remain open.
+Financial reports now use the configured business date for Today and period anchors,
+the configured financial-year start for This year and fiscal quarter/half-year bounds,
+and show the exact active report date range. A blank fiscal-year setting keeps the
+January-to-December default; a blank business-day cutoff uses the calendar date.
 
-The prototype review record now documents the three actual static inspections and
-lists usability tasks as NOT_RUN. The B44 gate record explicitly refuses signoff.
-All 23 mandatory blueprint paths exist, but semantic/registry/wireframe/test content
-is incomplete. `check-blueprint-deliverables.py` exits 1 while signoff is BLOCKED;
-path count is not phase completion or Android implementation.
+The latest previously recorded CI run (48146887229) passed
+`:app:testDebugUnitTest` and `:app:assembleDebug`; it predates the latest local
+changes and does not verify them. Per the user's current order, defer all testing
+and device checks until coding/linking/integration are complete. No APK packaging
+is being done unless requested.
 
-A focused D11–D15 source comparison found that the POS contract omitted the required
-daily ticket count. It now defines a scoped, distinct issued-tickets-today value and
-N/A query failure state, adds a field and planned QA scenario, and updates all three
-static wireframes. Four source lines moved to reviewed-with-open-issues; none passed.
+## Owner-directed design
 
-Next: review candidate semantics and classification against exact source, reconcile mappings to screens/actions/states/tests, then finish B00-06 only with evidence. Follow `.busfleet_ai/NOW.md` and `EVIDENCE.tsv` for exact details.
+For B02 and subsequent UI implementation, the interface should be colorful,
+beautiful, professional, animated and interactive while remaining easy for
+low-literacy users: simple large controls, natural everyday Hindi, readable status
+text/icons, good contrast and purposeful motion that respects system/reduced-motion
+settings. This preference is recorded; it is not yet a completed design system or
+visual acceptance result.
 
-E-073: registered the 10 design-state IDs referenced by 14 draft exact links and made
-`check-trace-links.py` reject a nonexistent ID. The regression test was observed failing
-before the change and passing afterward. This is structural trace validation only;
-semantic signoff, 57 remaining scoped QA links and Android runtime testing remain open.
+## Active blockers and next work
 
-E-074: reviewed source line DEVREF-027 against six candidate clauses and documented
-missing device, driver-safety, location and sensitive-data acceptance evidence. The
-queue now has 209 unreviewed lines, four incomplete spot checks and 15 reviews with
-open issues. No candidate or blueprint gate was signed off.
+Continue coding and integration of the prioritized core flows first, including
+ticket integration and app-wide visual/UI completion. Basic opening cash balance,
+daily closeout and business-day/fiscal report filtering are now implemented at source
+level; per-person shift assignment and variance approval remain deferred. Route-collection income now offers an exact saved-fare estimate, but tickets are not linked to that fare ledger yet. Then
+resume testing, device checks and remaining trace/role/screen contracts. Fare amounts
+and printer model remain unset; acceptance is deferred by the user until coding is
+complete.
 
-E-075: GitHub Actions run 47989936819 on main built `:app:assembleDebug`, generated
-an APK checksum and uploaded artifact 16135644085. This is the temporary Compose
-toolchain probe, not a completed app. No emulator, device, printer or workflow test
-was run, and the B44 blueprint gate remains blocked.
+Latest audit changes are local and uncommitted. GitHub content upload was rejected
+by automatic review, so no audit file commit or PR exists. Canonical references:
+`docs/PLAN.md`, `docs/REQUIREMENTS_TRACE.md`, `docs/DECISIONS.md`,
+`docs/KNOWN_ISSUES.md`, `docs/blueprint/19_BLUEPRINT_SIGNOFF.md`.
 
-E-076–E-080: first-pass independent candidate audits documented five prompt ranges;
-no semantic signoff was granted. Repaired five missing candidate effects (CSV
-import/export, bulk fare application, manual ticket-income reconciliation and
-operating profit) for 4,957 candidates total. The queue is 207 unreviewed, three
-incomplete spot checks and 18 reviews with open issues. The 54th draft canonical
-screen is the print queue, with 13 actions and 14 fields added; seven PQ QA rows
-now reference registered actions but remain unlinked and NOT_RUN. Saved ticket
-detail has an independently corrected A–H draft without registry/wireframe.
-Owner answers established station-to-station fare structure and small ticket
-printer intent; actual prices/model and Q-07 reporting boundaries remain unset.
-All production Android/business workflow phases and the B44 gate remain open.
+## Coding continuation (2026-12-09; E-333)
 
-E-081: Corrected UIREF-146 financing candidates that had `maintenance` as a
-misleading role, added a document reminder lead-time candidate and documented
-unresolved document/staff access. Candidate total is 4,958; semantic queue is
-206 unreviewed, three incomplete and 19 reviewed with open issues. B44 blocked.
-
-E-082: Added dashboard KPI reconciliation, authorized route reversal commit and
-distinct pause/resume reason candidates after reviewing original UI lines 96/100/106.
-Total 4,962 candidates; 203 unreviewed, three incomplete and 22 open. Four new
-candidate rows have no exact links or runtime tests; B44 remains blocked.
-
-E-083: Replaced 34 ambiguous UIREF-142 `staff` actor labels with action-specific
-proposed actor/subject scopes and documented unresolved access policy. Semantic
-queue: 202 unreviewed, three incomplete and 23 reviewed with open issues. No
-staff/payroll app permission is implemented; B44 remains blocked.
+Cash checkpoints now choose the latest eligible business date first and use save
+time only to break ties, preventing a late-entered older count from rolling the
+balance backward. Closeout persistence completes before the dialog dismisses;
+failed saves leave the entered amount available for retry. Financial CSV filenames
+use the configured business date. `git diff --check` passed; the Hindi dictionary
+has 391 keys and no duplicates. Tests, builds and device checks remain deferred;
+D00/D02 remain in progress.

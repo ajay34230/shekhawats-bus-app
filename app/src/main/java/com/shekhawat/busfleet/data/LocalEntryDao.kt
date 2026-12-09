@@ -12,6 +12,9 @@ interface LocalEntryDao {
     @Query("SELECT * FROM entries ORDER BY createdAtMillis DESC")
     fun observeAll(): Flow<List<LocalEntryEntity>>
 
+    @Query("SELECT * FROM entries")
+    suspend fun getAllOnce(): List<LocalEntryEntity>
+
     @Query("SELECT * FROM entries WHERE id = :id LIMIT 1")
     suspend fun findById(id: String): LocalEntryEntity?
 

@@ -1,7 +1,8 @@
 # B00 — Audit and scope (D00–02)
 
-Status: **IN_PROGRESS** — B00-01…B00-04 VERIFIED, B00-05 (original reference-prompt sweep) open.
-Phase gate (all mandatory clauses owned + destination + unknowns flagged): **not yet passed**.
+Status: **VERIFIED_SPEC** — B00-01…B00-06 gates met for scope inventory and source comparison.
+The 228-line semantic sweep is dispositioned with open issues; this does not approve blueprint content or pass B44.
+Phase gate (owner + planned destination + unknowns): **passed at scope level** (E-318).
 
 ## 1. What existed before this session
 
@@ -71,7 +72,6 @@ The final count is confirmed per phase card, not by this estimate.
 
 ## 7. Open items / next
 
-1. **B00-05**: bounded sweep of both original reference prompts (embedded in the master TXT) to catch
-   clauses the phase cards only summarise.
-2. **B00-06**: gate review, then B01 (information architecture).
-3. Not done and not claimed: any runtime/device test, printer test, financial calculation test.
+1. **B00-05**: complete; all 228 substantive original-prompt lines compared and residuals retained in requirements/SEMANTIC_REVIEW.tsv (E-317).
+2. **B00-06**: scope gate passed (E-318). Next is B01 information-architecture reconciliation: distinct screen inventory, role reachability, optional flags and A–H contracts.
+3. Not done and not claimed: runtime/device, printer, or production financial acceptance; B44 remains blocked.

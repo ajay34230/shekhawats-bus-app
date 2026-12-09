@@ -66,8 +66,7 @@ candidate row; lines 024, 049–050, 059–060, 062–063, 067–068, 070–071,
 
 ## Proposed next review steps
 
-- Reconcile the three wording gaps with the literal source and update candidates
-  without changing the original prompt. Preserve stable IDs or document new IDs.
+- UIREF-031 wording reconciliation is recorded in `requirements/trace_review/UIREF-025-035.tsv`; its 26 stable candidate IDs are retained. The other wording gaps remain open.
 - Adjudicate the controller navigation overrides in the canonical B01 graph, then
   map each applicable candidate to screen, action, state, role and acceptance test.
 - Audit each finished screen against A–H and action registry, and run actual

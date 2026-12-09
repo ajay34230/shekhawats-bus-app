@@ -3,7 +3,7 @@
 Source: [`B01-INFORMATION-ARCHITECTURE.md`](../busfleet/B01-INFORMATION-ARCHITECTURE.md),
 `requirements/spec/blocks/CONTROLLER.txt` navigation decision and
 `requirements/spec/blocks/rules/B_NAVIGATION.txt`. The B01 document is the current navigation
-source. Its 54 explicitly named canonical IDs are inventoried in `05_SCREEN_CATALOG.csv`;
+source. Its 66 currently inventoried canonical IDs, including 12 B03 setup/login destinations, are listed in `05_SCREEN_CATALOG.csv`;
 the B00 count of about 78 remains an estimate. The difference must be reconciled before the
 B01 gate. Neither the IDs nor this document imply any app screen exists yet.
 
@@ -35,7 +35,7 @@ and optional detail pane for the compact bottom navigation, never show both glob
 ## Design work still required
 
 Specify every deep-link pattern and argument type, including invalid or stale IDs and locked
-sessions. Reconcile the 54 named IDs with the estimated 78 distinct screens and identify
+sessions. Reconcile the 66 inventoried IDs and remaining source flows with the estimated 78 distinct screens and identify
 sheets/dialogs/optional variants. For each, assign exact role scope, feature flag, primary
 action and data dependencies; populate the catalog, screen A–H contract, action and field
 registries and offline/large-font test IDs. B01's narrative claims are not runtime evidence.
