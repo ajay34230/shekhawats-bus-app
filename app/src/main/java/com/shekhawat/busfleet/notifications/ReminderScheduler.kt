@@ -83,7 +83,9 @@ class ReminderNotificationWorker(context: Context, parameters: WorkerParameters)
         val openApp = android.app.PendingIntent.getActivity(
             applicationContext,
             reminderId.hashCode(),
-            android.content.Intent(applicationContext, MainActivity::class.java),
+            android.content.Intent(applicationContext, MainActivity::class.java)
+                .putExtra(MainActivity.EXTRA_OPEN_SCREEN, MainActivity.SCREEN_REMINDERS)
+                .addFlags(android.content.Intent.FLAG_ACTIVITY_CLEAR_TOP or android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP),
             android.app.PendingIntent.FLAG_UPDATE_CURRENT or android.app.PendingIntent.FLAG_IMMUTABLE,
         )
         val notification = NotificationCompat.Builder(applicationContext, CHANNEL_ID)

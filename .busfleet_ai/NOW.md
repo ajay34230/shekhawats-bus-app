@@ -545,4 +545,7 @@ Core bug and wiring audit (2026-12-09; E-345): Fixed Room migration retry overwr
 
 Build delivery (2026-12-09; E-345): Commit `58cc08000373ae2ca6cc1d142d931e077415c1ed` passed `:app:testDebugUnitTest` and `:app:assembleDebug` in run `48349887553`; artifact 16306443424. Device installation/review remains pending.
 
-Core archive/restore audit (2026-12-09; E-346): Shared guards now enforce route/fare and stop/route archive dependencies and prevent duplicate fleet/stop/route/fare restores from every action path. Fare matching on route cards is case-insensitive. Added regression tests for the archive and restore cases. Local whitespace check passed; CI/device verification for this batch is pending.
+Core archive/restore audit (2026-12-09; E-346): Shared guards now enforce route/fare and stop/route archive dependencies and prevent duplicate fleet/stop/route/fare restores from every action path. Fare matching on route cards is case-insensitive. Added regression tests for the archive and restore cases. GitHub Actions run 48350837501 passed `:app:testDebugUnitTest` and `:app:assembleDebug` for commit `439a3a772768e19eef76bb4e55daab8863fb8a5a`; device verification remains pending.
+
+
+Notification wiring audit (2026-12-09; E-347): Reminder notifications now include an explicit Reminders destination; tapping one brings the app to the Reminders screen whether MainActivity is newly created or already on top. Existing back navigation returns to the More hub. `git diff --check` passed. CI/build is pending for E-347; device notification acceptance remains deferred to the post-coding test pass. Remaining non-core modules remain visibly marked as inactive placeholders by scope.

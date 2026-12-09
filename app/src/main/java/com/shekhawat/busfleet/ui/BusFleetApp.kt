@@ -659,7 +659,7 @@ private fun TabGlyph(tab: MainTab, tint: Color) {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun BusFleetApp(repository: BusFleetRepository) {
+fun BusFleetApp(repository: BusFleetRepository, requestedScreen: String = "overview", navigationSignal: Int = 0) {
     val dark = androidx.compose.foundation.isSystemInDarkTheme()
     val scheme = if (dark) {
         darkColorScheme(
@@ -712,18 +712,21 @@ fun BusFleetApp(repository: BusFleetRepository) {
                 center = Offset(size.width * -0.12f, size.height * 0.88f),
             )
         }) {
-            BusFleetHome(repository)
+            BusFleetHome(repository, requestedScreen, navigationSignal)
         }
     }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun BusFleetHome(repository: BusFleetRepository) {
+private fun BusFleetHome(repository: BusFleetRepository, requestedScreen: String, navigationSignal: Int) {
     var entries by remember { mutableStateOf(emptyList<LocalEntry>()) }
     var entriesReady by remember { mutableStateOf(false) }
     var settings by remember { mutableStateOf(repository.settings()) }
     var screen by rememberSaveable { mutableStateOf("overview") }
+    LaunchedEffect(requestedScreen, navigationSignal) {
+        if (navigationSignal > 0 || requestedScreen != "overview") screen = requestedScreen
+    }
     var editing by remember { mutableStateOf<LocalEntry?>(null) }
     var editorModule by remember { mutableStateOf<FeatureModule?>(null) }
     var reverseTarget by remember { mutableStateOf<LocalEntry?>(null) }
