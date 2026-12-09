@@ -94,6 +94,7 @@ import com.shekhawat.busfleet.R
 import com.shekhawat.busfleet.data.AppSettings
 import com.shekhawat.busfleet.data.BusFleetRepository
 import com.shekhawat.busfleet.domain.FeatureModule
+import com.shekhawat.busfleet.domain.archiveRestoreBlockReason
 import com.shekhawat.busfleet.domain.currentBusinessDate
 import com.shekhawat.busfleet.domain.LedgerPeriod
 import com.shekhawat.busfleet.domain.LocalEntry
@@ -483,6 +484,12 @@ private val HindiWords = mapOf(
         "Repeated stops are allowed for loop routes." to "चक्कर वाले रूट में एक स्टॉप दोबारा जोड़ सकते हैं।",
         "Capacity must be at least 1." to "सीटों की संख्या कम से कम 1 रखें।",
         "Odometer cannot be negative." to "मीटर की रीडिंग शून्य से कम नहीं हो सकती।",
+        "An active bus already uses this registration." to "इस गाड़ी नंबर की बस पहले से चालू है।",
+        "An active stop already uses this name." to "इस नाम का स्टॉप पहले से चालू है।",
+        "An active route already uses this name." to "इस नाम का रूट पहले से चालू है।",
+        "An active fare already exists for this route and journey." to "इस रूट और सफर का किराया पहले से चालू है।",
+        "Cannot archive this stop while an active route uses it." to "जब तक चालू रूट में यह स्टॉप है, इसे पुराना नहीं कर सकते।",
+        "Archive this route's active fares before archiving the route." to "रूट को पुराना करने से पहले उसके चालू किराये पुराने करें।",
         "Reminder" to "याद दिलाएँ",
         "Buses" to "बसें",
         "Due reminders" to "बाकी याद दिलाना",
@@ -820,6 +827,10 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         settings = repository.settings()
     }
     fun archiveOrRestore(entry: LocalEntry) {
+        archiveRestoreBlockReason(entry, entries)?.let { reason ->
+            feedback = reason
+            return
+        }
         val updated = entry.withArchived(!entry.isArchived())
         scope.launch {
             runCatching { repository.upsert(updated) }
@@ -1731,7 +1742,11 @@ private fun RoutesScreen(
                 listOf(route.fields["origin"].orEmpty(), route.fields["destination"].orEmpty()).filter(String::isNotBlank)
             }
             val status = route.fields["status"].orEmpty().ifBlank { "Draft" }
-            val activeFareCount = entries.count { it.moduleKey == FeatureModule.FARES.key && !it.isArchived() && it.fields["route"] == route.fields["name"] }
+            val routeName = route.fields["name"].orEmpty().trim()
+            val activeFareCount = entries.count {
+                it.moduleKey == FeatureModule.FARES.key && !it.isArchived() &&
+                    it.fields["route"].orEmpty().trim().equals(routeName, ignoreCase = true)
+            }
             Card(Modifier.animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = if (route.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
