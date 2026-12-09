@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -63,6 +64,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -253,6 +255,9 @@ private val HindiWords = mapOf(
         "This year" to "इस साल",
         "Export filtered CSV" to "फिल्टर किया हिसाब CSV में सेव करें",
         "Report range" to "रिपोर्ट की तारीखें",
+        "Tap a total to see today's records." to "आज का हिसाब देखने के लिए रकम पर टैप करें।",
+        "Today's income records" to "आज की कमाई का हिसाब",
+        "Today's expense records" to "आज के खर्च का हिसाब",
         "Saving…" to "सेव हो रहा है…",
         "Cash closeout saved" to "दिन का नकद हिसाब सेव हो गया",
         "Could not save cash closeout. Please try again." to "नकद हिसाब सेव नहीं हुआ। कृपया फिर कोशिश करें।",
@@ -712,7 +717,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         "fleet" -> MainTab.FLEET
         "routes", "route-list", FeatureModule.STOPS.key, FeatureModule.ROUTES.key, FeatureModule.FARES.key -> MainTab.ROUTES
         "money", FeatureModule.INCOME.key, FeatureModule.EXPENSE.key,
-        "cashbook", "records" -> MainTab.MONEY
+        "cashbook", "records", "income-today", "expense-today" -> MainTab.MONEY
         "more", FeatureModule.REMINDERS.key, "settings" -> MainTab.MORE
         else -> MainTab.OVERVIEW
     }
@@ -725,6 +730,8 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         "more" -> "More"
         "cashbook" -> "Cashbook"
         "records" -> "Financial records"
+        "income-today" -> "Today's income records"
+        "expense-today" -> "Today's expense records"
         "settings" -> "Settings"
         else -> FeatureModule.fromKey(screen)?.title ?: "BusFleet Pro"
     }
@@ -824,6 +831,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                 feedback = "Cash closeout saved"
             })
             "records" -> FinancialRecordsScreen(entries, bodyModifier, today = currentBusinessDate(settings.businessDayCutoff), financialYearStart = settings.financialYearStart, onCorrect = { openEditor(FeatureModule.fromKey(it.moduleKey) ?: FeatureModule.INCOME, it) }, onReverse = { reverseTarget = it }, onExport = ::exportFinancialRows)
+            "income-today", "expense-today" -> FinancialRecordsScreen(entries, bodyModifier, today = currentBusinessDate(settings.businessDayCutoff), financialYearStart = settings.financialYearStart, initialPeriod = LedgerPeriod.TODAY, moduleFilter = if (activeScreen == "income-today") FeatureModule.INCOME else FeatureModule.EXPENSE, onCorrect = { openEditor(FeatureModule.fromKey(it.moduleKey) ?: FeatureModule.INCOME, it) }, onReverse = { reverseTarget = it }, onExport = ::exportFinancialRows)
             "settings" -> SettingsScreen(settings, bodyModifier, onSave = { updated ->
                 scope.launch {
                     runCatching { repository.saveSettings(updated) }
@@ -988,9 +996,10 @@ private fun OverviewScreen(
         Text(if (settings.businessDayCutoff.isBlank()) "Today · device calendar" else "Business day · cut-off ${settings.businessDayCutoff}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
         Spacer(Modifier.height(10.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f), MaterialTheme.colorScheme.secondaryContainer)
-            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f), MaterialTheme.colorScheme.errorContainer)
+            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("income-today") }, MaterialTheme.colorScheme.secondaryContainer)
+            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("expense-today") }, MaterialTheme.colorScheme.errorContainer)
         }
+        Text("Tap a total to see today's records.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(8.dp))
         Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
             Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
@@ -1723,9 +1732,16 @@ private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, today:
 }
 
 @Composable
-private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier, today: LocalDate, financialYearStart: String, onCorrect: (LocalEntry) -> Unit, onReverse: (LocalEntry) -> Unit, onExport: (List<LocalEntry>) -> Unit) {
-    val financial = entries.filter { it.moduleKey in setOf("income", "expense", "adjustment") }
-    var selectedPeriodKey by rememberSaveable { mutableStateOf(LedgerPeriod.ALL_TIME.key) }
+private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier, today: LocalDate, financialYearStart: String, initialPeriod: LedgerPeriod = LedgerPeriod.ALL_TIME, moduleFilter: FeatureModule? = null, onCorrect: (LocalEntry) -> Unit, onReverse: (LocalEntry) -> Unit, onExport: (List<LocalEntry>) -> Unit) {
+    val financial = entries.filter { entry ->
+        when {
+            moduleFilter == null -> entry.moduleKey in setOf("income", "expense", "adjustment")
+            entry.moduleKey == moduleFilter.key -> true
+            entry.moduleKey == "adjustment" -> entry.fields["adjustmentType"] == moduleFilter.key
+            else -> false
+        }
+    }
+    var selectedPeriodKey by rememberSaveable(initialPeriod.key) { mutableStateOf(initialPeriod.key) }
     var search by rememberSaveable { mutableStateOf("") }
     val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
     val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, today, financialYearStart)

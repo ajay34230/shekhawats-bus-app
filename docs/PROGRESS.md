@@ -93,3 +93,10 @@ failed saves leave the entered amount available for retry. Financial CSV filenam
 use the configured business date. `git diff --check` passed; the Hindi dictionary
 has 391 keys and no duplicates. Tests, builds and device checks remain deferred;
 D00/D02 remain in progress.
+
+## Coding continuation (2026-12-09; E-334)
+
+Dashboard income and expense totals now open Financial Records filtered to the
+selected total's type and the configured business day. The totals expose button
+semantics for touch and accessibility, and the hint is translated in the Hindi
+dictionary. Source-level work only; tests/build/device checks remain deferred.
