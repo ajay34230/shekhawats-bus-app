@@ -70,9 +70,11 @@ checkpoint in `.busfleet_ai/EVIDENCE.tsv` records evidence that closes them.
 18. **B21 source pointer:** the indexed B21 phase card cites the wrong original
     development lines. Preserve the hashed source; use corrected source pointers in
     the report UX draft until the index is formally revised.
-19. **CI boundary:** latest recorded CI run 48146887229 passed JVM unit tests and
-    debug assembly. This does not verify emulator/phone rendering, TalkBack,
-    large-font layout, backup/restore, printer output or full workflow correctness.
+19. **CI boundary:** GitHub Actions run 48255602300 passed JVM unit tests and debug
+    assembly for source commit `b1eba694cd6f368b9213109d15701af2062d6550` and
+    produced artifact 16259913671. It predates current icon/UI source changes and
+    does not verify emulator/phone rendering, TalkBack, large-font layout,
+    backup/restore, printer output or full workflow correctness.
 20. **Release order:** the user directed that coding, linking and integration come
     first, with testing deferred until coding is complete. APK packaging is deferred;
     do not treat an APK artifact as a signoff.

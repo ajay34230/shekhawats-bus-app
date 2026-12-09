@@ -21,8 +21,11 @@ DRAFT_UNLINKED, all NOT_RUN; three static S-C-02 wireframe variants. The distinc
 
 The core Compose app partially implements fleet, stops/routes/fares, income/expenses,
 cashbook, financial records, dashboard, reminders and settings. Room and optional
-reminder scheduling are in D02; migration/runtime checks remain open. Latest recorded
-CI run 48146887229 passed JVM unit tests and debug assembly. Do not package APKs.
+reminder scheduling are in D02; migration/runtime checks remain open. At the owner's
+request, latest source commit `b1eba694cd6f368b9213109d15701af2062d6550` produced
+debug artifact 16259913671 in successful workflow run 48255602300. That run predates
+the current icon/UI edits; no device installation was done. Keep coding before another
+build unless requested.
 
 Coding checkpoint (2026-12-09): Added a settings-managed opening cash balance and
 effective date. Cashbook estimates cash on hand using that opening point until a cash
@@ -528,4 +531,8 @@ Coding continuation (2026-12-09; E-333): Cash balance checkpoints now select the
 
 Coding continuation (2026-12-09; E-334): Dashboard income and expense totals are now accessible drill-through buttons. Each opens Financial Records filtered to that exact type and the current configured business date, and the Hindi UI explains the tap action. Source-only coding; tests/build/device checks remain deferred; D00/D02 remain in progress.
 
-Coding continuation (2026-12-09; E-335): Financial screens now support a selectable custom start/end date range in the cashbook, records, income and expense views; filtered totals and CSV rows use those exact inclusive dates. Invalid or reversed ranges show an inline Hindi-ready explanation and return no rows, never an accidental all-time report. Source-only coding; tests/build/device checks remain deferred; D00/D02 remain in progress.
+Coding continuation (2026-12-09; E-335): Financial screens now support a selectable custom start/end date range in the cashbook, records, income and expense views; filtered totals and CSV rows use those exact inclusive dates. Invalid or reversed ranges show an inline Hindi-ready explanation and return no rows, never an accidental all-time report. Source-only coding; D00/D02 remain in progress.
+
+Build delivery (2026-12-09; E-337): Owner requested an APK. GitHub Actions run 48255602300 succeeded for commit `b1eba694cd6f368b9213109d15701af2062d6550`; it ran `:app:testDebugUnitTest` and `:app:assembleDebug`. Artifact 16259913671 was downloaded; extracted APK checksum is `7e24b436b18f8a5ce642bb36e22a79783005abb5d96f9cdc44036cfc18847416`. Device installation was not performed. This build does not include E-336 icon/UI changes.
+
+Coding continuation (2026-12-09; E-336): Generated FleetBus Pro artwork is now wired as Android standard-density and adaptive launcher icons, with ICO/PNG favicons at the repository root and under `docs/branding`. Home UI now includes a brand mark, colored day-summary panel and large color-coded quick actions with motion. `git diff --check` passed; no build/test/device verification on these latest changes. D00/D02 remain in progress.

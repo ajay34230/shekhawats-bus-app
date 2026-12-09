@@ -16,11 +16,15 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -42,6 +46,7 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text as MaterialText
 import androidx.compose.material3.TextButton
@@ -62,6 +67,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.Role
@@ -255,6 +263,8 @@ private val HindiWords = mapOf(
         "This year" to "इस साल",
         "Custom dates" to "अपनी तारीखें",
         "End date must be the same as or after the start date." to "आखिरी तारीख, पहली तारीख के बराबर या उसके बाद होनी चाहिए।",
+        "Your day at a glance" to "आज का पूरा हाल",
+        "BusFleet Pro logo" to "BusFleet Pro का चिह्न",
         "Export filtered CSV" to "फिल्टर किया हिसाब CSV में सेव करें",
         "Report range" to "रिपोर्ट की तारीखें",
         "Tap a total to see today's records." to "आज का हिसाब देखने के लिए रकम पर टैप करें।",
@@ -575,7 +585,14 @@ fun BusFleetApp(repository: BusFleetRepository) {
         )
     }
 
-    MaterialTheme(colorScheme = scheme) {
+    MaterialTheme(
+        colorScheme = scheme,
+        shapes = Shapes(
+            small = RoundedCornerShape(14.dp),
+            medium = RoundedCornerShape(20.dp),
+            large = RoundedCornerShape(26.dp),
+        ),
+    ) {
         Surface(modifier = Modifier.fillMaxSize(), color = scheme.background) {
             BusFleetHome(repository)
         }
@@ -752,8 +769,16 @@ private fun BusFleetHome(repository: BusFleetRepository) {
     Scaffold(
         topBar = {
             TopAppBar(
+                navigationIcon = {
+                    Image(
+                        painter = painterResource(id = R.drawable.ic_launcher_foreground),
+                        contentDescription = "BusFleet Pro logo",
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.padding(start = 8.dp).size(42.dp).clip(RoundedCornerShape(14.dp)),
+                    )
+                },
                 title = {
-                    Column {
+                    Column(Modifier.animateContentSize()) {
                         Text(settings.businessName.ifBlank { "BusFleet Pro" }, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                         if (screen != "overview") Text(title, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
@@ -992,48 +1017,56 @@ private fun OverviewScreen(
     val dueCount = openReminders.count { it.fields["date"].orEmpty() <= today }
     val activeBuses = entries.count { it.moduleKey == FeatureModule.FLEET.key && !it.isArchived() && it.fields["status"].orEmpty().ifBlank { "Active" } == "Active" }
     val activeRoutes = entries.count { it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() && it.fields["status"] == "Active" }
-    Column(modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp)) {
+    Column(modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Card(
+            modifier = Modifier.fillMaxWidth().animateContentSize(),
+            shape = RoundedCornerShape(26.dp),
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
+        ) {
+            Row(Modifier.fillMaxWidth().padding(20.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text("BUSFLEET PRO", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+                    Text("Your day at a glance", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onPrimaryContainer, fontWeight = FontWeight.Bold)
+                    Text(if (settings.businessDayCutoff.isBlank()) "Today · device calendar" else "Business day · cut-off ${settings.businessDayCutoff}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                Image(
+                    painter = painterResource(id = R.drawable.ic_launcher_foreground),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier.size(66.dp).clip(CircleShape),
+                )
+            }
+        }
         Text("Your bus operations, recorded on this device.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Spacer(Modifier.height(22.dp))
-        Text(if (settings.businessDayCutoff.isBlank()) "Today · device calendar" else "Business day · cut-off ${settings.businessDayCutoff}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
-        Spacer(Modifier.height(10.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
             MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("income-today") }, MaterialTheme.colorScheme.secondaryContainer)
             MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("expense-today") }, MaterialTheme.colorScheme.errorContainer)
         }
         Text("Tap a total to see today's records.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Spacer(Modifier.height(8.dp))
-        Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
+        Card(Modifier.fillMaxWidth().animateContentSize(), shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
             Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                 Text("Net recorded today", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
                 Text(formatRupeesSigned(totals.netPaise), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
             }
         }
-        Spacer(Modifier.height(24.dp))
         SectionTitle("Quick actions")
-        Spacer(Modifier.height(10.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            QuickAction("Add income", "Route earnings", Modifier.weight(1f)) { onAdd(FeatureModule.INCOME, null) }
-            QuickAction("Add expense", "Fuel, repair, and more", Modifier.weight(1f)) { onAdd(FeatureModule.EXPENSE, null) }
+            QuickAction("Add income", "Route earnings", "₹", MaterialTheme.colorScheme.secondaryContainer, Modifier.weight(1f)) { onAdd(FeatureModule.INCOME, null) }
+            QuickAction("Add expense", "Fuel, repair, and more", "−", MaterialTheme.colorScheme.errorContainer, Modifier.weight(1f)) { onAdd(FeatureModule.EXPENSE, null) }
         }
-        Spacer(Modifier.height(10.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            QuickAction("Add a bus", "Update your fleet", Modifier.weight(1f)) { onAdd(FeatureModule.FLEET, null) }
-            QuickAction("Add reminder", "Keep due dates handy", Modifier.weight(1f)) { onAdd(FeatureModule.REMINDERS, null) }
+            QuickAction("Add a bus", "Update your fleet", "B", MaterialTheme.colorScheme.primaryContainer, Modifier.weight(1f)) { onAdd(FeatureModule.FLEET, null) }
+            QuickAction("Add reminder", "Keep due dates handy", "!", MaterialTheme.colorScheme.tertiaryContainer, Modifier.weight(1f)) { onAdd(FeatureModule.REMINDERS, null) }
         }
-        Spacer(Modifier.height(24.dp))
         SectionTitle("Fleet at a glance")
-        Spacer(Modifier.height(10.dp))
-        Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+        Card(shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
             Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                 CountMetric("Active buses", activeBuses.toString())
                 CountMetric("Active routes", activeRoutes.toString())
                 CountMetric("Due reminders", dueCount.toString())
             }
         }
-        Spacer(Modifier.height(14.dp))
         SectionTitle("Due soon")
-        Spacer(Modifier.height(8.dp))
         if (openReminders.isEmpty()) {
             Text("No open reminders due in the next 7 days.", color = MaterialTheme.colorScheme.onSurfaceVariant)
         } else {
@@ -1042,10 +1075,8 @@ private fun OverviewScreen(
             }
             TextButton(onClick = { onAction(FeatureModule.REMINDERS.key) }) { Text("See all reminders") }
         }
-        Spacer(Modifier.height(16.dp))
         Text("${settings.businessName} · data saved locally", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Text(if (settings.businessDayCutoff.isBlank()) "Today's totals follow the device calendar. Reporting cut-off is not configured." else "Income and expense totals follow your configured business-day cut-off.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Spacer(Modifier.height(12.dp))
         OutlinedButton(onClick = { onAction("cashbook") }, modifier = Modifier.fillMaxWidth()) { Text("Open cashbook") }
     }
 }
@@ -1061,11 +1092,23 @@ private fun MetricCard(label: String, amount: String, modifier: Modifier = Modif
 }
 
 @Composable
-private fun QuickAction(title: String, description: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
-    OutlinedButton(onClick = onClick, modifier = modifier.heightIn(min = 76.dp).animateContentSize()) {
-        Column(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalArrangement = Arrangement.spacedBy(5.dp), horizontalAlignment = Alignment.Start) {
-            Text(title, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.primary)
-            Text(description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+private fun QuickAction(title: String, description: String, symbol: String, tint: Color, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    Card(
+        onClick = onClick,
+        modifier = modifier.heightIn(min = 104.dp).animateContentSize(),
+        shape = RoundedCornerShape(22.dp),
+        colors = CardDefaults.cardColors(containerColor = tint),
+    ) {
+        Row(Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Surface(shape = RoundedCornerShape(15.dp), color = MaterialTheme.colorScheme.surface.copy(alpha = 0.82f)) {
+                Box(Modifier.size(42.dp), contentAlignment = Alignment.Center) {
+                    Text(symbol, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                }
+            }
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp), horizontalAlignment = Alignment.Start) {
+                Text(title, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                Text(description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
         }
     }
 }
@@ -1517,16 +1560,33 @@ private fun FeatureEntryCard(
     val title = entryTitle(entry)
     val subtitle = entry.fields.entries.filter { (key, value) -> value.isNotBlank() && key !in setOf("name", "registration", "category", "title", "archived") }
         .take(3).joinToString(" · ") { it.value }
-    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+    val (symbol, badgeColor) = when (entry.moduleKey) {
+        FeatureModule.FLEET.key -> "B" to MaterialTheme.colorScheme.primaryContainer
+        FeatureModule.STOPS.key -> "•" to MaterialTheme.colorScheme.secondaryContainer
+        FeatureModule.ROUTES.key -> "↔" to MaterialTheme.colorScheme.secondaryContainer
+        FeatureModule.FARES.key -> "₹" to MaterialTheme.colorScheme.tertiaryContainer
+        FeatureModule.INCOME.key -> "+" to MaterialTheme.colorScheme.secondaryContainer
+        FeatureModule.EXPENSE.key -> "−" to MaterialTheme.colorScheme.errorContainer
+        "adjustment" -> "↻" to MaterialTheme.colorScheme.tertiaryContainer
+        else -> "!" to MaterialTheme.colorScheme.primaryContainer
+    }
+    Card(modifier = Modifier.animateContentSize(), shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
         Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
-                Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
-                if (entry.isArchived()) Text("Archived", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.error)
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(11.dp), modifier = Modifier.fillMaxWidth()) {
+                Surface(shape = RoundedCornerShape(15.dp), color = badgeColor) {
+                    Box(Modifier.size(44.dp), contentAlignment = Alignment.Center) {
+                        Text(symbol, style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+                    }
+                }
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                    Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, maxLines = 1)
+                    if (subtitle.isNotBlank()) Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2)
+                    if (entry.isArchived()) Text("Archived", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.error)
+                }
                 entry.amountPaise?.takeIf { module.financial || entry.moduleKey == "adjustment" || module == FeatureModule.FARES }?.let { amount ->
-                    Text(formatRupeesSigned(amount), color = if (amount < 0) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+                    Text(formatRupeesSigned(amount), style = MaterialTheme.typography.titleSmall, color = if (amount < 0) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                 }
             }
-            if (subtitle.isNotBlank()) Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             if (entry.reversalOf != null || entry.fields["correctsEntry"] != null) {
                 Text("Correction linked to an earlier record", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.secondary)
             }
