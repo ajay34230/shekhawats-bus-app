@@ -3,6 +3,7 @@ package com.shekhawat.busfleet.ui
 import android.Manifest
 import android.content.pm.PackageManager
 import android.os.Build
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedContent
@@ -100,6 +101,7 @@ import com.shekhawat.busfleet.domain.Money
 import com.shekhawat.busfleet.domain.ReminderTime
 import com.shekhawat.busfleet.domain.RouteStopOrder
 import com.shekhawat.busfleet.domain.expectedCashOnHandPaise
+import com.shekhawat.busfleet.domain.isCashMovementAfterCheckpoint
 import com.shekhawat.busfleet.domain.filterFinancialEntries
 import com.shekhawat.busfleet.domain.financialPeriodRange
 import com.shekhawat.busfleet.domain.financialEntriesCsv
@@ -474,6 +476,13 @@ private val HindiWords = mapOf(
         "MONEY DESK" to "पैसों का हिसाब",
         "Net balance" to "कुल बाकी",
         "Overview" to "आज का हाल",
+        "Cut-off" to "हिसाब बंद करने का समय",
+        "Cut-off not set" to "हिसाब बंद करने का समय तय नहीं",
+        "Year starts" to "साल शुरू",
+        "Year start not set" to "साल शुरू होने की तारीख तय नहीं",
+        "Repeated stops are allowed for loop routes." to "चक्कर वाले रूट में एक स्टॉप दोबारा जोड़ सकते हैं।",
+        "Capacity must be at least 1." to "सीटों की संख्या कम से कम 1 रखें।",
+        "Odometer cannot be negative." to "मीटर की रीडिंग शून्य से कम नहीं हो सकती।",
         "Reminder" to "याद दिलाएँ",
         "Buses" to "बसें",
         "Due reminders" to "बाकी याद दिलाना",
@@ -823,8 +832,11 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         editing = entry
     }
     fun exportFinancialRows(rows: List<LocalEntry>) {
-        pendingFinancialCsv = financialEntriesCsv(rows)
-        financialCsvLauncher.launch("BusFleet-financial-records-${currentBusinessDate(settings.businessDayCutoff)}.csv")
+        val reportDate = currentBusinessDate(settings.businessDayCutoff)
+        scope.launch {
+            pendingFinancialCsv = withContext(Dispatchers.IO) { financialEntriesCsv(rows) }
+            financialCsvLauncher.launch("BusFleet-financial-records-$reportDate.csv")
+        }
     }
     fun createLocalBackup() {
         val currentEntries = entries
@@ -842,6 +854,15 @@ private fun BusFleetHome(repository: BusFleetRepository) {
         "more", FeatureModule.REMINDERS.key, "settings" -> MainTab.MORE
         else -> MainTab.OVERVIEW
     }
+    val backTarget = when (screen) {
+        "overview" -> null
+        "fleet", "routes", "money", "more" -> "overview"
+        "route-list", FeatureModule.STOPS.key, FeatureModule.ROUTES.key, FeatureModule.FARES.key -> "routes"
+        "cashbook", "records", "income-today", "expense-today", FeatureModule.INCOME.key, FeatureModule.EXPENSE.key -> "money"
+        FeatureModule.REMINDERS.key, "settings" -> "more"
+        else -> "overview"
+    }
+    BackHandler(enabled = backTarget != null) { screen = backTarget ?: "overview" }
     val title = when (screen) {
         "overview" -> "Overview"
         "fleet" -> "Fleet"
@@ -1459,7 +1480,12 @@ private fun MoreHub(modifier: Modifier, onOpen: (String) -> Unit, settings: AppS
         ActionRow("Stops", "Create and maintain stops", onClick = { onOpen(FeatureModule.STOPS.key) })
         ActionRow("Fare matrix", "Enter origin–destination fare rows", onClick = { onOpen(FeatureModule.FARES.key) })
         ActionRow("Reminders", "Due dates and follow-up notes", onClick = { onOpen(FeatureModule.REMINDERS.key) })
-        ActionRow("Settings", "${settings.businessName} · cutoff and year unset", onClick = { onOpen("settings") })
+        val language = LocalUiLanguage.current
+        val cutoff = settings.businessDayCutoff.takeIf(String::isNotBlank)?.let { "${localize("Cut-off", language)} $it" }
+            ?: localize("Cut-off not set", language)
+        val yearStart = settings.financialYearStart.takeIf(String::isNotBlank)?.let { "${localize("Year starts", language)} $it" }
+            ?: localize("Year start not set", language)
+        ActionRow("Settings", "${settings.businessName} · $cutoff · $yearStart", onClick = { onOpen("settings") })
         Spacer(Modifier.height(4.dp))
         SectionTitle("Other sections")
         listOf("Ticketing and printing", "Payroll", "Loans and EMI", "Advanced reports", "Online sync").forEach { item ->
@@ -1816,9 +1842,7 @@ private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, today:
     val latestCloseToday = cashCounts.firstOrNull { it.fields["date"] == today.toString() && it.fields["settlementStatus"] == "CLOSED" }
     val movementsAfterClose = latestCloseToday?.let { close ->
         entries.filter { entry ->
-            entry.moduleKey in setOf("income", "expense", "adjustment") && entry.fields["paymentMethod"] == "Cash" &&
-                entry.createdAtMillis > close.createdAtMillis &&
-                runCatching { LocalDate.parse(entry.fields["date"].orEmpty()) }.getOrNull()?.let { !it.isAfter(today) } == true
+            isCashMovementAfterCheckpoint(entry, today, close.createdAtMillis, today)
         }
     }.orEmpty()
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -2574,6 +2598,8 @@ private fun EntryEditorDialog(
                 val badInteger = module.fields.firstOrNull { it.key in setOf("capacity", "odometer") && values[it.key].orEmpty().isNotBlank() && values[it.key].orEmpty().toLongOrNull() == null }
                 val invalidPassengerCount = module == FeatureModule.INCOME && values["category"] == "Route collection" &&
                     values["passengerCount"].orEmpty().isNotBlank() && (values["passengerCount"].orEmpty().toLongOrNull()?.let { it > 0L } != true)
+                val invalidCapacity = module == FeatureModule.FLEET && values["capacity"].orEmpty().toLongOrNull()?.let { it < 1L } == true
+                val negativeOdometer = module == FeatureModule.FLEET && values["odometer"].orEmpty().toLongOrNull()?.let { it < 0L } == true
                 val duplicateFare = module == FeatureModule.FARES && entries.any { saved ->
                     saved.moduleKey == FeatureModule.FARES.key && !saved.isArchived() && saved.id != original?.id &&
                         listOf("route", "origin", "destination", "category", "effectiveDate").all { key ->
@@ -2625,6 +2651,8 @@ private fun EntryEditorDialog(
                     hasAmount && parsedAmount == 0L -> "Amount must be greater than zero."
                     invalidDate -> "Enter dates as YYYY-MM-DD."
                     invalidPassengerCount -> "Enter a passenger count greater than zero."
+                    invalidCapacity -> "Capacity must be at least 1."
+                    negativeOdometer -> "Odometer cannot be negative."
                     invalidReminderTime -> "Enter phone alert time as HH:MM, from 00:00 to 23:59."
                     duplicateFare -> "A fare for this route, journey, category, and start date already exists. Edit that record or choose a different start date."
                     sameFareStop -> "Origin and destination must be different stops."
@@ -2690,6 +2718,7 @@ private fun RouteStopOrderField(value: String, availableStops: List<String>, onV
     var addMenuOpen by remember { mutableStateOf(false) }
     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text("Stops in order", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("Repeated stops are allowed for loop routes.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         if (availableStops.isEmpty()) {
             OutlinedTextField(
                 value = value,
@@ -2733,7 +2762,7 @@ private fun RouteStopOrderField(value: String, availableStops: List<String>, onV
             Box {
                 Button(onClick = { addMenuOpen = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add stop") }
                 DropdownMenu(expanded = addMenuOpen, onDismissRequest = { addMenuOpen = false }) {
-                    availableStops.filterNot { it in selectedStops }.forEach { stop ->
+                    availableStops.forEach { stop ->
                         DropdownMenuItem(
                             text = { Text(stop) },
                             onClick = { onValueChange(RouteStopOrder.encode(selectedStops + stop)); addMenuOpen = false },

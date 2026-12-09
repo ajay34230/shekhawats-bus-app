@@ -36,7 +36,9 @@ class BusFleetRepository(context: Context) {
         if (prefs.getBoolean(KEY_MIGRATED, false)) return@withContext
         val legacyEntries = readLegacyEntries()
         database.withTransaction {
-            entriesDao.upsertAll(legacyEntries.map(LocalEntryEntity::from))
+            val existingIds = entriesDao.getAllOnce().mapTo(HashSet(), LocalEntryEntity::id)
+            val notYetMigrated = legacyEntries.filter { existingIds.add(it.id) }
+            entriesDao.upsertAll(notYetMigrated.map(LocalEntryEntity::from))
         }
         check(prefs.edit().putBoolean(KEY_MIGRATED, true).commit()) {
             "Saved information was copied, but setup could not finish. Please reopen the app."
@@ -95,6 +97,10 @@ class BusFleetRepository(context: Context) {
                         }
                     }
                     FeatureModule.FARES.key, FeatureModule.INCOME.key -> {
+                        replaceField("origin")
+                        replaceField("destination")
+                    }
+                    "adjustment" -> if (entry.fields["adjustmentType"] == FeatureModule.INCOME.key) {
                         replaceField("origin")
                         replaceField("destination")
                     }

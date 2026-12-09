@@ -26,10 +26,7 @@ fun expectedCashOnHandPaise(
         val checkpointDate = runCatching { LocalDate.parse(latestCount.fields["date"].orEmpty()) }.getOrNull()
             ?: return null
         cashEvents = entries.filter { entry ->
-            if (!isCashLedgerEntry(entry)) return@filter false
-            val date = runCatching { LocalDate.parse(entry.fields["date"].orEmpty()) }.getOrNull() ?: return@filter false
-            !date.isAfter(asOfBusinessDate) &&
-                (entry.createdAtMillis > latestCount.createdAtMillis || date.isAfter(checkpointDate))
+            isCashMovementAfterCheckpoint(entry, checkpointDate, latestCount.createdAtMillis, asOfBusinessDate)
         }
     } else {
         baseAmount = configuredOpeningPaise ?: return null
@@ -47,6 +44,19 @@ fun expectedCashOnHandPaise(
 
 private fun isCashLedgerEntry(entry: LocalEntry): Boolean =
     entry.moduleKey in setOf("income", "expense", "adjustment") && entry.fields["paymentMethod"] == "Cash"
+
+/** A later-entered backdated row is already covered by a checkpoint on a later business date. */
+fun isCashMovementAfterCheckpoint(
+    entry: LocalEntry,
+    checkpointDate: LocalDate,
+    checkpointCreatedAtMillis: Long,
+    asOfBusinessDate: LocalDate,
+): Boolean {
+    if (!isCashLedgerEntry(entry)) return false
+    val date = runCatching { LocalDate.parse(entry.fields["date"].orEmpty()) }.getOrNull() ?: return false
+    if (date.isAfter(asOfBusinessDate)) return false
+    return date.isAfter(checkpointDate) || (date == checkpointDate && entry.createdAtMillis > checkpointCreatedAtMillis)
+}
 
 private fun safeAdd(left: Long, right: Long): Long = try {
     Math.addExact(left, right)
