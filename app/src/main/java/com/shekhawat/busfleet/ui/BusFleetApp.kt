@@ -9,7 +9,10 @@ import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -33,6 +36,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -67,6 +71,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.layout.ContentScale
@@ -108,11 +115,11 @@ import kotlinx.coroutines.flow.collect
 import androidx.core.content.ContextCompat
 import com.shekhawat.busfleet.notifications.ReminderScheduler
 
-private val Navy = Color(0xFF132C46)
+private val Navy = Color(0xFF173451)
 private val Teal = Color(0xFF087E72)
-private val Canvas = Color(0xFFF6F8FB)
-private val Ink = Color(0xFF18283B)
-private val Muted = Color(0xFF52667D)
+private val Canvas = Color(0xFFF2F5FA)
+private val Ink = Color(0xFF17283B)
+private val Muted = Color(0xFF53677E)
 private val DarkSurface = Color(0xFF101923)
 private val DarkCard = Color(0xFF182738)
 private const val CASH_SETTLEMENT_KEY = "cash_settlement"
@@ -136,6 +143,11 @@ private fun Text(
 
 private val HindiWords = mapOf(
         "Overview" to "आज का हाल",
+        "Business setup" to "कारोबार की सेटिंग",
+        "Set the language and date rules for your accounts." to "भाषा और हिसाब की तारीख तय करें।",
+        "Set starting cash to help compare expected and counted amounts." to "अनुमानित और गिने नकद का मिलान करने के लिए शुरुआती रकम लिखें।",
+        "Backup and alerts" to "बैकअप और अलर्ट",
+        "Save a copy of records and choose reminder notifications." to "हिसाब की कॉपी रखें और रिमाइंडर अलर्ट चुनें।",
         "Income and expenses" to "कमाई और खर्च",
         "Money tools" to "पैसों का काम",
         "More tools will be available here later." to "बाकी काम के टूल बाद में यहाँ मिलेंगे।",
@@ -571,7 +583,7 @@ private fun localize(text: String, language: UiLanguage): String {
 }
 
 private enum class MainTab(val label: String, val icon: String) {
-    OVERVIEW("Overview", "⌂"), FLEET("Fleet", "▤"), ROUTES("Routes", "↗"), MONEY("Money", "₹"), MORE("More", "•••")
+    OVERVIEW("Overview", "◉"), FLEET("Fleet", "▣"), ROUTES("Routes", "⇄"), MONEY("Money", "₹"), MORE("More", "⋯")
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -612,7 +624,23 @@ fun BusFleetApp(repository: BusFleetRepository) {
             large = RoundedCornerShape(26.dp),
         ),
     ) {
-        Surface(modifier = Modifier.fillMaxSize(), color = scheme.background) {
+        Box(Modifier.fillMaxSize().drawBehind {
+            drawRect(brush = Brush.verticalGradient(if (dark) {
+                listOf(Color(0xFF111C28), Color(0xFF172536), Color(0xFF10212D))
+            } else {
+                listOf(Color(0xFFF7F9FC), Color(0xFFEFF4F8), Color(0xFFF5F3EE))
+            }))
+            drawCircle(
+                color = if (dark) Color(0xFF1D7770).copy(alpha = 0.10f) else Color(0xFF58B9A7).copy(alpha = 0.10f),
+                radius = size.minDimension * 0.48f,
+                center = Offset(size.width * 1.06f, size.height * 0.12f),
+            )
+            drawCircle(
+                color = if (dark) Color(0xFFB97935).copy(alpha = 0.08f) else Color(0xFFF1B76A).copy(alpha = 0.12f),
+                radius = size.minDimension * 0.38f,
+                center = Offset(size.width * -0.12f, size.height * 0.88f),
+            )
+        }) {
             BusFleetHome(repository)
         }
     }
@@ -799,12 +827,16 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                 title = {
                     Column(Modifier.animateContentSize()) {
                         Text(settings.businessName.ifBlank { "BusFleet Pro" }, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                        if (screen != "overview") Text(title, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        if (screen != "overview") Text(title, style = MaterialTheme.typography.labelMedium, color = Color.White.copy(alpha = 0.78f))
                     }
                 },
                 actions = {
                     if (addModule != null && addModule != FeatureModule.FARES) {
-                        TextButton(onClick = { openEditor(addModule) }) { Text("Add") }
+                        Button(
+                            onClick = { openEditor(addModule) },
+                            modifier = Modifier.heightIn(min = 42.dp),
+                            colors = ButtonDefaults.buttonColors(containerColor = Teal, contentColor = Color.White),
+                        ) { Text("＋ Add", fontWeight = FontWeight.Bold) }
                     } else if (screen == "overview") {
                         TextButton(onClick = { screen = "more" }) { Text("Settings") }
                     }
@@ -818,14 +850,14 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     }) { Text(if (settings.languageKey == "hi") "English" else "हिंदी") }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.primaryContainer,
-                    titleContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
-                    actionIconContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                    containerColor = Navy,
+                    titleContentColor = Color.White,
+                    actionIconContentColor = Color.White,
                 ),
             )
         },
         bottomBar = {
-            NavigationBar(containerColor = MaterialTheme.colorScheme.surface) {
+            NavigationBar(containerColor = MaterialTheme.colorScheme.surface.copy(alpha = 0.96f)) {
                 MainTab.entries.forEach { tab ->
                     NavigationBarItem(
                         selected = selectedTab == tab,
@@ -838,12 +870,20 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                                 MainTab.MORE -> "more"
                             }
                         },
-                        icon = { Text(tab.icon, color = if (selectedTab == tab) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold) },
+                        icon = {
+                            Text(
+                                tab.icon,
+                                color = if (selectedTab == tab) Teal else MaterialTheme.colorScheme.onSurfaceVariant,
+                                style = MaterialTheme.typography.titleLarge,
+                                fontWeight = FontWeight.Bold,
+                            )
+                        },
                         label = { Text(tab.label, maxLines = 1) },
                     )
                 }
             }
         },
+        containerColor = Color.Transparent,
     ) { padding ->
         val bodyModifier = Modifier.fillMaxSize().padding(padding)
         if (!entriesReady) {
@@ -857,7 +897,14 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     OutlinedButton(onClick = { storageError = null; retryStorageOpen += 1 }) { Text("Try again") }
                 }
             }
-        } else AnimatedContent(targetState = screen, transitionSpec = { fadeIn() togetherWith fadeOut() }, label = "screen") { activeScreen ->
+        } else AnimatedContent(
+            targetState = screen,
+            transitionSpec = {
+                (fadeIn(animationSpec = tween(220)) + slideInHorizontally(animationSpec = tween(220)) { it / 18 }) togetherWith
+                    (fadeOut(animationSpec = tween(140)) + slideOutHorizontally(animationSpec = tween(140)) { -it / 24 })
+            },
+            label = "screen",
+        ) { activeScreen ->
         when (activeScreen) {
             "overview" -> OverviewScreen(
                 modifier = bodyModifier,
@@ -1040,13 +1087,13 @@ private fun OverviewScreen(
         Card(
             modifier = Modifier.fillMaxWidth().animateContentSize(),
             shape = RoundedCornerShape(26.dp),
-            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
+            colors = CardDefaults.cardColors(containerColor = Navy),
         ) {
             Row(Modifier.fillMaxWidth().padding(20.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text("BUSFLEET PRO", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
-                    Text("Your day at a glance", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onPrimaryContainer, fontWeight = FontWeight.Bold)
-                    Text(if (settings.businessDayCutoff.isBlank()) "Today · device calendar" else "Business day · cut-off ${settings.businessDayCutoff}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("BUSFLEET PRO", style = MaterialTheme.typography.labelMedium, color = Color(0xFF72D8C6), fontWeight = FontWeight.Bold)
+                    Text("Your day at a glance", style = MaterialTheme.typography.headlineSmall, color = Color.White, fontWeight = FontWeight.Bold)
+                    Text(if (settings.businessDayCutoff.isBlank()) "Today · device calendar" else "Business day · cut-off ${settings.businessDayCutoff}", style = MaterialTheme.typography.bodySmall, color = Color.White.copy(alpha = 0.78f))
                 }
                 Image(
                     painter = painterResource(id = R.drawable.ic_launcher_foreground),
@@ -2100,51 +2147,61 @@ private fun SettingsScreen(
     var validationError by remember(settings) { mutableStateOf<String?>(null) }
     Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         ScreenIntro("Settings", "Make FleetBus yours", "Your records stay on this device.", MaterialTheme.colorScheme.primaryContainer)
-        Text("Language / भाषा", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            if (languageKey == "en") Button(onClick = { languageKey = "en" }, modifier = Modifier.weight(1f)) { Text("English") }
-            else OutlinedButton(onClick = { languageKey = "en" }, modifier = Modifier.weight(1f)) { Text("English") }
-            if (languageKey == "hi") Button(onClick = { languageKey = "hi" }, modifier = Modifier.weight(1f)) { Text("हिंदी") }
-            else OutlinedButton(onClick = { languageKey = "hi" }, modifier = Modifier.weight(1f)) { Text("हिंदी") }
+        SettingsPanel("Business setup", "Set the language and date rules for your accounts.") {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text("Language / भाषा", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+                    if (languageKey == "en") Button(onClick = { languageKey = "en" }, modifier = Modifier.weight(1f)) { Text("English") }
+                    else OutlinedButton(onClick = { languageKey = "en" }, modifier = Modifier.weight(1f)) { Text("English") }
+                    if (languageKey == "hi") Button(onClick = { languageKey = "hi" }, modifier = Modifier.weight(1f)) { Text("हिंदी") }
+                    else OutlinedButton(onClick = { languageKey = "hi" }, modifier = Modifier.weight(1f)) { Text("हिंदी") }
+                }
+                OutlinedTextField(business, { business = it }, label = { Text("Business name") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+                OutlinedTextField(cutoff, { cutoff = it; validationError = null }, label = { Text("Business-day cut-off (HH:MM)") }, supportingText = { Text("Before this time, new financial records use the previous business date. Blank uses the calendar date.") }, modifier = Modifier.fillMaxWidth(), singleLine = true, isError = validationError == "Enter the cut-off as HH:MM, or leave it blank.")
+                OutlinedTextField(yearStart, { yearStart = it; validationError = null }, label = { Text("Financial-year start (MM-DD)") }, supportingText = { Text("Year, quarter and half-year reports follow this start date. Blank uses January to December.") }, modifier = Modifier.fillMaxWidth(), singleLine = true, isError = validationError == "Enter the year start as MM-DD, or leave it blank.")
+            }
         }
-        OutlinedTextField(business, { business = it }, label = { Text("Business name") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
-        OutlinedTextField(cutoff, { cutoff = it; validationError = null }, label = { Text("Business-day cut-off (HH:MM)") }, supportingText = { Text("Before this time, new financial records use the previous business date. Blank uses the calendar date.") }, modifier = Modifier.fillMaxWidth(), singleLine = true, isError = validationError == "Enter the cut-off as HH:MM, or leave it blank.")
-        OutlinedTextField(yearStart, { yearStart = it; validationError = null }, label = { Text("Financial-year start (MM-DD)") }, supportingText = { Text("Year, quarter and half-year reports follow this start date. Blank uses January to December.") }, modifier = Modifier.fillMaxWidth(), singleLine = true, isError = validationError == "Enter the year start as MM-DD, or leave it blank.")
-        SectionTitle("Cashbook opening balance")
-        Text("Enter cash on hand at the start of a business date. BusFleet adds recorded cash movements until the first count; each closeout then becomes the next checkpoint.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        OutlinedTextField(openingCash, { openingCash = it; validationError = null }, label = { Text("Opening cash (₹)") }, supportingText = { Text("Leave blank if you do not know the starting amount.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
-        if (openingCash.isNotBlank()) {
-            OutlinedTextField(
-                value = openingCashDate,
-                onValueChange = {},
-                readOnly = true,
-                label = { Text("Opening balance date") },
-                supportingText = { Text("Cash entries from this date onward are included.") },
-                trailingIcon = {
-                    TextButton(onClick = {
-                        val initial = runCatching { LocalDate.parse(openingCashDate) }.getOrNull() ?: currentBusinessDate(settings.businessDayCutoff)
-                        android.app.DatePickerDialog(
-                            context,
-                            { _, year, month, day -> openingCashDate = LocalDate.of(year, month + 1, day).toString(); validationError = null },
-                            initial.year,
-                            initial.monthValue - 1,
-                            initial.dayOfMonth,
-                        ).show()
-                    }) { Text("Choose date") }
-                },
-                modifier = Modifier.fillMaxWidth(),
-                singleLine = true,
-                isError = validationError == "Enter the opening balance date as YYYY-MM-DD.",
-            )
+        SettingsPanel("Cashbook opening balance", "Set starting cash to help compare expected and counted amounts.") {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text("Enter cash on hand at the start of a business date. BusFleet adds recorded cash movements until the first count; each closeout then becomes the next checkpoint.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                OutlinedTextField(openingCash, { openingCash = it; validationError = null }, label = { Text("Opening cash (₹)") }, supportingText = { Text("Leave blank if you do not know the starting amount.") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+                if (openingCash.isNotBlank()) {
+                    OutlinedTextField(
+                        value = openingCashDate,
+                        onValueChange = {},
+                        readOnly = true,
+                        label = { Text("Opening balance date") },
+                        supportingText = { Text("Cash entries from this date onward are included.") },
+                        trailingIcon = {
+                            TextButton(onClick = {
+                                val initial = runCatching { LocalDate.parse(openingCashDate) }.getOrNull() ?: currentBusinessDate(settings.businessDayCutoff)
+                                android.app.DatePickerDialog(
+                                    context,
+                                    { _, year, month, day -> openingCashDate = LocalDate.of(year, month + 1, day).toString(); validationError = null },
+                                    initial.year,
+                                    initial.monthValue - 1,
+                                    initial.dayOfMonth,
+                                ).show()
+                            }) { Text("Choose date") }
+                        },
+                        modifier = Modifier.fillMaxWidth(),
+                        singleLine = true,
+                        isError = validationError == "Enter the opening balance date as YYYY-MM-DD.",
+                    )
+                }
+                validationError?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
+                Text("All entries stay on this device. Online sync is not active in this build.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
         }
-        validationError?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall) }
-        Text("All entries stay on this device. Online sync is not active in this build.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        SectionTitle("Data backup")
-        Text("Restore only adds records not already on this phone.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Button(onClick = onBackup, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Save data backup") }
-        OutlinedButton(onClick = onRestore, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Restore from backup") }
-        Text("Phone alerts are optional. Reminders still show in the app if alerts are off.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        OutlinedButton(onClick = onRequestNotifications, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Turn on phone alerts") }
+        SettingsPanel("Backup and alerts", "Save a copy of records and choose reminder notifications.") {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text("Restore only adds records not already on this phone.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Button(onClick = onBackup, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Save data backup") }
+                OutlinedButton(onClick = onRestore, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Restore from backup") }
+                Text("Phone alerts are optional. Reminders still show in the app if alerts are off.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                OutlinedButton(onClick = onRequestNotifications, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Turn on phone alerts") }
+            }
+        }
         Button(onClick = {
             validationError = when {
                 cutoff.isNotBlank() && !isValidNotifyTime(cutoff.trim()) -> "Enter the cut-off as HH:MM, or leave it blank."
@@ -2162,6 +2219,22 @@ private fun SettingsScreen(
                 openingCashDate = openingCashDate.trim().takeIf { openingCash.isNotBlank() }.orEmpty(),
             ))
         }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text("Save settings") }
+    }
+}
+
+@Composable
+private fun SettingsPanel(title: String, description: String, content: @Composable () -> Unit) {
+    Card(
+        modifier = Modifier.fillMaxWidth().animateContentSize(),
+        shape = RoundedCornerShape(24.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp),
+    ) {
+        Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text(title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+            Text(description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            content()
+        }
     }
 }
 
@@ -2626,13 +2699,23 @@ private fun EmptyState(
 
 @Composable
 private fun ActionRow(title: String, detail: String, onClick: () -> Unit) {
-    OutlinedButton(onClick = onClick, modifier = Modifier.fillMaxWidth().heightIn(min = 72.dp).animateContentSize()) {
-        Row(Modifier.fillMaxWidth().padding(vertical = 5.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
+    Card(
+        onClick = onClick,
+        modifier = Modifier.fillMaxWidth().heightIn(min = 74.dp).animateContentSize(),
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp),
+    ) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 13.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Text(title, fontWeight = FontWeight.SemiBold)
                 Text(detail, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            Text("Open", color = MaterialTheme.colorScheme.secondary, style = MaterialTheme.typography.labelLarge)
+            Surface(shape = CircleShape, color = MaterialTheme.colorScheme.secondaryContainer) {
+                Box(Modifier.size(34.dp), contentAlignment = Alignment.Center) {
+                    Text("›", color = Teal, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                }
+            }
         }
     }
 }
@@ -2641,21 +2724,50 @@ private fun ActionRow(title: String, detail: String, onClick: () -> Unit) {
 private fun ScreenIntro(eyebrow: String, title: String, subtitle: String, color: Color) {
     Card(
         modifier = Modifier.fillMaxWidth().animateContentSize(),
-        shape = RoundedCornerShape(24.dp),
-        colors = CardDefaults.cardColors(containerColor = color),
-        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp),
+        shape = RoundedCornerShape(26.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.Transparent),
+        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp),
     ) {
-        Column(Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(eyebrow, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
-            Text(title, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-            Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        val symbol = when (eyebrow) {
+            "Fleet", "FleetBus Pro" -> "▣"
+            "Stops" -> "●"
+            "Routes" -> "⇄"
+            "Money", "Cashbook", "Income", "Expenses" -> "₹"
+            "Records" -> "▤"
+            "Reminders" -> "◷"
+            "Settings" -> "⚙"
+            else -> "✦"
+        }
+        Row(
+            Modifier.fillMaxWidth()
+                .background(
+                    Brush.horizontalGradient(listOf(color, color.copy(alpha = 0.78f))),
+                    RoundedCornerShape(26.dp),
+                )
+                .padding(horizontal = 18.dp, vertical = 17.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(eyebrow, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                Text(title, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+                Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            Surface(shape = CircleShape, color = MaterialTheme.colorScheme.surface.copy(alpha = 0.76f)) {
+                Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) {
+                    Text(symbol, style = MaterialTheme.typography.titleLarge, color = Teal, fontWeight = FontWeight.Bold)
+                }
+            }
         }
     }
 }
 
 @Composable
 private fun SectionTitle(title: String) {
-    Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(9.dp)) {
+        Surface(shape = CircleShape, color = Teal) { Box(Modifier.size(8.dp)) }
+        Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+    }
 }
 
 @Composable
