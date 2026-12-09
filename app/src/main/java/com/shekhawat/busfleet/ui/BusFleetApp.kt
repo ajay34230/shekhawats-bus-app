@@ -136,7 +136,25 @@ private fun Text(
 
 private val HindiWords = mapOf(
         "Overview" to "आज का हाल",
+        "Income and expenses" to "कमाई और खर्च",
+        "Money tools" to "पैसों का काम",
+        "More tools will be available here later." to "बाकी काम के टूल बाद में यहाँ मिलेंगे।",
+        "More tools" to "और काम के टूल",
+        "Edit information" to "जानकारी बदलें",
+        "Open a section to manage your bus business." to "बस के काम का हिसाब रखने के लिए कोई हिस्सा खोलें।",
+        "Manage your routes and stops" to "अपने रूट और स्टॉप सँभालें",
+        "Add information" to "जानकारी जोड़ें",
+        "Fill in the details below, then save." to "नीचे जानकारी भरें और सेव करें।",
         "Fleet" to "बसें",
+        "Records" to "रिकॉर्ड",
+        "All financial entries" to "पैसों की सभी एंट्री",
+        "Correct or reverse a record to preserve its history." to "पुराना हिसाब रखने के लिए एंट्री सुधारें या उलटी एंट्री जोड़ें।",
+        "Keep important dates close" to "जरूरी तारीखें याद रखें",
+        "Make FleetBus yours" to "FleetBus को अपने हिसाब से रखें",
+        "Your records stay on this device." to "आपका हिसाब इसी फोन में रहता है।",
+        "Money received" to "मिली हुई रकम",
+        "Money spent" to "खर्च हुई रकम",
+        "Review money in, money out and cash on hand." to "आवक, खर्च और हाथ के नकद का हिसाब देखें।",
         "Your buses at a glance" to "आपकी बसों का हाल",
         "Search buses" to "बस खोजें",
         "All" to "सभी",
@@ -1125,7 +1143,7 @@ private fun CountMetric(label: String, value: String) {
 @Composable
 private fun RoutesHub(entries: List<LocalEntry>, modifier: Modifier, onOpen: (String) -> Unit, onAddRoute: () -> Unit) {
     Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("Manage routes, their stops, and route-wise fares.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        ScreenIntro("Routes", "Manage your routes and stops", "Manage routes, their stops, and route-wise fares.", MaterialTheme.colorScheme.tertiaryContainer)
         ActionRow("Routes", "${entries.count { it.moduleKey == FeatureModule.ROUTES.key }} saved", onClick = { onOpen(FeatureModule.ROUTES.key) })
         ActionRow("Stops", "${entries.count { it.moduleKey == FeatureModule.STOPS.key }} saved", onClick = { onOpen(FeatureModule.STOPS.key) })
         ActionRow("Fare matrix", "Origin and destination fares", onClick = { onOpen(FeatureModule.FARES.key) })
@@ -1274,11 +1292,12 @@ private fun FareMatrixScreen(
 private fun MoneyHub(modifier: Modifier, entries: List<LocalEntry>, onOpen: (String) -> Unit, onAdd: (FeatureModule, LocalEntry?) -> Unit) {
     val totals = ledgerTotals(entries)
     Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("Money is shown from records saved on this device. UPI entries are not provider-verified.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        ScreenIntro("Money", "Income and expenses", "Money is shown from records saved on this device. UPI entries are not provider-verified.", MaterialTheme.colorScheme.secondaryContainer)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
             MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f))
             MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f))
         }
+        SectionTitle("Money tools")
         ActionRow("Income", "Add or review income", onClick = { onOpen(FeatureModule.INCOME.key) })
         ActionRow("Expenses", "Add fuel, repair, and other costs", onClick = { onOpen(FeatureModule.EXPENSE.key) })
         ActionRow("Cashbook", "View recorded money in and out", onClick = { onOpen("cashbook") })
@@ -1294,18 +1313,30 @@ private fun MoneyHub(modifier: Modifier, entries: List<LocalEntry>, onOpen: (Str
 @Composable
 private fun MoreHub(modifier: Modifier, onOpen: (String) -> Unit, settings: AppSettings) {
     Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("Core tools", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+        ScreenIntro("More", "More tools", "Open a section to manage your bus business.", MaterialTheme.colorScheme.primaryContainer)
+        SectionTitle("Core tools")
         ActionRow("Stops", "Create and maintain stops", onClick = { onOpen(FeatureModule.STOPS.key) })
         ActionRow("Fare matrix", "Enter origin–destination fare rows", onClick = { onOpen(FeatureModule.FARES.key) })
         ActionRow("Reminders", "Due dates and follow-up notes", onClick = { onOpen(FeatureModule.REMINDERS.key) })
         ActionRow("Settings", "${settings.businessName} · cutoff and year unset", onClick = { onOpen("settings") })
         Spacer(Modifier.height(4.dp))
-        Text("Other sections", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+        SectionTitle("Other sections")
         listOf("Ticketing and printing", "Payroll", "Loans and EMI", "Advanced reports", "Online sync").forEach { item ->
-            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
-                Column(Modifier.padding(14.dp)) {
-                    Text(item, fontWeight = FontWeight.SemiBold)
-                    Text("Placeholder · not active in this build", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Card(
+                modifier = Modifier.fillMaxWidth().animateContentSize(),
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+            ) {
+                Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Surface(shape = CircleShape, color = MaterialTheme.colorScheme.surface) {
+                        Box(Modifier.size(38.dp), contentAlignment = Alignment.Center) {
+                            Text("•", style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                    }
+                    Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                        Text(item, fontWeight = FontWeight.SemiBold)
+                        Text("Placeholder · not active in this build", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
                 }
             }
         }
@@ -1325,8 +1356,18 @@ private fun FeatureListScreen(
     val moduleEntries = entries.filter { it.moduleKey == module.key }
     LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
-            Column(Modifier.padding(top = 12.dp, bottom = 4.dp)) {
-                Text(module.description, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Column(Modifier.padding(top = 12.dp, bottom = 4.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                ScreenIntro(
+                    eyebrow = "FleetBus Pro",
+                    title = module.title,
+                    subtitle = module.description,
+                    color = when (module) {
+                        FeatureModule.INCOME -> MaterialTheme.colorScheme.secondaryContainer
+                        FeatureModule.EXPENSE -> MaterialTheme.colorScheme.errorContainer
+                        FeatureModule.FARES -> MaterialTheme.colorScheme.tertiaryContainer
+                        else -> MaterialTheme.colorScheme.primaryContainer
+                    },
+                )
                 if (module == FeatureModule.FARES) {
                     Text("Amounts are entered by you; no fare is prefilled.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary)
                 }
@@ -1381,8 +1422,7 @@ private fun FleetScreen(
     LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Your buses at a glance", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                Text("$activeCount active · ${allBuses.size} total", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                ScreenIntro("Fleet", "Your buses at a glance", "$activeCount active · ${allBuses.size} total", MaterialTheme.colorScheme.primaryContainer)
                 Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add bus") }
                 OutlinedTextField(
                     value = search,
@@ -1410,7 +1450,7 @@ private fun FleetScreen(
         }
         items(shownBuses, key = LocalEntry::id) { bus ->
             val status = bus.fields["status"].orEmpty().ifBlank { "Active" }
-            Card(Modifier.animateContentSize(), colors = CardDefaults.cardColors(containerColor = if (bus.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = if (bus.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(bus.fields["registration"].orEmpty(), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -1449,8 +1489,7 @@ private fun StopsScreen(
     LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Your stops", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                Text("Add each stop once, then reuse it while building routes.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                ScreenIntro("Stops", "Your stops", "Add each stop once, then reuse it while building routes.", MaterialTheme.colorScheme.secondaryContainer)
                 Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add stop") }
                 OutlinedTextField(search, { search = it }, label = { Text("Search stops") }, singleLine = true, modifier = Modifier.fillMaxWidth())
             }
@@ -1469,7 +1508,7 @@ private fun StopsScreen(
                 name in RouteStopOrder.parse(route.fields["stops"].orEmpty()) ||
                     name == route.fields["origin"] || name == route.fields["destination"]
             }
-            Card(Modifier.animateContentSize(), colors = CardDefaults.cardColors(containerColor = if (stop.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = if (stop.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(name, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -1507,8 +1546,7 @@ private fun RoutesScreen(
     LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Your routes", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                Text("Keep stops in the order the bus travels.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                ScreenIntro("Routes", "Your routes", "Keep stops in the order the bus travels.", MaterialTheme.colorScheme.tertiaryContainer)
                 Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add route") }
                 OutlinedTextField(search, { search = it }, label = { Text("Search routes") }, singleLine = true, modifier = Modifier.fillMaxWidth())
             }
@@ -1527,7 +1565,7 @@ private fun RoutesScreen(
             }
             val status = route.fields["status"].orEmpty().ifBlank { "Draft" }
             val activeFareCount = entries.count { it.moduleKey == FeatureModule.FARES.key && !it.isArchived() && it.fields["route"] == route.fields["name"] }
-            Card(Modifier.animateContentSize(), colors = CardDefaults.cardColors(containerColor = if (route.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = if (route.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(route.fields["name"].orEmpty(), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -1571,7 +1609,7 @@ private fun FeatureEntryCard(
         "adjustment" -> "↻" to MaterialTheme.colorScheme.tertiaryContainer
         else -> "!" to MaterialTheme.colorScheme.primaryContainer
     }
-    Card(modifier = Modifier.animateContentSize(), shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+    Card(modifier = Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
         Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(11.dp), modifier = Modifier.fillMaxWidth()) {
                 Surface(shape = RoundedCornerShape(15.dp), color = badgeColor) {
@@ -1645,7 +1683,7 @@ private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, today:
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Recorded transactions", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                ScreenIntro("Cashbook", "Recorded transactions", "Review money in, money out and cash on hand.", MaterialTheme.colorScheme.secondaryContainer)
                 LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart, customStart, { customStart = it }, customEnd, { customEnd = it })
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                     MetricCard("Money in", formatRupees(totals.incomePaise), Modifier.weight(1f))
@@ -1816,7 +1854,7 @@ private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Financial entries are retained. Correct or reverse a record to preserve its history.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                ScreenIntro("Records", "All financial entries", "Correct or reverse a record to preserve its history.", MaterialTheme.colorScheme.primaryContainer)
                 LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart, customStart, { customStart = it }, customEnd, { customEnd = it })
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                     MetricCard("Income total", formatRupees(totals.incomePaise), Modifier.weight(1f))
@@ -1880,7 +1918,7 @@ private fun FinancialModuleScreen(
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text(if (module == FeatureModule.INCOME) "Record money received from routes and other work." else "Record fuel, repairs, and everyday running costs.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                ScreenIntro(if (module == FeatureModule.INCOME) "Income" else "Expenses", if (module == FeatureModule.INCOME) "Money received" else "Money spent", if (module == FeatureModule.INCOME) "Record money received from routes and other work." else "Record fuel, repairs, and everyday running costs.", if (module == FeatureModule.INCOME) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.errorContainer)
                 MetricCard(if (module == FeatureModule.INCOME) "Income in this period" else "Expenses in this period", formatRupees(amountPaise), Modifier.fillMaxWidth())
                 LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart, customStart, { customStart = it }, customEnd, { customEnd = it })
                 if (categoryTotals.isNotEmpty()) {
@@ -1944,7 +1982,7 @@ private fun RemindersScreen(
     LazyColumn(modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Reminders stay in the app. Phone alerts are optional.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                ScreenIntro("Reminders", "Keep important dates close", "Reminders stay in the app. Phone alerts are optional.", MaterialTheme.colorScheme.tertiaryContainer)
                 Button(onClick = onAdd, modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp)) { Text("Add reminder") }
                 Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     listOf("All reminders", "Due", "Upcoming", "Done").forEach { filter ->
@@ -1964,7 +2002,7 @@ private fun RemindersScreen(
         }
         items(visible, key = LocalEntry::id) { reminder ->
             val done = reminder.fields["status"] == "Done"
-            Card(Modifier.animateContentSize(), colors = CardDefaults.cardColors(containerColor = if (done) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface)) {
+            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = if (done) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(reminder.fields["title"].orEmpty(), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
@@ -2061,7 +2099,7 @@ private fun SettingsScreen(
     var openingCashDate by remember(settings) { mutableStateOf(settings.openingCashDate) }
     var validationError by remember(settings) { mutableStateOf<String?>(null) }
     Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Text("Local settings", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+        ScreenIntro("Settings", "Make FleetBus yours", "Your records stay on this device.", MaterialTheme.colorScheme.primaryContainer)
         Text("Language / भाषा", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
             if (languageKey == "en") Button(onClick = { languageKey = "en" }, modifier = Modifier.weight(1f)) { Text("English") }
@@ -2215,7 +2253,22 @@ private fun EntryEditorDialog(
 
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(if (original == null) "Add ${module.title.removeSuffix("s").lowercase()}" else if (module.financial) "Correct financial record" else "Edit ${module.title.removeSuffix("s").lowercase()}") },
+        shape = RoundedCornerShape(28.dp),
+        title = {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                ScreenIntro(
+                    eyebrow = if (original == null) "Add information" else "Edit information",
+                    title = if (original == null) "Add ${module.title.removeSuffix("s").lowercase()}" else if (module.financial) "Correct financial record" else "Edit ${module.title.removeSuffix("s").lowercase()}",
+                    subtitle = "Fill in the details below, then save.",
+                    color = when (module) {
+                        FeatureModule.INCOME -> MaterialTheme.colorScheme.secondaryContainer
+                        FeatureModule.EXPENSE -> MaterialTheme.colorScheme.errorContainer
+                        FeatureModule.FARES -> MaterialTheme.colorScheme.tertiaryContainer
+                        else -> MaterialTheme.colorScheme.primaryContainer
+                    },
+                )
+            }
+        },
         text = {
             Column(Modifier.heightIn(max = 520.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 module.fields.forEach { spec ->
@@ -2345,7 +2398,7 @@ private fun EntryEditorDialog(
             }
         },
         confirmButton = {
-            TextButton(onClick = {
+            Button(onClick = {
                 val missing = module.fields.firstOrNull { it.required && values[it.key].orEmpty().isBlank() }
                 val parsedAmount = if (hasAmount) Money.parseRupeesToPaise(amount) else null
                 val invalidDate = module.fields.any { it.key in setOf("date", "effectiveDate") && values[it.key].orEmpty().isNotBlank() && !isIsoDate(values[it.key].orEmpty()) }
@@ -2425,7 +2478,7 @@ private fun EntryEditorDialog(
                     if (original != null && module.financial) values + ("correctionReason" to correctionReason.trim()) else values,
                     parsedAmount,
                 )
-            }) { Text(if (possibleDuplicateFinancial) "Save anyway" else if (original == null) "Save" else if (module.financial) "Save correction" else "Save changes") }
+            }, modifier = Modifier.heightIn(min = 52.dp)) { Text(if (possibleDuplicateFinancial) "Save anyway" else if (original == null) "Save" else if (module.financial) "Save correction" else "Save changes") }
         },
         dismissButton = {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -2531,6 +2584,7 @@ private fun ReverseDialog(entry: LocalEntry, onDismiss: () -> Unit, onConfirm: (
     var error by remember(entry.id) { mutableStateOf<String?>(null) }
     AlertDialog(
         onDismissRequest = onDismiss,
+        shape = RoundedCornerShape(28.dp),
         title = { Text("Reverse financial record?") },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -2539,7 +2593,7 @@ private fun ReverseDialog(entry: LocalEntry, onDismiss: () -> Unit, onConfirm: (
                 error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
             }
         },
-        confirmButton = { TextButton(onClick = { if (reason.isBlank()) error = "Enter a reason." else onConfirm(reason.trim()) }) { Text("Add reversal") } },
+        confirmButton = { Button(onClick = { if (reason.isBlank()) error = "Enter a reason." else onConfirm(reason.trim()) }, modifier = Modifier.heightIn(min = 52.dp)) { Text("Add reversal") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
     )
 }
@@ -2552,7 +2606,12 @@ private fun EmptyState(
     showAction: Boolean = true,
     onAdd: () -> Unit,
 ) {
-    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+    Card(
+        modifier = Modifier.fillMaxWidth().animateContentSize(),
+        shape = RoundedCornerShape(22.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer),
+        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp),
+    ) {
         Column(Modifier.fillMaxWidth().padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp), horizontalAlignment = Alignment.Start) {
             val heading = when {
                 title.startsWith("No ") || title in setOf("Cashbook", "Financial records") -> title
@@ -2579,15 +2638,33 @@ private fun ActionRow(title: String, detail: String, onClick: () -> Unit) {
 }
 
 @Composable
+private fun ScreenIntro(eyebrow: String, title: String, subtitle: String, color: Color) {
+    Card(
+        modifier = Modifier.fillMaxWidth().animateContentSize(),
+        shape = RoundedCornerShape(24.dp),
+        colors = CardDefaults.cardColors(containerColor = color),
+        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp),
+    ) {
+        Column(Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text(eyebrow, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+            Text(title, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+            Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+@Composable
 private fun SectionTitle(title: String) {
     Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
 }
 
 @Composable
 private fun PlaceholderScreen(title: String, modifier: Modifier) {
-    Column(modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text(title, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-        Text("This section is a placeholder in the current core build.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Column(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        ScreenIntro("FleetBus Pro", title, "This section is a placeholder in the current core build.", MaterialTheme.colorScheme.primaryContainer)
+        Card(shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+            Text("More tools will be available here later.", Modifier.fillMaxWidth().padding(18.dp), color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
     }
 }
 
