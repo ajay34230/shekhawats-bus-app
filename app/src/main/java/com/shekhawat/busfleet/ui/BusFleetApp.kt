@@ -13,6 +13,7 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.Canvas as ComposeCanvas
 import androidx.compose.foundation.layout.Arrangement
@@ -465,6 +466,15 @@ private val HindiWords = mapOf(
         "Today · device calendar" to "आज · फोन की तारीख",
         "Quick actions" to "जल्दी करें",
         "Fleet at a glance" to "बसों की जानकारी",
+        "Your operations" to "आपका बस काम",
+        "What do you want to do?" to "अब क्या करना है?",
+        "Tap an amount to open today's records" to "आज का हिसाब देखने के लिए रकम दबाएँ",
+        "INCOME" to "कमाई",
+        "EXPENSE" to "खर्च",
+        "MONEY DESK" to "पैसों का हिसाब",
+        "Net balance" to "कुल बाकी",
+        "Overview" to "आज का हाल",
+        "Reminder" to "याद दिलाएँ",
         "Buses" to "बसें",
         "Due reminders" to "बाकी याद दिलाना",
         "Income recorded" to "आज की कमाई",
@@ -1121,55 +1131,64 @@ private fun OverviewScreen(
     val dueCount = openReminders.count { it.fields["date"].orEmpty() <= today }
     val activeBuses = entries.count { it.moduleKey == FeatureModule.FLEET.key && !it.isArchived() && it.fields["status"].orEmpty().ifBlank { "Active" } == "Active" }
     val activeRoutes = entries.count { it.moduleKey == FeatureModule.ROUTES.key && !it.isArchived() && it.fields["status"] == "Active" }
-    Column(modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Card(
-            modifier = Modifier.fillMaxWidth().animateContentSize(),
-            shape = RoundedCornerShape(20.dp),
-            colors = CardDefaults.cardColors(containerColor = Navy),
-        ) {
-            Row(Modifier.fillMaxWidth().padding(20.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text("BUSFLEET PRO", style = MaterialTheme.typography.labelMedium, color = Color(0xFF72D8C6), fontWeight = FontWeight.Bold)
+    Column(modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Card(modifier = Modifier.fillMaxWidth().animateContentSize(), shape = RoundedCornerShape(26.dp), colors = CardDefaults.cardColors(containerColor = Navy)) {
+            Box {
+                ComposeCanvas(Modifier.matchParentSize()) {
+                    val w = size.width; val h = size.height
+                    drawCircle(Color.White.copy(alpha = .055f), radius = h * .72f, center = Offset(w * .98f, h * .02f))
+                    drawCircle(Color(0xFF61D8C2).copy(alpha = .12f), radius = h * .42f, center = Offset(w * .92f, h * .82f))
+                }
+                Column(Modifier.fillMaxWidth().padding(22.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
+                        Text("Overview", style = MaterialTheme.typography.labelMedium, color = Color(0xFF8FE7D5), fontWeight = FontWeight.Bold)
+                        Image(painter = painterResource(id = R.drawable.ic_launcher_foreground), contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.size(48.dp).clip(CircleShape))
+                    }
                     Text("Your day at a glance", style = MaterialTheme.typography.headlineSmall, color = Color.White, fontWeight = FontWeight.Bold)
-                    Text(if (settings.businessDayCutoff.isBlank()) "Today · device calendar" else "Business day · cut-off ${settings.businessDayCutoff}", style = MaterialTheme.typography.bodySmall, color = Color.White.copy(alpha = 0.78f))
-                }
-                Image(
-                    painter = painterResource(id = R.drawable.ic_launcher_foreground),
-                    contentDescription = null,
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier.size(66.dp).clip(CircleShape),
-                )
-            }
-        }
-        Text("Your bus operations, recorded on this device.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("income-today") }, MaterialTheme.colorScheme.surface, Teal)
-            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("expense-today") }, MaterialTheme.colorScheme.surface, Color(0xFFB6403A))
-        }
-        Text("Tap a total to see today's records.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Card(Modifier.fillMaxWidth().animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp)) {
-            Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 14.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                    Text("Net recorded today", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Text(formatRupeesSigned(totals.netPaise), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = Navy)
-                }
-                Surface(shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.secondaryContainer) {
-                    Box(Modifier.size(42.dp), contentAlignment = Alignment.Center) { Text("₹", color = Teal, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) }
+                    Text(if (settings.businessDayCutoff.isBlank()) "Today · device calendar" else "Business day · cut-off ${settings.businessDayCutoff}", style = MaterialTheme.typography.bodySmall, color = Color.White.copy(alpha = .78f))
+                    Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Text(formatRupeesSigned(totals.netPaise), style = MaterialTheme.typography.headlineMedium, color = Color.White, fontWeight = FontWeight.Bold)
+                        Text("Net recorded", modifier = Modifier.padding(bottom = 5.dp), style = MaterialTheme.typography.bodySmall, color = Color.White.copy(alpha = .72f))
+                    }
                 }
             }
         }
-        SectionTitle("Quick actions")
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            QuickAction("Add income", "Route earnings", "₹", MaterialTheme.colorScheme.secondaryContainer, Modifier.weight(1f)) { onAdd(FeatureModule.INCOME, null) }
-            QuickAction("Add expense", "Fuel, repair, and more", "−", MaterialTheme.colorScheme.errorContainer, Modifier.weight(1f)) { onAdd(FeatureModule.EXPENSE, null) }
+        Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(1.dp)) {
+            Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                    Column(Modifier.weight(1f).clickable(role = Role.Button) { onAction("income-today") }) {
+                        Text("INCOME", style = MaterialTheme.typography.labelSmall, color = Muted, fontWeight = FontWeight.Bold)
+                        Text(formatRupees(totals.incomePaise), style = MaterialTheme.typography.titleLarge, color = Teal, fontWeight = FontWeight.Bold)
+                    }
+                    Column(Modifier.weight(1f).clickable(role = Role.Button) { onAction("expense-today") }) {
+                        Text("EXPENSE", style = MaterialTheme.typography.labelSmall, color = Muted, fontWeight = FontWeight.Bold)
+                        Text(formatRupees(totals.expensePaise), style = MaterialTheme.typography.titleLarge, color = Color(0xFFB6403A), fontWeight = FontWeight.Bold)
+                    }
+                }
+                val maxDaily = maxOf(totals.incomePaise.coerceAtLeast(0), totals.expensePaise.coerceAtLeast(0))
+                val incomeShare = if (maxDaily == 0L) 0f else (totals.incomePaise.toDouble() / maxDaily).toFloat().coerceIn(0f, 1f)
+                val expenseShare = if (maxDaily == 0L) 0f else (totals.expensePaise.toDouble() / maxDaily).toFloat().coerceIn(0f, 1f)
+                val incomeBar by animateFloatAsState(incomeShare, tween(550), label = "income bar")
+                val expenseBar by animateFloatAsState(expenseShare, tween(550), label = "expense bar")
+                Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                    FinanceBar("Income", incomeBar, Teal)
+                    FinanceBar("Expense", expenseBar, Color(0xFFE07768))
+                }
+                Text("Tap an amount to open today's records", style = MaterialTheme.typography.bodySmall, color = Muted)
+            }
         }
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            QuickAction("Add a bus", "Update your fleet", "B", MaterialTheme.colorScheme.primaryContainer, Modifier.weight(1f)) { onAdd(FeatureModule.FLEET, null) }
-            QuickAction("Add reminder", "Keep due dates handy", "!", MaterialTheme.colorScheme.tertiaryContainer, Modifier.weight(1f)) { onAdd(FeatureModule.REMINDERS, null) }
+        Text("What do you want to do?", style = MaterialTheme.typography.titleMedium, color = Ink, fontWeight = FontWeight.Bold)
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Button(onClick = { onAdd(FeatureModule.INCOME, null) }, modifier = Modifier.weight(1f).heightIn(min = 56.dp), shape = RoundedCornerShape(16.dp), colors = ButtonDefaults.buttonColors(containerColor = Teal)) { Text("＋  Add income", fontWeight = FontWeight.Bold) }
+            Button(onClick = { onAdd(FeatureModule.EXPENSE, null) }, modifier = Modifier.weight(1f).heightIn(min = 56.dp), shape = RoundedCornerShape(16.dp), colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFB6403A))) { Text("−  Add expense", fontWeight = FontWeight.Bold) }
         }
-        SectionTitle("Fleet at a glance")
-        Card(shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp)) {
-            Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            OutlinedButton(onClick = { onAdd(FeatureModule.FLEET, null) }, modifier = Modifier.weight(1f).heightIn(min = 50.dp), shape = RoundedCornerShape(14.dp)) { Text("＋  Add a bus") }
+            OutlinedButton(onClick = { onAdd(FeatureModule.REMINDERS, null) }, modifier = Modifier.weight(1f).heightIn(min = 50.dp), shape = RoundedCornerShape(14.dp)) { Text("＋  Reminder") }
+        }
+        Text("Your operations", style = MaterialTheme.typography.titleMedium, color = Ink, fontWeight = FontWeight.Bold)
+        Card(shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+            Row(Modifier.fillMaxWidth().padding(vertical = 16.dp, horizontal = 10.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
                 CountMetric("Active buses", activeBuses.toString())
                 CountMetric("Active routes", activeRoutes.toString())
                 CountMetric("Due reminders", dueCount.toString())
@@ -1187,6 +1206,16 @@ private fun OverviewScreen(
         Text("${settings.businessName} · data saved locally", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Text(if (settings.businessDayCutoff.isBlank()) "Today's totals follow the device calendar. Reporting cut-off is not configured." else "Income and expense totals follow your configured business-day cut-off.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         OutlinedButton(onClick = { onAction("cashbook") }, modifier = Modifier.fillMaxWidth()) { Text("Open cashbook") }
+    }
+}
+
+@Composable
+private fun FinanceBar(label: String, fraction: Float, color: Color) {
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text(label, modifier = Modifier.size(width = 54.dp, height = 18.dp), style = MaterialTheme.typography.labelSmall, color = Muted)
+        Box(Modifier.weight(1f).height(8.dp).clip(CircleShape).background(Color(0xFFE8EDF2))) {
+            Box(Modifier.fillMaxWidth(fraction).height(8.dp).clip(CircleShape).background(color))
+        }
     }
 }
 
@@ -1383,10 +1412,25 @@ private fun FareMatrixScreen(
 private fun MoneyHub(modifier: Modifier, entries: List<LocalEntry>, onOpen: (String) -> Unit, onAdd: (FeatureModule, LocalEntry?) -> Unit) {
     val totals = ledgerTotals(entries)
     Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        ScreenIntro("Money", "Income and expenses", "Money is shown from records saved on this device. UPI entries are not provider-verified.", MaterialTheme.colorScheme.secondaryContainer)
+        Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(24.dp), colors = CardDefaults.cardColors(containerColor = Navy)) {
+            Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Text("MONEY DESK", style = MaterialTheme.typography.labelMedium, color = Color(0xFF8FE7D5), fontWeight = FontWeight.Bold)
+                Text("Income and expenses", style = MaterialTheme.typography.headlineSmall, color = Color.White, fontWeight = FontWeight.Bold)
+                Text("All saved records", style = MaterialTheme.typography.bodySmall, color = Color.White.copy(alpha = .72f))
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    FinanceTotal("Income", formatRupees(totals.incomePaise), Teal, Modifier.weight(1f))
+                    FinanceTotal("Expense", formatRupees(totals.expensePaise), Color(0xFFE07768), Modifier.weight(1f))
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text("Net balance", style = MaterialTheme.typography.bodySmall, color = Color.White.copy(alpha = .72f))
+                    Text(formatRupeesSigned(totals.netPaise), style = MaterialTheme.typography.titleMedium, color = Color.White, fontWeight = FontWeight.Bold)
+                }
+            }
+        }
+        Text("Money is shown from records saved on this device. UPI entries are not provider-verified.", style = MaterialTheme.typography.bodySmall, color = Muted)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f))
-            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f))
+            Button(onClick = { onAdd(FeatureModule.INCOME, null) }, modifier = Modifier.weight(1f).heightIn(min = 54.dp), shape = RoundedCornerShape(15.dp), colors = ButtonDefaults.buttonColors(containerColor = Teal)) { Text("＋  Add income", fontWeight = FontWeight.Bold) }
+            Button(onClick = { onAdd(FeatureModule.EXPENSE, null) }, modifier = Modifier.weight(1f).heightIn(min = 54.dp), shape = RoundedCornerShape(15.dp), colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFB6403A))) { Text("−  Add expense", fontWeight = FontWeight.Bold) }
         }
         SectionTitle("Money tools")
         ActionRow("Income", "Add or review income", onClick = { onOpen(FeatureModule.INCOME.key) })
@@ -1394,9 +1438,15 @@ private fun MoneyHub(modifier: Modifier, entries: List<LocalEntry>, onOpen: (Str
         ActionRow("Cashbook", "View recorded money in and out", onClick = { onOpen("cashbook") })
         ActionRow("Financial records", "See originals and corrections", onClick = { onOpen("records") })
         ActionRow("Fare matrix", "Set route and stop fares", onClick = { onOpen(FeatureModule.FARES.key) })
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            OutlinedButton(onClick = { onAdd(FeatureModule.INCOME, null) }, modifier = Modifier.weight(1f)) { Text("Add income") }
-            OutlinedButton(onClick = { onAdd(FeatureModule.EXPENSE, null) }, modifier = Modifier.weight(1f)) { Text("Add expense") }
+    }
+}
+
+@Composable
+private fun FinanceTotal(label: String, amount: String, tint: Color, modifier: Modifier = Modifier) {
+    Surface(modifier, shape = RoundedCornerShape(16.dp), color = Color.White.copy(alpha = .10f)) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(label, style = MaterialTheme.typography.labelSmall, color = Color.White.copy(alpha = .72f))
+            Text(amount, style = MaterialTheme.typography.titleMedium, color = tint, fontWeight = FontWeight.Bold)
         }
     }
 }
