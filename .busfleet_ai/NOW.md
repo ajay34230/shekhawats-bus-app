@@ -64,8 +64,10 @@ purposefully animated, while simple for low-literacy use, with large controls an
 natural everyday Hindi. Preserve readable text/icons, contrast and reduced-motion
 support. It is a recorded preference, not completed design signoff.
 
-Latest audit changes are local and uncommitted; GitHub content upload was blocked by
-automatic review, so no commit/PR exists. See the canonical plan, progress, trace,
+Latest core coding changes are published on GitHub `main` (cashbook/reports commit
+`f9097040fa023ca1df9a0fa97668350eb51eda7c`; dashboard drill-through
+`bd735922f8733bcff1648620496000a3f03fe050`). These commits do not close B01/B44 or
+the open D00/D02 coding and acceptance work. See the canonical plan, progress, trace,
 decisions, issues and B44 records.
 
 Checkpoint E-073: all 10 state IDs used by the 14 draft links are explicitly defined in
@@ -525,3 +527,5 @@ Coding continuation (2026-12-09; E-332): Finished a direct business-day closeout
 Coding continuation (2026-12-09; E-333): Cash balance checkpoints now select the latest eligible business date first (then the latest count that day), avoiding a late-entered older count replacing a newer close. Closeout save is now awaited by the dialog: it remains open with an error on persistence failure and clears only after success. Financial CSV filenames use the configured business date. Static checks: `git diff --check` passed; Hindi dictionary has 391 keys with no duplicates. No tests/build/device checks run; D00/D02 remain in progress.
 
 Coding continuation (2026-12-09; E-334): Dashboard income and expense totals are now accessible drill-through buttons. Each opens Financial Records filtered to that exact type and the current configured business date, and the Hindi UI explains the tap action. Source-only coding; tests/build/device checks remain deferred; D00/D02 remain in progress.
+
+Coding continuation (2026-12-09; E-335): Financial screens now support a selectable custom start/end date range in the cashbook, records, income and expense views; filtered totals and CSV rows use those exact inclusive dates. Invalid or reversed ranges show an inline Hindi-ready explanation and return no rows, never an accidental all-time report. Source-only coding; tests/build/device checks remain deferred; D00/D02 remain in progress.

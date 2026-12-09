@@ -79,8 +79,10 @@ resume testing, device checks and remaining trace/role/screen contracts. Fare am
 and printer model remain unset; acceptance is deferred by the user until coding is
 complete.
 
-Latest audit changes are local and uncommitted. GitHub content upload was rejected
-by automatic review, so no audit file commit or PR exists. Canonical references:
+Latest core coding changes are published on GitHub `main`: cashbook and report
+integration at `f9097040fa023ca1df9a0fa97668350eb51eda7c`, followed by dashboard
+drill-through at `bd735922f8733bcff1648620496000a3f03fe050`. These commits do not
+close B01/B44 or open D00/D02 work. Canonical references:
 `docs/PLAN.md`, `docs/REQUIREMENTS_TRACE.md`, `docs/DECISIONS.md`,
 `docs/KNOWN_ISSUES.md`, `docs/blueprint/19_BLUEPRINT_SIGNOFF.md`.
 
@@ -100,3 +102,11 @@ Dashboard income and expense totals now open Financial Records filtered to the
 selected total's type and the configured business day. The totals expose button
 semantics for touch and accessibility, and the hint is translated in the Hindi
 dictionary. Source-level work only; tests/build/device checks remain deferred.
+
+## Coding continuation (2026-12-09; E-335)
+
+Cashbook, financial records, income and expense filters now include a custom
+inclusive start/end date range. The visible totals and exported CSV rows use the
+same filtered entries. Reversed or invalid dates show an inline explanation and
+produce no rows rather than silently falling back to all time. Source-level work
+only; tests/build/device checks remain deferred.

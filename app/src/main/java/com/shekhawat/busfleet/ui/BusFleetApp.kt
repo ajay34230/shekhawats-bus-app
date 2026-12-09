@@ -253,6 +253,8 @@ private val HindiWords = mapOf(
         "This quarter" to "इस तिमाही",
         "This half-year" to "इस छमाही",
         "This year" to "इस साल",
+        "Custom dates" to "अपनी तारीखें",
+        "End date must be the same as or after the start date." to "आखिरी तारीख, पहली तारीख के बराबर या उसके बाद होनी चाहिए।",
         "Export filtered CSV" to "फिल्टर किया हिसाब CSV में सेव करें",
         "Report range" to "रिपोर्ट की तारीखें",
         "Tap a total to see today's records." to "आज का हिसाब देखने के लिए रकम पर टैप करें।",
@@ -1558,8 +1560,10 @@ private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, today:
     val financial = entries.filter { it.moduleKey in setOf("income", "expense", "adjustment") }
     var selectedPeriodKey by rememberSaveable { mutableStateOf(LedgerPeriod.ALL_TIME.key) }
     var search by rememberSaveable { mutableStateOf("") }
+    var customStart by rememberSaveable { mutableStateOf(today.toString()) }
+    var customEnd by rememberSaveable { mutableStateOf(today.toString()) }
     val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
-    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, today, financialYearStart)
+    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, today, financialYearStart, customStart, customEnd)
     val totals = ledgerTotals(visibleEntries)
     var showCashCountDialog by rememberSaveable { mutableStateOf(false) }
     var countedCash by rememberSaveable { mutableStateOf("") }
@@ -1581,7 +1585,7 @@ private fun CashbookScreen(entries: List<LocalEntry>, modifier: Modifier, today:
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text("Recorded transactions", color = MaterialTheme.colorScheme.onSurfaceVariant)
-                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart)
+                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart, customStart, { customStart = it }, customEnd, { customEnd = it })
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                     MetricCard("Money in", formatRupees(totals.incomePaise), Modifier.weight(1f))
                     MetricCard("Money out", formatRupees(totals.expensePaise), Modifier.weight(1f))
@@ -1743,14 +1747,16 @@ private fun FinancialRecordsScreen(entries: List<LocalEntry>, modifier: Modifier
     }
     var selectedPeriodKey by rememberSaveable(initialPeriod.key) { mutableStateOf(initialPeriod.key) }
     var search by rememberSaveable { mutableStateOf("") }
+    var customStart by rememberSaveable { mutableStateOf(today.toString()) }
+    var customEnd by rememberSaveable { mutableStateOf(today.toString()) }
     val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
-    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, today, financialYearStart)
+    val visibleEntries = filterFinancialEntries(financial, selectedPeriod, search, today, financialYearStart, customStart, customEnd)
     val totals = ledgerTotals(visibleEntries)
     LazyColumn(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text("Financial entries are retained. Correct or reverse a record to preserve its history.", color = MaterialTheme.colorScheme.onSurfaceVariant)
-                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart)
+                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart, customStart, { customStart = it }, customEnd, { customEnd = it })
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                     MetricCard("Income total", formatRupees(totals.incomePaise), Modifier.weight(1f))
                     MetricCard("Expense total", formatRupees(totals.expensePaise), Modifier.weight(1f))
@@ -1792,12 +1798,14 @@ private fun FinancialModuleScreen(
 ) {
     var selectedPeriodKey by rememberSaveable(module.key) { mutableStateOf(LedgerPeriod.ALL_TIME.key) }
     var search by rememberSaveable(module.key) { mutableStateOf("") }
+    var customStart by rememberSaveable(module.key) { mutableStateOf(today.toString()) }
+    var customEnd by rememberSaveable(module.key) { mutableStateOf(today.toString()) }
     val selectedPeriod = LedgerPeriod.fromKey(selectedPeriodKey)
     val moduleEntries = entries.filter {
         it.moduleKey == module.key ||
             (it.moduleKey == "adjustment" && it.fields["adjustmentType"] == module.key)
     }
-    val visible = filterFinancialEntries(moduleEntries, selectedPeriod, search, today, financialYearStart)
+    val visible = filterFinancialEntries(moduleEntries, selectedPeriod, search, today, financialYearStart, customStart, customEnd)
     val totals = ledgerTotals(visible)
     val amountPaise = if (module == FeatureModule.INCOME) totals.incomePaise else totals.expensePaise
     fun categoryFor(entry: LocalEntry): String = if (entry.moduleKey == "adjustment") {
@@ -1813,7 +1821,7 @@ private fun FinancialModuleScreen(
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text(if (module == FeatureModule.INCOME) "Record money received from routes and other work." else "Record fuel, repairs, and everyday running costs.", color = MaterialTheme.colorScheme.onSurfaceVariant)
                 MetricCard(if (module == FeatureModule.INCOME) "Income in this period" else "Expenses in this period", formatRupees(amountPaise), Modifier.fillMaxWidth())
-                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart)
+                LedgerFilterControls(selectedPeriod, { selectedPeriodKey = it.key }, search, { search = it }, today, financialYearStart, customStart, { customStart = it }, customEnd, { customEnd = it })
                 if (categoryTotals.isNotEmpty()) {
                     SectionTitle("By category")
                     Text("Tap a category to filter the records.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -1925,13 +1933,25 @@ private fun LedgerFilterControls(
     onSearchChange: (String) -> Unit,
     today: LocalDate,
     financialYearStart: String,
+    customStart: String,
+    onCustomStartChange: (String) -> Unit,
+    customEnd: String,
+    onCustomEndChange: (String) -> Unit,
 ) {
     Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         LedgerPeriod.entries.forEach { option ->
             FilterChip(selected = period == option, onClick = { onPeriodChange(option) }, label = { Text(option.label) })
         }
     }
-    financialPeriodRange(period, today, financialYearStart)?.let { range ->
+    if (period == LedgerPeriod.CUSTOM_RANGE) {
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            DateRangeButton("From", customStart, onCustomStartChange, Modifier.weight(1f))
+            DateRangeButton("To", customEnd, onCustomEndChange, Modifier.weight(1f))
+        }
+        val invalidOrder = runCatching { LocalDate.parse(customEnd).isBefore(LocalDate.parse(customStart)) }.getOrDefault(true)
+        if (invalidOrder) Text("End date must be the same as or after the start date.", color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
+    }
+    financialPeriodRange(period, today, financialYearStart, customStart, customEnd)?.let { range ->
         Text("${localize("Report range", LocalUiLanguage.current)}: ${range.first} – ${range.second}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
     OutlinedTextField(
@@ -1942,6 +1962,24 @@ private fun LedgerFilterControls(
         singleLine = true,
         trailingIcon = if (search.isNotBlank()) ({ TextButton(onClick = { onSearchChange("") }) { Text("Clear search") } }) else null,
     )
+}
+
+@Composable
+private fun DateRangeButton(label: String, value: String, onDateChange: (String) -> Unit, modifier: Modifier = Modifier) {
+    val context = LocalContext.current
+    OutlinedButton(
+        onClick = {
+            val initial = runCatching { LocalDate.parse(value) }.getOrElse { LocalDate.now() }
+            android.app.DatePickerDialog(
+                context,
+                { _, year, month, day -> onDateChange(LocalDate.of(year, month + 1, day).toString()) },
+                initial.year,
+                initial.monthValue - 1,
+                initial.dayOfMonth,
+            ).show()
+        },
+        modifier = modifier.heightIn(min = 48.dp),
+    ) { Text("${localize(label, LocalUiLanguage.current)} · $value", maxLines = 1) }
 }
 
 @Composable

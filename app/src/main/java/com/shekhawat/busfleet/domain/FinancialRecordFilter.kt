@@ -10,6 +10,7 @@ enum class LedgerPeriod(val key: String, val label: String) {
     THIS_QUARTER("quarter", "This quarter"),
     THIS_HALF_YEAR("half_year", "This half-year"),
     THIS_YEAR("year", "This year"),
+    CUSTOM_RANGE("custom", "Custom dates"),
     ALL_TIME("all", "All time");
 
     companion object {
@@ -23,14 +24,20 @@ fun filterFinancialEntries(
     query: String,
     today: LocalDate,
     financialYearStart: String = "",
+    customRangeStart: String = today.toString(),
+    customRangeEnd: String = today.toString(),
 ): List<LocalEntry> {
     val normalizedQuery = query.trim().lowercase(Locale.ROOT)
-    val periodRange = financialPeriodRange(period, today, financialYearStart)
+    val periodRange = financialPeriodRange(period, today, financialYearStart, customRangeStart, customRangeEnd)
     return entries.filter { entry ->
         val isFinancial = entry.moduleKey in setOf("income", "expense", "adjustment")
         val date = entry.fields["date"].orEmpty()
         val entryDate = runCatching { LocalDate.parse(date) }.getOrNull()
-        val inPeriod = periodRange?.let { range -> entryDate != null && !entryDate.isBefore(range.first) && !entryDate.isAfter(range.second) } ?: true
+        val inPeriod = when (period) {
+            LedgerPeriod.ALL_TIME -> true
+            LedgerPeriod.CUSTOM_RANGE -> periodRange?.let { range -> entryDate != null && !entryDate.isBefore(range.first) && !entryDate.isAfter(range.second) } ?: false
+            else -> periodRange?.let { range -> entryDate != null && !entryDate.isBefore(range.first) && !entryDate.isAfter(range.second) } ?: false
+        }
         val searchable = (entry.fields.values + entry.moduleKey).joinToString(" ").lowercase(Locale.ROOT)
         isFinancial && inPeriod && (normalizedQuery.isEmpty() || searchable.contains(normalizedQuery))
     }
@@ -41,6 +48,8 @@ fun financialPeriodRange(
     period: LedgerPeriod,
     today: LocalDate,
     financialYearStart: String = "",
+    customRangeStart: String = today.toString(),
+    customRangeEnd: String = today.toString(),
 ): Pair<LocalDate, LocalDate>? {
     val yearStart = currentFinancialYearStart(today, financialYearStart)
     return when (period) {
@@ -55,6 +64,11 @@ fun financialPeriodRange(
             start to start.plusMonths(6).minusDays(1)
         }
         LedgerPeriod.THIS_YEAR -> yearStart to yearStart.plusYears(1).minusDays(1)
+        LedgerPeriod.CUSTOM_RANGE -> {
+            val start = runCatching { LocalDate.parse(customRangeStart) }.getOrNull()
+            val end = runCatching { LocalDate.parse(customRangeEnd) }.getOrNull()
+            if (start == null || end == null || end.isBefore(start)) null else start to end
+        }
         LedgerPeriod.ALL_TIME -> null
     }
 }
