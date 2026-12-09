@@ -14,6 +14,7 @@ import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
+import androidx.compose.foundation.Canvas as ComposeCanvas
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -73,6 +74,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.clip
@@ -583,8 +585,50 @@ private fun localize(text: String, language: UiLanguage): String {
     return text
 }
 
-private enum class MainTab(val label: String, val icon: String) {
-    OVERVIEW("Overview", "◉"), FLEET("Fleet", "▣"), ROUTES("Routes", "⇄"), MONEY("Money", "₹"), MORE("More", "⋯")
+private enum class MainTab(val label: String) {
+    OVERVIEW("Overview"), FLEET("Fleet"), ROUTES("Routes"), MONEY("Money"), MORE("More")
+}
+
+@Composable
+private fun TabGlyph(tab: MainTab, tint: Color) {
+    if (tab == MainTab.MONEY) {
+        Text("₹", modifier = Modifier.size(24.dp), color = tint, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+        return
+    }
+    ComposeCanvas(Modifier.size(24.dp)) {
+        val scale = size.width / 24f
+        val sw = 2f * scale
+        fun line(x1: Float, y1: Float, x2: Float, y2: Float) = drawLine(
+            color = tint,
+            start = Offset(x1 * scale, y1 * scale),
+            end = Offset(x2 * scale, y2 * scale),
+            strokeWidth = sw,
+            cap = StrokeCap.Round,
+        )
+        when (tab) {
+            MainTab.OVERVIEW -> {
+                line(3f, 11f, 12f, 4f); line(12f, 4f, 21f, 11f)
+                line(5.5f, 9.5f, 5.5f, 20f); line(18.5f, 9.5f, 18.5f, 20f); line(5.5f, 20f, 18.5f, 20f)
+                line(10f, 20f, 10f, 14f); line(10f, 14f, 14f, 14f); line(14f, 14f, 14f, 20f)
+            }
+            MainTab.FLEET -> {
+                line(5f, 5f, 19f, 5f); line(5f, 5f, 5f, 19f); line(19f, 5f, 19f, 19f); line(5f, 19f, 19f, 19f)
+                line(7.5f, 8f, 11f, 8f); line(13f, 8f, 16.5f, 8f); line(12f, 8f, 12f, 16.5f)
+            }
+            MainTab.ROUTES -> {
+                line(4f, 7f, 18f, 7f); line(15f, 4f, 18f, 7f); line(15f, 10f, 18f, 7f)
+                line(20f, 17f, 6f, 17f); line(9f, 14f, 6f, 17f); line(9f, 20f, 6f, 17f)
+                drawCircle(tint, 2.4f * scale, Offset(4f * scale, 7f * scale))
+                drawCircle(tint, 2.4f * scale, Offset(20f * scale, 17f * scale))
+            }
+            MainTab.MORE -> {
+                drawCircle(tint, 1.6f * scale, Offset(5f * scale, 12f * scale))
+                drawCircle(tint, 1.6f * scale, Offset(12f * scale, 12f * scale))
+                drawCircle(tint, 1.6f * scale, Offset(19f * scale, 12f * scale))
+            }
+            MainTab.MONEY -> Unit
+        }
+    }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -621,8 +665,8 @@ fun BusFleetApp(repository: BusFleetRepository) {
         colorScheme = scheme,
         shapes = Shapes(
             small = RoundedCornerShape(14.dp),
-            medium = RoundedCornerShape(20.dp),
-            large = RoundedCornerShape(26.dp),
+            medium = RoundedCornerShape(18.dp),
+            large = RoundedCornerShape(20.dp),
         ),
     ) {
         Box(Modifier.fillMaxSize().drawBehind {
@@ -826,9 +870,9 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                     )
                 },
                 title = {
-                    Column(Modifier.animateContentSize()) {
-                        Text(settings.businessName.ifBlank { "BusFleet Pro" }, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                        if (screen != "overview") Text(title, style = MaterialTheme.typography.labelMedium, color = Color.White.copy(alpha = 0.78f))
+                    Column(Modifier.animateContentSize(), verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                        Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, maxLines = 1)
+                        Text(settings.businessName.ifBlank { "BusFleet Pro" }, style = MaterialTheme.typography.labelSmall, color = Color.White.copy(alpha = 0.76f), maxLines = 1)
                     }
                 },
                 actions = {
@@ -871,14 +915,7 @@ private fun BusFleetHome(repository: BusFleetRepository) {
                                 MainTab.MORE -> "more"
                             }
                         },
-                        icon = {
-                            Text(
-                                tab.icon,
-                                color = if (selectedTab == tab) Teal else MaterialTheme.colorScheme.onSurfaceVariant,
-                                style = MaterialTheme.typography.titleLarge,
-                                fontWeight = FontWeight.Bold,
-                            )
-                        },
+                        icon = { TabGlyph(tab, if (selectedTab == tab) Teal else MaterialTheme.colorScheme.onSurfaceVariant) },
                         label = { Text(tab.label, maxLines = 1) },
                     )
                 }
@@ -1087,7 +1124,7 @@ private fun OverviewScreen(
     Column(modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Card(
             modifier = Modifier.fillMaxWidth().animateContentSize(),
-            shape = RoundedCornerShape(26.dp),
+            shape = RoundedCornerShape(20.dp),
             colors = CardDefaults.cardColors(containerColor = Navy),
         ) {
             Row(Modifier.fillMaxWidth().padding(20.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
@@ -1106,14 +1143,19 @@ private fun OverviewScreen(
         }
         Text("Your bus operations, recorded on this device.", color = MaterialTheme.colorScheme.onSurfaceVariant)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
-            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("income-today") }, MaterialTheme.colorScheme.secondaryContainer)
-            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("expense-today") }, MaterialTheme.colorScheme.errorContainer)
+            MetricCard("Income recorded", formatRupees(totals.incomePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("income-today") }, MaterialTheme.colorScheme.surface, Teal)
+            MetricCard("Expense recorded", formatRupees(totals.expensePaise), Modifier.weight(1f).clickable(role = Role.Button) { onAction("expense-today") }, MaterialTheme.colorScheme.surface, Color(0xFFB6403A))
         }
         Text("Tap a total to see today's records.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Card(Modifier.fillMaxWidth().animateContentSize(), shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
-            Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                Text("Net recorded today", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
-                Text(formatRupeesSigned(totals.netPaise), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+        Card(Modifier.fillMaxWidth().animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp)) {
+            Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 14.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                    Text("Net recorded today", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(formatRupeesSigned(totals.netPaise), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = Navy)
+                }
+                Surface(shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.secondaryContainer) {
+                    Box(Modifier.size(42.dp), contentAlignment = Alignment.Center) { Text("₹", color = Teal, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) }
+                }
             }
         }
         SectionTitle("Quick actions")
@@ -1126,7 +1168,7 @@ private fun OverviewScreen(
             QuickAction("Add reminder", "Keep due dates handy", "!", MaterialTheme.colorScheme.tertiaryContainer, Modifier.weight(1f)) { onAdd(FeatureModule.REMINDERS, null) }
         }
         SectionTitle("Fleet at a glance")
-        Card(shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+        Card(shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp)) {
             Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                 CountMetric("Active buses", activeBuses.toString())
                 CountMetric("Active routes", activeRoutes.toString())
@@ -1149,11 +1191,11 @@ private fun OverviewScreen(
 }
 
 @Composable
-private fun MetricCard(label: String, amount: String, modifier: Modifier = Modifier, containerColor: Color = MaterialTheme.colorScheme.surface) {
-    Card(modifier = modifier.heightIn(min = 94.dp).animateContentSize(), colors = CardDefaults.cardColors(containerColor = containerColor)) {
+private fun MetricCard(label: String, amount: String, modifier: Modifier = Modifier, containerColor: Color = MaterialTheme.colorScheme.surface, amountColor: Color = MaterialTheme.colorScheme.primary) {
+    Card(modifier = modifier.heightIn(min = 94.dp).animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = containerColor), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(if (LocalUiLanguage.current == UiLanguage.ENGLISH) label.uppercase() else label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Text(amount, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+            Text(amount, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = amountColor)
         }
     }
 }
@@ -1163,11 +1205,12 @@ private fun QuickAction(title: String, description: String, symbol: String, tint
     Card(
         onClick = onClick,
         modifier = modifier.heightIn(min = 104.dp).animateContentSize(),
-        shape = RoundedCornerShape(22.dp),
-        colors = CardDefaults.cardColors(containerColor = tint),
+        shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp),
     ) {
         Row(Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            Surface(shape = RoundedCornerShape(15.dp), color = MaterialTheme.colorScheme.surface.copy(alpha = 0.82f)) {
+            Surface(shape = RoundedCornerShape(13.dp), color = tint) {
                 Box(Modifier.size(42.dp), contentAlignment = Alignment.Center) {
                     Text(symbol, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                 }
@@ -1498,7 +1541,7 @@ private fun FleetScreen(
         }
         items(shownBuses, key = LocalEntry::id) { bus ->
             val status = bus.fields["status"].orEmpty().ifBlank { "Active" }
-            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = if (bus.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
+            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = if (bus.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(bus.fields["registration"].orEmpty(), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -1556,7 +1599,7 @@ private fun StopsScreen(
                 name in RouteStopOrder.parse(route.fields["stops"].orEmpty()) ||
                     name == route.fields["origin"] || name == route.fields["destination"]
             }
-            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = if (stop.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
+            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = if (stop.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(name, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -1613,7 +1656,7 @@ private fun RoutesScreen(
             }
             val status = route.fields["status"].orEmpty().ifBlank { "Draft" }
             val activeFareCount = entries.count { it.moduleKey == FeatureModule.FARES.key && !it.isArchived() && it.fields["route"] == route.fields["name"] }
-            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = if (route.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
+            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = if (route.isArchived()) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(route.fields["name"].orEmpty(), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -1657,7 +1700,7 @@ private fun FeatureEntryCard(
         "adjustment" -> "↻" to MaterialTheme.colorScheme.tertiaryContainer
         else -> "!" to MaterialTheme.colorScheme.primaryContainer
     }
-    Card(modifier = Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
+    Card(modifier = Modifier.animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
         Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(11.dp), modifier = Modifier.fillMaxWidth()) {
                 Surface(shape = RoundedCornerShape(15.dp), color = badgeColor) {
@@ -2050,7 +2093,7 @@ private fun RemindersScreen(
         }
         items(visible, key = LocalEntry::id) { reminder ->
             val done = reminder.fields["status"] == "Done"
-            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = if (done) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
+            Card(Modifier.animateContentSize(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = if (done) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface), elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text(reminder.fields["title"].orEmpty(), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
@@ -2227,7 +2270,7 @@ private fun SettingsScreen(
 private fun SettingsPanel(title: String, description: String, content: @Composable () -> Unit) {
     Card(
         modifier = Modifier.fillMaxWidth().animateContentSize(),
-        shape = RoundedCornerShape(24.dp),
+        shape = RoundedCornerShape(18.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
         elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp),
     ) {
@@ -2682,7 +2725,7 @@ private fun EmptyState(
 ) {
     Card(
         modifier = Modifier.fillMaxWidth().animateContentSize(),
-        shape = RoundedCornerShape(22.dp),
+        shape = RoundedCornerShape(18.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer),
         elevation = CardDefaults.elevatedCardElevation(defaultElevation = 1.dp),
     ) {
@@ -2725,25 +2768,22 @@ private fun ActionRow(title: String, detail: String, onClick: () -> Unit) {
 private fun ScreenIntro(eyebrow: String, title: String, subtitle: String, color: Color) {
     Card(
         modifier = Modifier.fillMaxWidth().animateContentSize(),
-        shape = RoundedCornerShape(26.dp),
+        shape = RoundedCornerShape(20.dp),
         colors = CardDefaults.cardColors(containerColor = Color.Transparent),
         elevation = CardDefaults.elevatedCardElevation(defaultElevation = 2.dp),
     ) {
-        val symbol = when (eyebrow) {
-            "Fleet", "FleetBus Pro" -> "▣"
-            "Stops" -> "●"
-            "Routes" -> "⇄"
-            "Money", "Cashbook", "Income", "Expenses" -> "₹"
-            "Records" -> "▤"
-            "Reminders" -> "◷"
-            "Settings" -> "⚙"
-            else -> "✦"
+        val glyphTab = when (eyebrow) {
+            "Fleet" -> MainTab.FLEET
+            "Routes", "Stops" -> MainTab.ROUTES
+            "Money", "Cashbook", "Income", "Expenses", "Records" -> MainTab.MONEY
+            "Settings", "Reminders" -> MainTab.MORE
+            else -> MainTab.OVERVIEW
         }
         Row(
             Modifier.fillMaxWidth()
                 .background(
-                    Brush.horizontalGradient(listOf(color, color.copy(alpha = 0.78f))),
-                    RoundedCornerShape(26.dp),
+                    Brush.horizontalGradient(listOf(color, color.copy(alpha = 0.94f))),
+                    RoundedCornerShape(20.dp),
                 )
                 .padding(horizontal = 18.dp, vertical = 17.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -2756,7 +2796,7 @@ private fun ScreenIntro(eyebrow: String, title: String, subtitle: String, color:
             }
             Surface(shape = CircleShape, color = MaterialTheme.colorScheme.surface.copy(alpha = 0.76f)) {
                 Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) {
-                    Text(symbol, style = MaterialTheme.typography.titleLarge, color = Teal, fontWeight = FontWeight.Bold)
+                    TabGlyph(glyphTab, Teal)
                 }
             }
         }
@@ -2766,7 +2806,7 @@ private fun ScreenIntro(eyebrow: String, title: String, subtitle: String, color:
 @Composable
 private fun SectionTitle(title: String) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(9.dp)) {
-        Surface(shape = CircleShape, color = Teal) { Box(Modifier.size(8.dp)) }
+        Surface(shape = RoundedCornerShape(2.dp), color = Teal) { Box(Modifier.size(width = 16.dp, height = 3.dp)) }
         Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
     }
 }
@@ -2775,7 +2815,7 @@ private fun SectionTitle(title: String) {
 private fun PlaceholderScreen(title: String, modifier: Modifier) {
     Column(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         ScreenIntro("FleetBus Pro", title, "This section is a placeholder in the current core build.", MaterialTheme.colorScheme.primaryContainer)
-        Card(shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Card(shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
             Text("More tools will be available here later.", Modifier.fillMaxWidth().padding(18.dp), color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
