@@ -78,6 +78,7 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
+import com.shekhawat.busfleet.R
 import com.shekhawat.busfleet.data.AppSettings
 import com.shekhawat.busfleet.data.BusFleetRepository
 import com.shekhawat.busfleet.domain.FeatureModule
